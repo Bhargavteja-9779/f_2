@@ -1,13 +1,13 @@
 # HANDOFF
 ## Done
-- C.1 init; Phase 0 complete: journal = Frontiers in Microbiology (JIF 5.8, Q1 MICROBIOLOGY, measured median sub→acc 57 d, n=361). See journal_selection/selected_journal.md.
+- E.1–E.3 done: topic C1 (literature/candidates.md). C.1 init; Phase 0 complete: journal = Frontiers in Microbiology (JIF 5.8, Q1 MICROBIOLOGY, measured median sub→acc 57 d, n=361). See journal_selection/selected_journal.md.
 - D.6 author guidelines: journal_selection/author_guidelines.md; Word template in manuscript/template/.
 ## Running
 - nothing
 ## Next three actions
-1. E.1: landscape searches (scripts/lit_search.py logs to literature/search_log.csv) across AMR genomics, microbiome, phage, pathogen surveillance, using public NCBI Pathogen Detection / ENA / curatedMetagenomicData.
-2. E.2: >=15 candidate directions with score table (literature/candidates.md); E.2b sibling check (STATE/siblings.md).
-3. E.3 kill test on top 3; pick topic; push topic to state.json immediately.
+1. Empirical check of C1 on downloaded antibiograms (scripts/get_antibiograms.py → data/interim).
+2. E.4 literature matrix (>=40 papers) + E.5 novelty map.
+3. E.6 benchmark reference set from Frontiers in Microbiology (AMR section).
 ## Known problems
 - Tag pushes blocked (403) by git proxy: milestone tags recorded in STATE/TAGS.md.
 - Live Master Journal List status unverifiable (login). Quartile from JCR mirror, not Clarivate.

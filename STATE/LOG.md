@@ -3,3 +3,4 @@
 - 2026-11-29T21:40:06Z D.2: JCR mirror lookup (wos-journal.info) for 51 journals; JIF cross-checked against Frontiers homepages (all match). Energy Research discontinued in WoS.
 - 2026-11-29T21:40:06Z D.3: timeline sampling running (article-page Received/Accepted, Original Research, 12-month window).
 - 2026-11-29T21:59:12Z D.3–D.6 done: timelines for 25 Q1 journals (n≥80 each; n≥300 for top 3); scoring; selected Frontiers in Microbiology; author guidelines extracted; Word template saved.
+- 2026-11-29T22:03:26Z E.1–E.3: landscape searches logged; 17 candidates scored; kill test → C1 (breakpoint drift). Antibiogram download running.
