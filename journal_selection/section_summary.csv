@@ -1,0 +1,69 @@
+journal,section,n,median,q1,q3,pct_le50,pct_le70
+Frontiers in Medicine,Intensive Care Medicine and Anesthesiology,38,65.0,45.0,117.5,28.9,52.6
+Frontiers in Medicine,Healthcare Professions Education,34,75.5,51.0,113.5,23.5,47.1
+Frontiers in Medicine,Pulmonary Medicine,32,68.0,50.0,87.5,28.1,53.1
+Frontiers in Medicine,Obstetrics and Gynecology,24,88.0,59.75,128.75,8.3,41.7
+Frontiers in Medicine,Geriatric Medicine,20,75.0,55.0,118.5,10.0,40.0
+Frontiers in Medicine,Ophthalmology,17,55.0,39.0,74.0,41.2,64.7
+Frontiers in Medicine,Dermatology,16,71.5,45.75,96.25,31.2,50.0
+Frontiers in Medicine,Gastroenterology,16,84.5,64.25,121.25,12.5,31.2
+Frontiers in Medicine,Family Medicine and Primary Care,14,66.0,54.0,86.75,21.4,64.3
+Frontiers in Medicine,Hepatobiliary Diseases,14,82.0,61.75,108.25,21.4,35.7
+Frontiers in Medicine,Rheumatology,14,57.0,41.5,74.0,35.7,71.4
+Frontiers in Medicine,Hematology,13,89.0,74.0,120.0,0.0,23.1
+Frontiers in Medicine,Precision Medicine,11,57.0,45.0,82.5,36.4,54.5
+Frontiers in Medicine,Nephrology,10,140.5,117.0,169.5,0.0,0.0
+Frontiers in Medicine,Infectious Diseases: Pathogenesis and Therapy,9,76.0,49.0,105.0,33.3,44.4
+Frontiers in Medicine,Pathology,7,57.0,43.5,72.0,28.6,71.4
+Frontiers in Medicine,Translational Medicine,6,63.5,61.5,73.75,16.7,66.7
+Frontiers in Medicine,Medical Imaging and Nuclear Medicine,2,63.5,62.75,64.25,0.0,100.0
+Frontiers in Medicine,Regulatory Science,2,67.5,64.75,70.25,0.0,50.0
+Frontiers in Medicine,Nuclear Medicine,1,50.0,50.0,50.0,100.0,100.0
+Frontiers in Medicine,Respiratory Medicine,1,140.0,140.0,140.0,0.0,0.0
+Frontiers in Microbiology,"Antimicrobials, Resistance and Chemotherapy",58,67.5,45.25,77.75,29.3,62.1
+Frontiers in Microbiology,Microorganisms in Vertebrate Digestive Systems,51,73.0,48.0,100.0,27.5,49.0
+Frontiers in Microbiology,Infectious Agents and Disease,42,48.5,38.25,79.0,52.4,66.7
+Frontiers in Microbiology,Terrestrial Microbiology,33,52.0,32.0,83.0,48.5,63.6
+Frontiers in Microbiology,Food Microbiology,29,55.0,36.0,86.0,41.4,62.1
+Frontiers in Microbiology,Microbe and Virus Interactions with Plants,28,48.0,36.5,88.25,57.1,67.9
+Frontiers in Microbiology,Virology,26,56.0,47.0,70.0,30.8,73.1
+Frontiers in Microbiology,Microbiotechnology,22,50.0,42.25,92.75,50.0,68.2
+Frontiers in Microbiology,Microbial Symbioses,20,57.5,40.25,75.25,40.0,65.0
+Frontiers in Microbiology,Systems Microbiology,10,73.5,51.25,103.25,30.0,50.0
+Frontiers in Microbiology,Extreme Microbiology,8,50.0,42.0,65.0,50.0,75.0
+Frontiers in Microbiology,Microbiological Chemistry and Geomicrobiology,8,41.5,32.5,47.75,75.0,87.5
+Frontiers in Microbiology,Aquatic Microbiology,7,70.0,59.0,98.5,28.6,57.1
+Frontiers in Microbiology,Microbial Physiology and Metabolism,6,76.5,63.0,90.0,0.0,50.0
+Frontiers in Microbiology,Physiology and Metabolism of Microorganisms,6,46.0,39.25,62.5,50.0,83.3
+Frontiers in Microbiology,Phage Biology,3,36.0,32.0,42.5,100.0,100.0
+Frontiers in Microbiology,Biology of Archaea,2,81.0,73.0,89.0,0.0,50.0
+Frontiers in Microbiology,Ancient DNA and Forensic Microbiology,1,97.0,97.0,97.0,0.0,0.0
+Frontiers in Physiology,Exercise Physiology,121,65.0,43.0,84.0,33.1,54.5
+Frontiers in Physiology,Computational Physiology and Medicine,24,64.5,37.5,96.5,45.8,54.2
+Frontiers in Physiology,"Environmental, Aviation and Space Physiology",20,61.5,45.25,99.5,30.0,55.0
+Frontiers in Physiology,Integrative Physiology,15,55.0,36.5,76.5,40.0,66.7
+Frontiers in Physiology,Gastrointestinal Sciences,13,65.0,51.0,99.0,23.1,53.8
+Frontiers in Physiology,Respiratory Physiology and Pathophysiology,12,59.5,48.75,85.75,33.3,58.3
+Frontiers in Physiology,Avian Physiology,10,50.5,42.0,63.75,50.0,80.0
+Frontiers in Physiology,Clinical and Translational Physiology,10,102.5,81.75,126.75,20.0,20.0
+Frontiers in Physiology,Autonomic Neuroscience,9,52.0,29.0,69.0,44.4,77.8
+Frontiers in Physiology,Cardiac Electrophysiology,9,73.0,58.0,89.0,11.1,44.4
+Frontiers in Physiology,Aquatic Physiology,8,49.0,45.75,66.5,62.5,75.0
+Frontiers in Physiology,Metabolic Physiology,8,81.0,56.5,121.75,12.5,37.5
+Frontiers in Physiology,Renal Physiology and Pathophysiology,8,104.0,83.5,122.5,12.5,25.0
+Frontiers in Physiology,Vascular Physiology,8,73.0,62.5,107.0,12.5,50.0
+Frontiers in Physiology,Invertebrate Physiology,7,57.0,41.0,61.0,28.6,100.0
+Frontiers in Physiology,Redox Physiology,7,61.0,58.0,80.0,14.3,57.1
+Frontiers in Physiology,Skeletal Physiology,7,82.0,59.5,100.0,28.6,28.6
+Frontiers in Physiology,Medical Physics and Imaging,5,52.0,50.0,91.0,40.0,60.0
+Frontiers in Physiology,Skin Physiology,5,109.0,99.0,119.0,0.0,20.0
+Frontiers in Physiology,Developmental Physiology,4,84.0,53.0,116.0,0.0,50.0
+Frontiers in Physiology,Red Blood Cell Physiology,4,53.5,50.25,57.0,25.0,100.0
+Frontiers in Physiology,Cell Physiology,3,63.0,61.5,82.5,0.0,66.7
+Frontiers in Physiology,Mitochondrial Research,3,76.0,68.0,127.0,0.0,33.3
+Frontiers in Physiology,Biophysics,2,132.5,125.25,139.75,0.0,0.0
+Frontiers in Physiology,Craniofacial Biology and Dental Research,2,65.0,55.0,75.0,50.0,50.0
+Frontiers in Physiology,Lipid and Fatty Acid Research,2,70.0,63.0,77.0,0.0,50.0
+Frontiers in Physiology,Reproductive and Mating Physiology,2,123.5,83.75,163.25,50.0,50.0
+Frontiers in Physiology,Striated Muscle Physiology,2,85.0,74.5,95.5,0.0,50.0
+Frontiers in Physiology,Chronobiology,1,56.0,56.0,56.0,0.0,100.0

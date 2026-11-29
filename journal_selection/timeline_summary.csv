@@ -1,19 +1,29 @@
 journal,n,median,q1,q3,p10,p90,pct_le50,pct_le70,median_acc_to_pub,pool
-Frontiers in Microbiology,68,53.5,38.75,86.0,33.5,129.20000000000002,45.6,66.2,23.5,4027.0
-Frontiers in Physiology,69,61.0,45.0,98.0,32.0,146.4,33.3,56.5,21.0,1650.0
-Frontiers in Medicine,66,62.0,48.75,100.0,33.5,140.0,25.8,59.1,21.0,5000.0
-Frontiers in Endocrinology,68,62.5,44.75,105.0,30.7,145.0,35.3,54.4,17.0,3762.0
-Frontiers in Plant Science,70,64.5,44.0,103.0,33.9,148.5,34.3,55.7,21.0,4218.0
-Frontiers in Public Health,67,67.0,53.0,100.5,41.6,134.4,20.9,50.7,20.0,5000.0
-Frontiers in Marine Science,60,67.5,44.0,101.25,35.8,128.0,30.0,56.7,23.0,1564.0
-Frontiers in Veterinary Science,67,70.0,44.5,103.0,38.2,132.4,29.9,50.7,22.0,2201.0
-Frontiers in Cellular and Infection Microbiology,67,72.0,57.5,105.5,44.2,150.2,14.9,47.8,27.0,2147.0
-Frontiers in Bioengineering and Biotechnology,61,72.0,54.0,109.0,41.0,138.0,21.3,47.5,26.0,1508.0
-Frontiers in Pharmacology,63,73.0,56.0,116.5,42.2,142.20000000000002,19.0,47.6,25.0,4497.0
-Frontiers in Big Data,66,74.5,43.75,103.0,25.0,156.0,30.3,45.5,27.5,132.0
-Frontiers in Aging Neuroscience,61,76.0,57.0,114.0,50.0,166.0,11.5,42.6,21.0,991.0
-Frontiers in Nutrition,65,77.0,47.0,99.0,32.4,149.0,32.3,41.5,21.0,3679.0
-Frontiers in Immunology,63,78.0,50.0,114.0,40.4,170.00000000000006,25.4,42.9,20.0,5000.0
-Frontiers in Artificial Intelligence,60,78.0,53.75,98.5,42.0,142.4,21.7,43.3,23.0,1243.0
-Frontiers in Human Neuroscience,64,84.0,57.75,130.5,44.3,172.20000000000005,17.2,34.4,23.5,693.0
-Frontiers in Computational Neuroscience,0,,,,,,,,,
+Frontiers in Microbiology [large],361,57.0,40.0,85.0,30.0,116.0,40.4,63.4,23.0,4027
+Frontiers in Microbiology,80,59.5,40.75,87.0,35.0,126.20000000000002,42.5,65.0,24.0,4027
+Frontiers in Physiology,82,61.0,43.25,89.25,32.2,141.9,34.1,61.0,21.0,1650
+Frontiers in Plant Science,84,61.0,43.25,93.25,34.0,146.4,35.7,58.3,20.5,4218
+Frontiers in Medicine,83,63.0,44.5,100.0,33.2,135.19999999999996,27.7,56.6,21.0,5000
+Frontiers in Marine Science,88,63.5,43.75,89.25,34.7,120.89999999999999,33.0,61.4,23.0,1564
+Frontiers in Cell and Developmental Biology,85,64.0,41.0,91.0,30.4,165.8,37.6,58.8,23.0,1705
+Frontiers in Physiology [large],352,64.0,46.0,95.25,33.1,128.90000000000003,29.8,54.8,21.0,1650
+Frontiers in Veterinary Science,81,68.0,44.0,99.0,35.0,132.0,33.3,54.3,22.0,2201
+Frontiers in Forests and Global Change,88,68.5,49.75,105.0,33.7,137.89999999999998,28.4,55.7,20.0,323
+Frontiers in Endocrinology,80,69.0,44.75,106.75,30.9,145.3,33.8,52.5,17.0,3762
+Frontiers in Agronomy,80,69.5,53.0,109.0,42.0,152.60000000000005,18.8,51.2,22.0,396
+Frontiers in Big Data,85,70.0,43.0,103.0,27.400000000000002,159.8,31.8,52.9,26.0,132
+Frontiers in Bioinformatics,90,70.5,48.25,105.75,34.8,134.50000000000006,26.7,50.0,28.0,363
+Frontiers in Bioengineering and Biotechnology,80,71.0,49.0,99.0,40.0,130.80000000000007,26.2,50.0,25.0,1508
+Frontiers in Public Health,89,71.0,53.0,111.0,44.0,144.20000000000002,20.2,48.3,20.0,5000
+Frontiers in Computational Neuroscience,82,71.5,48.25,103.75,40.1,134.8,28.0,48.8,24.0,174
+Frontiers in Cellular and Infection Microbiology,81,72.0,53.0,104.0,37.0,152.0,19.8,48.1,25.0,2147
+Frontiers in Pharmacology,85,73.0,56.0,111.0,41.4,137.8,17.6,47.1,24.0,4497
+Frontiers in Medicine [large],301,73.0,52.0,104.0,39.0,142.0,22.6,48.2,21.0,5000
+Frontiers in Nutrition,86,73.0,46.25,93.25,32.5,131.0,33.7,48.8,21.0,3679
+Frontiers in Psychology,88,74.5,48.75,112.0,36.0,163.7,28.4,48.9,22.0,5000
+Frontiers in Digital Health,81,75.0,56.0,114.0,40.0,181.0,21.0,44.4,27.0,1043
+Frontiers in Immunology,82,75.0,49.5,111.0,39.1,171.50000000000009,25.6,45.1,19.5,5000
+Frontiers in Radiology,88,77.0,54.75,112.25,38.400000000000006,138.99999999999997,19.3,40.9,22.5,164
+Frontiers in Aging Neuroscience,83,78.0,57.0,113.5,41.6,163.2,14.5,41.0,20.0,991
+Frontiers in Human Neuroscience,81,79.0,57.0,104.0,43.0,157.0,19.8,38.3,23.0,693
+Frontiers in Artificial Intelligence,89,80.0,59.0,105.0,43.8,144.4,19.1,39.3,23.0,1243

@@ -1,0 +1,26 @@
+journal,n,median_days,pct_le70,jif,best_pct,hard_pass_speed,fit,speed,if_rank,similarity,risk,weighted
+Frontiers in Microbiology,80,59.5,65.0,5.8,80.2,True,4,4,3,4,4,3.8
+Frontiers in Plant Science,84,61.0,58.3,5.9,88.4,True,4,3,4,4,3,3.65
+Frontiers in Physiology,82,61.0,61.0,4.3,83.1,True,4,3,3,3,3,3.3
+Frontiers in Medicine,83,63.0,56.6,3.6,81.0,True,3,3,3,3,3,3.0
+Frontiers in Marine Science,88,63.5,61.4,3.4,83.1,True,3,3,3,3,3,3.0
+Frontiers in Big Data,85,70.0,52.9,3.8,78.6,True,4,2,2,4,3,3.0
+Frontiers in Forests and Global Change,88,68.5,55.7,4.3,89.1,True,3,2,4,3,3,2.95
+Frontiers in Agronomy,80,69.5,51.2,4.2,87.2,True,3,2,4,3,3,2.95
+Frontiers in Endocrinology,80,69.0,52.5,5.7,82.3,True,3,2,3,3,3,2.75
+Frontiers in Veterinary Science,81,68.0,54.3,3.1,90.0,True,2,2,5,2,3,2.7
+Frontiers in Cell and Developmental Biology,85,64.0,58.8,5.3,84.6,True,2,3,3,2,2,2.45
+Frontiers in Artificial Intelligence,89,80.0,39.3,6.7,85.7,False,5,1,4,5,3,3.6
+Frontiers in Digital Health,81,75.0,44.4,5.2,87.6,False,5,1,4,4,3,3.45
+Frontiers in Bioinformatics,90,70.5,50.0,3.6,80.6,False,5,1,3,5,3,3.4
+Frontiers in Radiology,88,77.0,40.9,4.0,80.6,False,4,1,3,4,3,2.95
+Frontiers in Computational Neuroscience,82,71.5,48.8,3.3,76.1,False,4,1,2,4,3,2.75
+Frontiers in Bioengineering and Biotechnology,80,71.0,50.0,5.8,80.6,False,3,1,3,3,3,2.5
+Frontiers in Public Health,89,71.0,48.3,4.1,83.1,False,3,1,3,3,3,2.5
+Frontiers in Aging Neuroscience,83,78.0,41.0,5.2,80.3,False,3,1,3,3,3,2.5
+Frontiers in Human Neuroscience,81,79.0,38.3,3.6,82.8,False,3,1,3,3,3,2.5
+Frontiers in Pharmacology,85,73.0,47.1,5.4,83.1,False,3,1,3,3,2,2.4
+Frontiers in Immunology,82,75.0,45.1,7.0,84.2,False,3,1,3,3,2,2.4
+Frontiers in Cellular and Infection Microbiology,81,72.0,48.1,5.5,78.4,False,3,1,2,3,3,2.3
+Frontiers in Psychology,88,74.5,48.9,3.8,84.7,False,2,1,3,2,3,2.05
+Frontiers in Nutrition,86,73.0,48.8,5.5,79.8,False,2,1,2,2,3,1.85

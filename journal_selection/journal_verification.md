@@ -1,0 +1,15 @@
+# Verification of every metric (sources, access dates)
+
+| metric | source | access (UTC) | method / file |
+|---|---|---|---|
+| JIF 2025 (JCR June 2026 release), best category, percentile rank, WoS status | wos-journal.info (independent JCR mirror, "latest data of 2026") e.g. https://wos-journal.info/journalid/<id> | 2026-11-29 21:25–21:30 | `scripts/jcr_mirror_lookup.py` → `jcr_mirror_lookup.csv` (URL per row) |
+| JIF cross-check | each journal's own homepage https://www.frontiersin.org/journals/<slug> ("Impact Factor") | 2026-11-29 21:38–21:40 | `scripts/frontiers_if_check.py` → `frontiers_if_check.csv`; all 49 Frontiers titles matched the mirror to 0.1 |
+| Quartile | derived from mirror percentile rank (≥75% ⇒ Q1); Microbiology: MICROBIOLOGY (SCIE), percentile 80.2 ⇒ Q1 | 2026-11-29 | not read from Clarivate JCR directly (paywalled) |
+| JCR 2026 release facts (22,643 journals, 8 JIF suppressions, released 17 June 2026) | Clarivate/FECYT JCR 2026 training slides https://www.recursoscientificos.fecyt.es/sites/default/files/Sesi%C3%B3n%20D5_Edici%C3%B3n%20de%202026%20del%20Journal%20Citation%20Reports%20(Jul2026).pdf ; Clarivate press release https://ir.clarivate.com/news-events/press-releases/news-details/2026/Clarivate-Releases-Journal-Citation-Reports-2026/default.aspx | 2026-11-29 | suppressed journals have no JIF; all candidate Frontiers titles carry a 2025 JIF, so none is suppressed |
+| On-hold / delisting | web search "Clarivate Web of Science on hold suppressed Frontiers journal 2026" found no Frontiers hold (holds in 2026 reported for IJS Publishing Group titles, Science of the Total Environment; Heliyon hold lifted); mirror status "Active" for all candidates except Frontiers in Energy Research ("Discontinued") | 2026-11-29 | Live Master Journal List status could not be queried (login required) → UNVERIFIABLE item |
+| Submission→acceptance timelines | article pages https://doi.org/10.3389/... (embedded receivedDate/acceptedDate/articleType/sectionAtAcceptance); DOI pools from Crossref API by ISSN | 2026-11-29 21:30–22:10 | `scripts/sample_timelines.py`, `scripts/run_timeline_sampling.py`, `scripts/timeline_stats.py`, `scripts/section_stats.py` |
+| Article types, word limits, section order | https://www.frontiersin.org/journals/microbiology/for-authors/article-types | 2026-11-29 | `raw/microbiology_article-types_2026-11-29.txt` |
+| Author guidelines (general + journal) | https://www.frontiersin.org/guidelines/author-guidelines ; https://www.frontiersin.org/journals/microbiology/for-authors/author-guidelines | 2026-11-29 | `raw/*.txt` |
+| APC | https://www.frontiersin.org/journals/microbiology/for-authors/publishing-fees (A-type CHF 3,150) | 2026-11-29 | text extraction |
+| Reference style (Harvard) | 4 recent Frontiers in Microbiology Original Research articles (10.3389/fmicb.2026.1871161, .1922292, .1901767, .1755725) all use author-year citations; Word template: Science domain → Author-Year | 2026-11-29 | grep of article HTML |
+| Word template | https://www.frontiersin.org/Design/zip/Frontiers_Word_Templates.zip | 2026-11-29 | `manuscript/template/` |
