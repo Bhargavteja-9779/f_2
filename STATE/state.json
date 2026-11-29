@@ -1,0 +1,11 @@
+{
+  "phase": "P0_journal_selection", "step": "0.1_candidates",
+  "status": "in_progress", "completed_steps": ["C.1"],
+  "next_action": "D.1: build list of >=12 Frontiers candidate journals, verify JCR quartiles, sample timelines",
+  "target_journal": null, "topic": null, "method": null, "datasets": null,
+  "review_round": 0, "open_fatal": 0, "open_major": 0, "open_moderate": 0,
+  "novelty_iteration": 0, "benchmark_score": null, "benchmark_gate_passed": false,
+  "consecutive_minor_only_rounds": 0, "stall_counter": 0,
+  "session_seq": 1, "working_branch": "claude/epic-ritchie-4zb9sj",
+  "last_commit": null, "updated_utc": "2026-11-29T21:23:27Z"
+}
