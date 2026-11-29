@@ -9,6 +9,7 @@
 2. E.2: >=15 candidate directions with score table (literature/candidates.md); E.2b sibling check (STATE/siblings.md).
 3. E.3 kill test on top 3; pick topic; push topic to state.json immediately.
 ## Known problems
+- Tag pushes blocked (403) by git proxy: milestone tags recorded in STATE/TAGS.md.
 - Live Master Journal List status unverifiable (login). Quartile from JCR mirror, not Clarivate.
 - Promising data lead: NCBI Pathogen Detection metadata TSVs (AMR_genotypes, AST_phenotypes, collection date, geo, SNP clusters), e.g. https://ftp.ncbi.nlm.nih.gov/pathogen/Results/Klebsiella/latest_snps/Metadata/ . Key prior art to beat: PLoS Biol 2025 10.1371/journal.pbio.3003539 (population structure confounds ML AMR prediction).
 ## HUMAN BLOCKERS
