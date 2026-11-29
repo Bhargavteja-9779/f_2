@@ -1,2 +1,4 @@
 # LOG (append-only)
 - 2026-11-29T21:23:27Z session 1: C.0 found no branches with STATE/state.json (empty repo) -> new project. C.1 initialised.
+- 2026-11-29T21:40:06Z D.2: JCR mirror lookup (wos-journal.info) for 51 journals; JIF cross-checked against Frontiers homepages (all match). Energy Research discontinued in WoS.
+- 2026-11-29T21:40:06Z D.3: timeline sampling running (article-page Received/Accepted, Original Research, 12-month window).
