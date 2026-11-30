@@ -1,0 +1,64 @@
+{
+ "n_records": 419410,
+ "n_isolates": 30475,
+ "n_species": 8,
+ "n_species_drug": 453,
+ "censored_share": 0.5801530721728142,
+ "censored_share_ci": [
+  0.5781987500000001,
+  0.582585125
+ ],
+ "left_censored_share": 0.39123530674042106,
+ "right_censored_share": 0.18891776543239314,
+ "median_left_limits_per_task_selected": 5.0,
+ "max_left_limits_per_task": 12,
+ "n_compared_calls": 249167,
+ "disagree_share": 0.027395281076547054,
+ "disagree_ci": [
+  0.026753141467369273,
+  0.028013340450380668
+ ],
+ "s_flip_share": 0.018545794587565768,
+ "s_flip_ci": [
+  0.017991949174649934,
+  0.019063519647465353
+ ],
+ "tasks_disagree_ge_10pct": 25,
+ "selected_tasks_median_censored": 0.7671957671957672,
+ "selected_tasks_median_indeterminate_clsi2026": 0.004301786896095301,
+ "selected_tasks_median_clsi_vs_eucast_S_flip": 0.014460511679644048,
+ "by_species": {
+  "Acinetobacter baumannii": {
+   "n_isolates": 1141,
+   "censored": 0.7994508704287884
+  },
+  "Campylobacter coli": {
+   "n_isolates": 1426,
+   "censored": 0.12358393408856849
+  },
+  "Campylobacter jejuni": {
+   "n_isolates": 2995,
+   "censored": 0.14105110381177907
+  },
+  "Escherichia coli": {
+   "n_isolates": 10705,
+   "censored": 0.6521511859292304
+  },
+  "Klebsiella pneumoniae": {
+   "n_isolates": 2072,
+   "censored": 0.7631145156598468
+  },
+  "Pseudomonas aeruginosa": {
+   "n_isolates": 770,
+   "censored": 0.6263184975559557
+  },
+  "Salmonella enterica": {
+   "n_isolates": 9922,
+   "censored": 0.5333216082169615
+  },
+  "Staphylococcus aureus": {
+   "n_isolates": 1444,
+   "censored": 0.7217787114845938
+  }
+ }
+}

@@ -4,7 +4,9 @@
   python run_all.py --mode full --release --reason "pre-registered release run v1"   # locked_test + external_temporal
 Resumable by default: a unit (task × method) with tuning.json is not re-tuned; a seed with a DONE marker is skipped.
 The locked test and external sets are only evaluated with --release and a reason; each access is appended to results/test_access_log.csv."""
-import argparse, json, os, sys, time, datetime, subprocess, multiprocessing as mp
+import os
+for _v in ["OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"]: os.environ.setdefault(_v, "1")
+import argparse, json, sys, time, datetime, subprocess, multiprocessing as mp
 sys.path.insert(0, "src")
 import numpy as np, pandas as pd, yaml
 from bpdrift import experiment as E
@@ -41,10 +43,11 @@ def run_unit(args):
     best = tun["best"]
     h = E.chash(dict(method=method, best=best, data=DATA, task=task, mode=cfg["mode"], release=cfg["release"]))
     sets = ["locked_test", "external_temporal"] if cfg["release"] else ["dev_oof"]
-    if cfg["release"]: log_test_access(task, method, sets, cfg["reason"])
+    logged = False
     for seed in cfg["seeds"]:
         sdir = os.path.join(udir, h, f"seed_{seed}")
         if os.path.exists(os.path.join(sdir, "DONE")): continue
+        if cfg["release"] and not logged: log_test_access(task, method, sets, cfg["reason"]); logged = True
         os.makedirs(sdir, exist_ok=True); t1 = time.time(); metrics = {}; preds = []
         if cfg["release"]:
             for s in sets:
