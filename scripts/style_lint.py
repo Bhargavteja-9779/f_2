@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Style linter (MASTER_PROMPT Part I.2). Usage: style_lint.py <manuscript.md|.docx> ; exit 1 if banned items found."""
-import re, sys, statistics
+import re, sys
 BANNED = [r"\bdelve", r"\btapestry", r"\brealm\b", r"\blandscape\b", r"\bintricate", r"\bmeticulous", r"\bpivotal", r"\bparamount", r"\bseamless",
           r"cutting-edge", r"groundbreaking", r"revolutionary", r"unprecedented", r"game-changer", r"harness(ing)? the power", r"\bunlock", r"shed light on",
           r"pave the way", r"a testament to", r"plays? a (crucial|vital) role", r"in today's world", r"in the era of", r"it is worth noting", r"it is important to note",
@@ -30,7 +30,7 @@ def main(p):
     for s in sents: k = " ".join(s.split()[:2]).lower(); openers[k] = openers.get(k, 0) + 1
     rep_open = {k: v for k, v in openers.items() if v >= 6}
     rep += [f"info: 'robust' x{rob} (only for measured robustness), 'significan*' x{sig} (statistical only), question marks {rq}",
-            f"info: sentences {len(lens)}, mean length {statistics.mean(lens):.1f}, SD {statistics.pstdev(lens):.1f}" if lens else "info: no sentences",
+            f"info: sentences {len(lens)}, mean length {sum(lens)/len(lens):.1f}, SD {(sum((x-sum(lens)/len(lens))**2 for x in lens)/len(lens))**0.5:.1f}" if lens else "info: no sentences",
             f"info: repeated openers (>=6): {rep_open}"]
     print("\n".join(rep)); print("style_lint:", "OK" if bad == 0 else f"{bad} problems"); return 1 if bad else 0
 if __name__ == "__main__": sys.exit(main(sys.argv[1]))
