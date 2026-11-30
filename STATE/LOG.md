@@ -5,3 +5,4 @@
 - 2026-11-29T21:59:12Z D.3–D.6 done: timelines for 25 Q1 journals (n≥80 each; n≥300 for top 3); scoring; selected Frontiers in Microbiology; author guidelines extracted; Word template saved.
 - 2026-11-29T22:03:26Z E.1–E.3: landscape searches logged; 17 candidates scored; kill test → C1 (breakpoint drift). Antibiogram download running.
 - 2026-11-30T04:39:46Z Empirical check C1: 254,990 interpretable MIC records (26,696 isolates); 2.6% deposited calls disagree with current edition; affected pairs 5–48% (scripts/empirical_check.py). Condition satisfied. PD genotype download started.
+- 2026-11-30T04:43:14Z Genotypes linked: 32,041 isolates (8 taxgroups, PD versions in data/derived/pd_versions.json). Censoring: 58.4% of 431,961 genome-linked MIC records; up to 10 distinct lower panel limits per drug.
