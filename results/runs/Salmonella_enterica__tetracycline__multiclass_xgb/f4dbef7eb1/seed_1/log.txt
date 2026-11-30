@@ -1,0 +1,1 @@
+Salmonella_enterica__tetracycline multiclass_xgb seed=1 seconds=1.5 tuning_seconds=96.4

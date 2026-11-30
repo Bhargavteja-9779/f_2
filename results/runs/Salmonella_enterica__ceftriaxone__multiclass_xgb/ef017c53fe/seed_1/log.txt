@@ -1,0 +1,1 @@
+Salmonella_enterica__ceftriaxone multiclass_xgb seed=1 seconds=4.6 tuning_seconds=123.3

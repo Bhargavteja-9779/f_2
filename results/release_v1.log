@@ -130,3 +130,124 @@ Salmonella_enterica__ampicillin abl_aft_drop_censored 6s
 /home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
   mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
 Salmonella_enterica__ampicillin abl_aft_exactified 25s
+Salmonella_enterica__ampicillin multiclass_xgb 124s
+Salmonella_enterica__ampicillin abl_aft_genes_only 20s
+Salmonella_enterica__ampicillin binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Escherichia_coli__ciprofloxacin multiclass_xgb 525s
+Salmonella_enterica__ampicillin binary_clsi2020 14s
+Salmonella_enterica__gentamicin reg_exact_xgb 13s
+Salmonella_enterica__gentamicin aft_xgb 27s
+Salmonella_enterica__gentamicin binary_deposited 19s
+Salmonella_enterica__gentamicin binary_harmonised 19s
+Salmonella_enterica__gentamicin amrfinder_rule 2s
+Salmonella_enterica__gentamicin majority 1s
+Escherichia_coli__ceftriaxone multiclass_xgb 412s
+Salmonella_enterica__gentamicin linear_interval 55s
+Salmonella_enterica__gentamicin abl_aft_drop_censored 18s
+Salmonella_enterica__gentamicin abl_aft_exactified 24s
+Salmonella_enterica__gentamicin binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Salmonella_enterica__gentamicin abl_aft_genes_only 29s
+Salmonella_enterica__gentamicin binary_clsi2020 18s
+Salmonella_enterica__tetracycline reg_exact_xgb 16s
+Salmonella_enterica__tetracycline aft_xgb 29s
+Salmonella_enterica__tetracycline binary_deposited 13s
+Salmonella_enterica__tetracycline binary_harmonised 21s
+Salmonella_enterica__tetracycline amrfinder_rule 1s
+Salmonella_enterica__tetracycline majority 1s
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+Salmonella_enterica__tetracycline linear_interval 43s
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+Salmonella_enterica__tetracycline abl_aft_drop_censored 5s
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+Salmonella_enterica__tetracycline abl_aft_exactified 27s
+Salmonella_enterica__tetracycline abl_aft_genes_only 23s
+Salmonella_enterica__tetracycline binary_eucast2026 SKIPPED (labels unavailable for this edition)
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+Salmonella_enterica__tetracycline binary_clsi2020 13s
+Salmonella_enterica__gentamicin multiclass_xgb 201s
+Salmonella_enterica__amoxicillin-clavulanic_acid aft_xgb 23s
+Salmonella_enterica__tetracycline multiclass_xgb 110s
+Salmonella_enterica__amoxicillin-clavulanic_acid reg_exact_xgb 15s
+Salmonella_enterica__amoxicillin-clavulanic_acid binary_deposited 12s
+Salmonella_enterica__amoxicillin-clavulanic_acid amrfinder_rule 1s
+Salmonella_enterica__amoxicillin-clavulanic_acid majority 1s
+Salmonella_enterica__amoxicillin-clavulanic_acid binary_harmonised 19s
+Salmonella_enterica__amoxicillin-clavulanic_acid abl_aft_drop_censored 10s
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+Salmonella_enterica__amoxicillin-clavulanic_acid abl_aft_exactified 18s
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+Salmonella_enterica__amoxicillin-clavulanic_acid linear_interval 51s
+Salmonella_enterica__amoxicillin-clavulanic_acid binary_eucast2026 SKIPPED (labels unavailable for this edition)
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+Salmonella_enterica__amoxicillin-clavulanic_acid binary_clsi2020 11s
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+Salmonella_enterica__amoxicillin-clavulanic_acid abl_aft_genes_only 31s
+Salmonella_enterica__ceftriaxone reg_exact_xgb 11s
+Salmonella_enterica__ceftriaxone aft_xgb 26s
+Salmonella_enterica__ceftriaxone binary_deposited 20s
+Salmonella_enterica__ceftriaxone linear_interval 36s
+Salmonella_enterica__ceftriaxone amrfinder_rule 1s
+Salmonella_enterica__ceftriaxone majority 1s
+Salmonella_enterica__ceftriaxone abl_aft_drop_censored 9s
+Salmonella_enterica__ceftriaxone binary_harmonised 16s
+Salmonella_enterica__amoxicillin-clavulanic_acid multiclass_xgb 140s
+Salmonella_enterica__ceftriaxone abl_aft_exactified 28s
+Salmonella_enterica__ceftriaxone binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Salmonella_enterica__ceftriaxone binary_clsi2020 15s
+Salmonella_enterica__ceftriaxone abl_aft_genes_only 40s
+Salmonella_enterica__cefoxitin reg_exact_xgb 16s
+Salmonella_enterica__cefoxitin aft_xgb 28s
+Salmonella_enterica__cefoxitin binary_deposited 20s
+Salmonella_enterica__cefoxitin linear_interval 36s
+Salmonella_enterica__cefoxitin amrfinder_rule 1s
+Salmonella_enterica__cefoxitin majority 1s
+Salmonella_enterica__cefoxitin binary_harmonised 18s
+Salmonella_enterica__cefoxitin abl_aft_drop_censored 18s
+Salmonella_enterica__ceftriaxone multiclass_xgb 171s
+Salmonella_enterica__cefoxitin abl_aft_genes_only 20s
+Salmonella_enterica__cefoxitin binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Salmonella_enterica__cefoxitin binary_clsi2020 18s
+Salmonella_enterica__cefoxitin abl_aft_exactified 41s
+Escherichia_coli__chloramphenicol aft_xgb 26s
+Escherichia_coli__chloramphenicol reg_exact_xgb 29s
+Escherichia_coli__chloramphenicol binary_deposited 22s
+Salmonella_enterica__cefoxitin multiclass_xgb 160s
+Escherichia_coli__chloramphenicol amrfinder_rule 1s
+Escherichia_coli__chloramphenicol majority 2s
+Escherichia_coli__chloramphenicol binary_harmonised 23s
+Escherichia_coli__chloramphenicol linear_interval 60s
+Escherichia_coli__chloramphenicol abl_aft_drop_censored 34s
+Escherichia_coli__chloramphenicol abl_aft_exactified 29s
+Escherichia_coli__chloramphenicol binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Escherichia_coli__chloramphenicol abl_aft_genes_only 28s
+Escherichia_coli__chloramphenicol binary_clsi2020 24s
+Escherichia_coli__cefoxitin reg_exact_xgb 21s
+Escherichia_coli__cefoxitin aft_xgb 33s

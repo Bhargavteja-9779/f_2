@@ -1,0 +1,1 @@
+Salmonella_enterica__amoxicillin-clavulanic_acid multiclass_xgb seed=7 seconds=3.8 tuning_seconds=99.5

@@ -1,0 +1,1 @@
+Salmonella_enterica__tetracycline abl_aft_drop_censored seed=0 seconds=0.2 tuning_seconds=3.0

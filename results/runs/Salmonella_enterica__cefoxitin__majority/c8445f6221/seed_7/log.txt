@@ -1,0 +1,1 @@
+Salmonella_enterica__cefoxitin majority seed=7 seconds=0.1 tuning_seconds=0.0

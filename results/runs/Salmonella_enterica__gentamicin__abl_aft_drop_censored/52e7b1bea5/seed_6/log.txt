@@ -1,0 +1,1 @@
+Salmonella_enterica__gentamicin abl_aft_drop_censored seed=6 seconds=0.3 tuning_seconds=15.4

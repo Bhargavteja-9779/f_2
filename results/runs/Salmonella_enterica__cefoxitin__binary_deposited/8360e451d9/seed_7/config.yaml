@@ -1,0 +1,18 @@
+commit: 41ea9b7627366428812e3ae50cae745f13db7ed8
+config_hash: 8360e451d9
+data: data/frozen/mic_long_v1.parquet
+drug: cefoxitin
+method: binary_deposited
+mode: full
+params:
+  colsample: 1.0
+  eta: 0.03
+  max_depth: 4
+  min_child_weight: 1
+  n_estimators: 600
+  reg_lambda: 1
+  subsample: 0.9
+release: true
+seed: 7
+species: Salmonella enterica
+splits: data/splits/isolate_splits.csv

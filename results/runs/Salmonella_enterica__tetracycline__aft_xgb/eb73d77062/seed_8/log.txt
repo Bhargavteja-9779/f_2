@@ -1,0 +1,1 @@
+Salmonella_enterica__tetracycline aft_xgb seed=8 seconds=0.7 tuning_seconds=22.1

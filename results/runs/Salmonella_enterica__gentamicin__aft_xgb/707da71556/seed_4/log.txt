@@ -1,0 +1,1 @@
+Salmonella_enterica__gentamicin aft_xgb seed=4 seconds=0.8 tuning_seconds=18.6

@@ -1,0 +1,1 @@
+Salmonella_enterica__gentamicin linear_interval seed=2 seconds=2.7 tuning_seconds=27.7

@@ -1,0 +1,18 @@
+commit: 41ea9b7627366428812e3ae50cae745f13db7ed8
+config_hash: de9b1e8ae4
+data: data/frozen/mic_long_v1.parquet
+drug: gentamicin
+method: binary_deposited
+mode: full
+params:
+  colsample: 1.0
+  eta: 0.3
+  max_depth: 2
+  min_child_weight: 3
+  n_estimators: 300
+  reg_lambda: 10
+  subsample: 0.7
+release: true
+seed: 4
+species: Salmonella enterica
+splits: data/splits/isolate_splits.csv

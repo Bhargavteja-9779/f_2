@@ -1,0 +1,1 @@
+Escherichia_coli__chloramphenicol aft_xgb seed=4 seconds=0.8 tuning_seconds=17.8

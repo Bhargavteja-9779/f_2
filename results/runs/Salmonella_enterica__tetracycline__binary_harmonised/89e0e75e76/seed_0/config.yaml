@@ -1,0 +1,18 @@
+commit: 41ea9b7627366428812e3ae50cae745f13db7ed8
+config_hash: 89e0e75e76
+data: data/frozen/mic_long_v1.parquet
+drug: tetracycline
+method: binary_harmonised
+mode: full
+params:
+  colsample: 0.5
+  eta: 0.03
+  max_depth: 2
+  min_child_weight: 10
+  n_estimators: 600
+  reg_lambda: 1
+  subsample: 0.7
+release: true
+seed: 0
+species: Salmonella enterica
+splits: data/splits/isolate_splits.csv

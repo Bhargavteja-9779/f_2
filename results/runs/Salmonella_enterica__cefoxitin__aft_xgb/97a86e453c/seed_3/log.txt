@@ -1,0 +1,1 @@
+Salmonella_enterica__cefoxitin aft_xgb seed=3 seconds=1.2 tuning_seconds=16.2

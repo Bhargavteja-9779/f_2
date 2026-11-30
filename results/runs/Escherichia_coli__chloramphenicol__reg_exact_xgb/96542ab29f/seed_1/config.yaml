@@ -1,0 +1,18 @@
+commit: 41ea9b7627366428812e3ae50cae745f13db7ed8
+config_hash: 96542ab29f
+data: data/frozen/mic_long_v1.parquet
+drug: chloramphenicol
+method: reg_exact_xgb
+mode: full
+params:
+  colsample: 0.5
+  eta: 0.3
+  max_depth: 6
+  min_child_weight: 3
+  n_estimators: 600
+  reg_lambda: 10
+  subsample: 0.9
+release: true
+seed: 1
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv

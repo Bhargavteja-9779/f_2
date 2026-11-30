@@ -1,0 +1,1 @@
+Salmonella_enterica__cefoxitin multiclass_xgb seed=5 seconds=7.2 tuning_seconds=91.4

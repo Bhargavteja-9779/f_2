@@ -1,0 +1,1 @@
+Salmonella_enterica__amoxicillin-clavulanic_acid linear_interval seed=3 seconds=2.0 tuning_seconds=30.0

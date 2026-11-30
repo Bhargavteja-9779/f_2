@@ -1,0 +1,1 @@
+Salmonella_enterica__cefoxitin amrfinder_rule seed=3 seconds=0.1 tuning_seconds=0.0

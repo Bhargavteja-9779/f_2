@@ -1,0 +1,1 @@
+Salmonella_enterica__amoxicillin-clavulanic_acid binary_clsi2020 seed=6 seconds=0.3 tuning_seconds=8.3

@@ -1,0 +1,1 @@
+Escherichia_coli__chloramphenicol binary_deposited seed=7 seconds=1.2 tuning_seconds=11.5

@@ -1,0 +1,1 @@
+Salmonella_enterica__amoxicillin-clavulanic_acid aft_xgb seed=7 seconds=0.7 tuning_seconds=15.6
