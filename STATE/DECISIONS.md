@@ -13,3 +13,8 @@
 
 ## 2026-11-30T04:39:46Z — D2b: Empirical condition for C1 satisfied
 - Development-stage descriptive check (no models, no test set): 2.6% of 254,990 interpretable MIC-based calls disagree with CLSI/EUCAST 2026; pairs with revised breakpoints 5–48% (K. pneumoniae amikacin 27%, polymyxin B 42%, Campylobacter jejuni ciprofloxacin 48%, A. baumannii tobramycin 16%). Topic retained.
+
+## 2026-11-30T04:42:49Z — D3: Reframe topic → censoring-aware genome-to-MIC prediction portable across breakpoint editions and laboratory panels
+- Alternatives: abandon AMR area (C8 source attribution: crowded — PLoS Genet 2021, J Infect 2024, Front Microbiol 2025, mgen 2026); genotype-anchored ECOFFs (AAC 2016 genotypic cutoffs for Salmonella exists); MIC-effect catalogue (Lancet Microbe 2025 exists for E. coli).
+- Chosen because: (i) ~60% of public MIC records are censored (<=, <, >, >=) with heterogeneous panel ranges — existing genome→MIC ML treats censored values as exact or as classes (Nguyen 2018; mgen 2024 10.1099/mgen.0.001222; npj 2026); (ii) no prior use of interval-censored likelihood boosting (AFT) for MIC found (searches logged); (iii) MIC-level prediction can be re-interpreted under any breakpoint edition, addressing the drift problem constructively; (iv) the audit becomes motivation/RQ1, credited to prior works.
+- Must pass E.5 novelty map and E.6 benchmark gate before topic-frozen.
