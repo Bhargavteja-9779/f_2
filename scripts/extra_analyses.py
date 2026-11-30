@@ -26,7 +26,7 @@ def load_preds(task, method):
     cols = [c for c in P if c.startswith("p_ns_")] + ["pred_step"]
     return P.groupby(["set", "biosample"]).agg({**{c: "mean" for c in cols}, "lo": "first", "hi": "first", "submitter": "first", "deposited": "first"}).reset_index()
 
-def part_ci(methods=("aft_xgb", "binary_harmonised", "reg_exact_xgb", "binary_deposited", "amrfinder_rule", "linear_interval", "multiclass_xgb")):
+def part_ci(methods=("aft_xgb", "aft_hier", "binary_harmonised_hier", "reg_exact_hier", "binary_harmonised", "reg_exact_xgb", "binary_deposited", "amrfinder_rule", "linear_interval", "multiclass_xgb")):
     out = []
     for r in tasks().itertuples():
         tn = task_name(r.species, r.drug); bp = lookup(r.species, r.drug, "CLSI 2026")
@@ -46,11 +46,11 @@ def part_ci(methods=("aft_xgb", "binary_harmonised", "reg_exact_xgb", "binary_de
                 out.append(dict(task=tn, method=m, eval_set=s, n=int(len(y)), bacc=est, ci_lo=float(np.percentile(bs, 2.5)), ci_hi=float(np.percentile(bs, 97.5))))
     pd.DataFrame(out).to_csv("results/task_ci.csv", index=False); print("results/task_ci.csv", len(out))
 
-def part_errors():
+def part_errors(method="aft_xgb"):
     rows = []
     d = pd.read_parquet("data/frozen/mic_long_v1.parquet")[["biosample", "drug", "AMR_genotypes"]]
     for r in tasks().itertuples():
-        tn = task_name(r.species, r.drug); bp = lookup(r.species, r.drug, "CLSI 2026"); P = load_preds(tn, "aft_xgb")
+        tn = task_name(r.species, r.drug); bp = lookup(r.species, r.drug, "CLSI 2026"); P = load_preds(tn, method)
         if P is None: continue
         x = P[P.set == "locked_test"].merge(d[d.drug == r.drug], on="biosample", how="left")
         c = np.array([categorise(l, h, bp["S"], bp["R"], "CLSI") for l, h in zip(x.lo, x.hi)])
@@ -61,7 +61,7 @@ def part_errors():
         x["dist"] = np.where(np.isfinite(st[:, 0]) & (st[:, 0] == st[:, 1]), st[:, 0] - kS, np.nan)
         x["species"] = r.species; x["task"] = tn; rows.append(x[["task", "species", "submitter", "y", "pred", "rule_hit", "dist", "p_ns_CLSI_2026"]])
     X = pd.concat(rows); X["error"] = np.where((X.y == 1) & (X.pred == 0), "VME", np.where((X.y == 0) & (X.pred == 1), "ME", "correct"))
-    X.to_csv("results/error_records_aft.csv.gz", index=False, compression="gzip")
+    X.to_csv(f"results/error_records_{method}.csv.gz", index=False, compression="gzip")
     summ = dict(
         by_rule_hit=X.groupby(["rule_hit", "y"]).error.value_counts(normalize=True).rename("share").reset_index().to_dict("records"),
         by_distance=X.dropna(subset=["dist"]).assign(dist=lambda z: z.dist.clip(-4, 4)).groupby("dist").apply(lambda g: pd.Series(dict(n=len(g), error_rate=float((g.error != "correct").mean())))).reset_index().to_dict("records"),
@@ -69,33 +69,36 @@ def part_errors():
         vme_without_known_determinant=float(((X.error == "VME") & (X.rule_hit == 0)).sum() / max(1, (X.error == "VME").sum())),
         me_with_determinant=float(((X.error == "ME") & (X.rule_hit == 1)).sum() / max(1, (X.error == "ME").sum())),
         error_within_1_dilution_of_breakpoint=float(((X.error != "correct") & X.dist.between(0, 1)).sum() / max(1, ((X.error != "correct") & X.dist.notna()).sum())))
-    json.dump(summ, open("results/error_analysis.json", "w"), indent=1, default=float); print("results/error_analysis.json")
+    json.dump(summ, open(f"results/error_analysis_{method}.json" if method != "aft_xgb" else "results/error_analysis.json", "w"), indent=1, default=float); print(f"error analysis written for {method}")
 
-def part_shap():
+def part_shap(method="aft_xgb"):
     d = pd.read_parquet("data/frozen/mic_long_v1.parquet"); sp = pd.read_csv("data/splits/isolate_splits.csv")
     out = []
     for r in tasks().itertuples():
-        tn = task_name(r.species, r.drug); tj = f"{RUNS}/{tn}__aft_xgb/tuning.json"
+        tn = task_name(r.species, r.drug); tj = f"{RUNS}/{tn}__{method}/tuning.json"
         if not os.path.exists(tj): continue
         best = json.load(open(tj))["best"]
         g = d[(d.species == r.species) & (d.drug == r.drug)].merge(sp[["biosample", "split"]], on="biosample"); tr = g[g.split == "train"].reset_index(drop=True)
-        X, vocab = E.feature_matrix(tr)
-        m = E.make_model("aft_xgb", best, 0, r.drug).fit(X, tr)
+        X, _, _ = E.features(tr, tr.iloc[:2], method); vocab = list(E._LAST_VOCAB[0]) if method in E.HIER else E.feature_matrix(tr)[1]
+        m = E.make_model(method, best, 0, r.drug).fit(X, tr)
         contrib = m.m.predict(xgb.DMatrix(X), pred_contribs=True)[:, :-1] / np.log(2)   # log2-MIC units
         imp = np.abs(contrib).mean(0); order = np.argsort(-imp)[:10]
+        if method in E.HIER:
+            from bpdrift.hierfeat import monotone_vector
+            REL = monotone_vector(vocab, r.drug)
         keys = DRUG_KEYS.get(r.drug, set())
         for rank, j in enumerate(order, 1):
-            tok = vocab[j]; sc = token_subclass(tok) if tok != "__n_amr_tokens" else None
+            tok = vocab[j]; sc = (token_subclass(tok[2:]) if tok.startswith("A:") else (tok[2:] if tok.startswith("S:") else None)) if method in E.HIER else (token_subclass(tok) if tok != "__n_amr_tokens" else None)
             present = X[:, j] > 0
             out.append(dict(task=tn, rank=rank, determinant=tok, mean_abs_log2=float(imp[j]),
                             mean_effect_when_present_log2=float(contrib[present, j].mean()) if present.any() and tok != "__n_amr_tokens" else np.nan,
                             prevalence=float(present.mean()) if tok != "__n_amr_tokens" else np.nan, catalogue_subclass=sc,
-                            subclass_covers_drug=(bool(keys & set(sc.split("/"))) if sc else False)))
-    S = pd.DataFrame(out); S.to_csv("results/shap_top10.csv", index=False)
-    top = S[S.determinant != "__n_amr_tokens"]
-    print("results/shap_top10.csv; share of top-10 determinants whose catalogue subclass covers the drug:", round(top.subclass_covers_drug.mean(), 3))
+                            subclass_covers_drug=(bool(REL[j]) if method in E.HIER else (bool(keys & set(sc.split("/"))) if sc else False))))
+    S = pd.DataFrame(out); S.to_csv(f"results/shap_top10_{method}.csv", index=False)
+    top = S[~S.determinant.isin(["__n_amr_tokens", "N:n_tokens"])]
+    print(f"results/shap_top10_{method}.csv; share of top-10 determinants whose catalogue subclass covers the drug:", round(top.subclass_covers_drug.mean(), 3))
 
-def part_lcurve(fracs=(0.25, 0.5, 1.0), seeds=range(5), methods=("aft_xgb", "binary_harmonised", "reg_exact_xgb")):
+def part_lcurve(fracs=(0.25, 0.5, 1.0), seeds=range(5), methods=("aft_xgb", "binary_harmonised", "reg_exact_xgb", "aft_hier")):
     import run_all
     d = pd.read_parquet("data/frozen/mic_long_v1.parquet"); sp = pd.read_csv("data/splits/isolate_splits.csv"); out = []
     for r in tasks().itertuples():
@@ -128,5 +131,6 @@ def part_cost():
     s.to_csv("results/cost_summary.csv", index=False); print(s.to_string(index=False))
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(); ap.add_argument("--part", required=True); a = ap.parse_args()
-    dict(ci=part_ci, errors=part_errors, shap=part_shap, lcurve=part_lcurve, cost=part_cost)[a.part]()
+    ap = argparse.ArgumentParser(); ap.add_argument("--part", required=True); ap.add_argument("--method", default=None); a = ap.parse_args()
+    f = dict(ci=part_ci, errors=part_errors, shap=part_shap, lcurve=part_lcurve, cost=part_cost)[a.part]
+    f(a.method) if a.method else f()
