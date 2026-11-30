@@ -1,0 +1,18 @@
+commit: 836911e596f08797e2ea7cd81b2bc71bb51060b8
+config_hash: ee64a035e9
+data: data/frozen/mic_long_v1.parquet
+drug: trimethoprim-sulfamethoxazole
+method: multiclass_xgb
+mode: full
+params:
+  colsample: 0.5
+  eta: 0.1
+  max_depth: 3
+  min_child_weight: 3
+  n_estimators: 600
+  reg_lambda: 0.1
+  subsample: 0.7
+release: true
+seed: 6
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv

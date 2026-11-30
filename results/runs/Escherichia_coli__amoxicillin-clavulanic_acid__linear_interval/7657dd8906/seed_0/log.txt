@@ -1,0 +1,1 @@
+Escherichia_coli__amoxicillin-clavulanic_acid linear_interval seed=0 seconds=5.6 tuning_seconds=97.1

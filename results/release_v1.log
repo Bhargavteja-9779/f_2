@@ -48,3 +48,85 @@ Escherichia_coli__trimethoprim-sulfamethoxazole amrfinder_rule 1s
 Escherichia_coli__trimethoprim-sulfamethoxazole majority 2s
 Escherichia_coli__trimethoprim-sulfamethoxazole abl_aft_drop_censored 12s
 Escherichia_coli__trimethoprim-sulfamethoxazole linear_interval 91s
+Escherichia_coli__trimethoprim-sulfamethoxazole abl_aft_exactified 52s
+Escherichia_coli__trimethoprim-sulfamethoxazole abl_aft_genes_only 51s
+Escherichia_coli__trimethoprim-sulfamethoxazole binary_clsi2020 32s
+Escherichia_coli__trimethoprim-sulfamethoxazole binary_eucast2026 30s
+Escherichia_coli__amoxicillin-clavulanic_acid reg_exact_xgb 42s
+Escherichia_coli__amoxicillin-clavulanic_acid aft_xgb 55s
+Escherichia_coli__tetracycline multiclass_xgb 535s
+Escherichia_coli__amoxicillin-clavulanic_acid linear_interval 148s
+Escherichia_coli__amoxicillin-clavulanic_acid binary_deposited 44s
+Escherichia_coli__amoxicillin-clavulanic_acid amrfinder_rule 2s
+Escherichia_coli__amoxicillin-clavulanic_acid majority 2s
+Escherichia_coli__amoxicillin-clavulanic_acid binary_harmonised 39s
+Escherichia_coli__amoxicillin-clavulanic_acid abl_aft_drop_censored 31s
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+Escherichia_coli__amoxicillin-clavulanic_acid abl_aft_genes_only 31s
+Escherichia_coli__amoxicillin-clavulanic_acid abl_aft_exactified 57s
+Escherichia_coli__amoxicillin-clavulanic_acid binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Escherichia_coli__amoxicillin-clavulanic_acid binary_clsi2020 31s
+Escherichia_coli__ciprofloxacin reg_exact_xgb 27s
+Escherichia_coli__ciprofloxacin aft_xgb 61s
+Escherichia_coli__amoxicillin-clavulanic_acid multiclass_xgb 313s
+Escherichia_coli__ciprofloxacin binary_deposited 29s
+Escherichia_coli__ciprofloxacin binary_harmonised 20s
+Escherichia_coli__ciprofloxacin amrfinder_rule 2s
+Escherichia_coli__ciprofloxacin majority 2s
+Escherichia_coli__ciprofloxacin abl_aft_drop_censored 11s
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+Escherichia_coli__ciprofloxacin abl_aft_exactified 51s
+Escherichia_coli__ciprofloxacin linear_interval 120s
+Escherichia_coli__trimethoprim-sulfamethoxazole multiclass_xgb 680s
+Escherichia_coli__ciprofloxacin binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Escherichia_coli__ciprofloxacin binary_clsi2020 28s
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+Escherichia_coli__ciprofloxacin abl_aft_genes_only 40s
+Escherichia_coli__ceftriaxone aft_xgb 35s
+Escherichia_coli__ceftriaxone reg_exact_xgb 34s
+Escherichia_coli__ceftriaxone binary_deposited 32s
+Escherichia_coli__ceftriaxone binary_harmonised 40s
+Escherichia_coli__ceftriaxone amrfinder_rule 1s
+Escherichia_coli__ceftriaxone majority 1s
+Escherichia_coli__ceftriaxone abl_aft_drop_censored 11s
+Escherichia_coli__ceftriaxone linear_interval 125s
+Escherichia_coli__ceftriaxone abl_aft_exactified 49s
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+Escherichia_coli__ceftriaxone abl_aft_genes_only 35s
+Escherichia_coli__ceftriaxone binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Escherichia_coli__ceftriaxone binary_clsi2020 32s
+Salmonella_enterica__ampicillin aft_xgb 27s
+Salmonella_enterica__ampicillin reg_exact_xgb 20s
+Salmonella_enterica__ampicillin linear_interval 38s
+Salmonella_enterica__ampicillin binary_deposited 20s
+Salmonella_enterica__ampicillin binary_harmonised 16s
+Salmonella_enterica__ampicillin amrfinder_rule 1s
+Salmonella_enterica__ampicillin majority 1s
+Salmonella_enterica__ampicillin abl_aft_drop_censored 6s
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+Salmonella_enterica__ampicillin abl_aft_exactified 25s

@@ -1,0 +1,20 @@
+commit: 836911e596f08797e2ea7cd81b2bc71bb51060b8
+config_hash: 03fb0f149d
+data: data/frozen/mic_long_v1.parquet
+drug: ampicillin
+method: abl_aft_exactified
+mode: full
+params:
+  colsample: 0.8
+  dist: normal
+  eta: 0.03
+  max_depth: 4
+  min_child_weight: 3
+  n_estimators: 300
+  reg_lambda: 10
+  scale: 1.0
+  subsample: 0.9
+release: true
+seed: 9
+species: Salmonella enterica
+splits: data/splits/isolate_splits.csv

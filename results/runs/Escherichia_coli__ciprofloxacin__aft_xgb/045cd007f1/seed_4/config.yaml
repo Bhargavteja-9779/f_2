@@ -1,0 +1,20 @@
+commit: 836911e596f08797e2ea7cd81b2bc71bb51060b8
+config_hash: 045cd007f1
+data: data/frozen/mic_long_v1.parquet
+drug: ciprofloxacin
+method: aft_xgb
+mode: full
+params:
+  colsample: 0.8
+  dist: normal
+  eta: 0.3
+  max_depth: 4
+  min_child_weight: 3
+  n_estimators: 600
+  reg_lambda: 10
+  scale: 0.5
+  subsample: 0.7
+release: true
+seed: 4
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv

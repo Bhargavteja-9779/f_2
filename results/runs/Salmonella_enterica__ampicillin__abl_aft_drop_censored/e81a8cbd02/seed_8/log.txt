@@ -1,0 +1,1 @@
+Salmonella_enterica__ampicillin abl_aft_drop_censored seed=8 seconds=0.2 tuning_seconds=3.7

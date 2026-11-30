@@ -1,0 +1,11 @@
+commit: 836911e596f08797e2ea7cd81b2bc71bb51060b8
+config_hash: 1c46d53947
+data: data/frozen/mic_long_v1.parquet
+drug: ceftriaxone
+method: majority
+mode: full
+params: {}
+release: true
+seed: 9
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv
