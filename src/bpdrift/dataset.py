@@ -60,6 +60,8 @@ def feature_matrix(df: pd.DataFrame, vocab: list[str] | None = None, min_count: 
     """Binary presence/absence of AMRFinderPlus determinants (tokens incl. =POINT/=PARTIAL tags) + n_amr.
     Vocabulary must be fitted on training rows only (pass vocab for val/test)."""
     toks = df.AMR_genotypes.map(genotype_tokens)
+    if vocab is not None and vocab and vocab[-1] == "__n_amr_tokens":
+        vocab = vocab[:-1]
     if vocab is None:
         vc = pd.Series([t for ts in toks for t in set(ts)]).value_counts()
         vocab = sorted(vc[vc >= min_count].index.tolist())

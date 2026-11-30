@@ -1,16 +1,16 @@
 # HANDOFF
 ## Done
-- E.1–E.3 done: topic C1 (literature/candidates.md). C.1 init; Phase 0 complete: journal = Frontiers in Microbiology (JIF 5.8, Q1 MICROBIOLOGY, measured median sub→acc 57 d, n=361). See journal_selection/selected_journal.md.
-- D.6 author guidelines: journal_selection/author_guidelines.md; Word template in manuscript/template/.
+- Phase 0: journal = Frontiers in Microbiology (section Antimicrobials, Resistance and Chemotherapy).
+- Topic frozen: censoring-aware genome→MIC prediction (AFT boosting) on NCBI public data, portability across labs and breakpoint editions. Literature matrix (53), novelty map, benchmark gate v1 PASS (planned study).
+- Data frozen (data/frozen/mic_long_v1.parquet), splits + 53 tasks, leakage audit, PREREGISTRATION.md (tag prereg-v1 local; see STATE/TAGS.md).
 ## Running
-- nothing
+- Full release run (see state.json next_action). Results land in results/runs/<task>__<method>/<hash>/seed_k/ with DONE markers; rerun the same command to resume.
 ## Next three actions
-1. E.6.1 reference set from Frontiers in Microbiology; E.6.2 rubric scoring (full text).
-2. E.6.3–4 score planned study, gate (scripts/benchmark_compare.py).
-3. F.1–F.4: contribution, PREREGISTRATION.md (test-set lock), DATASETS.md, LEAKAGE_AUDIT.md.
+1. Finish full release run; `python scripts/summarise_runs.py results/runs results/raw_results.csv`.
+2. Statistics script (Wilcoxon over tasks, Holm, bootstrap) → results/statistics.json; RQ1 audit tables.
+3. Additional pre-specified analyses (learning curve, error analysis, SHAP), figures/tables; tag experiments-v1; fresh-agent benchmark re-score.
 ## Known problems
-- Tag pushes blocked (403) by git proxy: milestone tags recorded in STATE/TAGS.md.
-- Live Master Journal List status unverifiable (login). Quartile from JCR mirror, not Clarivate.
-- Promising data lead: NCBI Pathogen Detection metadata TSVs (AMR_genotypes, AST_phenotypes, collection date, geo, SNP clusters), e.g. https://ftp.ncbi.nlm.nih.gov/pathogen/Results/Klebsiella/latest_snps/Metadata/ . Key prior art to beat: PLoS Biol 2025 10.1371/journal.pbio.3003539 (population structure confounds ML AMR prediction).
+- Tag pushes blocked (403) → STATE/TAGS.md. Live NCBI data change daily → frozen dataset is authoritative.
+- CLSI Enterobacterales breakpoints in AMR package only from 2019/2020 (CLSI 2020 edition used for portability).
 ## HUMAN BLOCKERS
 - none

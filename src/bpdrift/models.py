@@ -116,9 +116,16 @@ class LinearInterval:
         def nll(w):
             beta, b0, ls = w[:p], w[p], w[p + 1]; s = math.exp(ls); m = X @ beta + b0
             zu = np.where(np.isfinite(U), (U - m) / s, np.inf); zl = np.where(np.isfinite(L), (L - m) / s, -np.inf)
-            pr = np.clip(norm.cdf(zu) - norm.cdf(zl), 1e-12, 1)
-            return -np.log(pr).sum() + l2 * (beta @ beta)
-        w0 = np.zeros(p + 2); w0[p] = np.nanmedian(np.where(np.isfinite(U), U, L + 1)); r = minimize(nll, w0, method="L-BFGS-B", options=dict(maxiter=300))
+            Pr = np.clip(norm.cdf(zu) - norm.cdf(zl), 1e-12, 1)
+            fu = np.where(np.isfinite(zu), norm.pdf(np.where(np.isfinite(zu), zu, 0)), 0.0)
+            fl = np.where(np.isfinite(zl), norm.pdf(np.where(np.isfinite(zl), zl, 0)), 0.0)
+            zuf = np.where(np.isfinite(zu), zu, 0.0); zlf = np.where(np.isfinite(zl), zl, 0.0)
+            gm = (fu - fl) / (s * Pr)                       # d(-log P)/dm
+            gls = (fu * zuf - fl * zlf) / Pr                # d(-log P)/d log s
+            f = -np.log(Pr).sum() + l2 * (beta @ beta)
+            g = np.concatenate([X.T @ gm + 2 * l2 * beta, [gm.sum()], [gls.sum()]])
+            return f, g
+        w0 = np.zeros(p + 2); w0[p] = np.nanmedian(np.where(np.isfinite(U), U, L + 1)); r = minimize(nll, w0, jac=True, method="L-BFGS-B", options=dict(maxiter=500))
         self.w = r.x; self.p_ = p; return self
     def predict(self, X):
         p = self.p_; m = X @ self.w[:p] + self.w[p]; s = math.exp(self.w[p + 1])
