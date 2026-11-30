@@ -1,0 +1,1 @@
+Acinetobacter_baumannii__ciprofloxacin linear_interval seed=0 seconds=0.7 tuning_seconds=12.4

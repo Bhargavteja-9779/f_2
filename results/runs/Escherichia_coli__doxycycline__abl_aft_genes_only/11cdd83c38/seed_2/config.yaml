@@ -1,0 +1,20 @@
+commit: 6164480b9489f6dd7feffc0ca8363d13cb5239cf
+config_hash: 11cdd83c38
+data: data/frozen/mic_long_v1.parquet
+drug: doxycycline
+method: abl_aft_genes_only
+mode: full
+params:
+  colsample: 1.0
+  dist: logistic
+  eta: 0.03
+  max_depth: 4
+  min_child_weight: 1
+  n_estimators: 600
+  reg_lambda: 10
+  scale: 1.0
+  subsample: 0.7
+release: true
+seed: 2
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv

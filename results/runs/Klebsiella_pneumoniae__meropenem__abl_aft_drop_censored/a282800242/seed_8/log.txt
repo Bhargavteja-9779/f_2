@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__meropenem abl_aft_drop_censored seed=8 seconds=0.2 tuning_seconds=5.6

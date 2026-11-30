@@ -1,0 +1,1 @@
+Acinetobacter_baumannii__imipenem linear_interval seed=8 seconds=0.8 tuning_seconds=6.7

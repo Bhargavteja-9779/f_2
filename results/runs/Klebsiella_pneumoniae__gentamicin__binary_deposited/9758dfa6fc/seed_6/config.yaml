@@ -1,0 +1,18 @@
+commit: 6164480b9489f6dd7feffc0ca8363d13cb5239cf
+config_hash: 9758dfa6fc
+data: data/frozen/mic_long_v1.parquet
+drug: gentamicin
+method: binary_deposited
+mode: full
+params:
+  colsample: 0.5
+  eta: 0.1
+  max_depth: 3
+  min_child_weight: 1
+  n_estimators: 100
+  reg_lambda: 1
+  subsample: 0.7
+release: true
+seed: 6
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

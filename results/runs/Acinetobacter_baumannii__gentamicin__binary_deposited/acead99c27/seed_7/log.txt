@@ -1,0 +1,1 @@
+Acinetobacter_baumannii__gentamicin binary_deposited seed=7 seconds=0.4 tuning_seconds=4.1

@@ -1,0 +1,1 @@
+Acinetobacter_baumannii__amikacin binary_deposited seed=2 seconds=0.4 tuning_seconds=5.3

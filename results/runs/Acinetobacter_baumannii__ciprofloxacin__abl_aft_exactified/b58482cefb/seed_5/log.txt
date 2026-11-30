@@ -1,0 +1,1 @@
+Acinetobacter_baumannii__ciprofloxacin abl_aft_exactified seed=5 seconds=0.4 tuning_seconds=7.2

@@ -1,0 +1,1 @@
+Acinetobacter_baumannii__ciprofloxacin binary_deposited seed=0 seconds=0.3 tuning_seconds=4.6

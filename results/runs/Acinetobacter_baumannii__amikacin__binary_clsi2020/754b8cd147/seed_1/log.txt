@@ -1,0 +1,1 @@
+Acinetobacter_baumannii__amikacin binary_clsi2020 seed=1 seconds=0.4 tuning_seconds=5.2

@@ -1,0 +1,18 @@
+commit: 6164480b9489f6dd7feffc0ca8363d13cb5239cf
+config_hash: 1c45868995
+data: data/frozen/mic_long_v1.parquet
+drug: ciprofloxacin
+method: reg_exact_xgb
+mode: full
+params:
+  colsample: 1.0
+  eta: 0.3
+  max_depth: 4
+  min_child_weight: 1
+  n_estimators: 600
+  reg_lambda: 10
+  subsample: 0.9
+release: true
+seed: 6
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

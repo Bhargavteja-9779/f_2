@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__piperacillin-tazobactam abl_aft_exactified seed=8 seconds=0.3 tuning_seconds=7.4

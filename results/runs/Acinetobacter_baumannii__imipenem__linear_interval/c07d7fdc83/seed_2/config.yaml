@@ -1,0 +1,12 @@
+commit: 6164480b9489f6dd7feffc0ca8363d13cb5239cf
+config_hash: c07d7fdc83
+data: data/frozen/mic_long_v1.parquet
+drug: imipenem
+method: linear_interval
+mode: full
+params:
+  l2: 1
+release: true
+seed: 2
+species: Acinetobacter baumannii
+splits: data/splits/isolate_splits.csv

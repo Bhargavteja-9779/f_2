@@ -648,3 +648,211 @@ Campylobacter_coli__tetracycline binary_clsi2020 3s
 Campylobacter_coli__tetracycline binary_eucast2026 4s
 Klebsiella_pneumoniae__piperacillin-tazobactam reg_exact_xgb 13s
 Klebsiella_pneumoniae__piperacillin-tazobactam aft_xgb 17s
+Klebsiella_pneumoniae__piperacillin-tazobactam binary_deposited 12s
+Klebsiella_pneumoniae__piperacillin-tazobactam amrfinder_rule 2s
+Klebsiella_pneumoniae__piperacillin-tazobactam binary_harmonised 15s
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+Klebsiella_pneumoniae__piperacillin-tazobactam majority 2s
+Klebsiella_pneumoniae__piperacillin-tazobactam linear_interval 36s
+Klebsiella_pneumoniae__piperacillin-tazobactam abl_aft_drop_censored 8s
+Klebsiella_pneumoniae__piperacillin-tazobactam abl_aft_exactified 10s
+Klebsiella_pneumoniae__piperacillin-tazobactam binary_clsi2020 11s
+Klebsiella_pneumoniae__piperacillin-tazobactam abl_aft_genes_only 14s
+Klebsiella_pneumoniae__piperacillin-tazobactam binary_eucast2026 10s
+Acinetobacter_baumannii__ciprofloxacin reg_exact_xgb 5s
+Acinetobacter_baumannii__ciprofloxacin aft_xgb 12s
+Acinetobacter_baumannii__ciprofloxacin binary_deposited 7s
+Acinetobacter_baumannii__ciprofloxacin linear_interval 21s
+Acinetobacter_baumannii__ciprofloxacin binary_harmonised 10s
+Acinetobacter_baumannii__ciprofloxacin amrfinder_rule 2s
+Acinetobacter_baumannii__ciprofloxacin majority 1s
+Acinetobacter_baumannii__ciprofloxacin abl_aft_drop_censored 4s
+Klebsiella_pneumoniae__piperacillin-tazobactam multiclass_xgb 86s
+Acinetobacter_baumannii__ciprofloxacin multiclass_xgb 39s
+Acinetobacter_baumannii__ciprofloxacin binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Acinetobacter_baumannii__ciprofloxacin binary_clsi2020 8s
+Acinetobacter_baumannii__ciprofloxacin abl_aft_exactified 12s
+Acinetobacter_baumannii__ciprofloxacin abl_aft_genes_only 12s
+Klebsiella_pneumoniae__meropenem aft_xgb 12s
+Klebsiella_pneumoniae__meropenem reg_exact_xgb 12s
+Klebsiella_pneumoniae__meropenem binary_deposited 10s
+Klebsiella_pneumoniae__meropenem linear_interval 18s
+Klebsiella_pneumoniae__meropenem amrfinder_rule 2s
+Klebsiella_pneumoniae__meropenem binary_harmonised 11s
+Klebsiella_pneumoniae__meropenem majority 1s
+Klebsiella_pneumoniae__meropenem abl_aft_drop_censored 7s
+Klebsiella_pneumoniae__meropenem abl_aft_genes_only 11s
+Klebsiella_pneumoniae__meropenem binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Klebsiella_pneumoniae__meropenem abl_aft_exactified 14s
+Klebsiella_pneumoniae__meropenem binary_clsi2020 10s
+Klebsiella_pneumoniae__gentamicin aft_xgb 15s
+Klebsiella_pneumoniae__gentamicin reg_exact_xgb 18s
+Klebsiella_pneumoniae__meropenem multiclass_xgb 62s
+Klebsiella_pneumoniae__gentamicin binary_deposited 7s
+Klebsiella_pneumoniae__gentamicin amrfinder_rule 2s
+Klebsiella_pneumoniae__gentamicin linear_interval 13s
+Klebsiella_pneumoniae__gentamicin majority 2s
+Klebsiella_pneumoniae__gentamicin abl_aft_drop_censored 6s
+Klebsiella_pneumoniae__gentamicin binary_harmonised 11s
+Klebsiella_pneumoniae__gentamicin abl_aft_exactified 15s
+Klebsiella_pneumoniae__gentamicin binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Klebsiella_pneumoniae__gentamicin abl_aft_genes_only 11s
+Klebsiella_pneumoniae__gentamicin binary_clsi2020 10s
+Klebsiella_pneumoniae__amikacin reg_exact_xgb 8s
+Klebsiella_pneumoniae__amikacin aft_xgb 15s
+Klebsiella_pneumoniae__amikacin linear_interval 14s
+Klebsiella_pneumoniae__amikacin binary_deposited 10s
+Klebsiella_pneumoniae__amikacin amrfinder_rule 2s
+Klebsiella_pneumoniae__amikacin majority 2s
+Klebsiella_pneumoniae__amikacin binary_harmonised 11s
+Klebsiella_pneumoniae__amikacin abl_aft_drop_censored 7s
+Klebsiella_pneumoniae__amikacin abl_aft_genes_only 12s
+Klebsiella_pneumoniae__amikacin abl_aft_exactified 15s
+Klebsiella_pneumoniae__amikacin binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Klebsiella_pneumoniae__gentamicin multiclass_xgb 98s
+Klebsiella_pneumoniae__amikacin multiclass_xgb 56s
+Escherichia_coli__doxycycline aft_xgb 8s
+Klebsiella_pneumoniae__amikacin binary_clsi2020 11s
+/home/user/f_2/src/bpdrift/models.py:141: RuntimeWarning: Mean of empty slice
+  if len(np.unique(y)) < 2: self.const = float(y.mean()); return self
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+Escherichia_coli__doxycycline reg_exact_xgb 5s
+/home/user/f_2/src/bpdrift/models.py:141: RuntimeWarning: Mean of empty slice
+  if len(np.unique(y)) < 2: self.const = float(y.mean()); return self
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/f_2/src/bpdrift/models.py:141: RuntimeWarning: Mean of empty slice
+  if len(np.unique(y)) < 2: self.const = float(y.mean()); return self
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/f_2/src/bpdrift/models.py:141: RuntimeWarning: Mean of empty slice
+  if len(np.unique(y)) < 2: self.const = float(y.mean()); return self
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/f_2/src/bpdrift/models.py:141: RuntimeWarning: Mean of empty slice
+  if len(np.unique(y)) < 2: self.const = float(y.mean()); return self
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/f_2/src/bpdrift/models.py:141: RuntimeWarning: Mean of empty slice
+  if len(np.unique(y)) < 2: self.const = float(y.mean()); return self
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/f_2/src/bpdrift/models.py:141: RuntimeWarning: Mean of empty slice
+  if len(np.unique(y)) < 2: self.const = float(y.mean()); return self
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/f_2/src/bpdrift/models.py:141: RuntimeWarning: Mean of empty slice
+  if len(np.unique(y)) < 2: self.const = float(y.mean()); return self
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/f_2/src/bpdrift/models.py:141: RuntimeWarning: Mean of empty slice
+  if len(np.unique(y)) < 2: self.const = float(y.mean()); return self
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/f_2/src/bpdrift/models.py:141: RuntimeWarning: Mean of empty slice
+  if len(np.unique(y)) < 2: self.const = float(y.mean()); return self
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/f_2/src/bpdrift/models.py:141: RuntimeWarning: Mean of empty slice
+  if len(np.unique(y)) < 2: self.const = float(y.mean()); return self
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+/home/user/f_2/src/bpdrift/models.py:141: RuntimeWarning: Mean of empty slice
+  if len(np.unique(y)) < 2: self.const = float(y.mean()); return self
+/usr/local/lib/python3.13/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+Escherichia_coli__doxycycline binary_deposited 3s
+Escherichia_coli__doxycycline amrfinder_rule 1s
+Escherichia_coli__doxycycline majority 2s
+Escherichia_coli__doxycycline binary_harmonised 8s
+Escherichia_coli__doxycycline linear_interval 12s
+Escherichia_coli__doxycycline abl_aft_drop_censored 8s
+Escherichia_coli__doxycycline abl_aft_exactified 7s
+Escherichia_coli__doxycycline binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Escherichia_coli__doxycycline abl_aft_genes_only 10s
+Acinetobacter_baumannii__imipenem aft_xgb 7s
+Escherichia_coli__doxycycline binary_clsi2020 7s
+Escherichia_coli__doxycycline multiclass_xgb 34s
+Acinetobacter_baumannii__imipenem reg_exact_xgb 7s
+Acinetobacter_baumannii__imipenem binary_deposited 6s
+Acinetobacter_baumannii__imipenem amrfinder_rule 1s
+Acinetobacter_baumannii__imipenem linear_interval 14s
+Acinetobacter_baumannii__imipenem binary_harmonised 8s
+Acinetobacter_baumannii__imipenem majority 2s
+Acinetobacter_baumannii__imipenem abl_aft_drop_censored 7s
+Acinetobacter_baumannii__imipenem abl_aft_genes_only 7s
+Acinetobacter_baumannii__imipenem abl_aft_exactified 8s
+Acinetobacter_baumannii__imipenem binary_clsi2020 7s
+Acinetobacter_baumannii__gentamicin aft_xgb 7s
+Acinetobacter_baumannii__imipenem binary_eucast2026 10s
+Acinetobacter_baumannii__gentamicin reg_exact_xgb 11s
+Acinetobacter_baumannii__gentamicin binary_deposited 8s
+Acinetobacter_baumannii__gentamicin linear_interval 18s
+Acinetobacter_baumannii__gentamicin amrfinder_rule 1s
+Acinetobacter_baumannii__gentamicin majority 1s
+Acinetobacter_baumannii__gentamicin abl_aft_drop_censored 5s
+Acinetobacter_baumannii__gentamicin binary_harmonised 10s
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+Acinetobacter_baumannii__gentamicin abl_aft_genes_only 12s
+Acinetobacter_baumannii__imipenem multiclass_xgb 75s
+Acinetobacter_baumannii__gentamicin binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Acinetobacter_baumannii__gentamicin abl_aft_exactified 14s
+Acinetobacter_baumannii__gentamicin multiclass_xgb 45s
+Acinetobacter_baumannii__gentamicin binary_clsi2020 7s
+Escherichia_coli__cefpodoxime reg_exact_xgb 7s
+Escherichia_coli__cefpodoxime binary_deposited SKIPPED (labels unavailable for this edition)
+Escherichia_coli__cefpodoxime aft_xgb 9s
+Escherichia_coli__cefpodoxime amrfinder_rule 1s
+Escherichia_coli__cefpodoxime majority 1s
+Escherichia_coli__cefpodoxime binary_harmonised 7s
+Escherichia_coli__cefpodoxime abl_aft_drop_censored 4s
+Escherichia_coli__cefpodoxime linear_interval 11s
+Escherichia_coli__cefpodoxime abl_aft_genes_only 7s
+Escherichia_coli__cefpodoxime binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Escherichia_coli__cefpodoxime abl_aft_exactified 10s
+Escherichia_coli__cefpodoxime binary_clsi2020 7s
+Escherichia_coli__cefpodoxime multiclass_xgb 29s
+Klebsiella_pneumoniae__ciprofloxacin reg_exact_xgb 11s
+Klebsiella_pneumoniae__ciprofloxacin aft_xgb 14s
+Klebsiella_pneumoniae__ciprofloxacin binary_harmonised 8s
+Klebsiella_pneumoniae__ciprofloxacin binary_deposited 10s
+Klebsiella_pneumoniae__ciprofloxacin majority 1s
+Klebsiella_pneumoniae__ciprofloxacin amrfinder_rule 2s
+Klebsiella_pneumoniae__ciprofloxacin linear_interval 25s
+Klebsiella_pneumoniae__ciprofloxacin abl_aft_drop_censored 8s
+Klebsiella_pneumoniae__ciprofloxacin abl_aft_exactified 11s
+Klebsiella_pneumoniae__ciprofloxacin binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Acinetobacter_baumannii__ampicillin-sulbactam aft_xgb 5s
+Klebsiella_pneumoniae__ciprofloxacin abl_aft_genes_only 14s
+Klebsiella_pneumoniae__ciprofloxacin binary_clsi2020 11s
+Acinetobacter_baumannii__ampicillin-sulbactam reg_exact_xgb 5s
+Acinetobacter_baumannii__ampicillin-sulbactam binary_deposited 3s
+Acinetobacter_baumannii__ampicillin-sulbactam linear_interval 9s
+Acinetobacter_baumannii__ampicillin-sulbactam amrfinder_rule 1s
+Acinetobacter_baumannii__ampicillin-sulbactam majority 1s
+Acinetobacter_baumannii__ampicillin-sulbactam multiclass_xgb 12s
+Acinetobacter_baumannii__ampicillin-sulbactam binary_harmonised 3s
+Acinetobacter_baumannii__ampicillin-sulbactam abl_aft_drop_censored 3s
+Acinetobacter_baumannii__ampicillin-sulbactam abl_aft_exactified 5s
+Acinetobacter_baumannii__ampicillin-sulbactam abl_aft_genes_only 6s
+Acinetobacter_baumannii__ampicillin-sulbactam binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Acinetobacter_baumannii__ampicillin-sulbactam binary_clsi2020 3s
+Acinetobacter_baumannii__amikacin reg_exact_xgb 8s
+Acinetobacter_baumannii__amikacin aft_xgb 11s
+Acinetobacter_baumannii__amikacin binary_deposited 9s
+Acinetobacter_baumannii__amikacin linear_interval 19s
+Acinetobacter_baumannii__amikacin amrfinder_rule 1s
+Acinetobacter_baumannii__amikacin binary_harmonised 9s
+Acinetobacter_baumannii__amikacin majority 2s
+Acinetobacter_baumannii__amikacin abl_aft_drop_censored 4s
+Klebsiella_pneumoniae__ciprofloxacin multiclass_xgb 101s
+Acinetobacter_baumannii__amikacin abl_aft_exactified 10s
+Acinetobacter_baumannii__amikacin abl_aft_genes_only 6s
+Acinetobacter_baumannii__amikacin binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Acinetobacter_baumannii__amikacin binary_clsi2020 8s
+Acinetobacter_baumannii__amikacin multiclass_xgb 47s

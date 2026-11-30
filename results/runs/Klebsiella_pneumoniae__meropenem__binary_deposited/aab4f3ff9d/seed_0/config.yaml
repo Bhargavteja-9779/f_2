@@ -1,0 +1,18 @@
+commit: 6164480b9489f6dd7feffc0ca8363d13cb5239cf
+config_hash: aab4f3ff9d
+data: data/frozen/mic_long_v1.parquet
+drug: meropenem
+method: binary_deposited
+mode: full
+params:
+  colsample: 0.5
+  eta: 0.03
+  max_depth: 4
+  min_child_weight: 3
+  n_estimators: 300
+  reg_lambda: 10
+  subsample: 0.7
+release: true
+seed: 0
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

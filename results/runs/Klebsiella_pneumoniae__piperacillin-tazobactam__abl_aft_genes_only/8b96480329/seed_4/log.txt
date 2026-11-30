@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__piperacillin-tazobactam abl_aft_genes_only seed=4 seconds=0.4 tuning_seconds=9.1

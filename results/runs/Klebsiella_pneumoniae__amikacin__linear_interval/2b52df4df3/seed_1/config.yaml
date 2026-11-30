@@ -1,0 +1,12 @@
+commit: 6164480b9489f6dd7feffc0ca8363d13cb5239cf
+config_hash: 2b52df4df3
+data: data/frozen/mic_long_v1.parquet
+drug: amikacin
+method: linear_interval
+mode: full
+params:
+  l2: 10
+release: true
+seed: 1
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

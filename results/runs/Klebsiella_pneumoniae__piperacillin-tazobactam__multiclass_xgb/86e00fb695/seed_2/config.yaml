@@ -1,0 +1,18 @@
+commit: 6164480b9489f6dd7feffc0ca8363d13cb5239cf
+config_hash: 86e00fb695
+data: data/frozen/mic_long_v1.parquet
+drug: piperacillin-tazobactam
+method: multiclass_xgb
+mode: full
+params:
+  colsample: 1.0
+  eta: 0.3
+  max_depth: 2
+  min_child_weight: 10
+  n_estimators: 300
+  reg_lambda: 10
+  subsample: 0.9
+release: true
+seed: 2
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

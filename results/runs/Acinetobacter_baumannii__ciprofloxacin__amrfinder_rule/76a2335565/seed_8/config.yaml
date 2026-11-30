@@ -1,0 +1,11 @@
+commit: 6164480b9489f6dd7feffc0ca8363d13cb5239cf
+config_hash: 76a2335565
+data: data/frozen/mic_long_v1.parquet
+drug: ciprofloxacin
+method: amrfinder_rule
+mode: full
+params: {}
+release: true
+seed: 8
+species: Acinetobacter baumannii
+splits: data/splits/isolate_splits.csv
