@@ -1,0 +1,1969 @@
+{
+ "A1H1_fresh_locked_test": {
+  "family": "A1-H1",
+  "prop": "aft_hier",
+  "eval_set": "locked_test",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "aft_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.8267880873006467,
+    "mean_comp": 0.7956174717031337,
+    "mean_diff": 0.031170615597513152,
+    "median_diff": 0.016836734693877697,
+    "ci95": [
+     0.004405286343612369,
+     0.05351071692535114
+    ],
+    "wins": 11,
+    "losses": 4,
+    "p_raw": 0.05535888671875,
+    "p_holm": 0.05535888671875,
+    "significant": false
+   }
+  ]
+ },
+ "A1H2_fresh_locked_test": {
+  "family": "A1-H2",
+  "prop": "aft_hier",
+  "eval_set": "locked_test",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "reg_exact_hier",
+    "n_tasks": 15,
+    "mean_prop": 0.8267880873006467,
+    "mean_comp": 0.7755726121985016,
+    "mean_diff": 0.05121547510214516,
+    "median_diff": 0.026105121293800493,
+    "ci95": [
+     0.009022738268021135,
+     0.08333333333333348
+    ],
+    "wins": 14,
+    "losses": 1,
+    "p_raw": 0.00262451171875,
+    "p_holm": 0.0052490234375,
+    "significant": true
+   },
+   {
+    "comparator": "binary_harmonised_hier",
+    "n_tasks": 15,
+    "mean_prop": 0.8267880873006467,
+    "mean_comp": 0.830737390883406,
+    "mean_diff": -0.003949303582759237,
+    "median_diff": 0.006923076923076921,
+    "ci95": [
+     0.0,
+     0.021070878274268012
+    ],
+    "wins": 11,
+    "losses": 3,
+    "p_raw": 0.22089889066779878,
+    "p_holm": 0.22089889066779878,
+    "significant": false
+   }
+  ]
+ },
+ "A1_all_fresh_locked_test": {
+  "family": "A1-descriptive",
+  "prop": "aft_hier",
+  "eval_set": "locked_test",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 15,
+    "mean_prop": 0.8267880873006467,
+    "mean_comp": 0.805643670176171,
+    "mean_diff": 0.02114441712447581,
+    "median_diff": 0.014126126126126182,
+    "ci95": [
+     0.0007936507936507908,
+     0.03661725067385435
+    ],
+    "wins": 11,
+    "losses": 3,
+    "p_raw": 0.021943664659377984,
+    "p_holm": 0.08777465863751194,
+    "significant": false
+   },
+   {
+    "comparator": "binary_deposited",
+    "n_tasks": 15,
+    "mean_prop": 0.8267880873006467,
+    "mean_comp": 0.7889166395287476,
+    "mean_diff": 0.03787144777189922,
+    "median_diff": 0.024758454106280192,
+    "ci95": [
+     0.00033112582781458233,
+     0.03896226415094339
+    ],
+    "wins": 12,
+    "losses": 3,
+    "p_raw": 0.0067138671875,
+    "p_holm": 0.040283203125,
+    "significant": true
+   },
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.8267880873006467,
+    "mean_comp": 0.773069179563237,
+    "mean_diff": 0.05371890773741008,
+    "median_diff": 0.03439294503691548,
+    "ci95": [
+     0.004405286343612369,
+     0.056590980763166154
+    ],
+    "wins": 12,
+    "losses": 2,
+    "p_raw": 0.0023294396798343325,
+    "p_holm": 0.016306077758840326,
+    "significant": true
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.8267880873006467,
+    "mean_comp": 0.802137938091254,
+    "mean_diff": 0.024650149209392954,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.015362318840579814,
+     0.04845186260280587
+    ],
+    "wins": 7,
+    "losses": 6,
+    "p_raw": 0.5067455281526702,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 15,
+    "mean_prop": 0.8267880873006467,
+    "mean_comp": 0.7926904290719942,
+    "mean_diff": 0.03409765822865275,
+    "median_diff": 0.01792005420054199,
+    "ci95": [
+     -0.015306122448979664,
+     0.06818181818181812
+    ],
+    "wins": 9,
+    "losses": 6,
+    "p_raw": 0.30279541015625,
+    "p_holm": 0.90838623046875,
+    "significant": false
+   },
+   {
+    "comparator": "amrfinder_rule",
+    "n_tasks": 15,
+    "mean_prop": 0.8267880873006467,
+    "mean_comp": 0.667585602291012,
+    "mean_diff": 0.1592024850096347,
+    "median_diff": 0.09243935309973039,
+    "ci95": [
+     0.0,
+     0.29861111111111116
+    ],
+    "wins": 11,
+    "losses": 3,
+    "p_raw": 0.00918142110309248,
+    "p_holm": 0.0459071055154624,
+    "significant": true
+   },
+   {
+    "comparator": "majority",
+    "n_tasks": 15,
+    "mean_prop": 0.8267880873006467,
+    "mean_comp": 0.5,
+    "mean_diff": 0.3267880873006469,
+    "median_diff": 0.33673469387755106,
+    "ci95": [
+     0.26993526732198503,
+     0.397919876733436
+    ],
+    "wins": 15,
+    "losses": 0,
+    "p_raw": 6.103515625e-05,
+    "p_holm": 0.00048828125,
+    "significant": true
+   },
+   {
+    "comparator": "aft_hier_mono",
+    "n_tasks": 15,
+    "mean_prop": 0.8267880873006467,
+    "mean_comp": 0.8222468364498475,
+    "mean_diff": 0.004541250850799279,
+    "median_diff": 0.0024390243902439046,
+    "ci95": [
+     -0.009693877551020247,
+     0.020781671159029624
+    ],
+    "wins": 8,
+    "losses": 6,
+    "p_raw": 0.7298909084206947,
+    "p_holm": 1.0,
+    "significant": false
+   }
+  ]
+ },
+ "A1_EA_fresh_locked_test": {
+  "family": "A1-EA",
+  "prop": "aft_hier",
+  "eval_set": "locked_test",
+  "edition": "EA",
+  "metric": "ea_interval",
+  "results": [
+   {
+    "comparator": "aft_xgb",
+    "n_tasks": 16,
+    "mean_prop": 0.7821520134708861,
+    "mean_comp": 0.7552717789306949,
+    "mean_diff": 0.026880234540191204,
+    "median_diff": 0.02389533368091762,
+    "ci95": [
+     0.011205315365899304,
+     0.04273366261398176
+    ],
+    "wins": 13,
+    "losses": 3,
+    "p_raw": 0.03863525390625,
+    "p_holm": 0.19317626953125,
+    "significant": false
+   },
+   {
+    "comparator": "reg_exact_hier",
+    "n_tasks": 16,
+    "mean_prop": 0.7821520134708861,
+    "mean_comp": 0.7802280641739257,
+    "mean_diff": 0.0019239492969605303,
+    "median_diff": 0.00997252747252747,
+    "ci95": [
+     -0.011688311688311526,
+     0.027205882352941302
+    ],
+    "wins": 10,
+    "losses": 5,
+    "p_raw": 0.5700608835629815,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 16,
+    "mean_prop": 0.7821520134708861,
+    "mean_comp": 0.7709076784104765,
+    "mean_diff": 0.011244335060409553,
+    "median_diff": 0.004609929078014163,
+    "ci95": [
+     -0.011688311688311526,
+     0.047321428571428736
+    ],
+    "wins": 8,
+    "losses": 6,
+    "p_raw": 0.550923682773407,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 16,
+    "mean_prop": 0.7821520134708861,
+    "mean_comp": 0.7636395308940906,
+    "mean_diff": 0.018512482576795424,
+    "median_diff": 0.009661172161172127,
+    "ci95": [
+     -0.015625,
+     0.03660714285714295
+    ],
+    "wins": 9,
+    "losses": 7,
+    "p_raw": 0.40374755859375,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 16,
+    "mean_prop": 0.7821520134708861,
+    "mean_comp": 0.7591606421241406,
+    "mean_diff": 0.022991371346745493,
+    "median_diff": 0.008176887776387087,
+    "ci95": [
+     -0.02857142857142858,
+     0.031706850363566796
+    ],
+    "wins": 10,
+    "losses": 6,
+    "p_raw": 0.632171630859375,
+    "p_holm": 1.0,
+    "significant": false
+   }
+  ]
+ },
+ "A1_EUCAST_fresh_locked_test": {
+  "family": "A1-portability",
+  "prop": "aft_hier",
+  "eval_set": "locked_test",
+  "edition": "EUCAST 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_harmonised_hier",
+    "n_tasks": 3,
+    "note": "too few"
+   },
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 3,
+    "note": "too few"
+   }
+  ]
+ },
+ "A1H1_fresh_external_temporal": {
+  "family": "A1-H1",
+  "prop": "aft_hier",
+  "eval_set": "external_temporal",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "aft_xgb",
+    "n_tasks": 12,
+    "mean_prop": 0.8409559072760016,
+    "mean_comp": 0.8081777959440029,
+    "mean_diff": 0.03277811133199859,
+    "median_diff": 0.020018909710026067,
+    "ci95": [
+     -0.0009081549946934331,
+     0.061476097863821855
+    ],
+    "wins": 9,
+    "losses": 3,
+    "p_raw": 0.05224609375,
+    "p_holm": 0.05224609375,
+    "significant": false
+   }
+  ]
+ },
+ "A1H2_fresh_external_temporal": {
+  "family": "A1-H2",
+  "prop": "aft_hier",
+  "eval_set": "external_temporal",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "reg_exact_hier",
+    "n_tasks": 12,
+    "mean_prop": 0.8409559072760016,
+    "mean_comp": 0.8324268231695721,
+    "mean_diff": 0.008529084106429552,
+    "median_diff": 0.016606536502546676,
+    "ci95": [
+     -0.024563956623917416,
+     0.05735864914571964
+    ],
+    "wins": 6,
+    "losses": 5,
+    "p_raw": 0.4130859375,
+    "p_holm": 0.826171875,
+    "significant": false
+   },
+   {
+    "comparator": "binary_harmonised_hier",
+    "n_tasks": 12,
+    "mean_prop": 0.8409559072760016,
+    "mean_comp": 0.8505600811870112,
+    "mean_diff": -0.00960417391100952,
+    "median_diff": 0.0031027531027530975,
+    "ci95": [
+     -0.013957644297450056,
+     0.019633342933256526
+    ],
+    "wins": 6,
+    "losses": 5,
+    "p_raw": 0.8984375,
+    "p_holm": 0.8984375,
+    "significant": false
+   }
+  ]
+ },
+ "A1_all_fresh_external_temporal": {
+  "family": "A1-descriptive",
+  "prop": "aft_hier",
+  "eval_set": "external_temporal",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 12,
+    "mean_prop": 0.8409559072760016,
+    "mean_comp": 0.8112525823322444,
+    "mean_diff": 0.029703324943757065,
+    "median_diff": 0.027756721763168513,
+    "ci95": [
+     0.0016457100591716345,
+     0.04839892665474055
+    ],
+    "wins": 9,
+    "losses": 2,
+    "p_raw": 0.0673828125,
+    "p_holm": 0.31982421875,
+    "significant": false
+   },
+   {
+    "comparator": "binary_deposited",
+    "n_tasks": 12,
+    "mean_prop": 0.8409559072760016,
+    "mean_comp": 0.8001716392490964,
+    "mean_diff": 0.04078426802690516,
+    "median_diff": 0.02204608888204873,
+    "ci95": [
+     0.008200455254346206,
+     0.07176509234250678
+    ],
+    "wins": 10,
+    "losses": 2,
+    "p_raw": 0.0771484375,
+    "p_holm": 0.31982421875,
+    "significant": false
+   },
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 12,
+    "mean_prop": 0.8409559072760016,
+    "mean_comp": 0.7858054507060875,
+    "mean_diff": 0.055150456569914054,
+    "median_diff": 0.05398744132627581,
+    "ci95": [
+     -0.012643612883997402,
+     0.08961709133924278
+    ],
+    "wins": 8,
+    "losses": 4,
+    "p_raw": 0.0771484375,
+    "p_holm": 0.31982421875,
+    "significant": false
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 12,
+    "mean_prop": 0.8409559072760016,
+    "mean_comp": 0.8053613047854747,
+    "mean_diff": 0.03559460249052682,
+    "median_diff": 0.015344374831863072,
+    "ci95": [
+     -0.012313303544646825,
+     0.08003856350114191
+    ],
+    "wins": 8,
+    "losses": 4,
+    "p_raw": 0.2333984375,
+    "p_holm": 0.31982421875,
+    "significant": false
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 12,
+    "mean_prop": 0.8409559072760016,
+    "mean_comp": 0.8123009288022769,
+    "mean_diff": 0.028654978473724713,
+    "median_diff": 0.019483082706766963,
+    "ci95": [
+     0.005189006428395149,
+     0.040292096219931184
+    ],
+    "wins": 10,
+    "losses": 2,
+    "p_raw": 0.01611328125,
+    "p_holm": 0.0966796875,
+    "significant": false
+   },
+   {
+    "comparator": "amrfinder_rule",
+    "n_tasks": 12,
+    "mean_prop": 0.8409559072760016,
+    "mean_comp": 0.6384990146110436,
+    "mean_diff": 0.20245689266495792,
+    "median_diff": 0.2385240703201868,
+    "ci95": [
+     0.026215022091310713,
+     0.3936450523950524
+    ],
+    "wins": 9,
+    "losses": 2,
+    "p_raw": 0.009765625,
+    "p_holm": 0.068359375,
+    "significant": false
+   },
+   {
+    "comparator": "majority",
+    "n_tasks": 12,
+    "mean_prop": 0.8409559072760016,
+    "mean_comp": 0.5,
+    "mean_diff": 0.34095590727600156,
+    "median_diff": 0.3460832168181364,
+    "ci95": [
+     0.2775285754598059,
+     0.44092385187648153
+    ],
+    "wins": 12,
+    "losses": 0,
+    "p_raw": 0.00048828125,
+    "p_holm": 0.00390625,
+    "significant": true
+   },
+   {
+    "comparator": "aft_hier_mono",
+    "n_tasks": 12,
+    "mean_prop": 0.8409559072760016,
+    "mean_comp": 0.8204855967817678,
+    "mean_diff": 0.02047031049423358,
+    "median_diff": 0.014701681911750808,
+    "ci95": [
+     -0.0015709175852251511,
+     0.04402601996192829
+    ],
+    "wins": 9,
+    "losses": 3,
+    "p_raw": 0.06396484375,
+    "p_holm": 0.31982421875,
+    "significant": false
+   }
+  ]
+ },
+ "A1_EA_fresh_external_temporal": {
+  "family": "A1-EA",
+  "prop": "aft_hier",
+  "eval_set": "external_temporal",
+  "edition": "EA",
+  "metric": "ea_interval",
+  "results": [
+   {
+    "comparator": "aft_xgb",
+    "n_tasks": 14,
+    "mean_prop": 0.7727700787219739,
+    "mean_comp": 0.7822814528314933,
+    "mean_diff": -0.00951137410951953,
+    "median_diff": 0.00491718426501031,
+    "ci95": [
+     -0.059374999999999956,
+     0.04155305821665434
+    ],
+    "wins": 7,
+    "losses": 7,
+    "p_raw": 0.9031982421875,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "reg_exact_hier",
+    "n_tasks": 14,
+    "mean_prop": 0.7727700787219739,
+    "mean_comp": 0.7553751730304714,
+    "mean_diff": 0.017394905691502427,
+    "median_diff": 0.018508736286062588,
+    "ci95": [
+     -0.02049689440993785,
+     0.0663551401869158
+    ],
+    "wins": 9,
+    "losses": 5,
+    "p_raw": 0.3575439453125,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 14,
+    "mean_prop": 0.7727700787219739,
+    "mean_comp": 0.7366367134560282,
+    "mean_diff": 0.03613336526594574,
+    "median_diff": 0.011524865623940728,
+    "ci95": [
+     -0.019999999999999907,
+     0.10208333333333341
+    ],
+    "wins": 9,
+    "losses": 5,
+    "p_raw": 0.3575439453125,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 14,
+    "mean_prop": 0.7727700787219739,
+    "mean_comp": 0.791938843269488,
+    "mean_diff": -0.019168764547514237,
+    "median_diff": 0.00864485981308416,
+    "ci95": [
+     -0.024844720496894457,
+     0.03547338480292561
+    ],
+    "wins": 7,
+    "losses": 6,
+    "p_raw": 0.8613042569883052,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 14,
+    "mean_prop": 0.7727700787219739,
+    "mean_comp": 0.7094416770747313,
+    "mean_diff": 0.0633284016472425,
+    "median_diff": 0.04070736652399182,
+    "ci95": [
+     -0.03105590062111796,
+     0.15729166666666672
+    ],
+    "wins": 9,
+    "losses": 5,
+    "p_raw": 0.216552734375,
+    "p_holm": 1.0,
+    "significant": false
+   }
+  ]
+ },
+ "A1_EUCAST_fresh_external_temporal": {
+  "family": "A1-portability",
+  "prop": "aft_hier",
+  "eval_set": "external_temporal",
+  "edition": "EUCAST 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_harmonised_hier",
+    "n_tasks": 3,
+    "note": "too few"
+   },
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 3,
+    "note": "too few"
+   }
+  ]
+ },
+ "A1H1_fresh_locked_test_cluster_disjoint": {
+  "family": "A1-H1",
+  "prop": "aft_hier",
+  "eval_set": "locked_test_cluster_disjoint",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "aft_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.8253312098629823,
+    "mean_comp": 0.7923837485597696,
+    "mean_diff": 0.0329474613032127,
+    "median_diff": 0.015428571428571458,
+    "ci95": [
+     -0.0013944223107569265,
+     0.05490909090909091
+    ],
+    "wins": 11,
+    "losses": 4,
+    "p_raw": 0.01806640625,
+    "p_holm": 0.01806640625,
+    "significant": true
+   }
+  ]
+ },
+ "A1H2_fresh_locked_test_cluster_disjoint": {
+  "family": "A1-H2",
+  "prop": "aft_hier",
+  "eval_set": "locked_test_cluster_disjoint",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "reg_exact_hier",
+    "n_tasks": 15,
+    "mean_prop": 0.8253312098629823,
+    "mean_comp": 0.7733703160533153,
+    "mean_diff": 0.05196089380966708,
+    "median_diff": 0.0235786435786437,
+    "ci95": [
+     0.008745537990821006,
+     0.04018749999999982
+    ],
+    "wins": 14,
+    "losses": 1,
+    "p_raw": 0.00262451171875,
+    "p_holm": 0.0052490234375,
+    "significant": true
+   },
+   {
+    "comparator": "binary_harmonised_hier",
+    "n_tasks": 15,
+    "mean_prop": 0.8253312098629823,
+    "mean_comp": 0.8287239502846189,
+    "mean_diff": -0.0033927404216368123,
+    "median_diff": 0.00725806451612887,
+    "ci95": [
+     0.0005976095617530319,
+     0.019836716681376987
+    ],
+    "wins": 11,
+    "losses": 3,
+    "p_raw": 0.24549352944751968,
+    "p_holm": 0.24549352944751968,
+    "significant": false
+   }
+  ]
+ },
+ "A1_all_fresh_locked_test_cluster_disjoint": {
+  "family": "A1-descriptive",
+  "prop": "aft_hier",
+  "eval_set": "locked_test_cluster_disjoint",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 15,
+    "mean_prop": 0.8253312098629823,
+    "mean_comp": 0.8003043193756627,
+    "mean_diff": 0.025026890487319615,
+    "median_diff": 0.01820833333333327,
+    "ci95": [
+     0.0007968127490040056,
+     0.040965309200603484
+    ],
+    "wins": 11,
+    "losses": 3,
+    "p_raw": 0.015653550837455003,
+    "p_holm": 0.06261420334982001,
+    "significant": false
+   },
+   {
+    "comparator": "binary_deposited",
+    "n_tasks": 15,
+    "mean_prop": 0.8253312098629823,
+    "mean_comp": 0.7844621293156139,
+    "mean_diff": 0.040869080547368215,
+    "median_diff": 0.026479166666666498,
+    "ci95": [
+     0.014780876494024042,
+     0.04999999999999993
+    ],
+    "wins": 12,
+    "losses": 3,
+    "p_raw": 0.00262451171875,
+    "p_holm": 0.0157470703125,
+    "significant": true
+   },
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.8253312098629823,
+    "mean_comp": 0.770556622640897,
+    "mean_diff": 0.05477458722208514,
+    "median_diff": 0.03540372670807446,
+    "ci95": [
+     0.00440528634361248,
+     0.07181818181818178
+    ],
+    "wins": 12,
+    "losses": 2,
+    "p_raw": 0.001887179308509098,
+    "p_holm": 0.013210255159563686,
+    "significant": true
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.8253312098629823,
+    "mean_comp": 0.7961203177948089,
+    "mean_diff": 0.029210892068173414,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.01705627705627699,
+     0.05054298642533939
+    ],
+    "wins": 7,
+    "losses": 6,
+    "p_raw": 0.421578895217645,
+    "p_holm": 0.84315779043529,
+    "significant": false
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 15,
+    "mean_prop": 0.8253312098629823,
+    "mean_comp": 0.7854448691375456,
+    "mean_diff": 0.03988634072543662,
+    "median_diff": 0.03921568627451,
+    "ci95": [
+     -0.015619047619047643,
+     0.08051616562677255
+    ],
+    "wins": 9,
+    "losses": 6,
+    "p_raw": 0.25238037109375,
+    "p_holm": 0.75714111328125,
+    "significant": false
+   },
+   {
+    "comparator": "amrfinder_rule",
+    "n_tasks": 15,
+    "mean_prop": 0.8253312098629823,
+    "mean_comp": 0.6671045983236679,
+    "mean_diff": 0.15822661153931433,
+    "median_diff": 0.08593406593406583,
+    "ci95": [
+     0.0,
+     0.2986055776892431
+    ],
+    "wins": 11,
+    "losses": 3,
+    "p_raw": 0.00918142110309248,
+    "p_holm": 0.0459071055154624,
+    "significant": true
+   },
+   {
+    "comparator": "majority",
+    "n_tasks": 15,
+    "mean_prop": 0.8253312098629823,
+    "mean_comp": 0.5,
+    "mean_diff": 0.3253312098629822,
+    "median_diff": 0.33485714285714285,
+    "ci95": [
+     0.25805445263754967,
+     0.39779735682819395
+    ],
+    "wins": 15,
+    "losses": 0,
+    "p_raw": 6.103515625e-05,
+    "p_holm": 0.00048828125,
+    "significant": true
+   },
+   {
+    "comparator": "aft_hier_mono",
+    "n_tasks": 15,
+    "mean_prop": 0.8253312098629823,
+    "mean_comp": 0.8216254914980896,
+    "mean_diff": 0.003705718364892648,
+    "median_diff": 0.0009803921568627416,
+    "ci95": [
+     -0.01471428571428568,
+     0.023736263736263585
+    ],
+    "wins": 8,
+    "losses": 6,
+    "p_raw": 0.8752911852109797,
+    "p_holm": 0.8752911852109797,
+    "significant": false
+   }
+  ]
+ },
+ "A1_EA_fresh_locked_test_cluster_disjoint": {
+  "family": "A1-EA",
+  "prop": "aft_hier",
+  "eval_set": "locked_test_cluster_disjoint",
+  "edition": "EA",
+  "metric": "ea_interval",
+  "results": [
+   {
+    "comparator": "aft_xgb",
+    "n_tasks": 16,
+    "mean_prop": 0.773562047462591,
+    "mean_comp": 0.7444697588104494,
+    "mean_diff": 0.029092288652141515,
+    "median_diff": 0.03363907360697088,
+    "ci95": [
+     -0.0060344827586206184,
+     0.05371900826446274
+    ],
+    "wins": 11,
+    "losses": 5,
+    "p_raw": 0.05767822265625,
+    "p_holm": 0.28839111328125,
+    "significant": false
+   },
+   {
+    "comparator": "reg_exact_hier",
+    "n_tasks": 16,
+    "mean_prop": 0.773562047462591,
+    "mean_comp": 0.7683617263215948,
+    "mean_diff": 0.005200321140996191,
+    "median_diff": 0.009061183286516894,
+    "ci95": [
+     -0.01216216216216226,
+     0.037130801687763726
+    ],
+    "wins": 9,
+    "losses": 6,
+    "p_raw": 0.3634879469815159,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 16,
+    "mean_prop": 0.773562047462591,
+    "mean_comp": 0.756231723950901,
+    "mean_diff": 0.017330323511689977,
+    "median_diff": 0.004000000000000059,
+    "ci95": [
+     -0.003603603603603567,
+     0.036206896551724155
+    ],
+    "wins": 8,
+    "losses": 7,
+    "p_raw": 0.39424586721077726,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 16,
+    "mean_prop": 0.773562047462591,
+    "mean_comp": 0.7522087216845357,
+    "mean_diff": 0.021353325778055435,
+    "median_diff": 0.005017241379310311,
+    "ci95": [
+     -0.015686274509803977,
+     0.04081632653061229
+    ],
+    "wins": 9,
+    "losses": 7,
+    "p_raw": 0.49542236328125,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 16,
+    "mean_prop": 0.773562047462591,
+    "mean_comp": 0.7572331898282061,
+    "mean_diff": 0.01632885763438484,
+    "median_diff": 0.0058394451530612845,
+    "ci95": [
+     -0.029729729729729648,
+     0.032222222222222374
+    ],
+    "wins": 9,
+    "losses": 7,
+    "p_raw": 0.705718994140625,
+    "p_holm": 1.0,
+    "significant": false
+   }
+  ]
+ },
+ "A1_EUCAST_fresh_locked_test_cluster_disjoint": {
+  "family": "A1-portability",
+  "prop": "aft_hier",
+  "eval_set": "locked_test_cluster_disjoint",
+  "edition": "EUCAST 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_harmonised_hier",
+    "n_tasks": 3,
+    "note": "too few"
+   },
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 3,
+    "note": "too few"
+   }
+  ]
+ },
+ "A1H1_main_posthoc_locked_test": {
+  "family": "A1-H1",
+  "prop": "aft_hier",
+  "eval_set": "locked_test",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "aft_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.9373726553089747,
+    "mean_comp": 0.9262588529423333,
+    "mean_diff": 0.011113802366641197,
+    "median_diff": 0.006779639453964759,
+    "ci95": [
+     0.004373451444171783,
+     0.011372618009556024
+    ],
+    "wins": 13,
+    "losses": 2,
+    "p_raw": 0.01507568359375,
+    "p_holm": 0.01507568359375,
+    "significant": true
+   }
+  ]
+ },
+ "A1H2_main_posthoc_locked_test": {
+  "family": "A1-H2",
+  "prop": "aft_hier",
+  "eval_set": "locked_test",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "reg_exact_hier",
+    "n_tasks": 14,
+    "mean_prop": 0.9396090277706416,
+    "mean_comp": 0.9388602289655611,
+    "mean_diff": 0.0007487988050806559,
+    "median_diff": 0.0003698291927215491,
+    "ci95": [
+     0.0,
+     0.00185741444866927
+    ],
+    "wins": 8,
+    "losses": 1,
+    "p_raw": 0.10974463874701328,
+    "p_holm": 0.21948927749402655,
+    "significant": false
+   },
+   {
+    "comparator": "binary_harmonised_hier",
+    "n_tasks": 14,
+    "mean_prop": 0.9396090277706416,
+    "mean_comp": 0.9429585395805883,
+    "mean_diff": -0.003349511809946542,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.00046125461254609146,
+     0.0019379844961241455
+    ],
+    "wins": 6,
+    "losses": 4,
+    "p_raw": 0.5750621301739497,
+    "p_holm": 0.5750621301739497,
+    "significant": false
+   }
+  ]
+ },
+ "A1_all_main_posthoc_locked_test": {
+  "family": "A1-descriptive",
+  "prop": "aft_hier",
+  "eval_set": "locked_test",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 15,
+    "mean_prop": 0.9373726553089747,
+    "mean_comp": 0.9212262276857627,
+    "mean_diff": 0.016146427623212004,
+    "median_diff": 0.007349331253297953,
+    "ci95": [
+     0.005953051120498598,
+     0.011810792428158409
+    ],
+    "wins": 13,
+    "losses": 2,
+    "p_raw": 0.0067138671875,
+    "p_holm": 0.0335693359375,
+    "significant": true
+   },
+   {
+    "comparator": "binary_deposited",
+    "n_tasks": 15,
+    "mean_prop": 0.9373726553089747,
+    "mean_comp": 0.9177384406544664,
+    "mean_diff": 0.01963421465450803,
+    "median_diff": 0.009683005455447202,
+    "ci95": [
+     0.007349331253297953,
+     0.022285537997113858
+    ],
+    "wins": 14,
+    "losses": 1,
+    "p_raw": 0.00201416015625,
+    "p_holm": 0.01409912109375,
+    "significant": true
+   },
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.9373726553089747,
+    "mean_comp": 0.9273209145962412,
+    "mean_diff": 0.01005174071273344,
+    "median_diff": 0.004946850719127149,
+    "ci95": [
+     0.0019787472832865083,
+     0.007614272786258369
+    ],
+    "wins": 12,
+    "losses": 3,
+    "p_raw": 0.0067138671875,
+    "p_holm": 0.0335693359375,
+    "significant": true
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.9373726553089747,
+    "mean_comp": 0.9231026505571958,
+    "mean_diff": 0.014270004751778842,
+    "median_diff": 0.007921143990742174,
+    "ci95": [
+     0.0024206957162028475,
+     0.03605217069886568
+    ],
+    "wins": 14,
+    "losses": 1,
+    "p_raw": 0.0067138671875,
+    "p_holm": 0.0335693359375,
+    "significant": true
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 15,
+    "mean_prop": 0.9373726553089747,
+    "mean_comp": 0.9257232297813082,
+    "mean_diff": 0.011649425527666539,
+    "median_diff": 0.0053384030418250905,
+    "ci95": [
+     0.004705100484067359,
+     0.008027268380972119
+    ],
+    "wins": 14,
+    "losses": 1,
+    "p_raw": 0.00335693359375,
+    "p_holm": 0.0201416015625,
+    "significant": true
+   },
+   {
+    "comparator": "amrfinder_rule",
+    "n_tasks": 15,
+    "mean_prop": 0.9373726553089747,
+    "mean_comp": 0.8840376247690368,
+    "mean_diff": 0.05333503053993797,
+    "median_diff": 0.006848881718389044,
+    "ci95": [
+     0.0,
+     0.04500089474039337
+    ],
+    "wins": 10,
+    "losses": 3,
+    "p_raw": 0.02312980249735946,
+    "p_holm": 0.04625960499471892,
+    "significant": true
+   },
+   {
+    "comparator": "majority",
+    "n_tasks": 15,
+    "mean_prop": 0.9373726553089747,
+    "mean_comp": 0.5,
+    "mean_diff": 0.4373726553089747,
+    "median_diff": 0.46703145973368443,
+    "ci95": [
+     0.40606344084563695,
+     0.4776528351793685
+    ],
+    "wins": 15,
+    "losses": 0,
+    "p_raw": 6.103515625e-05,
+    "p_holm": 0.00048828125,
+    "significant": true
+   },
+   {
+    "comparator": "aft_hier_mono",
+    "n_tasks": 14,
+    "mean_prop": 0.9396090277706416,
+    "mean_comp": 0.9385420759767052,
+    "mean_diff": 0.001066951793936431,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.00023062730627310124,
+     0.002500529538390306
+    ],
+    "wins": 6,
+    "losses": 5,
+    "p_raw": 0.5336947142111965,
+    "p_holm": 0.5336947142111965,
+    "significant": false
+   }
+  ]
+ },
+ "A1_EA_main_posthoc_locked_test": {
+  "family": "A1-EA",
+  "prop": "aft_hier",
+  "eval_set": "locked_test",
+  "edition": "EA",
+  "metric": "ea_interval",
+  "results": [
+   {
+    "comparator": "aft_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.933389080456497,
+    "mean_comp": 0.92964043771766,
+    "mean_diff": 0.003748642738836927,
+    "median_diff": 0.003929164360819137,
+    "ci95": [
+     -0.004088934321492488,
+     0.009968520461699937
+    ],
+    "wins": 11,
+    "losses": 4,
+    "p_raw": 0.25238037109375,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "reg_exact_hier",
+    "n_tasks": 14,
+    "mean_prop": 0.9334867671387335,
+    "mean_comp": 0.9533329325231291,
+    "mean_diff": -0.01984616538439579,
+    "median_diff": -0.007666751852798415,
+    "ci95": [
+     -0.021373134328357968,
+     -0.004722738126824111
+    ],
+    "wins": 3,
+    "losses": 11,
+    "p_raw": 0.118896484375,
+    "p_holm": 0.594482421875,
+    "significant": false
+   },
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.933389080456497,
+    "mean_comp": 0.9444231360440267,
+    "mean_diff": -0.011034055587529724,
+    "median_diff": -0.0006644518272426181,
+    "ci95": [
+     -0.019701492537313348,
+     0.012647861692447582
+    ],
+    "wins": 7,
+    "losses": 8,
+    "p_raw": 0.5614013671875,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 15,
+    "mean_prop": 0.933389080456497,
+    "mean_comp": 0.9314193443824265,
+    "mean_diff": 0.001969736074070642,
+    "median_diff": 0.001272827891532935,
+    "ci95": [
+     -0.003875175351668543,
+     0.015844700944385948
+    ],
+    "wins": 9,
+    "losses": 6,
+    "p_raw": 0.48870849609375,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.933389080456497,
+    "mean_comp": 0.935624965012718,
+    "mean_diff": -0.0022358845562210497,
+    "median_diff": -0.006647168306301521,
+    "ci95": [
+     -0.011142346026066896,
+     0.033771106941838824
+    ],
+    "wins": 7,
+    "losses": 8,
+    "p_raw": 0.93408203125,
+    "p_holm": 1.0,
+    "significant": false
+   }
+  ]
+ },
+ "A1_EUCAST_main_posthoc_locked_test": {
+  "family": "A1-portability",
+  "prop": "aft_hier",
+  "eval_set": "locked_test",
+  "edition": "EUCAST 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_harmonised_hier",
+    "n_tasks": 1,
+    "note": "too few"
+   },
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 1,
+    "note": "too few"
+   }
+  ]
+ },
+ "A1H1_main_posthoc_external_temporal": {
+  "family": "A1-H1",
+  "prop": "aft_hier",
+  "eval_set": "external_temporal",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "aft_xgb",
+    "n_tasks": 14,
+    "mean_prop": 0.8875374017468021,
+    "mean_comp": 0.834835086704109,
+    "mean_diff": 0.052702315042692904,
+    "median_diff": 0.01415671830317472,
+    "ci95": [
+     0.0,
+     0.02831622863283012
+    ],
+    "wins": 10,
+    "losses": 3,
+    "p_raw": 0.02312980249735946,
+    "p_holm": 0.02312980249735946,
+    "significant": true
+   }
+  ]
+ },
+ "A1H2_main_posthoc_external_temporal": {
+  "family": "A1-H2",
+  "prop": "aft_hier",
+  "eval_set": "external_temporal",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "reg_exact_hier",
+    "n_tasks": 13,
+    "mean_prop": 0.8923083654087194,
+    "mean_comp": 0.8915657493913677,
+    "mean_diff": 0.0007426160173516536,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.0005416890255398599,
+     0.0
+    ],
+    "wins": 3,
+    "losses": 4,
+    "p_raw": 0.9375,
+    "p_holm": 0.9375,
+    "significant": false
+   },
+   {
+    "comparator": "binary_harmonised_hier",
+    "n_tasks": 13,
+    "mean_prop": 0.8923083654087194,
+    "mean_comp": 0.8940368417302815,
+    "mean_diff": -0.0017284763215621702,
+    "median_diff": 0.0,
+    "ci95": [
+     0.0,
+     0.004621848739495782
+    ],
+    "wins": 6,
+    "losses": 1,
+    "p_raw": 0.296875,
+    "p_holm": 0.59375,
+    "significant": false
+   }
+  ]
+ },
+ "A1_all_main_posthoc_external_temporal": {
+  "family": "A1-descriptive",
+  "prop": "aft_hier",
+  "eval_set": "external_temporal",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 14,
+    "mean_prop": 0.8875374017468021,
+    "mean_comp": 0.8569075017888036,
+    "mean_diff": 0.030629899957998512,
+    "median_diff": 0.011414615034540276,
+    "ci95": [
+     0.0,
+     0.023116677701857935
+    ],
+    "wins": 9,
+    "losses": 3,
+    "p_raw": 0.09948088075636449,
+    "p_holm": 0.4974044037818225,
+    "significant": false
+   },
+   {
+    "comparator": "binary_deposited",
+    "n_tasks": 14,
+    "mean_prop": 0.8875374017468021,
+    "mean_comp": 0.8689735970713001,
+    "mean_diff": 0.018563804675502043,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.005390388223408982,
+     0.02472194061209798
+    ],
+    "wins": 6,
+    "losses": 5,
+    "p_raw": 0.24774620591207197,
+    "p_holm": 0.4974044037818225,
+    "significant": false
+   },
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 14,
+    "mean_prop": 0.8875374017468021,
+    "mean_comp": 0.8418644404681411,
+    "mean_diff": 0.04567296127866087,
+    "median_diff": 0.02171817639065099,
+    "ci95": [
+     0.005303030303030309,
+     0.045099160945842764
+    ],
+    "wins": 11,
+    "losses": 2,
+    "p_raw": 0.02312980249735946,
+    "p_holm": 0.13877881498415676,
+    "significant": false
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 14,
+    "mean_prop": 0.8875374017468021,
+    "mean_comp": 0.8440258122567129,
+    "mean_diff": 0.04351158949008905,
+    "median_diff": 0.005303030303030309,
+    "ci95": [
+     -0.00609968125181104,
+     0.03976353198469107
+    ],
+    "wins": 7,
+    "losses": 5,
+    "p_raw": 0.13609738111439368,
+    "p_holm": 0.4974044037818225,
+    "significant": false
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 14,
+    "mean_prop": 0.8875374017468021,
+    "mean_comp": 0.8502175740503873,
+    "mean_diff": 0.037319827696414655,
+    "median_diff": 0.0035254823972141747,
+    "ci95": [
+     -0.005555555555555536,
+     0.02792524790236456
+    ],
+    "wins": 8,
+    "losses": 5,
+    "p_raw": 0.2787073832496024,
+    "p_holm": 0.4974044037818225,
+    "significant": false
+   },
+   {
+    "comparator": "amrfinder_rule",
+    "n_tasks": 14,
+    "mean_prop": 0.8875374017468021,
+    "mean_comp": 0.8105704878493997,
+    "mean_diff": 0.07696691389740229,
+    "median_diff": 0.012615777335705403,
+    "ci95": [
+     0.0,
+     0.1144458647389841
+    ],
+    "wins": 8,
+    "losses": 1,
+    "p_raw": 0.015155973880974605,
+    "p_holm": 0.10609181716682224,
+    "significant": false
+   },
+   {
+    "comparator": "majority",
+    "n_tasks": 14,
+    "mean_prop": 0.8875374017468021,
+    "mean_comp": 0.5,
+    "mean_diff": 0.387537401746802,
+    "median_diff": 0.4136656651666032,
+    "ci95": [
+     0.3910189844962364,
+     0.45473523738410804
+    ],
+    "wins": 14,
+    "losses": 0,
+    "p_raw": 0.000978706525317055,
+    "p_holm": 0.00782965220253644,
+    "significant": true
+   },
+   {
+    "comparator": "aft_hier_mono",
+    "n_tasks": 13,
+    "mean_prop": 0.8923083654087194,
+    "mean_comp": 0.8892200133200799,
+    "mean_diff": 0.0030883520886393944,
+    "median_diff": 0.0009031776188888063,
+    "ci95": [
+     0.0,
+     0.004545454545454408
+    ],
+    "wins": 7,
+    "losses": 1,
+    "p_raw": 0.109375,
+    "p_holm": 0.4974044037818225,
+    "significant": false
+   }
+  ]
+ },
+ "A1_EA_main_posthoc_external_temporal": {
+  "family": "A1-EA",
+  "prop": "aft_hier",
+  "eval_set": "external_temporal",
+  "edition": "EA",
+  "metric": "ea_interval",
+  "results": [
+   {
+    "comparator": "aft_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.7970741165594956,
+    "mean_comp": 0.7944731791619579,
+    "mean_diff": 0.0026009373975375357,
+    "median_diff": -0.0009857612267251126,
+    "ci95": [
+     -0.01025641025641022,
+     0.018918918918918948
+    ],
+    "wins": 6,
+    "losses": 8,
+    "p_raw": 0.9749599188317098,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "reg_exact_hier",
+    "n_tasks": 14,
+    "mean_prop": 0.8034585314785803,
+    "mean_comp": 0.8001036053350298,
+    "mean_diff": 0.003354926143550719,
+    "median_diff": -0.0006502890173410991,
+    "ci95": [
+     -0.04054054054054057,
+     0.030887185104052528
+    ],
+    "wins": 6,
+    "losses": 7,
+    "p_raw": 0.916511907863894,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.7970741165594956,
+    "mean_comp": 0.7845088762821336,
+    "mean_diff": 0.012565240277361896,
+    "median_diff": 0.017415115005476434,
+    "ci95": [
+     -0.03243243243243232,
+     0.07406069364161849
+    ],
+    "wins": 9,
+    "losses": 6,
+    "p_raw": 0.5508544798435477,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 15,
+    "mean_prop": 0.7970741165594956,
+    "mean_comp": 0.7949000827942988,
+    "mean_diff": 0.0021740337651968513,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.008943089430894335,
+     0.0223853211009174
+    ],
+    "wins": 6,
+    "losses": 6,
+    "p_raw": 0.7536837177261574,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.7970741165594956,
+    "mean_comp": 0.7938036780763491,
+    "mean_diff": 0.003270438483146369,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.04111271676300576,
+     0.023699421965317824
+    ],
+    "wins": 7,
+    "losses": 7,
+    "p_raw": 0.777511252565573,
+    "p_holm": 1.0,
+    "significant": false
+   }
+  ]
+ },
+ "A1_EUCAST_main_posthoc_external_temporal": {
+  "family": "A1-portability",
+  "prop": "aft_hier",
+  "eval_set": "external_temporal",
+  "edition": "EUCAST 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_harmonised_hier",
+    "n_tasks": 1,
+    "note": "too few"
+   },
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 1,
+    "note": "too few"
+   }
+  ]
+ },
+ "A1H1_main_posthoc_locked_test_cluster_disjoint": {
+  "family": "A1-H1",
+  "prop": "aft_hier",
+  "eval_set": "locked_test_cluster_disjoint",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "aft_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.9378666926656086,
+    "mean_comp": 0.9191591844233911,
+    "mean_diff": 0.018707508242217386,
+    "median_diff": 0.012013889030023761,
+    "ci95": [
+     0.006425161430748005,
+     0.023738961734011355
+    ],
+    "wins": 13,
+    "losses": 2,
+    "p_raw": 0.00262451171875,
+    "p_holm": 0.00262451171875,
+    "significant": true
+   }
+  ]
+ },
+ "A1H2_main_posthoc_locked_test_cluster_disjoint": {
+  "family": "A1-H2",
+  "prop": "aft_hier",
+  "eval_set": "locked_test_cluster_disjoint",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "reg_exact_hier",
+    "n_tasks": 14,
+    "mean_prop": 0.9400116803378736,
+    "mean_comp": 0.9404884892418964,
+    "mean_diff": -0.0004768089040227804,
+    "median_diff": 0.0,
+    "ci95": [
+     0.0,
+     0.001434084018353765
+    ],
+    "wins": 5,
+    "losses": 2,
+    "p_raw": 0.8657723749926214,
+    "p_holm": 0.8657723749926214,
+    "significant": false
+   },
+   {
+    "comparator": "binary_harmonised_hier",
+    "n_tasks": 14,
+    "mean_prop": 0.9400116803378736,
+    "mean_comp": 0.9385468204609834,
+    "mean_diff": 0.0014648598768902202,
+    "median_diff": 0.0,
+    "ci95": [
+     0.0,
+     0.004168323296814824
+    ],
+    "wins": 6,
+    "losses": 3,
+    "p_raw": 0.26039294361048326,
+    "p_holm": 0.5207858872209665,
+    "significant": false
+   }
+  ]
+ },
+ "A1_all_main_posthoc_locked_test_cluster_disjoint": {
+  "family": "A1-descriptive",
+  "prop": "aft_hier",
+  "eval_set": "locked_test_cluster_disjoint",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 15,
+    "mean_prop": 0.9378666926656086,
+    "mean_comp": 0.9116565892508334,
+    "mean_diff": 0.026210103414775098,
+    "median_diff": 0.022906147168955004,
+    "ci95": [
+     0.0058535877530290215,
+     0.04401294498381869
+    ],
+    "wins": 13,
+    "losses": 2,
+    "p_raw": 0.0008544921875,
+    "p_holm": 0.00341796875,
+    "significant": true
+   },
+   {
+    "comparator": "binary_deposited",
+    "n_tasks": 15,
+    "mean_prop": 0.9378666926656086,
+    "mean_comp": 0.9102541700766612,
+    "mean_diff": 0.027612522588947405,
+    "median_diff": 0.023550888845080498,
+    "ci95": [
+     0.010693005496376307,
+     0.027187080111464756
+    ],
+    "wins": 14,
+    "losses": 1,
+    "p_raw": 0.0001220703125,
+    "p_holm": 0.000732421875,
+    "significant": true
+   },
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.9378666926656086,
+    "mean_comp": 0.9208513867818817,
+    "mean_diff": 0.017015305883726833,
+    "median_diff": 0.007831325301204672,
+    "ci95": [
+     0.003572516868606157,
+     0.025986635220125676
+    ],
+    "wins": 14,
+    "losses": 1,
+    "p_raw": 0.0006103515625,
+    "p_holm": 0.0030517578125,
+    "significant": true
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.9378666926656086,
+    "mean_comp": 0.9113985728602382,
+    "mean_diff": 0.026468119805370206,
+    "median_diff": 0.024909686914637463,
+    "ci95": [
+     0.007987951807228888,
+     0.03827087824804265
+    ],
+    "wins": 15,
+    "losses": 0,
+    "p_raw": 6.103515625e-05,
+    "p_holm": 0.00048828125,
+    "significant": true
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 15,
+    "mean_prop": 0.9378666926656086,
+    "mean_comp": 0.9209894187179137,
+    "mean_diff": 0.016877273947694803,
+    "median_diff": 0.008576051779935256,
+    "ci95": [
+     0.005785584577719161,
+     0.018868970791679554
+    ],
+    "wins": 13,
+    "losses": 2,
+    "p_raw": 0.00335693359375,
+    "p_holm": 0.01007080078125,
+    "significant": true
+   },
+   {
+    "comparator": "amrfinder_rule",
+    "n_tasks": 15,
+    "mean_prop": 0.9378666926656086,
+    "mean_comp": 0.8918247038360042,
+    "mean_diff": 0.04604198882960454,
+    "median_diff": 0.013066995424052541,
+    "ci95": [
+     0.0,
+     0.03493259247702252
+    ],
+    "wins": 10,
+    "losses": 2,
+    "p_raw": 0.022909099354356588,
+    "p_holm": 0.045818198708713176,
+    "significant": true
+   },
+   {
+    "comparator": "majority",
+    "n_tasks": 15,
+    "mean_prop": 0.9378666926656086,
+    "mean_comp": 0.5,
+    "mean_diff": 0.4378666926656086,
+    "median_diff": 0.4600375906436417,
+    "ci95": [
+     0.41161512112787924,
+     0.46620903417434256
+    ],
+    "wins": 15,
+    "losses": 0,
+    "p_raw": 6.103515625e-05,
+    "p_holm": 0.00048828125,
+    "significant": true
+   },
+   {
+    "comparator": "aft_hier_mono",
+    "n_tasks": 14,
+    "mean_prop": 0.9400116803378736,
+    "mean_comp": 0.9388847417819938,
+    "mean_diff": 0.0011269385558800146,
+    "median_diff": 0.0,
+    "ci95": [
+     -8.982954741743043e-05,
+     0.002012399273635168
+    ],
+    "wins": 5,
+    "losses": 4,
+    "p_raw": 0.3742593192802244,
+    "p_holm": 0.3742593192802244,
+    "significant": false
+   }
+  ]
+ },
+ "A1_EA_main_posthoc_locked_test_cluster_disjoint": {
+  "family": "A1-EA",
+  "prop": "aft_hier",
+  "eval_set": "locked_test_cluster_disjoint",
+  "edition": "EA",
+  "metric": "ea_interval",
+  "results": [
+   {
+    "comparator": "aft_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.9131250472269347,
+    "mean_comp": 0.9058047245607177,
+    "mean_diff": 0.007320322666216798,
+    "median_diff": 0.00988764044943824,
+    "ci95": [
+     0.004227053140096637,
+     0.021029082774049135
+    ],
+    "wins": 12,
+    "losses": 3,
+    "p_raw": 0.1688232421875,
+    "p_holm": 0.67529296875,
+    "significant": false
+   },
+   {
+    "comparator": "reg_exact_hier",
+    "n_tasks": 14,
+    "mean_prop": 0.9118658674463738,
+    "mean_comp": 0.9371380302146325,
+    "mean_diff": -0.025272162768258666,
+    "median_diff": -0.006922166915614314,
+    "ci95": [
+     -0.03796992481203021,
+     0.0022471910112358273
+    ],
+    "wins": 4,
+    "losses": 10,
+    "p_raw": 0.10400390625,
+    "p_holm": 0.52001953125,
+    "significant": false
+   },
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.9131250472269347,
+    "mean_comp": 0.926068533608965,
+    "mean_diff": -0.012943486382030297,
+    "median_diff": 0.0024758454106280636,
+    "ci95": [
+     -0.021531413612565165,
+     0.007308584686774866
+    ],
+    "wins": 9,
+    "losses": 6,
+    "p_raw": 0.97796630859375,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 15,
+    "mean_prop": 0.9131250472269347,
+    "mean_comp": 0.9115115850641924,
+    "mean_diff": 0.0016134621627422888,
+    "median_diff": 0.00803140096618371,
+    "ci95": [
+     0.002001212856276524,
+     0.0192680301399355
+    ],
+    "wins": 11,
+    "losses": 4,
+    "p_raw": 0.30279541015625,
+    "p_holm": 0.90838623046875,
+    "significant": false
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 15,
+    "mean_prop": 0.9131250472269347,
+    "mean_comp": 0.9190993147318944,
+    "mean_diff": -0.0059742675049597365,
+    "median_diff": 0.00561797752808979,
+    "ci95": [
+     -0.04116541353383474,
+     0.025000000000000022
+    ],
+    "wins": 8,
+    "losses": 7,
+    "p_raw": 0.97796630859375,
+    "p_holm": 1.0,
+    "significant": false
+   }
+  ]
+ },
+ "A1_EUCAST_main_posthoc_locked_test_cluster_disjoint": {
+  "family": "A1-portability",
+  "prop": "aft_hier",
+  "eval_set": "locked_test_cluster_disjoint",
+  "edition": "EUCAST 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_harmonised_hier",
+    "n_tasks": 1,
+    "note": "too few"
+   },
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 1,
+    "note": "too few"
+   }
+  ]
+ },
+ "A1_noninferiority_fresh": {
+  "margin": -0.02,
+  "lower": 0.0,
+  "noninferior": true
+ }
+}

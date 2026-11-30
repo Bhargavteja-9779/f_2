@@ -12,3 +12,4 @@
 - 2026-11-30T05:00:30Z F.2 PREREGISTRATION.md written; run_all.py, models, rules, tests (11 pass), quick mode OK (~40 s).
 - 2026-11-30T08:39:39Z worker restart killed run at 1709 seed units; resumed.
 - 2026-11-30T08:46:39Z J.2b real_reviewer_patterns.md (26 public review reports, 31 patterns) by subagent; scanned for injection (none); 3 sources spot-checked (PLOS pbio.3003539 history, PMC9243550, eLife 84167 decision letter via API).
+- 2026-11-30T09:56:32Z A1 fresh confirmation (15 tasks): aft_hier vs reg_exact_hier +0.051 (14/1, Holm p=0.005); vs aft_xgb +0.031 (p=0.055; cluster-disjoint p=0.018); non-inferior to binary_harmonised_hier.
