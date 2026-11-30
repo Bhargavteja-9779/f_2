@@ -1,0 +1,1 @@
+Escherichia_coli__amikacin linear_interval seed=5 seconds=3.9 tuning_seconds=40.6

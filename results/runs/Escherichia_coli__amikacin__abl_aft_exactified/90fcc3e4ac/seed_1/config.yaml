@@ -1,0 +1,20 @@
+commit: c4b84f7493e189dbac8d50ddb411d5fffe63309c
+config_hash: 90fcc3e4ac
+data: data/frozen/mic_long_v1.parquet
+drug: amikacin
+method: abl_aft_exactified
+mode: full
+params:
+  colsample: 0.8
+  dist: normal
+  eta: 0.03
+  max_depth: 3
+  min_child_weight: 10
+  n_estimators: 600
+  reg_lambda: 10
+  scale: 1.0
+  subsample: 0.9
+release: true
+seed: 1
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv

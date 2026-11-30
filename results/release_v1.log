@@ -445,3 +445,28 @@ Escherichia_coli__cefoxitin abl_aft_exactified 40s
 Escherichia_coli__cefoxitin abl_aft_genes_only 39s
 Escherichia_coli__cefoxitin binary_eucast2026 SKIPPED (labels unavailable for this edition)
 Escherichia_coli__cefoxitin linear_interval 108s
+Escherichia_coli__cefoxitin binary_clsi2020 32s
+Escherichia_coli__amikacin reg_exact_xgb 24s
+Escherichia_coli__amikacin aft_xgb 31s
+Escherichia_coli__amikacin binary_deposited 19s
+Escherichia_coli__amikacin binary_harmonised 13s
+Escherichia_coli__amikacin amrfinder_rule 2s
+Escherichia_coli__amikacin majority 2s
+Escherichia_coli__amikacin abl_aft_drop_censored 10s
+/home/user/f_2/src/bpdrift/models.py:58: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+Escherichia_coli__amikacin linear_interval 74s
+Escherichia_coli__amikacin abl_aft_exactified 45s
+Escherichia_coli__amikacin abl_aft_genes_only 31s
+Escherichia_coli__amikacin binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Escherichia_coli__amikacin binary_clsi2020 17s
+Escherichia_coli__ceftazidime reg_exact_xgb 23s
+Escherichia_coli__ceftazidime aft_xgb 33s
+Escherichia_coli__ceftazidime linear_interval 65s
+Escherichia_coli__ceftazidime binary_deposited 25s
+Escherichia_coli__amikacin multiclass_xgb 246s
+Escherichia_coli__ceftazidime amrfinder_rule 2s
+Escherichia_coli__ceftazidime majority 2s
+Escherichia_coli__ceftazidime binary_harmonised 23s
+Escherichia_coli__ceftazidime abl_aft_drop_censored 15s
+Escherichia_coli__ceftazidime abl_aft_exactified 29s

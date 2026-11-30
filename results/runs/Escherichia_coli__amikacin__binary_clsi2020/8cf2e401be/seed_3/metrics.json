@@ -1,0 +1,106 @@
+{
+ "locked_test": {
+  "CLSI 2026": {
+   "bacc": 0.5,
+   "sens": 0.0,
+   "spec": 1.0,
+   "vme": 1.0,
+   "me": 0.0,
+   "accuracy": 0.9114427860696518,
+   "brier": 0.08795970186056591,
+   "n": 1005,
+   "ece": 0.08511679076024363,
+   "n_indeterminate": 5
+  },
+  "CLSI 2020": {
+   "bacc": 0.5,
+   "sens": 0.0,
+   "spec": 1.0,
+   "vme": 1.0,
+   "me": 0.0,
+   "accuracy": 0.9652432969215492,
+   "brier": 0.03452938405686515,
+   "n": 1007,
+   "ece": 0.03131627990834622,
+   "n_indeterminate": 3
+  }
+ },
+ "locked_test_cluster_disjoint": {
+  "CLSI 2026": {
+   "bacc": 0.5,
+   "sens": 0.0,
+   "spec": 1.0,
+   "vme": 1.0,
+   "me": 0.0,
+   "accuracy": 0.9142259414225942,
+   "brier": 0.08519569697194804,
+   "n": 956,
+   "ece": 0.08233363540730124,
+   "n_indeterminate": 3
+  },
+  "CLSI 2020": {
+   "bacc": 0.5,
+   "sens": 0.0,
+   "spec": 1.0,
+   "vme": 1.0,
+   "me": 0.0,
+   "accuracy": 0.9654811715481172,
+   "brier": 0.0342931462090508,
+   "n": 956,
+   "ece": 0.031078405281778222,
+   "n_indeterminate": 3
+  }
+ },
+ "external_temporal": {
+  "CLSI 2026": {
+   "bacc": 0.5,
+   "sens": 0.0,
+   "spec": 1.0,
+   "vme": 1.0,
+   "me": 0.0,
+   "accuracy": 0.8627992633517495,
+   "brier": 0.13626851597319978,
+   "n": 1086,
+   "ece": 0.13376031347814585,
+   "n_indeterminate": 2
+  },
+  "CLSI 2020": {
+   "bacc": 0.5,
+   "sens": 0.0,
+   "spec": 1.0,
+   "vme": 1.0,
+   "me": 0.0,
+   "accuracy": 0.9678308823529411,
+   "brier": 0.03195960340321869,
+   "n": 1088,
+   "ece": 0.028728694476954197,
+   "n_indeterminate": 0
+  }
+ },
+ "external_temporal_cluster_disjoint": {
+  "CLSI 2026": {
+   "bacc": 0.5,
+   "sens": 0.0,
+   "spec": 1.0,
+   "vme": 1.0,
+   "me": 0.0,
+   "accuracy": 0.8827098078867543,
+   "brier": 0.11649497283569024,
+   "n": 989,
+   "ece": 0.11384976894314108,
+   "n_indeterminate": 2
+  },
+  "CLSI 2020": {
+   "bacc": 0.5,
+   "sens": 0.0,
+   "spec": 1.0,
+   "vme": 1.0,
+   "me": 0.0,
+   "accuracy": 0.9656912209889001,
+   "brier": 0.034084542086193714,
+   "n": 991,
+   "ece": 0.030868355840995274,
+   "n_indeterminate": 0
+  }
+ }
+}
