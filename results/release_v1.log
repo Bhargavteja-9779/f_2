@@ -17,3 +17,6 @@ Escherichia_coli__ampicillin reg_exact_xgb 37s
 Escherichia_coli__gentamicin linear_interval 142s
 Escherichia_coli__ampicillin aft_xgb 78s
 Escherichia_coli__ampicillin binary_deposited 46s
+Escherichia_coli__ampicillin binary_harmonised 45s
+Escherichia_coli__ampicillin amrfinder_rule 2s
+Escherichia_coli__ampicillin majority 2s

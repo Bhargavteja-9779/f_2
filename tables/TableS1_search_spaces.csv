@@ -1,0 +1,14 @@
+method,search_space
+AFT boosting (proposed),"colsample: [0.5, 0.8, 1.0]; dist: ['normal', 'logistic']; eta: [0.03, 0.1, 0.3]; max_depth: [2, 3, 4, 6]; min_child_weight: [1, 3, 10]; n_estimators: [100, 300, 600]; reg_lambda: [0.1, 1, 10]; scale: [0.5, 1.0, 1.5]; subsample: [0.7, 0.9]"
+"Regression, censored as exact","colsample: [0.5, 0.8, 1.0]; eta: [0.03, 0.1, 0.3]; max_depth: [2, 3, 4, 6]; min_child_weight: [1, 3, 10]; n_estimators: [100, 300, 600]; reg_lambda: [0.1, 1, 10]; subsample: [0.7, 0.9]"
+MIC multiclass,"colsample: [0.5, 0.8, 1.0]; eta: [0.03, 0.1, 0.3]; max_depth: [2, 3, 4, 6]; min_child_weight: [1, 3, 10]; n_estimators: [100, 300, 600]; reg_lambda: [0.1, 1, 10]; subsample: [0.7, 0.9]"
+Linear interval regression,"l2: [0.01, 0.1, 1, 10, 100]"
+"Binary, deposited labels","colsample: [0.5, 0.8, 1.0]; eta: [0.03, 0.1, 0.3]; max_depth: [2, 3, 4, 6]; min_child_weight: [1, 3, 10]; n_estimators: [100, 300, 600]; reg_lambda: [0.1, 1, 10]; subsample: [0.7, 0.9]"
+"Binary, CLSI 2026 labels","colsample: [0.5, 0.8, 1.0]; eta: [0.03, 0.1, 0.3]; max_depth: [2, 3, 4, 6]; min_child_weight: [1, 3, 10]; n_estimators: [100, 300, 600]; reg_lambda: [0.1, 1, 10]; subsample: [0.7, 0.9]"
+AMRFinderPlus class rule,none (no tuning)
+Majority,none (no tuning)
+"AFT, censored records dropped","colsample: [0.5, 0.8, 1.0]; dist: ['normal', 'logistic']; eta: [0.03, 0.1, 0.3]; max_depth: [2, 3, 4, 6]; min_child_weight: [1, 3, 10]; n_estimators: [100, 300, 600]; reg_lambda: [0.1, 1, 10]; scale: [0.5, 1.0, 1.5]; subsample: [0.7, 0.9]"
+"AFT, censored collapsed to exact","colsample: [0.5, 0.8, 1.0]; dist: ['normal', 'logistic']; eta: [0.03, 0.1, 0.3]; max_depth: [2, 3, 4, 6]; min_child_weight: [1, 3, 10]; n_estimators: [100, 300, 600]; reg_lambda: [0.1, 1, 10]; scale: [0.5, 1.0, 1.5]; subsample: [0.7, 0.9]"
+"AFT, genes only","colsample: [0.5, 0.8, 1.0]; dist: ['normal', 'logistic']; eta: [0.03, 0.1, 0.3]; max_depth: [2, 3, 4, 6]; min_child_weight: [1, 3, 10]; n_estimators: [100, 300, 600]; reg_lambda: [0.1, 1, 10]; scale: [0.5, 1.0, 1.5]; subsample: [0.7, 0.9]"
+"Binary, CLSI 2020 labels","colsample: [0.5, 0.8, 1.0]; eta: [0.03, 0.1, 0.3]; max_depth: [2, 3, 4, 6]; min_child_weight: [1, 3, 10]; n_estimators: [100, 300, 600]; reg_lambda: [0.1, 1, 10]; subsample: [0.7, 0.9]"
+"Binary, EUCAST 2026 labels","colsample: [0.5, 0.8, 1.0]; eta: [0.03, 0.1, 0.3]; max_depth: [2, 3, 4, 6]; min_child_weight: [1, 3, 10]; n_estimators: [100, 300, 600]; reg_lambda: [0.1, 1, 10]; subsample: [0.7, 0.9]"
