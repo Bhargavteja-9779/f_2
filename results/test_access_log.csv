@@ -1128,3 +1128,5 @@ timestamp_utc,commit,task,method,sets,reason
 2026-11-30T10:11:16+00:00,fa0ae23d2329dde1f38f0f4e37d1d9256b7c4190,Staphylococcus_aureus__gentamicin,aft_hier_mono,locked_test+external_temporal,"amendment A1 secondary (post hoc) on v1 tasks"
 2026-11-30T10:11:16+00:00,fa0ae23d2329dde1f38f0f4e37d1d9256b7c4190,Staphylococcus_aureus__gentamicin,binary_harmonised_hier,locked_test+external_temporal,"amendment A1 secondary (post hoc) on v1 tasks"
 2026-11-30T10:11:20+00:00,fa0ae23d2329dde1f38f0f4e37d1d9256b7c4190,Staphylococcus_aureus__gentamicin,reg_exact_hier,locked_test+external_temporal,"amendment A1 secondary (post hoc) on v1 tasks"
+2026-11-30T10:18:40+00:00,781801546ac4a65cd23067c0f6041d71bfc39bc3,Escherichia_coli__gentamicin,aft_xgb_lcurve,locked_test,"prereg §12 learning curve"
+2026-11-30T10:18:45+00:00,781801546ac4a65cd23067c0f6041d71bfc39bc3,Escherichia_coli__gentamicin,binary_harmonised_lcurve,locked_test,"prereg §12 learning curve"

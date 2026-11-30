@@ -3,7 +3,7 @@
 import json, sys; sys.path.insert(0, "src")
 import numpy as np, pandas as pd
 from bpdrift import experiment as E
-LAB = {"aft_xgb": "AFT boosting (proposed)", "reg_exact_xgb": "Regression, censored as exact", "multiclass_xgb": "MIC multiclass", "linear_interval": "Linear interval regression",
+LAB = {"aft_hier": "AFT, hierarchical features", "reg_exact_hier": "Regression (censored as exact), hierarchical", "binary_harmonised_hier": "Binary CLSI 2026, hierarchical", "aft_hier_mono": "AFT, hierarchical + monotone", "aft_xgb": "AFT boosting, determinant features (v1)", "reg_exact_xgb": "Regression, censored as exact", "multiclass_xgb": "MIC multiclass", "linear_interval": "Linear interval regression",
        "binary_deposited": "Binary, deposited labels", "binary_harmonised": "Binary, CLSI 2026 labels", "amrfinder_rule": "AMRFinderPlus class rule", "majority": "Majority",
        "abl_aft_drop_censored": "AFT, censored records dropped", "abl_aft_exactified": "AFT, censored collapsed to exact", "abl_aft_genes_only": "AFT, genes only",
        "binary_clsi2020": "Binary, CLSI 2020 labels", "binary_eucast2026": "Binary, EUCAST 2026 labels"}
@@ -58,8 +58,20 @@ def t4_ablation():
                                  median_diff=r["median_diff"], ci95=f"[{r['ci95'][0]:+.3f}, {r['ci95'][1]:+.3f}]", wins_losses=f"{r['wins']}/{r['losses']}", p_holm=f"{r['p_holm']:.2g}"))
     out(pd.DataFrame(rows), "Table4_ablation")
 
+def t5_A1():
+    S = json.load(open("results/statistics_A1.json")); rows = []
+    for ts, lab in [("fresh", "16 fresh tasks (confirmation)"), ("main_posthoc", "53 v1 tasks (post hoc)")]:
+        for evset in ["locked_test", "external_temporal", "locked_test_cluster_disjoint"]:
+            for fam in ["A1H1", "A1H2", "A1_all"]:
+                for r in S[f"{fam}_{ts}_{evset}"]["results"]:
+                    if "p_holm" not in r or r["comparator"] in ("majority",): continue
+                    rows.append(dict(task_set=lab, eval_set=evset, family=fam.replace("A1_all", "A1 descriptive"), comparator=LAB[r["comparator"]], tasks=r["n_tasks"],
+                                     AFT_hier_mean=r["mean_prop"], comparator_mean=r["mean_comp"], mean_diff=r["mean_diff"], median_diff=r["median_diff"],
+                                     ci95_median=f"[{r['ci95'][0]:+.3f}, {r['ci95'][1]:+.3f}]", wins_losses=f"{r['wins']}/{r['losses']}", p_holm=f"{r['p_holm']:.2g}"))
+    out(pd.DataFrame(rows), "Table5_amendment_A1")
+
 def s1_space():
-    rows = [dict(method=LAB[m], search_space="; ".join(f"{k}: {v}" for k, v in sorted(sp.items())) or "none (no tuning)") for m, (_, _, sp, _) in E.METHODS.items()]
+    rows = [dict(method=LAB[m], search_space="; ".join(f"{k}: {v}" for k, v in sorted(sp.items())) or "none (no tuning)") for m, (_, _, sp, _) in E.METHODS.items() if m in LAB]
     out(pd.DataFrame(rows), "TableS1_search_spaces")
 
 def s2_pertask():
@@ -67,4 +79,4 @@ def s2_pertask():
     out(x, "TableS2_per_task_bacc_locked_test")
 
 if __name__ == "__main__":
-    for f in (sys.argv[1:] or ["t1_data", "t2_main", "t3_portability", "t4_ablation", "s1_space", "s2_pertask"]): globals()[f]()
+    for f in (sys.argv[1:] or ["t1_data", "t2_main", "t3_portability", "t4_ablation", "t5_A1", "s1_space", "s2_pertask"]): globals()[f]()
