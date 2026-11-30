@@ -471,3 +471,5 @@ Escherichia_coli__ceftazidime binary_harmonised 23s
 Escherichia_coli__ceftazidime abl_aft_drop_censored 15s
 Escherichia_coli__ceftazidime abl_aft_exactified 29s
 Escherichia_coli__ceftazidime abl_aft_genes_only 32s
+Escherichia_coli__ceftazidime binary_eucast2026 15s
+Escherichia_coli__ceftazidime binary_clsi2020 30s
