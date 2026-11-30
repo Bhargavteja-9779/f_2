@@ -1,0 +1,911 @@
+{
+"10.1080/10618600.2022.2067548": {
+"doi": "10.1080/10618600.2022.2067548",
+"title": "Survival Regression with Accelerated Failure Time Model in XGBoost",
+"year": 2022,
+"venue": "Journal of Computational and Graphical Statistics",
+"authors": [
+"Avinash Barnwal",
+"Hyunsu Cho",
+"Toby Dylan Hocking"
+],
+"cited": 165,
+"abstract": "Survival regression is used to estimate the relation between time-to-event and feature variables, and is important in application domains such as medicine, marketing, risk management, and sales management. Nonlinear tree based machine learning algorithms as implemented in libraries such as XGBoost, scikit-learn, LightGBM, and CatBoost are often more accurate in practice than linear models. However, existing state-of-the-art implementations of tree-based models have offered limited support for survival regression. In this work, we implement loss functions for learning accelerated failure time (AFT) models in XGBoost, to increase the support for survival modeling for different kinds of label censoring. We demonstrate with real and simulated experiments the effectiveness of AFT in XGBoost with respect to a number of baselines, in two respects: generalization performance and training speed. Furthermore, we take advantage of the support for NVIDIA GPUs in XGBoost to achieve substantial speedup over multi-core CPUs. To our knowledge, our work is the first implementation of AFT that uses the processing power of NVIDIA GPUs. Starting from the 1.2.0 release, the XGBoost package natively supports the AFT model. The addition of AFT in XGBoost has had significant impact in the open source community, and a few statistics packages now use the XGBoost AFT model. Supplementary materials for this article are available online.",
+"found": "openalex"
+},
+"10.1145/2939672.2939785": {
+"doi": "10.1145/2939672.2939785",
+"title": "XGBoost: A Scalable Tree Boosting System",
+"year": 2016,
+"venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+"authors": [
+"Tianqi Chen",
+"Carlos Guestrin"
+],
+"cited": 77477,
+"abstract": "Tree boosting is a highly effective and widely used machine learning method. In this paper, we describe a scalable end-to-end tree boosting system called XGBoost, which is used widely by data scientists to achieve state-of-the-art results on many machine learning challenges. We propose a novel sparsity-aware algorithm for sparse data and weighted quantile sketch for approximate tree learning. More importantly, we provide insights on cache access patterns, data compression and sharding to build a scalable tree boosting system. By combining these insights, XGBoost scales beyond billions of examples using far fewer resources than existing systems.",
+"found": "openalex"
+},
+"10.1128/JCM.01260-18": {
+"doi": "10.1128/JCM.01260-18",
+"title": "Using Machine Learning To Predict Antimicrobial MICs and Associated Genomic Features for Nontyphoidal Salmonella",
+"year": 2018,
+"venue": "Journal of Clinical Microbiology",
+"authors": [
+"Marcus Nguyen",
+"Scott Wesley Long",
+"Patrick F. McDermott",
+"Randall J. Olsen",
+"Robert Olson",
+"Rick L. Stevens",
+"Gregory H. Tyson",
+"Shaohua Zhao"
+],
+"cited": 356,
+"abstract": "Nontyphoidal Salmonella species are the leading bacterial cause of foodborne disease in the United States. Whole-genome sequences and paired antimicrobial susceptibility data are available for Salmonella strains because of surveillance efforts from public health agencies. In this study, a collection of 5,278 nontyphoidal Salmonella genomes, collected over 15 years in the United States, was used to generate extreme gradient boosting (XGBoost)-based machine learning models for predicting MICs for 15 antibiotics. The MIC prediction models had an overall average accuracy of 95% within \u00b11 2-fold dilution step (confidence interval, 95% to 95%), an average very major error rate of 2.7% (confidence interval, 2.4% to 3.0%), and an average major error rate of 0.1% (confidence interval, 0.1% to 0.2%). The model predicted MICs with no a priori information about the underlying gene content or resistance phenotypes of the strains. By selecting diverse genomes for the training sets, we show that highly accurate MIC prediction models can be generated with less than 500 genomes. We also show that our approach for predicting MICs is stable over time, despite annual fluctuations in antimicrobial resistance gene content in the sampled genomes. Finally, using feature selection, we explore the important genomic regions identified by the models for predicting MICs. To date, this is one of the largest MIC modeling studies to be published. Our strategy for developing whole-genome sequence-based models for surveillance and clinical diagnostics can be readily applied to other important human pathogens.",
+"found": "openalex"
+},
+"10.1038/s41598-017-18972-w": {
+"doi": "10.1038/s41598-017-18972-w",
+"title": "Developing an in silico minimum inhibitory concentration panel test for Klebsiella pneumoniae",
+"year": 2018,
+"venue": "Scientific Reports",
+"authors": [
+"Marcus Nguyen",
+"Thomas Scott Brettin",
+"Scott Wesley Long",
+"James M. Musser",
+"Randall J. Olsen",
+"Robert Olson",
+"Maulik P. Shukla",
+"Rick L. Stevens"
+],
+"cited": 218,
+"abstract": "Antimicrobial resistant infections are a serious public health threat worldwide. Whole genome sequencing approaches to rapidly identify pathogens and predict antibiotic resistance phenotypes are becoming more feasible and may offer a way to reduce clinical test turnaround times compared to conventional culture-based methods, and in turn, improve patient outcomes. In this study, we use whole genome sequence data from 1668 clinical isolates of Klebsiella pneumoniae to develop a XGBoost-based machine learning model that accurately predicts minimum inhibitory concentrations (MICs) for 20 antibiotics. The overall accuracy of the model, within \u00b11 two-fold dilution factor, is 92%. Individual accuracies are \u226590% for 15/20 antibiotics. We show that the MICs predicted by the model correlate with known antimicrobial resistance genes. Importantly, the genome-wide approach described in this study offers a way to predict MICs for isolates without knowledge of the underlying gene content. This study shows that machine learning can be used to build a complete in silico MIC prediction panel for K. pneumoniae and provides a framework for building MIC prediction models for other pathogenic bacteria.",
+"found": "openalex"
+},
+"10.1371/journal.pcbi.1006258": {
+"doi": "10.1371/journal.pcbi.1006258",
+"title": "Prediction of antibiotic resistance in Escherichia coli from large-scale pan-genome data",
+"year": 2018,
+"venue": "PLoS Computational Biology",
+"authors": [
+"Danesh Moradigaravand",
+"Martin Palm",
+"Anne Farewell",
+"Ville Mustonen",
+"Jonas Warringer",
+"Leopold Parts"
+],
+"cited": 248,
+"abstract": "The emergence of microbial antibiotic resistance is a global health threat. In clinical settings, the key to controlling spread of resistant strains is accurate and rapid detection. As traditional culture-based methods are time consuming, genetic approaches have recently been developed for this task. The detection of antibiotic resistance is typically made by measuring a few known determinants previously identified from genome sequencing, and thus requires the prior knowledge of its biological mechanisms. To overcome this limitation, we employed machine learning models to predict resistance to 11 compounds across four classes of antibiotics from existing and novel whole genome sequences of 1936 E. coli strains. We considered a range of methods, and examined population structure, isolation year, gene content, and polymorphism information as predictors. Gradient boosted decision trees consistently outperformed alternative models with an average accuracy of 0.91 on held-out data (range 0.81-0.97). While the best models most frequently employed gene content, an average accuracy score of 0.79 could be obtained using population structure information alone. Single nucleotide variation data were less useful, and significantly improved prediction only for two antibiotics, including ciprofloxacin. These results demonstrate that antibiotic resistance in E. coli can be accurately predicted from whole genome sequences without a priori knowledge of mechanisms, and that both genomic and epidemiological data can be informative. This paves way to integrating machine learning approaches into diagnostic tools in the clinic.",
+"found": "openalex"
+},
+"10.1371/journal.pcbi.1007349": {
+"doi": "10.1371/journal.pcbi.1007349",
+"title": "Evaluation of parameters affecting performance and reliability of machine learning-based antibiotic susceptibility testing from whole genome sequencing data",
+"year": 2019,
+"venue": "PLoS Computational Biology",
+"authors": [
+"Allison L. Hicks",
+"Nicole E. Wheeler",
+"Leonor S\u00e1nchez-Bus\u00f3",
+"Jennifer L. Rakeman",
+"Simon R. Harris",
+"Yonatan H. Grad"
+],
+"cited": 107,
+"abstract": "Prediction of antibiotic resistance phenotypes from whole genome sequencing data by machine learning methods has been proposed as a promising platform for the development of sequence-based diagnostics. However, there has been no systematic evaluation of factors that may influence performance of such models, how they might apply to and vary across clinical populations, and what the implications might be in the clinical setting. Here, we performed a meta-analysis of seven large Neisseria gonorrhoeae datasets, as well as Klebsiella pneumoniae and Acinetobacter baumannii datasets, with whole genome sequence data and antibiotic susceptibility phenotypes using set covering machine classification, random forest classification, and random forest regression models to predict resistance phenotypes from genotype. We demonstrate how model performance varies by drug, dataset, resistance metric, and species, reflecting the complexities of generating clinically relevant conclusions from machine learning-derived models. Our findings underscore the importance of incorporating relevant biological and epidemiological knowledge into model design and assessment and suggest that doing so can inform tailored modeling for individual drugs, pathogens, and clinical populations. We further suggest that continued comprehensive sampling and incorporation of up-to-date whole genome sequence data, resistance phenotypes, and treatment outcome data into model training will be crucial to the clinical utility and sustainability of machine learning-based molecular diagnostics.",
+"found": "openalex"
+},
+"10.1128/cmr.00179-21": {
+"doi": "10.1128/cmr.00179-21",
+"title": "Machine Learning for Antimicrobial Resistance Prediction: Current Practice, Limitations, and Clinical Perspective",
+"year": 2022,
+"venue": "Clinical Microbiology Reviews",
+"authors": [
+"Jee In Kim",
+"Finlay Maguire",
+"Kara K. Tsang",
+"Theodore Gouliouris",
+"Sharon J. Peacock",
+"Tim Angus McAllister",
+"Andrew G. McArthur",
+"Robert Gerald Beiko"
+],
+"cited": 352,
+"abstract": "Antimicrobial resistance (AMR) is a global health crisis that poses a great threat to modern medicine. Effective prevention strategies are urgently required to slow the emergence and further dissemination of AMR. Given the availability of data sets encompassing hundreds or thousands of pathogen genomes, machine learning (ML) is increasingly being used to predict resistance to different antibiotics in pathogens based on gene content and genome composition. A key objective of this work is to advocate for the incorporation of ML into front-line settings but also highlight the further refinements that are necessary to safely and confidently incorporate these methods. The question of what to predict is not trivial given the existence of different quantitative and qualitative laboratory measures of AMR. ML models typically treat genes as independent predictors, with no consideration of structural and functional linkages; they also may not be accurate when new mutational variants of known AMR genes emerge. Finally, to have the technology trusted by end users in public health settings, ML models need to be transparent and explainable to ensure that the basis for prediction is clear. We strongly advocate that the next set of AMR-ML studies should focus on the refinement of these limitations to be able to bridge the gap to diagnostic implementation.",
+"found": "openalex"
+},
+"10.1016/j.cmi.2016.11.012": {
+"doi": "10.1016/j.cmi.2016.11.012",
+"title": "The role of whole genome sequencing in antimicrobial susceptibility testing of bacteria: report from the EUCAST Subcommittee",
+"year": 2016,
+"venue": "Clinical Microbiology and Infection",
+"authors": [
+"Matthew J. Ellington",
+"Oskar Ekelund",
+"Frank M. Aarestrup",
+"Rafael Cant\u00f3n",
+"Michel Doumith",
+"Christian G. Giske",
+"H. Grundman",
+"Henrik Hasman"
+],
+"cited": 726,
+"abstract": "Whole genome sequencing (WGS) offers the potential to predict antimicrobial susceptibility from a single assay. The European Committee on Antimicrobial Susceptibility Testing established a subcommittee to review the current development status of WGS for bacterial antimicrobial susceptibility testing (AST). The published evidence for using WGS as a tool to infer antimicrobial susceptibility accurately is currently either poor or non-existent and the evidence / knowledge base requires significant expansion. The primary comparators for assessing genotypic-phenotypic concordance from WGS data should be changed to epidemiological cut-off values in order to improve differentiation of wild-type from non-wild-type isolates (harbouring an acquired resistance). Clinical breakpoints should be a secondary comparator. This assessment will reveal whether genetic predictions could also be used to guide clinical decision making. Internationally agreed principles and quality control (QC) metrics will facilitate early harmonization of analytical approaches and interpretive criteria for WGS-based predictive AST. Only data sets that pass agreed QC metrics should be used in AST predictions. Minimum performance standards should exist and comparative accuracies across different WGS laboratories and processes should be measured. To facilitate comparisons, a single public database of all known resistance loci should be established, regularly updated and strictly curated using minimum standards for the inclusion of resistance loci. For most bacterial species the major limitations to widespread adoption for WGS-based AST in clinical laboratories remain the current high-cost and limited speed of inferring antimicrobial susceptibility from WGS data as well as the dependency on previous culture because analysis directly on specimens remains challenging. For most bacterial species there is currently insufficient evidence to support the use of WGS-inferred AST to guide clinical decision making. WGS-AST should be a funding priority if it is to become a rival to phenotypic AST. This report will be updated as the available evidence increases.",
+"found": "openalex"
+},
+"10.1038/s41598-021-91456-0": {
+"doi": "10.1038/s41598-021-91456-0",
+"title": "AMRFinderPlus and the Reference Gene Catalog facilitate examination of the genomic links among antimicrobial resistance, stress response, and virulence",
+"year": 2021,
+"venue": "Scientific Reports",
+"authors": [
+"Michael Feldgarden",
+"Vyacheslav V. Brover",
+"Narjol Gonz\u00e1lez\u2010Escalona",
+"Jonathan G. Frye",
+"Julie Haendiges",
+"Daniel H. Haft",
+"Maria Hoffmann",
+"James Pettengill"
+],
+"cited": 2028,
+"abstract": "Antimicrobial resistance (AMR) is a significant public health threat. With the rise of affordable whole genome sequencing, in silico approaches to assessing AMR gene content can be used to detect known resistance mechanisms and potentially identify novel mechanisms. To enable accurate assessment of AMR gene content, as part of a multi-agency collaboration, NCBI developed a comprehensive AMR gene database, the Bacterial Antimicrobial Resistance Reference Gene Database and the AMR gene detection tool AMRFinder. Here, we describe the expansion of the Reference Gene Database, now called the Reference Gene Catalog, to include putative acid, biocide, metal, stress resistance genes, in addition to virulence genes and species-specific point mutations. Genes and point mutations are classified by broad functions, as well as more detailed functions. As we have expanded both the functional repertoire of identified genes and functionality, NCBI released a new version of AMRFinder, known as AMRFinderPlus. This new tool allows users the option to utilize only the core set of AMR elements, or include stress response and virulence genes, too. AMRFinderPlus can detect acquired genes and point mutations in both protein and nucleotide sequence. In addition, the evidence used to identify the gene has been expanded to include whether nucleotide or protein sequence was used, its location in the contig, and presence of an internal stop codon. These database improvements and functional expansions will enable increased precision in identifying AMR genes, linking AMR genotypes and phenotypes, and determining possible relationships between AMR, virulence, and stress response.",
+"found": "openalex"
+},
+"10.1128/AAC.00483-19": {
+"doi": "10.1128/AAC.00483-19",
+"title": "Validating the AMRFinder Tool and Resistance Gene Database by Using Antimicrobial Resistance Genotype-Phenotype Correlations in a Collection of Isolates",
+"year": 2019,
+"venue": "Antimicrobial Agents and Chemotherapy",
+"authors": [
+"Michael Feldgarden",
+"Vyacheslav V. Brover",
+"Daniel H. Haft",
+"Arjun Balmiki Prasad",
+"Douglas J. Slotta",
+"Igor Tolstoy",
+"Gregory H. Tyson",
+"Shaohua Zhao"
+],
+"cited": 1597,
+"abstract": "Antimicrobial resistance (AMR) is a major public health problem that requires publicly available tools for rapid analysis. To identify AMR genes in whole-genome sequences, the National Center for Biotechnology Information (NCBI) has produced AMRFinder, a tool that identifies AMR genes using a high-quality curated AMR gene reference database. The Bacterial Antimicrobial Resistance Reference Gene Database consists of up-to-date gene nomenclature, a set of hidden Markov models (HMMs), and a curated protein family hierarchy. Currently, it contains 4,579 antimicrobial resistance proteins and more than 560 HMMs. Here, we describe AMRFinder and its associated database. To assess the predictive ability of AMRFinder, we measured the consistency between predicted AMR genotypes from AMRFinder and resistance phenotypes of 6,242 isolates from the National Antimicrobial Resistance Monitoring System (NARMS). This included 5,425 Salmonella enterica, 770 Campylobacter spp., and 47 Escherichia coli isolates phenotypically tested against various antimicrobial agents. Of 87,679 susceptibility tests performed, 98.4% were consistent with predictions. To assess the accuracy of AMRFinder, we compared its gene symbol output with that of a 2017 version of ResFinder, another publicly available resistance gene detection system. Most gene calls were identical, but there were 1,229 gene symbol differences (8.8%) between them, with differences due to both algorithmic differences and database composition. AMRFinder missed 16 loci that ResFinder found, while ResFinder missed 216 loci that AMRFinder identified. Based on these results, AMRFinder appears to be a highly accurate AMR gene detection system.",
+"found": "openalex"
+},
+"10.1128/AAC.02140-16": {
+"doi": "10.1128/AAC.02140-16",
+"title": "Establishing Genotypic Cutoff Values To Measure Antimicrobial Resistance in Salmonella",
+"year": 2016,
+"venue": "Antimicrobial Agents and Chemotherapy",
+"authors": [
+"Gregory H. Tyson",
+"Shaohua Zhao",
+"Cong Li",
+"Sherry L. Ayers",
+"Jonathan L. Sabo",
+"Claudia Lam",
+"Ron A. Miller",
+"Patrick F. McDermott"
+],
+"cited": 42,
+"abstract": "Whole-genome sequencing (WGS) has transformed our understanding of antimicrobial resistance, helping us to better identify and track the genetic mechanisms underlying phenotypic resistance. Previous studies have demonstrated high correlations between phenotypic resistance and the presence of known resistance determinants. However, there has never been a large-scale assessment of how well resistance genotypes correspond to specific MICs. We performed antimicrobial susceptibility testing and WGS of 1,738 nontyphoidal Salmonella strains to correlate over 20,000 MICs with resistance determinants. Using these data, we established what we term genotypic cutoff values (GCVs) for 13 antimicrobials against Salmonella For the drugs we tested, we define a GCV as the highest MIC of isolates in a population devoid of known acquired resistance mechanisms. This definition of GCV is distinct from epidemiological cutoff values (ECVs or ECOFFs), which currently differentiate wild-type from non-wild-type strains based on MIC distributions alone without regard to genetic information. Due to the large number of isolates involved, we observed distinct MIC distributions for isolates with different resistance gene alleles, including for ciprofloxacin and tetracycline, suggesting the potential to predict MICs based on WGS data alone.",
+"found": "openalex"
+},
+"10.1128/AAC.01030-16": {
+"doi": "10.1128/AAC.01030-16",
+"title": "Whole-Genome Sequencing for Detecting Antimicrobial Resistance in Nontyphoidal Salmonella",
+"year": 2016,
+"venue": "Antimicrobial Agents and Chemotherapy",
+"authors": [
+"Patrick F. McDermott",
+"Gregory H. Tyson",
+"Claudine Kabera",
+"Yuansha Chen",
+"Cong Li",
+"Jason P. Folster",
+"Sherry L. Ayers",
+"Claudia Lam"
+],
+"cited": 429,
+"abstract": "Laboratory-based in vitro antimicrobial susceptibility testing is the foundation for guiding anti-infective therapy and monitoring antimicrobial resistance trends. We used whole-genome sequencing (WGS) technology to identify known antimicrobial resistance determinants among strains of nontyphoidal Salmonella and correlated these with susceptibility phenotypes to evaluate the utility of WGS for antimicrobial resistance surveillance. Six hundred forty Salmonella of 43 different serotypes were selected from among retail meat and human clinical isolates that were tested for susceptibility to 14 antimicrobials using broth microdilution. The MIC for each drug was used to categorize isolates as susceptible or resistant based on Clinical and Laboratory Standards Institute clinical breakpoints or National Antimicrobial Resistance Monitoring System (NARMS) consensus interpretive criteria. Each isolate was subjected to whole-genome shotgun sequencing, and resistance genes were identified from assembled sequences. A total of 65 unique resistance genes, plus mutations in two structural resistance loci, were identified. There were more unique resistance genes (n = 59) in the 104 human isolates than in the 536 retail meat isolates (n = 36). Overall, resistance genotypes and phenotypes correlated in 99.0% of cases. Correlations approached 100% for most classes of antibiotics but were lower for aminoglycosides and beta-lactams. We report the first finding of extended-spectrum \u03b2-lactamases (ESBLs) (blaCTX-M1 and blaSHV2a) in retail meat isolates of Salmonella in the United States. Whole-genome sequencing is an effective tool for predicting antibiotic resistance in nontyphoidal Salmonella, although the use of more appropriate surveillance breakpoints and increased knowledge of new resistance alleles will further improve correlations.",
+"found": "openalex"
+},
+"10.1128/cmr.00100-22": {
+"doi": "10.1128/cmr.00100-22",
+"title": "Wild-type distributions of minimum inhibitory concentrations and epidemiological cut-off values\u2014laboratory and clinical utility",
+"year": 2023,
+"venue": "Clinical Microbiology Reviews",
+"authors": [
+"Gunnar Kahlmeter",
+"John D. Turnidge"
+],
+"cited": 66,
+"abstract": "The characterization of wild-type minimum inhibitory concentration (MIC) and zone diameter distributions with the setting of epidemiological cut-off values (ECOFFs or ECVs) provides a reference for the otherwise relative MIC values in the international system for antimicrobial susceptibility testing. Distributions of MIC values for a species and an agent follow a log-normal distribution, which in the absence of resistance mechanisms is monomodal and designated wild type (WT). The upper end of the WT distribution, the ECOFF, can be identified with statistical methods. In the presence of phenotypically detectable resistance, the distribution has at least one more mode (the non-WT), but despite this, the WT is most often identifiable using the same methods. The ECOFF provides the most sensitive measure of resistance development in a species against an agent. The WT and non-WT modes are independent of the organism\u00b4s response to treatment, but when the European Committee on Antimicrobial Susceptibility Testing (EUCAST) determines the clinical breakpoints, the committee avoids breakpoints that split WT distributions of target species. This is to avoid the poorer reproducibility of susceptibility categorization when breakpoints split major populations but also because the EUCAST has failed to identify different clinical outcomes for isolates with different MIC values inside the wild-type distribution. In laboratory practice, the ECOFF is used to screen for and exclude resistance and allows the comparison of resistance between systems with different breakpoints from different breakpoint organizations, breakpoints evolving over time, and different breakpoints between human and animal medicine. The EUCAST actively encourages colleagues to question MIC distributions as presented on the website (https://www.eucast.org/mic_and_zone_distributions_and_ecoffs) and to contribute MIC and inhibition zone diameter data.",
+"found": "openalex"
+},
+"10.1371/journal.pbio.3003539": {
+"doi": "10.1371/journal.pbio.3003539",
+"title": "Biased sampling driven by bacterial population structure confounds machine learning prediction of antimicrobial resistance",
+"year": 2025,
+"venue": "PLoS Biology",
+"authors": [
+"Yanying Yu",
+"Nicole E. Wheeler",
+"Lars Barquist"
+],
+"cited": 34,
+"abstract": "Antimicrobial resistance (AMR) poses a growing threat to human health. Increasingly, genome sequencing is being applied for the surveillance of bacterial pathogens, producing a wealth of data to train machine learning (ML) applications to predict AMR and identify resistance determinants. However, bacterial populations are highly structured, and sampling is biased towards human disease isolates, violating ML assumptions of independence between samples. This is rarely considered in applications of ML to AMR. Here, we demonstrate the confounding effects of sample structure by analyzing over 24,000 whole genome sequences and AMR phenotypes from five diverse pathogens, using pathological training data where resistance is confounded with phylogeny. We show the resulting ML models perform poorly and that increasing the training sample size fails to rescue performance. A comprehensive analysis of 6,740 models identifies species- and drug-specific effects on model accuracy. These findings highlight the limitations of current ML approaches in the face of realistic sampling biases and underscore the need for population structure-aware methods and more diverse datasets to improve AMR prediction and surveillance.",
+"found": "openalex"
+},
+"10.1016/j.lanmic.2025.101183": {
+"doi": "10.1016/j.lanmic.2025.101183",
+"title": "Estimating the association of antimicrobial resistance genes with minimum inhibitory concentration in Escherichia coli: an observational study",
+"year": 2025,
+"venue": "The Lancet Microbe",
+"authors": [
+"Samuel Lipworth",
+"Kevin Chau",
+"Sarah J Oakley",
+"Lucinda K. Barrett",
+"Derrick W. Crook",
+"Tim Peto",
+"Ann Sarah Walker",
+"Nicole E Stoesser"
+],
+"cited": 13,
+"abstract": "BACKGROUND: Surveillance and prediction of antibiotic resistance in Escherichia coli relies on curated databases of genes and mutations. We aimed to quantify the effect of acquiring specific genetic elements on minimum inhibitory concentrations (MICs) for particular antibiotic-species combinations, addressing the current scarcity of such data in existing databases. METHODS: For this observational study, we evaluated a collection of E coli isolates with linked whole-genome sequencing and MIC data, originating from human urinary or bloodstream infections obtained from the Oxford University Hospitals National Health Service Foundation Trust in Oxfordshire, UK. We used multivariable interval regression models to estimate the change in MIC (with 95% CIs) for specific antibiotics associated with the acquisition of antibiotic resistance genes and associated mutations in the National Center for Biotechnology Information AMRFinder database, with and without an adjustment for population structure. We then tested the ability of these models to predict MIC and binary resistance or susceptibility using leave-one-out cross-validation. FINDINGS: We evaluated 2875 E coli isolates obtained during 2013-2018 and 2020. Although most ARGs and resistance mutations (89 [80%] of 111) were associated with an increased MIC, a much smaller number (27 [24%] of 111) was found to be putatively independently resistance-conferring (ie, associated with an MIC above the European Committee on Antimicrobial Susceptibility Testing breakpoint) when acquired in isolation. We found evidence of differential effects of acquired ARGs and resistance mutations between different generations of cephalosporin antibiotics and showed that sub-breakpoint variation in MIC can be linked to genetic mechanisms of resistance. 20 697 (83\u00b73%; range 52\u00b79-97\u00b77 across all antibiotics) of 24 858 MICs were correctly exactly predicted and 23 677 (95\u00b72%; 87\u00b73-97\u00b77) of 24 858 MICs were predicted to within one doubling dilution. INTERPRETATION: Quantitative estimates of the independent effect of the acquisition of ARGs on MIC add to the interpretability and utility of existing databases. Compared with approaches using machine learning models, the use of these estimates yields similar or better performance in the prediction of antibiotic resistance phenotype with more readily interpretable results. The methods outlined here could be readily applied to other antibiotic-pathogen combinations. FUNDING: The National Institute for Health and Care Research (NIHR) and the Medical Research Council (MRC).",
+"found": "openalex"
+},
+"10.1099/mgen.0.001222": {
+"doi": "10.1099/mgen.0.001222",
+"title": "Optimising machine learning prediction of minimum inhibitory concentrations in Klebsiella pneumoniae",
+"year": 2024,
+"venue": "Microbial Genomics",
+"authors": [
+"Gherard Batisti Biffignandi",
+"Leonid Chindelevitch",
+"Marta Corbella",
+"Edward J. Feil",
+"Davide Sassera",
+"John A. Lees"
+],
+"cited": 19,
+"abstract": "Minimum Inhibitory Concentrations (MICs) are the gold standard for quantitatively measuring antibiotic resistance. However, lab-based MIC determination can be time-consuming and suffers from low reproducibility, and interpretation as sensitive or resistant relies on guidelines which change over time. Genome sequencing and machine learning promise to allow in silico MIC prediction as an alternative approach which overcomes some of these difficulties, albeit the interpretation of MIC is still needed. Nevertheless, precisely how we should handle MIC data when dealing with predictive models remains unclear, since they are measured semi-quantitatively, with varying resolution, and are typically also left- and right-censored within varying ranges. We therefore investigated genome-based prediction of MICs in the pathogen Klebsiella pneumoniae using 4367 genomes with both simulated semi-quantitative traits and real MICs. As we were focused on clinical interpretation, we used interpretable rather than black-box machine learning models, namely, Elastic Net, Random Forests, and linear mixed models. Simulated traits were generated accounting for oligogenic, polygenic, and homoplastic genetic effects with different levels of heritability. Then we assessed how model prediction accuracy was affected when MICs were framed as regression and classification. Our results showed that treating the MICs differently depending on the number of concentration levels of antibiotic available was the most promising learning strategy. Specifically, to optimise both prediction accuracy and inference of the correct causal variants, we recommend considering the MICs as continuous and framing the learning problem as a regression when the number of observed antibiotic concentration levels is large, whereas with a smaller number of concentration levels they should be treated as a categorical variable and the learning problem should be framed as a classification. Our findings also underline how predictive models can be improved when prior biological knowledge is taken into account, due to the varying genetic architecture of each antibiotic resistance trait. Finally, we emphasise that incrementing the population database is pivotal for the future clinical implementation of these models to support routine machine-learning based diagnostics.",
+"found": "openalex"
+},
+"10.1038/s44259-026-00217-4": {
+"doi": "10.1038/s44259-026-00217-4",
+"title": "Prediction of antimicrobial minimum inhibitory concentration from bacterial genomes using a scalable and interpretable machine learning approach",
+"year": 2026,
+"venue": "npj Antimicrobials and Resistance",
+"authors": [
+"Alessandro Gerada",
+"Yinzheng Zhong",
+"Nicholas Harper",
+"Anoop Velluva",
+"Nada Reza",
+"Vineet Dubey",
+"Alex Howard",
+"Peter L. Green"
+],
+"cited": 4,
+"abstract": "Although machine learning models can predict antimicrobial susceptibility from bacterial whole genome sequencing (WGS), state-of-the-art approaches are computationally demanding or dependent on knowledge of genetic resistance determinants. Here, we describe an efficient data-driven approach to predicting minimum inhibitory concentration (MIC) by progressively extending and refining predictive genome segments, independent of prior knowledge of resistance determinants. Resultant models had high interpretability - known and potentially novel resistance determinants were captured. Using 762 clinical E. coli strains, 71.6% of predictions were within one dilution of the measured MIC. Models trained with this algorithm generalised better onto external data (F1 score = 0.85) compared with alternative models trained on annotated resistance determinants (F1 = 0.82) or k-mer counts (F1 = 0.74). Computational demands were low (RAM usage 23.6GB vs 38.8GB for k-mer model). These advantages represent an important advance in predicting antimicrobial susceptibility from WGS, with potential applications for clinical diagnostics, drug development, and surveillance.",
+"found": "openalex"
+},
+"10.1371/journal.pcbi.1012260": {
+"doi": "10.1371/journal.pcbi.1012260",
+"title": "Quantitative drug susceptibility testing for Mycobacterium tuberculosis using unassembled sequencing data and machine learning",
+"year": 2024,
+"venue": "PLoS Computational Biology",
+"authors": [
+"The CRyPTIC consortium"
+],
+"cited": 17,
+"abstract": "There remains a clinical need for better approaches to rapid drug susceptibility testing in view of the increasing burden of multidrug resistant tuberculosis. Binary susceptibility phenotypes only capture changes in minimum inhibitory concentration when these cross the critical concentration, even though other changes may be clinically relevant. We developed a machine learning system to predict minimum inhibitory concentration from unassembled whole-genome sequencing data for 13 anti-tuberculosis drugs. We trained, validated and tested the system on 10,859 isolates from the CRyPTIC dataset. Essential agreement rates (predicted MIC within one doubling dilution of observed MIC) were above 92% for first-line drugs, 91% for fluoroquinolones and aminoglycosides, and 90% for new and repurposed drugs, albeit with a significant drop in performance for the very few phenotypically resistant isolates in the latter group. To further validate the model in the absence of external MIC datasets, we predicted MIC and converted values to binary for an external set of 15,239 isolates with binary phenotypes, and compare their performance against a previously validated mutation catalogue, the expected performance of existing molecular assays, and World Health Organization Target Product Profiles. The sensitivity of the model on the external dataset was greater than 90% for all drugs except ethionamide, clofazimine and linezolid. Specificity was greater than 95% for all drugs except ethambutol, ethionamide, bedaquiline, delamanid and clofazimine. The proposed system can provide quantitative susceptibility phenotyping to help guide antimicrobial therapy, although further data collection and validation are required before machine learning can be used clinically for all drugs.",
+"found": "openalex"
+},
+"10.64898/2026.06.28.734076": {
+"doi": "10.64898/2026.06.28.734076",
+"title": "A systematic analysis of machine learning pipelines for robust antimicrobial resistance prediction",
+"year": 2026,
+"venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+"authors": [
+"Alex Aselstyne",
+"Enamundram Naga Karthik",
+"Meriem El Azami",
+"Romain Pogorelcnik",
+"Quentin Fournier",
+"Sarath Chandar"
+],
+"cited": 0,
+"abstract": "Motivation Antimicrobial resistance (AMR) has been identified as a top global public health threat. Accurate AMR phenotype prediction from whole-genome sequencing data is an essential tool for accelerating clinical decision-making and mitigating resistance spread. Although many previous works have explored the use of tree-based machine learning (ML) models to predict resistance, the field lacks a systematic evaluation of the training pipeline across a variety of pathogenic species and antibiotics. Results Using nine clinically relevant species\u2013antibiotic combinations from the NCBI antimicrobial susceptibility testing database, we present a detailed analysis of the ML pipeline and identify key factors affecting model performance and evaluation. We begin by relabelling all isolates using current CLSI minimum inhibitory concentration breakpoints to resolve inconsistencies and increase available data, resulting in up to a 19% label swap and 56% data enlargement per species\u2013 antibiotic combination. We identify several key training parameters including k -mer length, which can increase classification F1 scores by over 20 points compared to commonly used k -values, feature matrix truncation, which can induce polynomial time reductions with limited performance reduction, and ML model class. By comparing 5-fold cross-validation with evaluation on an unseen clinical dataset, we show that random cross-validation splits\u2014often criticized as overly optimistic\u2014can act as a strong proxy for downstream clinical performance, yielding closer F1 scores than phylogeny-aware splits in all cases. We finally present an interpretability study which shows that over 95% of k -mers used by our models are associated with identifiable genomic features. Our results highlight the importance of feature design, evaluation protocol, and biological analysis in genomic AMR prediction, and support tree-based models as a robust and interpretable method. Availability and implementation Python code is made freely available: https://github.com/chandar-lab/amr-pred",
+"found": "openalex"
+},
+"10.17605/osf.io/aeqy9": {
+"doi": "10.17605/osf.io/aeqy9",
+"title": "Two clocks: how much do AMR catalogue version and breakpoint edition each change genotype-phenotype discordance for the same E. coli and K. pneumoniae isolates in NCBI Pathogen Detection?",
+"year": 2026,
+"venue": "OSF Preprints (OSF Preprints)",
+"authors": [
+"Rohin Paidisetty"
+],
+"cited": 0,
+"abstract": "Preregistered secondary analysis of public NCBI Pathogen Detection data. For the same E. coli and K. pneumoniae isolates with lab-measured MICs, we measure how much genotype-phenotype discordance (VME, ME, call flips) changes (a) across the AMRFinderPlus catalogue versions NCBI actually used and (b) across EUCAST breakpoint editions, which axis moves discordance more, and how much discordance disappears when both are matched to the isolate's collection year. Analysis code was written and tested on simulated data only and frozen by sha256 before registration.",
+"found": "openalex"
+},
+"10.3389/fmicb.2025.1674968": {
+"doi": "10.3389/fmicb.2025.1674968",
+"title": "Breakpoint drift: a hidden confounder in antimicrobial resistance surveillance?",
+"year": 2025,
+"venue": "Frontiers in Microbiology",
+"authors": [
+"Malik Sallam"
+],
+"cited": 6,
+"abstract": "It is a well-established biological principle that exposure to antimicrobials imposes selective pressure on microbial populations (Charlebois, 2023;Hasan et al., 2021). This selective pressure favors the survival and propagation of resistant microbial sub-populations (Cant\u00f3n & Morosini, 2011). The emergence of resistance under such conditions is both expected and extensively documented, supported by empirical evidence, mechanistic studies, and molecular analyses of genetic adaptation (Holmes et al., 2016;Muteeb et al., 2023). Accordingly, the phenomenon itself is not in question. Rather, it is the methodological framework through which resistance is defined and monitored that warrants critical examination, particularly in light of continued breakpoint changesthat now warrants critical examination.A potentially consequential concern lies not in the biology of the organism itself, but in the interpretive frameworks through which laboratory data are classified. The widely accepted narrative of rising antimicrobial resistance (AMR) may reflect not only genuine microbial evolution, but also the cumulative impact of evolving interpretive standards-particularly revisions to minimum inhibitory concentration (MIC) breakpoints and zone diameter thresholds that determine categorical susceptibility (Hombach et al., 2012). These redefinitions, though grounded in scientific rationale, raise the possibility that some observed increases in AMR may result from shifting standards rather than true biologic changes of the tested infectious agents. In clinical microbiology, there is a foundational trust in the objectivity of diagnostic tools-the defined inhibition zone diameters, the broth microdilution assays that quantify minimum inhibitory concentrations (MICs), and the interpretive algorithms that generate categorical antimicrobial susceptibility testing (AST) results (Kowalska-Krochmal & Dudek-Wicher, 2021). Tools such as the Advanced Expert System (AES) further integrate these outputs into therapeutic recommendations (Winstanley & Courvalin, 2011). However, these tools produce raw data, not clinical meaning. Interpretation is contingent on breakpoints established by standards-setting organizations such as the Clinical and Laboratory Standards Institute (CLSI) and the European Committee on Antimicrobial Susceptibility Testing (EUCAST) (Gaur et al., 2023). These interpretive thresholds evolve in response to emerging pharmacokinetic/pharmacodynamic (PK/PD), microbiologic, and clinical outcome data. Although such revisions are scientifically justified, they have significant implications for how AMR is defined, reported, and interpreted over time (Humphries et al., 2019). The systematic analysis conducted by (Hombach et al., 2012) provided compelling evidence of how shifts in interpretive breakpoints can significantly alter reported AMR rates-independent of any underlying biological change. The study demonstrated that applying updated CLSI and EUCAST breakpoints to a large collection of Gram-negative isolates led to substantial increases in reported resistance rates-solely due to changes in interpretive criteria (Hombach et al., 2012). Resistance classifications for several key pathogens and antimicrobial classes shifted significantly, despite no change in the underlying microbiology. These findings highlight how revised breakpoints alone can alter perceived resistance patterns, emphasizing the importance of accounting for such changes in longitudinal surveillance and trend analyses (Hombach et al., 2012). Such changes in interpretive criteria constitute more than technical revisions-they represent fundamental shifts in the conceptual framework through which AMR is defined. For example, a bacterial isolate with an inhibition zone diameter previously categorized as susceptible under earlier guidelines may now be reported as resistant according to current standards -not because of recent adaptive change in the organism, but due to updated criteria that better reflect PK/PD evidence, patient factors, and contemporary clinical practice, despite no alteration in its underlying biology (Cardoso et al., 2025;Sader et al., 2023). Such reclassifications-illustrated by selected examples in Table 1while improving the clinical accuracy of current susceptibility assessments, can nonetheless produce substantial shifts in reported AMR rates within surveillance datasets, cumulative antibiograms, and public health reports. Without explicit adjustment, these changes risk being misinterpreted as evidence of accelerated microbial evolution or dissemination, when in fact part of the observed change may arise from methodological redefinition rather than from changes in the underlying biologyThese reclassifications occur despite no change in the organism's biology, underscoring how breakpoint drift can significantly alter reported resistance rates. This distinction is critical. Surveillance datasets, cumulative antibiograms, and public health reports-including prominent global burden estimates and forecasts-may not uniformly adjust for such definitional transitions, thereby conflating methodological reclassification with actual microbial evolution (GBD 2021 Antimicrobial Resistance Collaborators, 2024). Currently, there is no standardized method for harmonizing historical AST data with revised clinical breakpoints, nor is there a routine acknowledgment that increases in reported resistance may, at least in part, reflect methodological reclassification rather than true microbiological change. This creates an epistemological conflation: a biological phenomenon confounded by a shifting interpretive framework. The situation is akin to changing diagnostic thresholds in chronic disease classification-for example, redefining the blood pressure cutoff for hypertension inevitably increases disease prevalence, not because more individuals have developed pathology, but because the diagnostic criteria have shifted. Similarly, AMR may appear to rise, not necessarily due to increased pathogen resilience, but because the benchmarks used to define AMR have been made more stringent. Failure to account for evolving interpretive criteria in the analysis of AMR trends carries direct implications for public health policy and clinical decision-making. Revisions to clinical breakpoints, even when grounded in robust PK/PD and clinical evidence, function as unspoken recalibrators of AMR rates; an effect acknowledged in some studies but not consistently adjusted for in surveillance analyses (GBD 2021Antimicrobial Resistance Collaborators, 2024). The updated CLSI breakpoints for fluoroquinolones and cephalosporins in Enterobacterales, as well as EUCAST's redefinition of the \"intermediate\" category as \"susceptible, increased exposure,\" are emblematic of such changes (Nabal D\u00edaz et al., 2022;Van et al., 2019). Such changes have substantial epidemiological consequences that are seldom integrated with appropriate granularity into AMR surveillance datasets. Public discourse, meanwhile, has been saturated with urgent headlines-\"Resistance Is Rising,\" \"Superbugs on the March\"-that often conflate microbial evolution with shifts in regulatory definitions (Arias & Murray, 2009;Capurro, 2020;Painuli et al., 2023). This is not a criticism of CLSI or EUCAST, whose breakpoint revisions are evidence-based and reflect scientific progress. However, for that progress to be meaningful, its evolution must be acknowledged. Unadjusted AMR data may lead to unnecessary broad-spectrum antibiotic use, misdirected investments, and flawed policy decisions. One contributing mechanism is that such data can make certain first-line agents appear less reliable for empirical therapy, prompting earlier escalation to agents such as carbapenems in place of \u03b2-lactam/\u03b2lactamase inhibitor combinations (Lau et al., 2022). This perception, often shaped by institutional antibiograms and surveillance reports, while well-intentioned, can increase selection pressure on lastline drugs and accelerate the emergence of multidrug-resistant organisms (Zilberberg et al., 2017). Without accounting for shifting definitions, long-term AMR trends may capture changes in classification criteria rather than true microbial evolution, risking misinterpretation of resistance dynamics and potentially misleading clinical, epidemiological, and policy decisionsmay reflect reclassification rather than true microbial change. What, then, are the necessary steps forward? First, AMR surveillance-whether global, national, or institutional-should routinely annotate their reports with breakpoint metadata. Just as genome browsers present annotation tracks alongside nucleotide sequences, and as widely circulated COVID-19 incidence and mortality plots annotated changes in diagnostic definitions or reporting criteria, so too should antibiograms and AMR trend analyses display the interpretive context used at the time of data acquisition, including the version and source of the breakpoints applied. Second, academic and regulatory bodies should establish a standardized nomenclature for breakpoint epochs. Resistance data labeled as \"S[CLSI2012]\" or \"R[EUCAST2021],\" for example, would clearly communicate the interpretive framework, facilitating both cross-sectional comparison and accurate longitudinal analysis. Third, when historical bacterial isolates are available, they should be retested using contemporary breakpoints to enable true retrospective trend evaluation. Although labor-intensive, this is feasible in reference laboratories and academic centers with bio-banked microbial strains. In cases where isolates are no longer available, modeling approaches should be employed to retrospectively adjust historical data based on known MIC distributions and classification changes. Fourth, modeling consortia-such as those behind the Global Burden of Disease (GBD) project-should incorporate breakpoint harmonization protocols into their methodologies. Adjustment factors or, at minimum, sensitivity analyses are essential to account for interpretive changes across time. In the discourse surrounding AMR, a fundamental question must be asked: does our current narrative reflect true microbial evolution, or the cumulative effect of evolving diagnostic conventions? Increases in AMR prevalence may reflect not only bacterial adaptation but also redefinition through processes such as breakpoint drift; neglecting the latter risks incomplete or biased interpretation of surveillance dataTo attribute all increases in AMR solely to bacterial adaptation is an oversimplification; to disregard the role of redefinition-particularly through breakpoint drift-is a failure of scientific rigor. The truth, as always, lies at the intersection of both. Microorganisms evolve, undoubtedly-but so too does the diagnostic lens through which we measure that evolution. It is imperative that we confront this dual progression with humility and intellectual honesty. Recognizing the profound implications of breakpoint recalibration and the confounding effects of breakpoint drift should not diminish the urgency of addressing AMR; rather, it should strengthen the foundation upon which our understanding rests. To address AMR effectively as a major medical challenge of the 21st century, we must ensure that our measurement tools keep pace with both microbial evolution and advances in diagnostic methodology, so that changes in reported resistance reflect true shifts in biology rather than artefacts of classificationIf AMR is to be the defining challenge of 21st-century infectious disease, then the accuracy of our measurement tools must serve not as a mirage, but as a compass. In this enduring struggle between host and pathogen, our most immediate vulnerability may not be the microbe itselfbut the evolving instruments by which we perceive it. The author declares that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest. Malik Sallam is the sole author of the manuscript responsible for conception, literature review, and writing.",
+"found": "openalex"
+},
+"10.7759/cureus.104338": {
+"doi": "10.7759/cureus.104338",
+"title": "Impact of Outdated Clinical and Laboratory Standards Institute (CLSI) Breakpoint Implementation on Antimicrobial Susceptibility Interpretation: A Retrospective Analytical Study",
+"year": 2026,
+"venue": "Cureus",
+"authors": [
+"Nisha Goyal",
+"Seema Gangar",
+"Bhavya Ramakrishnan",
+"Monika Goma",
+"Gayathri SJ",
+"Shukla Das"
+],
+"cited": 4,
+"abstract": "Introduction Using outdated breakpoints can lead to a considerable overestimation of susceptibility, which can result in ineffective treatments; therefore, it's crucial to adopt current standards to improve patient outcomes. Methods This retrospective analytical study analyzed 9,279 bacterial isolates. Reporting errors in antimicrobial susceptibility testing (AST) by the Kirby-Bauer disk diffusion method due to the use of outdated breakpoints was assessed by comparing the revised cutoff breakpoints of specific antibiotics with previous Clinical and Laboratory Standards Institute (CLSI) guidelines. Chi-square testing and McNemar's test were used to evaluate paired interpretive shifts between the older and updated CLSI breakpoints. Results Among Enterobacterales, analysis of 2,262 aminoglycoside zone diameters revealed significant misclassification when outdated CLSI breakpoints were applied. Gentamicin also showed a significant shift in susceptibility distribution (\u03c7\u00b2 = 95.27, p < 0.0001), with paired analysis confirming correction of susceptible isolates to the intermediate category using updated breakpoints (McNemar \u03c7\u00b2 = 36.0, p < 0.0001). Amikacin demonstrated a borderline overall shift (\u03c7\u00b2 = 6.00, p = 0.0499) but substantial paired misclassification (McNemar \u03c7\u00b2 = 36.0, p < 0.0001). In Pseudomonas aeruginosa, piperacillin-tazobactam (\u03c7\u00b2 = 6.62, p = 0.0366) and tobramycin (\u03c7\u00b2 = 77.94, p < 0.0001) demonstrated a significant redistribution of susceptibility categories, with older criteria overestimating susceptibility. Among Staphylococcus aureus, implementation of revised 34th-edition CLSI linezolid breakpoints introduced an intermediate category and resulted in significant reclassification from susceptible to intermediate (\u03c7\u00b2 = 17.45, p = 0.00016; McNemar \u03c7\u00b2 = 17.0, p < 0.0001). Conclusion Unregulated and delayed implementation of updated CLSI breakpoints results in significant misclassification of antimicrobial susceptibility, leading to overestimation of susceptibility and masking emerging resistance. Standardized and timely adoption of revised breakpoints, along with supportive laboratory systems, is essential to ensure accurate susceptibility interpretation, effective antimicrobial stewardship, and reliable antimicrobial resistance surveillance.",
+"found": "openalex"
+},
+"10.1017/ash.2025.10035": {
+"doi": "10.1017/ash.2025.10035",
+"title": "Canadian impact of CLSI aminoglycoside breakpoint changes for selected gram-negative bacteria",
+"year": 2025,
+"venue": "Antimicrobial Stewardship & Healthcare Epidemiology",
+"authors": [
+"Ellen G. Avery",
+"Taylor Laughlin",
+"Kevin Antoine Brown",
+"Larissa M. Matukas",
+"Elizabeth Leung"
+],
+"cited": 1,
+"abstract": "We evaluated the impact of recent revisions to the Clinical and Laboratory Standards Institute (CLSI) aminoglycoside breakpoints on susceptibility within Enterobacterales and Pseudomonas aeruginosa at a Canadian academic hospital. While the aminoglycoside breakpoint changes minimally affected overall susceptibility, the impact of these changes was notable within beta-lactamase producing Enterobacterales.",
+"found": "openalex"
+},
+"10.1038/srep27930": {
+"doi": "10.1038/srep27930",
+"title": "Antimicrobial Resistance Prediction in PATRIC and RAST",
+"year": 2016,
+"venue": "Scientific Reports",
+"authors": [
+"James J. Davis",
+"S\u00e9bastien Boisvert",
+"Thomas Scott Brettin",
+"Ronald W. Kenyon",
+"Chunhong Mao",
+"Robert Olson",
+"Ross Overbeek",
+"John Santerre"
+],
+"cited": 273,
+"abstract": "The emergence and spread of antimicrobial resistance (AMR) mechanisms in bacterial pathogens, coupled with the dwindling number of effective antibiotics, has created a global health crisis. Being able to identify the genetic mechanisms of AMR and predict the resistance phenotypes of bacterial pathogens prior to culturing could inform clinical decision-making and improve reaction time. At PATRIC (http://patricbrc.org/), we have been collecting bacterial genomes with AMR metadata for several years. In order to advance phenotype prediction and the identification of genomic regions relating to AMR, we have updated the PATRIC FTP server to enable access to genomes that are binned by their AMR phenotypes, as well as metadata including minimum inhibitory concentrations. Using this infrastructure, we custom built AdaBoost (adaptive boosting) machine learning classifiers for identifying carbapenem resistance in Acinetobacter baumannii, methicillin resistance in Staphylococcus aureus, and beta-lactam and co-trimoxazole resistance in Streptococcus pneumoniae with accuracies ranging from 88-99%. We also did this for isoniazid, kanamycin, ofloxacin, rifampicin, and streptomycin resistance in Mycobacterium tuberculosis, achieving accuracies ranging from 71-88%. This set of classifiers has been used to provide an initial framework for species-specific AMR phenotype and genomic feature prediction in the RAST and PATRIC annotation services.",
+"found": "openalex"
+},
+"10.1093/bib/bbab313": {
+"doi": "10.1093/bib/bbab313",
+"title": "A genomic data resource for predicting antimicrobial resistance from laboratory-derived antimicrobial susceptibility phenotypes",
+"year": 2021,
+"venue": "Briefings in Bioinformatics",
+"authors": [
+"Margo VanOeffelen",
+"Marcus Nguyen",
+"Derya Aytan-Aktug",
+"Thomas Scott Brettin",
+"Emily M. Dietrich",
+"Ronald W. Kenyon",
+"Dustin Machi",
+"Chunhong Mao"
+],
+"cited": 37,
+"abstract": "Antimicrobial resistance (AMR) is a major global health threat that affects millions of people each year. Funding agencies worldwide and the global research community have expended considerable capital and effort tracking the evolution and spread of AMR by isolating and sequencing bacterial strains and performing antimicrobial susceptibility testing (AST). For the last several years, we have been capturing these efforts by curating data from the literature and data resources and building a set of assembled bacterial genome sequences that are paired with laboratory-derived AST data. This collection currently contains AST data for over 67 000 genomes encompassing approximately 40 genera and over 100 species. In this paper, we describe the characteristics of this collection, highlighting areas where sampling is comparatively deep or shallow, and showing areas where attention is needed from the research community to improve sampling and tracking efforts. In addition to using the data to track the evolution and spread of AMR, it also serves as a useful starting point for building machine learning models for predicting AMR phenotypes. We demonstrate this by describing two machine learning models that are built from the entire dataset to show where the predictive power is comparatively high or low. This AMR metadata collection is freely available and maintained on the Bacterial and Viral Bioinformatics Center (BV-BRC) FTP site ftp://ftp.bvbrc.org/RELEASE_NOTES/PATRIC_genomes_AMR.txt.",
+"found": "openalex"
+},
+"10.1093/bioinformatics/btab681": {
+"doi": "10.1093/bioinformatics/btab681",
+"title": "Prediction of antimicrobial resistance based on whole-genome sequencing and machine learning",
+"year": 2021,
+"venue": "Bioinformatics",
+"authors": [
+"Yunxiao Ren",
+"Trinad Chakraborty",
+"Swapnil Prakash Doijad",
+"Linda Falgenhauer",
+"Jane Christine Falgenhauer",
+"Alexander Goesmann",
+"Anne-Christin Hauschild",
+"Oliver Schwengers"
+],
+"cited": 277,
+"abstract": "MOTIVATION: Antimicrobial resistance (AMR) is one of the biggest global problems threatening human and animal health. Rapid and accurate AMR diagnostic methods are thus very urgently needed. However, traditional antimicrobial susceptibility testing (AST) is time-consuming, low throughput and viable only for cultivable bacteria. Machine learning methods may pave the way for automated AMR prediction based on genomic data of the bacteria. However, comparing different machine learning methods for the prediction of AMR based on different encodings and whole-genome sequencing data without previously known knowledge remains to be done. RESULTS: In this study, we evaluated logistic regression (LR), support vector machine (SVM), random forest (RF) and convolutional neural network (CNN) for the prediction of AMR for the antibiotics ciprofloxacin, cefotaxime, ceftazidime and gentamicin. We could demonstrate that these models can effectively predict AMR with label encoding, one-hot encoding and frequency matrix chaos game representation (FCGR encoding) on whole-genome sequencing data. We trained these models on a large AMR dataset and evaluated them on an independent public dataset. Generally, RFs and CNNs perform better than LR and SVM with AUCs up to 0.96. Furthermore, we were able to identify mutations that are associated with AMR for each antibiotic. AVAILABILITY AND IMPLEMENTATION: Source code in data preparation and model training are provided at GitHub website (https://github.com/YunxiaoRen/ML-iAMR). SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
+"found": "openalex"
+},
+"10.1093/jac/dkaa345": {
+"doi": "10.1093/jac/dkaa345",
+"title": "ResFinder 4.0 for predictions of phenotypes from genotypes",
+"year": 2020,
+"venue": "Journal of Antimicrobial Chemotherapy",
+"authors": [
+"Valeria Bortolaia",
+"Rolf Sommer Kaas",
+"\u00c9tienne Rupp\u00e9",
+"Marilyn C. Roberts",
+"\u0160tefan Schwarz",
+"Vincent Cattoir",
+"A. Philippon",
+"Rosa Lundbye Alles\u00f8e"
+],
+"cited": 3789,
+"abstract": "OBJECTIVES: WGS-based antimicrobial susceptibility testing (AST) is as reliable as phenotypic AST for several antimicrobial/bacterial species combinations. However, routine use of WGS-based AST is hindered by the need for bioinformatics skills and knowledge of antimicrobial resistance (AMR) determinants to operate the vast majority of tools developed to date. By leveraging on ResFinder and PointFinder, two freely accessible tools that can also assist users without bioinformatics skills, we aimed at increasing their speed and providing an easily interpretable antibiogram as output. METHODS: The ResFinder code was re-written to process raw reads and use Kmer-based alignment. The existing ResFinder and PointFinder databases were revised and expanded. Additional databases were developed including a genotype-to-phenotype key associating each AMR determinant with a phenotype at the antimicrobial compound level, and species-specific panels for in silico antibiograms. ResFinder 4.0 was validated using Escherichia coli (n = 584), Salmonella spp. (n = 1081), Campylobacter jejuni (n = 239), Enterococcus faecium (n = 106), Enterococcus faecalis (n = 50) and Staphylococcus aureus (n = 163) exhibiting different AST profiles, and from different human and animal sources and geographical origins. RESULTS: Genotype-phenotype concordance was \u226595% for 46/51 and 25/32 of the antimicrobial/species combinations evaluated for Gram-negative and Gram-positive bacteria, respectively. When genotype-phenotype concordance was <95%, discrepancies were mainly linked to criteria for interpretation of phenotypic tests and suboptimal sequence quality, and not to ResFinder 4.0 performance. CONCLUSIONS: WGS-based AST using ResFinder 4.0 provides in silico antibiograms as reliable as those obtained by phenotypic AST at least for the bacterial species/antimicrobial agents of major public health relevance considered.",
+"found": "openalex"
+},
+"10.1093/nar/gkac920": {
+"doi": "10.1093/nar/gkac920",
+"title": "CARD 2023: expanded curation, support for machine learning, and resistome prediction at the Comprehensive Antibiotic Resistance Database",
+"year": 2022,
+"venue": "Nucleic Acids Research",
+"authors": [
+"Brian P. Alcock",
+"William Huynh",
+"Romeo Chalil",
+"Keaton W Smith",
+"Amogelang R. Raphenya",
+"Mateusz A. Wlodarski",
+"Arman Edalatmand",
+"Aaron Petkau"
+],
+"cited": 2896,
+"abstract": "The Comprehensive Antibiotic Resistance Database (CARD; card.mcmaster.ca) combines the Antibiotic Resistance Ontology (ARO) with curated AMR gene (ARG) sequences and resistance-conferring mutations to provide an informatics framework for annotation and interpretation of resistomes. As of version 3.2.4, CARD encompasses 6627 ontology terms, 5010 reference sequences, 1933 mutations, 3004 publications, and 5057 AMR detection models that can be used by the accompanying Resistance Gene Identifier (RGI) software to annotate genomic or metagenomic sequences. Focused curation enhancements since 2020 include expanded \u03b2-lactamase curation, incorporation of likelihood-based AMR mutations for Mycobacterium tuberculosis, addition of disinfectants and antiseptics plus their associated ARGs, and systematic curation of resistance-modifying agents. This expanded curation includes 180 new AMR gene families, 15 new drug classes, 1 new resistance mechanism, and two new ontological relationships: evolutionary_variant_of and is_small_molecule_inhibitor. In silico prediction of resistomes and prevalence statistics of ARGs has been expanded to 377 pathogens, 21,079 chromosomes, 2,662 genomic islands, 41,828 plasmids and 155,606 whole-genome shotgun assemblies, resulting in collation of 322,710 unique ARG allele sequences. New features include the CARD:Live collection of community submitted isolate resistome data and the introduction of standardized 15 character CARD Short Names for ARGs to support machine learning efforts.",
+"found": "openalex"
+},
+"10.1093/cid/ciac688": {
+"doi": "10.1093/cid/ciac688",
+"title": "Breaking Down the Breakpoints: Rationale for the 2022 Clinical and Laboratory Standards Institute Revised Piperacillin-Tazobactam Breakpoints Against Enterobacterales",
+"year": 2022,
+"venue": "Clinical Infectious Diseases",
+"authors": [
+"Pranita D. Tamma",
+"Patrick N. A. Harris",
+"Amy J. Mathers",
+"Eric Wenzler",
+"Romney M. Humphries"
+],
+"cited": 46,
+"abstract": "Piperacillin-tazobactam (PTZ) is one of the most common antibiotics administered to hospitalized patients. Its broad activity against gram-negative, gram-positive, and anaerobic pathogens; efficacy in clinical trials across diverse infection types and patient populations; and generally favorable toxicity profile make it a particularly appealing antibiotic agent. PTZ susceptibility interpretive criteria (ie, breakpoints) for the Enterobacterales were initially established in 1992, as the drug was undergoing approval by the US Food and Drug Administration. In the ensuing 30 years, changes in the molecular epidemiology of the Enterobacterales and its impact on PTZ susceptibility testing, mounting pharmacokinetic/pharmacodynamic data generated from sophisticated techniques such as population pharmacokinetic modeling and Monte Carlo simulation, and disturbing safety signals in a large clinical trial prompted the Clinical Laboratory and Standards Institute (CLSI) to review available evidence to determine the need for revision of the PTZ breakpoints for Enterobacterales. After an extensive literature review and formal voting process, the susceptibility criteria were revised in the 2022 CLSI M100 document to the following: \u22648/4 \u00b5g/mL (susceptible), 16/4 \u00b5g/mL (susceptible dose-dependent), and \u226532/4 \u00b5g/mL (resistant). Herein, we provide a brief overview of the CLSI process of antibiotic breakpoint revisions and elaborate on the available data that ultimately led to the decision to revise the PTZ breakpoints.",
+"found": "openalex"
+},
+"10.1038/s41598-020-71693-5": {
+"doi": "10.1038/s41598-020-71693-5",
+"title": "Understanding and predicting ciprofloxacin minimum inhibitory concentration in Escherichia coli with machine learning",
+"year": 2020,
+"venue": "Scientific Reports",
+"authors": [
+"B\u00e1lint Pataki",
+"S\u00e9bastien Matamoros",
+"Boas C.L. van der Putten",
+"Daniel Remondini",
+"Enrico Giampieri",
+"Derya Aytan-Aktug",
+"Rene Sj\u00f8gren Hendriksen",
+"Ole Lund"
+],
+"cited": 79,
+"abstract": "It is important that antibiotics prescriptions are based on antimicrobial susceptibility data to ensure effective treatment outcomes. The increasing availability of next-generation sequencing, bacterial whole genome sequencing (WGS) can facilitate a more reliable and faster alternative to traditional phenotyping for the detection and surveillance of AMR. This work proposes a machine learning approach that can predict the minimum inhibitory concentration (MIC) for a given antibiotic, here ciprofloxacin, on the basis of both genome-wide mutation profiles and profiles of acquired antimicrobial resistance genes. We analysed 704 Escherichia coli genomes combined with their respective MIC measurements for ciprofloxacin originating from different countries. The four most important predictors found by the model, mutations in gyrA residues Ser83 and Asp87, a mutation in parC residue Ser80 and presence of the qnrS1 gene, have been experimentally validated before. Using only these four predictors in a linear regression model, 65% and 93% of the test samples' MIC were correctly predicted within a two- and a four-fold dilution range, respectively. The presented work does not treat machine learning as a black box model concept, but also identifies the genomic features that determine susceptibility. The recent progress in WGS technology in combination with machine learning analysis approaches indicates that in the near future WGS of bacteria might become cheaper and faster than a MIC measurement.",
+"found": "openalex"
+},
+"10.1371/journal.pcbi.1008319": {
+"doi": "10.1371/journal.pcbi.1008319",
+"title": "Predicting antimicrobial resistance using conserved genes",
+"year": 2020,
+"venue": "PLoS Computational Biology",
+"authors": [
+"Marcus Nguyen",
+"Robert Olson",
+"Maulik P. Shukla",
+"Margo VanOeffelen",
+"James J. Davis"
+],
+"cited": 68,
+"abstract": "A growing number of studies are using machine learning models to accurately predict antimicrobial resistance (AMR) phenotypes from bacterial sequence data. Although these studies are showing promise, the models are typically trained using features derived from comprehensive sets of AMR genes or whole genome sequences and may not be suitable for use when genomes are incomplete. In this study, we explore the possibility of predicting AMR phenotypes using incomplete genome sequence data. Models were built from small sets of randomly-selected core genes after removing the AMR genes. For Klebsiella pneumoniae, Mycobacterium tuberculosis, Salmonella enterica, and Staphylococcus aureus, we report that it is possible to classify susceptible and resistant phenotypes with average F1 scores ranging from 0.80-0.89 with as few as 100 conserved non-AMR genes, with very major error rates ranging from 0.11-0.23 and major error rates ranging from 0.10-0.20. Models built from core genes have predictive power in cases where the primary AMR mechanisms result from SNPs or horizontal gene transfer. By randomly sampling non-overlapping sets of core genes, we show that F1 scores and error rates are stable and have little variance between replicates. Although these small core gene models have lower accuracies and higher error rates than models built from the corresponding assembled genomes, the results suggest that sufficient variation exists in the core non-AMR genes of a species for predicting AMR phenotypes.",
+"found": "openalex"
+},
+"10.1038/s41591-021-01619-9": {
+"doi": "10.1038/s41591-021-01619-9",
+"title": "Direct antimicrobial resistance prediction from clinical MALDI-TOF mass spectra using machine learning",
+"year": 2022,
+"venue": "Nature Medicine",
+"authors": [
+"Caroline Weis",
+"Aline Cu\u00e9nod",
+"Bastian Rieck",
+"Olivier Dubuis",
+"Susanne Graf",
+"Claudia Lang",
+"Michael Oberle",
+"Maximilian Brackmann"
+],
+"cited": 359,
+"abstract": "",
+"found": "openalex"
+},
+"10.3389/fmicb.2020.01013": {
+"doi": "10.3389/fmicb.2020.01013",
+"title": "Prediction of Antimicrobial Resistance in Gram-Negative Bacteria From Whole-Genome Sequencing Data",
+"year": 2020,
+"venue": "Frontiers in Microbiology",
+"authors": [
+"Pieter-Jan Van Camp",
+"David B Haslam",
+"Aleksey Porollo"
+],
+"cited": 102,
+"abstract": "BACKGROUND: Early detection of antimicrobial resistance in pathogens and prescription of more effective antibiotics is a fast-emerging need in clinical practice. High-throughput sequencing technology, such as whole genome sequencing (WGS), may have the capacity to rapidly guide the clinical decision-making process. The prediction of antimicrobial resistance in Gram-negative bacteria, often the cause of serious systemic infections, is more challenging as genotype-to-phenotype (drug resistance) relationship is more complex than for most Gram-positive organisms. METHODS AND FINDINGS: We have used NCBI BioSample database to train and cross-validate eight XGBoost-based machine learning models to predict drug resistance to cefepime, cefotaxime, ceftriaxone, ciprofloxacin, gentamicin, levofloxacin, meropenem, and tobramycin tested in Acinetobacter baumannii, Escherichia coli, Enterobacter cloacae, Klebsiella aerogenes, and Klebsiella pneumoniae. The input is the WGS data in terms of the coverage of known antibiotic resistance genes by shotgun sequencing reads. Models demonstrate high performance and robustness to class imbalanced datasets. CONCLUSION: Whole genome sequencing enables the prediction of antimicrobial resistance in Gram-negative bacteria. We present a tool that provides an in silico antibiogram for eight drugs. Predictions are accompanied with a reliability index that may further facilitate the decision making process. The demo version of the tool with pre-processed samples is available at https://vancampn.shinyapps.io/wgs2amr/. The stand-alone version of the predictor is available at https://github.com/pieterjanvc/wgs2amr/.",
+"found": "openalex"
+},
+"10.1093/bib/bbae206": {
+"doi": "10.1093/bib/bbae206",
+"title": "Assessing computational predictions of antimicrobial resistance phenotypes from microbial genomes",
+"year": 2024,
+"venue": "Briefings in Bioinformatics",
+"authors": [
+"Kaixin Hu",
+"Fernando Meyer",
+"Zhi-Luo Deng",
+"Ehsaneddin Asgari",
+"Tzu\u2010Hao Kuo",
+"Philipp C. M\u00fcnch",
+"Alice Carolyn McHardy"
+],
+"cited": 74,
+"abstract": "The advent of rapid whole-genome sequencing has created new opportunities for computational prediction of antimicrobial resistance (AMR) phenotypes from genomic data. Both rule-based and machine learning (ML) approaches have been explored for this task, but systematic benchmarking is still needed. Here, we evaluated four state-of-the-art ML methods (Kover, PhenotypeSeeker, Seq2Geno2Pheno and Aytan-Aktug), an ML baseline and the rule-based ResFinder by training and testing each of them across 78 species-antibiotic datasets, using a rigorous benchmarking workflow that integrates three evaluation approaches, each paired with three distinct sample splitting methods. Our analysis revealed considerable variation in the performance across techniques and datasets. Whereas ML methods generally excelled for closely related strains, ResFinder excelled for handling divergent genomes. Overall, Kover most frequently ranked top among the ML approaches, followed by PhenotypeSeeker and Seq2Geno2Pheno. AMR phenotypes for antibiotic classes such as macrolides and sulfonamides were predicted with the highest accuracies. The quality of predictions varied substantially across species-antibiotic combinations, particularly for beta-lactams; across species, resistance phenotyping of the beta-lactams compound, aztreonam, amoxicillin/clavulanic acid, cefoxitin, ceftazidime and piperacillin/tazobactam, alongside tetracyclines demonstrated more variable performance than the other benchmarked antibiotics. By organism, Campylobacter jejuni and Enterococcus faecium phenotypes were more robustly predicted than those of Escherichia coli, Staphylococcus aureus, Salmonella enterica, Neisseria gonorrhoeae, Klebsiella pneumoniae, Pseudomonas aeruginosa, Acinetobacter baumannii, Streptococcus pneumoniae and Mycobacterium tuberculosis. In addition, our study provides software recommendations for each species-antibiotic combination. It furthermore highlights the need for optimization for robust clinical applications, particularly for strains that diverge substantially from those used for training.",
+"found": "openalex"
+},
+"10.1128/msphere.00647-26": {
+"doi": "10.1128/msphere.00647-26",
+"title": "Bridging generalizability and reproducibility in machine learning-based antimicrobial resistance prediction",
+"year": 2026,
+"venue": "mSphere",
+"authors": [
+"Nada Elseifi",
+"Heather Rogers",
+"Mariola Ferraro",
+"Christina A. Boucher"
+],
+"cited": 0,
+"abstract": "The rapid growth of whole-genome sequencing and machine learning (ML) has led to a multitude of methods for predicting antimicrobial resistance (AMR) from bacterial genomic data. Despite increasingly high reported predictive performance, substantial differences in data sets, phenotype definitions, genomic preprocessing, evaluation strategies, and validation procedures make it difficult to determine whether models will perform reliably beyond the data on which they were developed. In machine learning, this problem is generally framed in terms of generalizability: the ability of a model to maintain performance when applied to previously unseen data. In microbiology, many of the same considerations ultimately manifest as a problem of reproducibility. In this review, we provide a brief overview of the fundamental concepts underlying machine learning-based AMR prediction and then examine the factors that affect model generalizability and reproducibility.",
+"found": "openalex"
+},
+"10.3389/fmicb.2020.00549": {
+"doi": "10.3389/fmicb.2020.00549",
+"title": "Systematic Evaluation of Whole Genome Sequence-Based Predictions of Salmonella Serotype and Antimicrobial Resistance",
+"year": 2020,
+"venue": "Frontiers in Microbiology",
+"authors": [
+"Ashley L. Cooper",
+"Andrew Low",
+"Adam G. Koziol",
+"Matthew C. Thomas",
+"Daniel Leclair",
+"Sandeep Tamber",
+"Alex Wong",
+"Burton W. Blais"
+],
+"cited": 112,
+"abstract": "Whole-genome sequencing (WGS) is used increasingly in public-health laboratories for typing and characterizing foodborne pathogens. To evaluate the performance of existing bioinformatic tools for in silico prediction of antimicrobial resistance (AMR) and serotypes of Salmonella enterica, WGS-based genotype predictions were compared with the results of traditional phenotyping assays. A total of 111 S. enterica isolates recovered from a Canadian baseline study on broiler chicken conducted in 2012-2013 were selected based on phenotypic resistance to 15 different antibiotics and isolates were subjected to WGS. Both SeqSero2 and SISTR accurately determined S. enterica serotypes, with full matches to laboratory results for 87.4 and 89.2% of isolates, respectively, and partial matches for the remaining isolates. Antimicrobial resistance genes (ARGs) were identified using several bioinformatics tools including the Comprehensive Antibiotic Resistance Database - Resistance Gene Identifier (CARD-RGI), Center for Genomic Epidemiology (CGE) ResFinder web tool, Short Read Sequence Typing for Bacterial Pathogens (SRST2 v 0.2.0), and k-mer alignment method (KMA v 1.17). All ARG identification tools had \u2265 99% accuracy for predicting resistance to all antibiotics tested except streptomycin (accuracy 94.6%). Evaluation of ARG detection in assembled versus raw-read WGS data found minimal observable differences that were gene- and coverage- dependent. Where initial phenotypic results indicated isolates were sensitive, yet ARGs were detected, repeat AMR testing corrected discrepancies. All tools failed to find resistance-determining genes for one gentamicin- and two streptomycin-resistant isolates. Further investigation found a single nucleotide polymorphism (SNP) in the nuoF coding region of one of the isolates which may be responsible for the observed streptomycin-resistant phenotype. Overall, WGS-based predictions of AMR and serotype were highly concordant with phenotype determination regardless of computational approach used.",
+"found": "openalex"
+},
+"10.3389/fmicb.2021.776967": {
+"doi": "10.3389/fmicb.2021.776967",
+"title": "Systematic Evaluation of Whole-Genome Sequencing Based Prediction of Antimicrobial Resistance in Campylobacter jejuni and C. coli",
+"year": 2021,
+"venue": "Frontiers in Microbiology",
+"authors": [
+"Lisa M. Hodges",
+"Eduardo Napoleon Taboada",
+"Adam Koziol",
+"Steven K. Mutschall",
+"Burton W. Blais",
+"G. Douglas Inglis",
+"Daniel Leclair",
+"Catherine D. Carrillo"
+],
+"cited": 31,
+"abstract": "The increasing prevalence of antimicrobial resistance (AMR) in Campylobacter spp. is a global concern. This study evaluated the use of whole-genome sequencing (WGS) to predict AMR in Campylobacter jejuni and C. coli. A panel of 271 isolates recovered from Canadian poultry was used to compare AMR genotype to antimicrobial susceptibility testing (AST) results (azithromycin, ciprofloxacin, erythromycin, gentamicin, tetracycline, florfenicol, nalidixic acid, telithromycin, and clindamycin). The presence of antibiotic resistance genes (ARGs) was determined for each isolate using five computational approaches to evaluate the effect of: ARG screening software, input data (i.e., raw reads, draft genome assemblies), genome coverage and genome assembly software. Overall, concordance between the genotype and phenotype was influenced by the computational pipelines, level of genome coverage and the type of ARG but not by input data. For example, three of the pipelines showed a 99% agreement between detection of a tet(O) gene and tetracycline resistance, whereas agreement between the detection of tet(O) and TET resistance was 98 and 93% for two pipelines. Overall, higher levels of genome coverage were needed to reliably detect some ARGs; for example, at 15X coverage a tet(O) gene was detected in >70% of the genomes, compared to <60% of the genomes for bla(OXA). No genes associated with florfenicol or gentamicin resistance were found in the set of strains included in this study, consistent with AST results. Macrolide and fluoroquinolone resistance was associated 100% with mutations in the 23S rRNA (A2075G) and gyrA (T86I) genes, respectively. A lower association between a A2075G 23S rRNA gene mutation and resistance to clindamycin and telithromycin (92.8 and 78.6%, respectively) was found. While WGS is an effective approach to predicting AMR in Campylobacter, this study demonstrated the impact that computational pipelines, genome coverage and the genes can have on the reliable identification of an AMR genotype.",
+"found": "openalex"
+},
+"10.1038/s44259-026-00278-5": {
+"doi": "10.1038/s44259-026-00278-5",
+"title": "A call for sharing phenotypic antimicrobial susceptibility data alongside bacterial genome sequence data in public archives",
+"year": 2026,
+"venue": "npj Antimicrobials and Resistance",
+"authors": [
+"Kathryn E. Holt",
+"Matthijs Simeon Berends",
+"Leonid Chindelevitch",
+"Natacha Couto",
+"Brody Duncan",
+"Zoe A. Dyson",
+"Ebenezer Foster-Nyarko",
+"Jane Hawkey"
+],
+"cited": 0,
+"abstract": "Genomics is widely used in the surveillance and investigation of antimicrobial resistance (AMR), with standard practice to deposit bacterial whole-genome sequence data in public archives to support research and public health. Here, we call for open sharing of matched phenotypic antimicrobial susceptibility data alongside sequence data to support equitable data-driven development and validation of new technologies to address AMR, and highlight key principles and resources to facilitate such sharing.",
+"found": "openalex"
+},
+"10.3389/fcimb.2021.610348": {
+"doi": "10.3389/fcimb.2021.610348",
+"title": "Learning From Limited Data: Towards Best Practice Techniques for Antimicrobial Resistance Prediction From Whole Genome Sequencing Data",
+"year": 2021,
+"venue": "Frontiers in Cellular and Infection Microbiology",
+"authors": [
+"Lukas L\u00fcftinger",
+"Peter M\u00e1jek",
+"Stephan Beisken",
+"Thomas Rattei",
+"Andreas E. Posch"
+],
+"cited": 46,
+"abstract": "Antimicrobial resistance prediction from whole genome sequencing data (WGS) is an emerging application of machine learning, promising to improve antimicrobial resistance surveillance and outbreak monitoring. Despite significant reductions in sequencing cost, the availability and sampling diversity of WGS data with matched antimicrobial susceptibility testing (AST) profiles required for training of WGS-AST prediction models remains limited. Best practice machine learning techniques are required to ensure trained models generalize to independent data for optimal predictive performance. Limited data restricts the choice of machine learning training and evaluation methods and can result in overestimation of model performance. We demonstrate that the widely used random k-fold cross-validation method is ill-suited for application to small bacterial genomics datasets and offer an alternative cross-validation method based on genomic distance. We benchmarked three machine learning architectures previously applied to the WGS-AST problem on a set of 8,704 genome assemblies from five clinically relevant pathogens across 77 species-compound combinations collated from public databases. We show that individual models can be effectively ensembled to improve model performance. By combining models via stacked generalization with cross-validation, a model ensembling technique suitable for small datasets, we improved average sensitivity and specificity of individual models by 1.77% and 3.20%, respectively. Furthermore, stacked models exhibited improved robustness and were thus less prone to outlier performance drops than individual component models. In this study, we highlight best practice techniques for antimicrobial resistance prediction from WGS data and introduce the combination of genome distance aware cross-validation and stacked generalization for robust and accurate WGS-AST.",
+"found": "openalex"
+},
+"10.1038/ncomms10063": {
+"doi": "10.1038/ncomms10063",
+"title": "Rapid antibiotic-resistance predictions from genome sequence data for Staphylococcus aureus and Mycobacterium tuberculosis",
+"year": 2015,
+"venue": "Nature Communications",
+"authors": [
+"Phelim Bradley",
+"Nicola Claire Gordon",
+"Timothy M. Walker",
+"Laura E. M. Dunn",
+"Simon Heys",
+"Bill Huang",
+"Sarah G. Earle",
+"Louise J. Pankhurst"
+],
+"cited": 636,
+"abstract": "The rise of antibiotic-resistant bacteria has led to an urgent need for rapid detection of drug resistance in clinical samples, and improvements in global surveillance. Here we show how de Bruijn graph representation of bacterial diversity can be used to identify species and resistance profiles of clinical isolates. We implement this method for Staphylococcus aureus and Mycobacterium tuberculosis in a software package ('Mykrobe predictor') that takes raw sequence data as input, and generates a clinician-friendly report within 3 minutes on a laptop. For S. aureus, the error rates of our method are comparable to gold-standard phenotypic methods, with sensitivity/specificity of 99.1%/99.6% across 12 antibiotics (using an independent validation set, n=470). For M. tuberculosis, our method predicts resistance with sensitivity/specificity of 82.6%/98.5% (independent validation set, n=1,609); sensitivity is lower here, probably because of limited understanding of the underlying genetic mechanisms. We give evidence that minor alleles improve detection of extremely drug-resistant strains, and demonstrate feasibility of the use of emerging single-molecule nanopore sequencing techniques for these purposes.",
+"found": "openalex"
+},
+"10.1128/jcm.01431-22": {
+"doi": "10.1128/jcm.01431-22",
+"title": "Machine-Learning Model for Prediction of Cefepime Susceptibility in Escherichia coli from Whole-Genome Sequencing Data",
+"year": 2023,
+"venue": "Journal of Clinical Microbiology",
+"authors": [
+"Romney M. Humphries",
+"Eugene Bragin",
+"Julian Parkhill",
+"Grace H Morales",
+"Jonathan E. Schmitz",
+"Paul A. Rhodes"
+],
+"cited": 34,
+"abstract": "The declining cost of performing bacterial whole-genome sequencing (WGS) coupled with the availability of large libraries of sequence data for well-characterized isolates have enabled the application of machine-learning (ML) methods to the development of nonlinear sequence-based predictive models. We tested the ML-based model developed by Next Gen Diagnostics for prediction of cefepime phenotypic susceptibility results in Escherichia coli. A cohort of 100 isolates of E. coli recovered from urine (n = 77) and blood (n = 23) cultures were used. The cefepime MIC was determined in triplicate by reference broth microdilution and classified as susceptible (MIC of \u22642 \u03bcg/mL) or not susceptible (MIC of \u22654 \u03bcg/mL) using the 2022 Clinical and Laboratory Standards Institute breakpoints. Five isolates generated both susceptible and not susceptible MIC results, yielding categorical agreement of 95% for the reference method to itself. Categorical agreement of ML to MIC interpretations was 97%, with 2 very major (false, susceptible) and 1 major (false, not susceptible) errors. One very major error occurred for an isolate with blaCTX-M-27 (MIC mode, \u226532 \u03bcg/mL) and one for an isolate with blaTEM-34 for which the MIC cefepime mode was 4 \u03bcg/mL. One major error was for an isolate with blaCTX-M-27 but with a MIC mode of 2 \u03bcg/mL. These preliminary data demonstrated performance of ML for a clinically important antimicrobial-species pair at a caliber similar to phenotypic methods, encouraging wider development of sequence-based susceptibility prediction and its validation and use in clinical practice.",
+"found": "openalex"
+},
+"10.1016/j.cmi.2019.03.007": {
+"doi": "10.1016/j.cmi.2019.03.007",
+"title": "Impact of CLSI and EUCAST breakpoint discrepancies on reporting of antimicrobial susceptibility and AMR surveillance",
+"year": 2019,
+"venue": "Clinical Microbiology and Infection",
+"authors": [
+"Tomas-Paul Cusack",
+"Elizabeth A. Ashley",
+"Clare Louise Ling",
+"Sayaphet Rattanavong",
+"Tamalee Roberts",
+"Paul Turner",
+"Tri Wangrangsimakul",
+"David A. B. Dance"
+],
+"cited": 111,
+"abstract": "Despite the importance of antimicrobial susceptibility testing (AST) for clinical management of infection and antimicrobial resistance (AMR) surveillance, the methodologies and breakpoints of the two most commonly used systems worldwide, Clinical and Laboratory Standards Institute (CLSI) and European Committee for Antimicrobial Susceptibility Testing (EUCAST), are far from harmonized. Both systems are recommended in the World Health Organization's Global Antimicrobial Resistance Surveillance System (GLASS) [1]), but how discrepancies between the two systems will be addressed is unclear.",
+"found": "openalex"
+},
+"10.1089/fpd.2024.0170": {
+"doi": "10.1089/fpd.2024.0170",
+"title": "Prediction of Antibiotic Resistance Phenotypes and Minimum Inhibitory Concentrations in Salmonella Using Machine Learning Analysis of Its Pan-Genome and Pan-Resistome Features",
+"year": 2025,
+"venue": "Foodborne Pathogens and Disease",
+"authors": [
+"Yichen He",
+"Xiujuan Zhou",
+"Lida Zhang",
+"Yan Cui",
+"Yiping He",
+"Andrew Gehring",
+"Xiangyu Deng",
+"Xianming Shi"
+],
+"cited": 8,
+"abstract": "Traditional experimental methods for determining antibiotic resistance phenotypes (ARPs) and minimum inhibitory concentrations (MICs) in bacteria are laborious and time consuming. This study aims to explore the potential of whole-genome sequencing data combined with machine learning models for robustly predicting ARPs and MICs in Salmonella. Using a training set of 6394 Salmonella genomes alongside antimicrobial susceptibility testing results, we built two machine learning (ML) predictive models based on the pan-genome and pan-resistome. Each model was implemented using three algorithms: random forest, extreme gradient boosting (XGB), and convolutional neural network. Among them, XGB achieved the highest overall accuracy, with the pan-genome and pan-resistome models accurately predicting ARPs (98.51% and 97.77%) and MICs (81.42% and 78.99%) for 15 commonly used antibiotics. Feature extraction from pan-genome and pan-resistome data effectively reduced computational complexity and significantly decreased computation time. Notably, fewer than 10 key genomic features, often linked to known resistance or mobile genes, were sufficient for robust predictions for each antibiotic. This study also identified challenges, including imbalanced resistance classes and imprecise MIC measurements, which impacted prediction accuracy. These findings highlight the importance of using multiple evaluation metrics to assess model performance comprehensively. Overall, our findings demonstrated that ML, utilizing pan-genome or pan-resistome features, was highly effective in predicting antibiotic resistance and identifying correlated genetic features in Salmonella. This approach holds great potential to supplement conventional culture-based methods for routine surveillance of antibiotic-resistant bacteria.",
+"found": "openalex"
+},
+"10.1016/j.sjbs.2022.02.047": {
+"doi": "10.1016/j.sjbs.2022.02.047",
+"title": "Prediction of antimicrobial minimal inhibitory concentrations for Neisseria gonorrhoeae using machine learning models",
+"year": 2022,
+"venue": "Saudi Journal of Biological Sciences",
+"authors": [
+"Muhammad Yasir",
+"Asad Mustafa Karim",
+"Sumera Kausar Malik",
+"Amal A. Bajaffer",
+"Esam I. Azhar"
+],
+"cited": 40,
+"abstract": "The lowest concentration of an antimicrobial agent that can inhibit the visible growth of a microorganism after overnight incubation is called as minimum inhibitory concentration (MIC) and the drug prescriptions are made on the basis of MIC data to ensure successful treatment outcomes. Therefore, reliable antimicrobial susceptibility data is crucial, and it will help clinicians about which drug to prescribe. Although few prediction studies based on strategies have been conducted, however, no single machine learning (ML) modelling has been carried out to predict MICs in N. gonorrhoeae. In this study, we propose a ML based approach that can predict MICs of a specific antibiotic using unitigs sequences data. We retrieved N. gonorrhoeae genomes from European Nucleotide Archive and NCBI and analysed them combined with their respective MIC data for cefixime, ciprofloxacin, and azithromycin and then we constructed unitigs by using de Brujin graphs. We built and compared 35 different ML regression models to predict MICs. Our results demonstrate that RandomForest and CATBoost models showed best performance in predicting MICs of the three antibiotics. The coefficient of determination, R2, (a statistical measure of how well the regression predictions approximate the real data points) for cefixime, ciprofloxacin, and azithromycin was 0.75787, 0.77241, and 0.79009 respectively using RandomForest. For CATBoost model, the R2 value was 0.74570, 0.77393, and 0.79317 for cefixime, ciprofloxacin, and azithromycin respectively. Lastly, using feature importance, we explore the important genomic regions identified by the models for predicting MICs. The major mutations which are responsible for resistance against these three antibiotics were chosen by ML models as a top feature in case of each antibiotics. CATBoost, DecisionTree, GradientBoosting, and RandomForest regression models chose the same unitigs which are responsible for resistance. This unitigs-based strategy for developing models for MIC prediction, clinical diagnostics, and surveillance can be applicable for other critical bacterial pathogens.",
+"found": "openalex"
+},
+"10.1093/jac/dkx217": {
+"doi": "10.1093/jac/dkx217",
+"title": "PointFinder: a novel web tool for WGS-based detection of antimicrobial resistance associated with chromosomal point mutations in bacterial pathogens",
+"year": 2017,
+"venue": "Journal of Antimicrobial Chemotherapy",
+"authors": [
+"Ea Zankari",
+"Rosa Lundbye Alles\u00f8e",
+"Katrine Joensen",
+"Lina Maria Cavaco",
+"Ole Lund",
+"Frank M. Aarestrup"
+],
+"cited": 904,
+"abstract": "Background: Antibiotic resistance is a major health problem, as drugs that were once highly effective no longer cure bacterial infections. WGS has previously been shown to be an alternative method for detecting horizontally acquired antimicrobial resistance genes. However, suitable bioinformatics methods that can provide easily interpretable, accurate and fast results for antimicrobial resistance associated with chromosomal point mutations are still lacking. Methods: Phenotypic antimicrobial susceptibility tests were performed on 150 isolates covering three different bacterial species: Salmonella enterica, Escherichia coli and Campylobacter jejuni. The web-server ResFinder-2.1 was used to identify acquired antimicrobial resistance genes and two methods, the novel PointFinder (using BLAST) and an in-house method (mapping of raw WGS reads), were used to identify chromosomal point mutations. Results were compared with phenotypic antimicrobial susceptibility testing results. Results: A total of 685 different phenotypic tests associated with chromosomal resistance to quinolones, polymyxin, rifampicin, macrolides and tetracyclines resulted in 98.4% concordance. Eleven cases of disagreement between tested and predicted susceptibility were observed: two C. jejuni isolates with phenotypic fluoroquinolone resistance and two with phenotypic erythromycin resistance and five colistin-susceptible E. coli isolates with a detected pmrB V161G mutation when assembled with Velvet, but not when using SPAdes or when mapping the reads. Conclusions: PointFinder proved, with high concordance between phenotypic and predicted antimicrobial susceptibility, to be a user-friendly web tool for detection of chromosomal point mutations associated with antimicrobial resistance.",
+"found": "openalex"
+},
+"10.1128/jcm.02072-18": {
+"doi": "10.1128/jcm.02072-18",
+"title": "Don't Get Wound Up: Revised Fluoroquinolone Breakpoints for Enterobacteriaceae and Pseudomonas aeruginosa",
+"year": 2019,
+"venue": "Journal of Clinical Microbiology",
+"authors": [
+"Tam T. Van",
+"Emi Minejima",
+"Chiao An Chiu",
+"Susan M. Butler\u2010Wu"
+],
+"cited": 47,
+"abstract": "Fluoroquinolones remain some of the more commonly prescribed antimicrobial agents in the United States, despite the wide array of reported side effects that are associated with their use. In 2019, the Clinical and Laboratory Standards Institute revised the fluoroquinolone antimicrobial susceptibility testing breakpoints for both Enterobacteriaceae and Pseudomonas aeruginosa This breakpoint revision was deemed necessary on the basis of pharmacokinetic and pharmacodynamic analyses suggesting that the previous breakpoints were too high, in addition to the inability of the previous breakpoints to detect low-level resistance to this antibiotic class. In this minireview, we review the published data in support of this revision, as well as the potential challenges that these breakpoint revisions are likely to pose for clinical laboratories.",
+"found": "openalex"
+},
+"10.1093/cid/ciad012": {
+"doi": "10.1093/cid/ciad012",
+"title": "Deconstructing the 2023 Clinical and Laboratory Standards Institute Revised Piperacillin-Tazobactam Breakpoints Against Pseudomonas aeruginosa",
+"year": 2023,
+"venue": "Clinical Infectious Diseases",
+"authors": [
+"Pranita D. Tamma",
+"Patrick N. A. Harris",
+"Amy J. Mathers",
+"Eric Wenzler",
+"Romney M. Humphries"
+],
+"cited": 11,
+"abstract": "Journal Article Deconstructing the 2023 Clinical and Laboratory Standards Institute Revised Piperacillin-Tazobactam Breakpoints Against Pseudomonas aeruginosa Get access Pranita D Tamma, Pranita D Tamma Department of Pediatrics, Johns Hopkins University School of Medicine, Baltimore, Maryland, USA Correspondence: P. D. Tamma, Department of Pediatrics, Johns Hopkins University School of Medicine, 200 N Wolfe St, Ste 3149, Baltimore, MD 21287 (ptamma1@jhmi.edu); R. M. Humphries, Department of Pathology, Vanderbilt University Medical Center, 1161 21st Ave S, CC3309, Nashville, TN 37232 (romney.humphries@vumc.org). https://orcid.org/0000-0002-4143-6324 Search for other works by this author on: Oxford Academic PubMed Google Scholar Patrick N A Harris, Patrick N A Harris Faculty of Medicine, UQ Center for Clinical Research, Royal Brisbane and Women's Hospital Campus, University of Queensland, Brisbane, Australia Search for other works by this author on: Oxford Academic PubMed Google Scholar Amy J Mathers, Amy J Mathers Department of Medicine and Pathology, University of Virginia, Charlottesville, Virginia, USA Search for other works by this author on: Oxford Academic PubMed Google Scholar Eric Wenzler, Eric Wenzler Department of Pharmacy Practice, University of Illinois at Chicago, Chicago, Illinois, USA Search for other works by this author on: Oxford Academic PubMed Google Scholar Romney M Humphries Romney M Humphries Department of Pathology, Microbiology, and Immunology, Vanderbilt University Medical Center, Nashville, Tennessee, USA https://orcid.org/0000-0002-6568-156X Search for other works by this author on: Oxford Academic PubMed Google Scholar Clinical Infectious Diseases, Volume 76, Issue 10, 15 May 2023, Pages 1868\u20131870, https://doi.org/10.1093/cid/ciad012 Published: 10 January 2023 Article history Published: 10 January 2023 Corrected and typeset: 01 February 2023",
+"found": "openalex"
+},
+"10.2460/ajvr.24.10.0314": {
+"doi": "10.2460/ajvr.24.10.0314",
+"title": "Antimicrobial minimum inhibitory concentrations can be imputed from phenotypic data using a random forest approach",
+"year": 2025,
+"venue": "American Journal of Veterinary Research",
+"authors": [
+"Gayatri Anil",
+"Joshua Glass",
+"Abdolreza Mosaddegh",
+"Casey L. Cazer"
+],
+"cited": 4,
+"abstract": "Objective: Antimicrobial resistance (AMR) is a public health threat requiring monitoring across multiple sectors because AMR genes and pathogens can pass between humans, animals, and the environment. Idiosyncrasies in AMR data, including missing data and changes in testing protocols, make characterizing AMR trends over time and sectors challenging. Therefore, this study applied machine learning methods to impute missing minimum inhibitory concentrations. Methods: Models were built using cattle-associated Escherichia coli from the National Antimicrobial Resistance Monitoring System. Random forest models were designed to predict the minimum inhibitory concentration of a given E coli isolate for 10 antimicrobials. Predictors included isolate metadata and the minimum inhibitory concentrations of other antimicrobials. Model performance was evaluated on held-out test data and 2 external datasets (E coli isolated from chickens and humans). Results: Overall, the accuracy within 1 minimum inhibitory concentration category was over 80% for all 10 antimicrobials and over 90% for 5 antimicrobials on test data. Six of the models performed as well on both external datasets as on test data, whereas the remaining 4 had similar accuracy on the human dataset but lower on the chicken data. Conclusions: These results indicate that the models can predict minimum inhibitory concentration values at a level of accuracy that would be helpful for imputation in resistance datasets. Clinical Relevance: The imputation of missing minimum inhibitory concentrations would allow for better evaluation of AMR trends over time, helping inform stewardship policies. These models may also help streamline surveillance and clinical susceptibility testing because they suggest which antimicrobials need to be laboratory-tested and which can be extrapolated by modeling.",
+"found": "openalex"
+},
+"10.1128/aem.02873-15": {
+"doi": "10.1128/aem.02873-15",
+"title": "Whole-Genome Sequencing Analysis Accurately Predicts Antimicrobial Resistance Phenotypes in Campylobacter spp",
+"year": 2015,
+"venue": "Applied and Environmental Microbiology",
+"authors": [
+"Shaohua Zhao",
+"Gregory H. Tyson",
+"Y. Chen",
+"Cong Li",
+"Sampa Mukherjee",
+"Shenia R. Young",
+"Claudia Lam",
+"Jason P. Folster"
+],
+"cited": 293,
+"abstract": "The objectives of this study were to identify antimicrobial resistance genotypes for Campylobacter and to evaluate the correlation between resistance phenotypes and genotypes using in vitro antimicrobial susceptibility testing and whole-genome sequencing (WGS). A total of 114 Campylobacter species isolates (82 C. coli and 32 C. jejuni) obtained from 2000 to 2013 from humans, retail meats, and cecal samples from food production animals in the United States as part of the National Antimicrobial Resistance Monitoring System were selected for study. Resistance phenotypes were determined using broth microdilution of nine antimicrobials. Genomic DNA was sequenced using the Illumina MiSeq platform, and resistance genotypes were identified using assembled WGS sequences through blastx analysis. Eighteen resistance genes, including tet(O), blaOXA-61, catA, lnu(C), aph(2\u2033)-Ib, aph(2\u2033)-Ic, aph(2')-If, aph(2\u2033)-Ig, aph(2\u2033)-Ih, aac(6')-Ie-aph(2\u2033)-Ia, aac(6')-Ie-aph(2\u2033)-If, aac(6')-Im, aadE, sat4, ant(6'), aad9, aph(3')-Ic, and aph(3')-IIIa, and mutations in two housekeeping genes (gyrA and 23S rRNA) were identified. There was a high degree of correlation between phenotypic resistance to a given drug and the presence of one or more corresponding resistance genes. Phenotypic and genotypic correlation was 100% for tetracycline, ciprofloxacin/nalidixic acid, and erythromycin, and correlations ranged from 95.4% to 98.7% for gentamicin, azithromycin, clindamycin, and telithromycin. All isolates were susceptible to florfenicol, and no genes associated with florfenicol resistance were detected. There was a strong correlation (99.2%) between resistance genotypes and phenotypes, suggesting that WGS is a reliable indicator of resistance to the nine antimicrobial agents assayed in this study. WGS has the potential to be a powerful tool for antimicrobial resistance surveillance programs.",
+"found": "openalex"
+},
+"10.1007/s10096-020-04043-y": {
+"doi": "10.1007/s10096-020-04043-y",
+"title": "Prediction of antimicrobial resistance in clinical Campylobacter jejuni isolates from whole-genome sequencing data",
+"year": 2020,
+"venue": "European Journal of Clinical Microbiology & Infectious Diseases",
+"authors": [
+"Louise Gade Dahl",
+"Katrine Joensen",
+"Mark T. \u00d8sterlund",
+"Kristoffer Kiil",
+"Eva M\u00f8ller Nielsen"
+],
+"cited": 51,
+"abstract": "Campylobacter jejuni is recognised as the leading cause of bacterial gastroenteritis in industrialised countries. Although the majority of Campylobacter infections are self-limiting, antimicrobial treatment is necessary in severe cases. Therefore, the development of antimicrobial resistance (AMR) in Campylobacter is a growing public health challenge and surveillance of AMR is important for bacterial disease control. The aim of this study was to predict antimicrobial resistance in C. jejuni from whole-genome sequencing data. A total of 516 clinical C. jejuni isolates collected between 2014 and 2017 were subjected to WGS. Resistance phenotypes were determined by standard broth dilution, categorising isolates as either susceptible or resistant based on epidemiological cutoffs for six antimicrobials: ciprofloxacin, nalidixic acid, erythromycin, gentamicin, streptomycin, and tetracycline. Resistance genotypes were identified using an in-house database containing reference genes with known point mutations and the presence of resistance genes was determined using the ResFinder database and four bioinformatical methods (modified KMA, ABRicate, ARIBA, and ResFinder Batch Upload). We identified seven resistance genes including tet(O), tet(O/32/O), ant(6)-Ia, aph(2\u2033)-If, blaOXA, aph(3')-III, and cat as well as mutations in three genes: gyrA, 23S rRNA, and rpsL. There was a high correlation between phenotypic resistance and the presence of known resistance genes and/or point mutations. A correlation above 98% was seen for all antimicrobials except streptomycin with a correlation of 92%. In conclusion, we found that WGS can predict antimicrobial resistance with a high degree of accuracy and have the potential to be a powerful tool for AMR surveillance.",
+"found": "openalex"
+},
+"10.15252/emmm.201910264": {
+"doi": "10.15252/emmm.201910264",
+"title": "Predicting antimicrobial resistance in Pseudomonas aeruginosa with machine learning\u2010enabled molecular diagnostics",
+"year": 2020,
+"venue": "EMBO Molecular Medicine",
+"authors": [
+"Ariane Khaledi",
+"Aaron Weimann",
+"Monika Schniederjans",
+"Ehsaneddin Asgari",
+"Tzu\u2010Hao Kuo",
+"Antonio Oliver",
+"Gabriel Cabot",
+"Axel Kola"
+],
+"cited": 227,
+"abstract": "Limited therapy options due to antibiotic resistance underscore the need for optimization of current diagnostics. In some bacterial species, antimicrobial resistance can be unambiguously predicted based on their genome sequence. In this study, we sequenced the genomes and transcriptomes of 414 drug-resistant clinical Pseudomonas aeruginosa isolates. By training machine learning classifiers on information about the presence or absence of genes, their sequence variation, and expression profiles, we generated predictive models and identified biomarkers of resistance to four commonly administered antimicrobial drugs. Using these data types alone or in combination resulted in high (0.8-0.9) or very high (> 0.9) sensitivity and predictive values. For all drugs except for ciprofloxacin, gene expression information improved diagnostic performance. Our results pave the way for the development of a molecular resistance profiling tool that reliably predicts antimicrobial susceptibility based on genomic and transcriptomic markers. The implementation of a molecular susceptibility test system in routine microbiology diagnostics holds promise to provide earlier and more detailed information on antibiotic resistance profiles of bacterial pathogens and thus could change how physicians treat bacterial infections.",
+"found": "openalex"
+},
+"10.1186/s13073-024-01346-z": {
+"doi": "10.1186/s13073-024-01346-z",
+"title": "Keeping up with the pathogens: improved antimicrobial resistance detection and prediction from Pseudomonas aeruginosa genomes",
+"year": 2024,
+"venue": "Genome Medicine",
+"authors": [
+"Danielle E. Madden",
+"Timothy Baird",
+"Scott Cameron Bell",
+"Kate L. McCarthy",
+"Erin P. Price",
+"Derek S. Sarovich"
+],
+"cited": 39,
+"abstract": "BACKGROUND: Antimicrobial resistance (AMR) is an intensifying threat that requires urgent mitigation to avoid a post-antibiotic era. Pseudomonas aeruginosa represents one of the greatest AMR concerns due to increasing multi- and pan-drug resistance rates. Shotgun sequencing is gaining traction for in silico AMR profiling due to its unambiguity and transferability; however, accurate and comprehensive AMR prediction from P. aeruginosa genomes remains an unsolved problem. METHODS: We first curated the most comprehensive database yet of known P. aeruginosa AMR variants. Next, we performed comparative genomics and microbial genome-wide association study analysis across a Global isolate Dataset (n = 1877) with paired antimicrobial phenotype and genomic data to identify novel AMR variants. Finally, the performance of our P. aeruginosa AMR database, implemented in our AMR detection and prediction tool, ARDaP, was compared with three previously published in silico AMR gene detection or phenotype prediction tools-abritAMR, AMRFinderPlus, ResFinder-across both the Global Dataset and an analysis-na\u00efve Validation Dataset (n = 102). RESULTS: Our AMR database comprises 3639 mobile AMR genes and 728 chromosomal variants, including 75 previously unreported chromosomal AMR variants, 10 variants associated with unusual antimicrobial susceptibility, and 281 chromosomal variants that we show are unlikely to confer AMR. Our pipeline achieved a genotype-phenotype balanced accuracy (bACC) of 85% and 81% across 10 clinically relevant antibiotics when tested against the Global and Validation Datasets, respectively, vs. just 56% and 54% with abritAMR, 58% and 54% with AMRFinderPlus, and 60% and 53% with ResFinder. ARDaP's superior performance was predominantly due to the inclusion of chromosomal AMR variants, which are generally not identified with most AMR identification tools. CONCLUSIONS: Our ARDaP software and associated AMR variant database provides an accurate tool for predicting AMR phenotypes in P. aeruginosa, far surpassing the performance of current tools. Implementation of ARDaP for routine AMR prediction from P. aeruginosa genomes and metagenomes will improve AMR identification, addressing a critical facet in combatting this treatment-refractory pathogen. However, knowledge gaps remain in our understanding of the P. aeruginosa resistome, particularly the basis of colistin AMR.",
+"found": "openalex"
+},
+"10.1038/s41467-023-44325-5": {
+"doi": "10.1038/s41467-023-44325-5",
+"title": "Quantitative measurement of antibiotic resistance in Mycobacterium tuberculosis reveals genetic determinants of resistance and susceptibility in a target gene approach",
+"year": 2024,
+"venue": "Nature Communications",
+"authors": [
+"Ivan Barilar",
+"Simone Battaglia",
+"Emanuele Borroni",
+"Angela Pires Brand\u00e3o",
+"Alice E. Brankin",
+"Andrea Maurizio Cabibbe",
+"Joshua J. Carter",
+"Darren Chetty"
+],
+"cited": 61,
+"abstract": "The World Health Organization has a goal of universal drug susceptibility testing for patients with tuberculosis. However, molecular diagnostics to date have focused largely on first-line drugs and predicting susceptibilities in a binary manner (classifying strains as either susceptible or resistant). Here, we used a multivariable linear mixed model alongside whole genome sequencing and a quantitative microtiter plate assay to relate genomic mutations to minimum inhibitory concentration (MIC) in 15,211 Mycobacterium tuberculosis clinical isolates from 23 countries across five continents. We identified 492 unique MIC-elevating variants across 13 drugs, as well as 91 mutations likely linked to hypersensitivity. Our results advance genetics-based diagnostics for tuberculosis and serve as a curated training/testing dataset for development of drug resistance prediction algorithms.",
+"found": "openalex"
+}
+}

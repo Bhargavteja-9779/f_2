@@ -5,9 +5,9 @@
 ## Running
 - nothing
 ## Next three actions
-1. Empirical check of C1 on downloaded antibiograms (scripts/get_antibiograms.py → data/interim).
-2. E.4 literature matrix (>=40 papers) + E.5 novelty map.
-3. E.6 benchmark reference set from Frontiers in Microbiology (AMR section).
+1. E.6.1 reference set from Frontiers in Microbiology; E.6.2 rubric scoring (full text).
+2. E.6.3–4 score planned study, gate (scripts/benchmark_compare.py).
+3. F.1–F.4: contribution, PREREGISTRATION.md (test-set lock), DATASETS.md, LEAKAGE_AUDIT.md.
 ## Known problems
 - Tag pushes blocked (403) by git proxy: milestone tags recorded in STATE/TAGS.md.
 - Live Master Journal List status unverifiable (login). Quartile from JCR mirror, not Clarivate.

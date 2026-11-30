@@ -1,18 +1,20 @@
 {
   "phase": "P2_literature",
-  "step": "E.4_literature_matrix",
+  "step": "E.6_benchmark",
   "status": "in_progress",
   "completed_steps": [
     "C.1",
     "D.1-D.5",
     "D.6",
     "E.1",
-    "E.2-E.3"
+    "E.2-E.3",
+    "E.4",
+    "E.5"
   ],
-  "next_action": "Empirical check: parse antibiograms, quantify legacy-interpretation discordance; then E.4 literature matrix (>=40 papers)",
+  "next_action": "E.6.1: build Frontiers in Microbiology reference set (15-25 closest Original Research papers), score rubric, gate on planned study",
   "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
-  "topic": "Breakpoint drift as hidden label noise in public antimicrobial susceptibility (AST) data: auditing NCBI BioSample antibiograms against versioned CLSI/EUCAST breakpoints, consequences for genotype-phenotype concordance and ML evaluation, and breakpoint-agnostic MIC-level prediction (TENTATIVE until empirical check + topic-frozen)",
-  "method": "MIC re-interpretation under versioned breakpoints (AMR R package clinical_breakpoints); genotype features from NCBI Pathogen Detection AMRFinderPlus; ordinal/interval MIC models vs binary classifiers; temporal and submitter-grouped external validation",
+  "topic": "Censoring-aware genome-to-MIC prediction from heterogeneous public NCBI data, portable across laboratory panels and breakpoint editions (interval-censored AFT boosting on AMRFinderPlus determinants)",
+  "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
   "datasets": [
     "NCBI BioSample antibiograms (antibiogram[filter], 43,544 records)",
     "NCBI Pathogen Detection metadata (AMR_genotypes, SNP clusters)",
@@ -30,5 +32,5 @@
   "session_seq": 1,
   "working_branch": "claude/epic-ritchie-4zb9sj",
   "last_commit": null,
-  "updated_utc": "2026-11-29T22:03:26Z"
+  "updated_utc": "2026-11-30T04:45:40Z"
 }
