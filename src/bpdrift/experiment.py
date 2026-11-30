@@ -1,0 +1,138 @@
+"""Experiment runner: per task (species × drug) and method, tune on inner submitter-grouped CV of TRAIN, refit with seeds,
+evaluate on (dev) out-of-fold train predictions or (release) locked_test / external_temporal sets."""
+from __future__ import annotations
+import hashlib, json, math, os, random, time, platform, datetime, subprocess
+import numpy as np, pandas as pd, yaml
+from sklearn.model_selection import GroupKFold
+from .dataset import feature_matrix
+from .interpret import categorise
+from .breakpoints import lookup
+from .metrics import binary_metrics, essential_agreement, ece
+from . import models as M
+from .rules import ClassRule
+
+PRIMARY_EDITION = "CLSI 2026"
+EVAL_EDITIONS = ["CLSI 2026", "EUCAST 2026", "CLSI 2020"]
+
+SPACE = dict(max_depth=[2, 3, 4, 6], eta=[0.03, 0.1, 0.3], n_estimators=[100, 300, 600], min_child_weight=[1, 3, 10],
+             reg_lambda=[0.1, 1, 10], subsample=[0.7, 0.9], colsample=[0.5, 0.8, 1.0])
+SPACE_AFT = dict(SPACE, dist=["normal", "logistic"], scale=[0.5, 1.0, 1.5])
+SPACE_LIN = dict(l2=[0.01, 0.1, 1, 10, 100])
+
+METHODS = {
+ # name: (class, fixed kwargs, search space, needs_labels)
+ "aft_xgb": (M.AFTBoost, {}, SPACE_AFT, None),
+ "reg_exact_xgb": (M.RegExact, {}, SPACE, None),
+ "multiclass_xgb": (M.MultiClass, {}, SPACE, None),
+ "linear_interval": (M.LinearInterval, {}, SPACE_LIN, None),
+ "binary_deposited": (M.BinaryXGB, {"label_source": "deposited"}, SPACE, "deposited"),
+ "binary_harmonised": (M.BinaryXGB, {"label_source": PRIMARY_EDITION}, SPACE, PRIMARY_EDITION),
+ "amrfinder_rule": (ClassRule, {}, {}, None),
+ "majority": (M.MajorityStep, {}, {}, None),
+ # ablations of the proposed method
+ "abl_aft_drop_censored": (M.AFTBoost, {"drop_censored": True}, SPACE_AFT, None),
+ "abl_aft_exactified": (M.AFTBoost, {}, SPACE_AFT, "exactify"),
+ "abl_aft_genes_only": (M.AFTBoost, {}, SPACE_AFT, "genes_only"),
+ # portability baselines: binary models trained under another breakpoint edition, never retrained
+ "binary_clsi2020": (M.BinaryXGB, {"label_source": "CLSI 2020"}, SPACE, "CLSI 2020"),
+ "binary_eucast2026": (M.BinaryXGB, {"label_source": "EUCAST 2026"}, SPACE, "EUCAST 2026"),
+}
+
+def chash(d):
+    return hashlib.sha1(json.dumps(d, sort_keys=True, default=str).encode()).hexdigest()[:10]
+
+def truth_ns(rows, species, drug, edition):
+    bp = lookup(species, drug, edition)
+    if bp is None: return np.full(len(rows), np.nan), None
+    std = edition.split()[0]
+    c = np.array([categorise(l, h, bp["S"], bp["R"], std) for l, h in zip(rows.lo, rows.hi)])
+    y = np.where(c == "S", 0.0, np.where(np.isin(c, ["I", "R"]), 1.0, np.nan))
+    return y, bp
+
+def deposited_ns(rows):
+    d = rows.deposited.values
+    return np.where(d == "S", 0.0, np.where(np.isin(d, ["I", "R", "NS", "SDD"]), 1.0, np.nan))
+
+def labels_for(method, rows, species, drug):
+    kind = METHODS[method][3]
+    if kind == "deposited": return deposited_ns(rows)
+    if kind in ("CLSI 2026", "CLSI 2020", "EUCAST 2026"): return truth_ns(rows, species, drug, kind)[0]
+    return None
+
+def exactify(rows):
+    r = rows.copy(); a = r.lo.values.copy(); b = r.hi.values.copy()
+    left = a <= 0; right = ~np.isfinite(b)
+    a = np.where(left, b, a); b = np.where(right, a * 2, b)       # <=x -> x ; >x -> 2x (as in reg_exact)
+    a = np.where(right, b, a); r["lo"] = a; r["hi"] = b; return r
+
+def make_model(method, params, seed, drug):
+    cls, fixed, _, _ = METHODS[method]
+    kw = dict(fixed); kw.update(params); kw["seed"] = seed
+    return ClassRule(seed=seed, drug=drug) if cls is ClassRule else cls(**kw)
+
+def fit_predict(method, params, seed, Xtr, rtr, Xte, rte, species, drug):
+    kind = METHODS[method][3]
+    m = make_model(method, params, seed, drug)
+    if isinstance(m, ClassRule): return m.predict_rows(rte)
+    if isinstance(m, M.BinaryXGB):
+        m.fit(Xtr, rtr, y=labels_for(method, rtr, species, drug)); return m.predict(Xte)
+    if kind == "exactify": rtr = exactify(rtr)
+    m.fit(Xtr, rtr); return m.predict(Xte)
+
+def evaluate(pb, rte, species, drug, editions=EVAL_EDITIONS):
+    out = {}
+    for ed in editions:
+        y, bp = truth_ns(rte, species, drug, ed)
+        if bp is None: continue
+        p = pb.p_ns(bp["S"], bp["R"], ed.split()[0]); keep = ~np.isnan(y)
+        if keep.sum() < 10 or len(np.unique(y[keep])) < 2: continue
+        bm = binary_metrics(y[keep], np.asarray(p)[keep]); bm["ece"] = ece(y[keep], np.asarray(p)[keep]); bm["n_indeterminate"] = int((~keep).sum())
+        out[ed] = bm
+    if pb.step is not None and not np.all(np.isnan(np.asarray(pb.step, float))):
+        from .mic import step_interval
+        s = np.array([step_interval(l, h) for l, h in zip(rte.lo, rte.hi)])
+        ea_all, n_all = essential_agreement(pb.step, s[:, 0], s[:, 1]); ea_ex, n_ex = essential_agreement(pb.step, s[:, 0], s[:, 1], exact_only=True)
+        out["EA"] = dict(ea_interval=ea_all, n=n_all, ea_exact=ea_ex, n_exact=n_ex)
+    return out
+
+def features(rtr, rte, method):
+    if METHODS[method][3] == "genes_only":
+        strip = lambda df: df.assign(AMR_genotypes=df.AMR_genotypes.fillna("").map(lambda s: ",".join(t for t in str(s).strip('"').split(",") if "=POINT" not in t)))
+        rtr, rte = strip(rtr), strip(rte)
+    Xtr, vocab = feature_matrix(rtr); Xte, _ = feature_matrix(rte, vocab=vocab); return Xtr, Xte, len(vocab)
+
+def inner_folds(rtr, k):
+    g = rtr.submitter.values; n = min(k, len(np.unique(g)))
+    return list(GroupKFold(n_splits=n).split(rtr, groups=g))
+
+def sample_configs(space, k, seed):
+    rng = random.Random(seed); keys = sorted(space)
+    cfgs = []
+    for _ in range(k):
+        cfgs.append({kk: rng.choice(space[kk]) for kk in keys})
+    return cfgs or [{}]
+
+def tune(method, rtr, species, drug, n_configs, n_folds, seed=0):
+    space = METHODS[method][2]
+    cfgs = sample_configs(space, n_configs if space else 0, seed=hash((method, species, drug)) % 2**31)
+    if len(cfgs) == 1 and not cfgs[0]: return {}, []
+    folds = inner_folds(rtr, n_folds); hist = []
+    for c in cfgs:
+        scores = []
+        for tr, va in folds:
+            a, b = rtr.iloc[tr], rtr.iloc[va]
+            Xa, Xb, _ = features(a, b, method)
+            pb = fit_predict(method, c, seed, Xa, a, Xb, b, species, drug)
+            ev = evaluate(pb, b, species, drug, editions=[PRIMARY_EDITION])
+            if PRIMARY_EDITION in ev: scores.append(ev[PRIMARY_EDITION]["bacc"])
+        hist.append(dict(config=c, inner_bacc=float(np.mean(scores)) if scores else float("nan"), n_folds=len(scores)))
+    best = max(hist, key=lambda h: -1 if math.isnan(h["inner_bacc"]) else h["inner_bacc"])
+    return best["config"], hist
+
+def env_info():
+    try:
+        import xgboost, sklearn
+        v = dict(xgboost=xgboost.__version__, sklearn=sklearn.__version__)
+    except Exception: v = {}
+    return dict(platform=platform.platform(), processor=platform.processor(), cpu_count=os.cpu_count(), python=platform.python_version(), **v,
+                ram_gb=round(os.sysconf("SC_PAGE_SIZE") * os.sysconf("SC_PHYS_PAGES") / 1e9, 1))

@@ -8,3 +8,4 @@
 - 2026-11-30T04:43:14Z Genotypes linked: 32,041 isolates (8 taxgroups, PD versions in data/derived/pd_versions.json). Censoring: 58.4% of 431,961 genome-linked MIC records; up to 10 distinct lower panel limits per drug.
 - 2026-11-30T04:45:40Z E.4 matrix (53 verified papers) + synthesis; E.5 novelty map written.
 - 2026-11-30T04:51:33Z F.4 leakage audit generated (within-species submitter overlap 0; PDS cluster overlap locked_test 51.5%, external 14.9% → sensitivity analyses).
+- 2026-11-30T04:55:39Z E.6 gate (a) on planned study PASS (45 vs ref median 31; self-scored). Siblings rechecked (all plant science). topic-frozen.
