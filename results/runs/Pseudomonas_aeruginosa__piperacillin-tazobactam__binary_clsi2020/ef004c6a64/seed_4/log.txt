@@ -1,0 +1,1 @@
+Pseudomonas_aeruginosa__piperacillin-tazobactam binary_clsi2020 seed=4 seconds=0.3 tuning_seconds=3.2

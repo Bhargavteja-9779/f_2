@@ -1,0 +1,1 @@
+Staphylococcus_aureus__linezolid reg_exact_hier seed=5 seconds=0.2 tuning_seconds=7.0

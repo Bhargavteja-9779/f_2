@@ -1,0 +1,106 @@
+{
+ "locked_test": {
+  "CLSI 2026": {
+   "bacc": 0.5,
+   "sens": 0.0,
+   "spec": 1.0,
+   "vme": 1.0,
+   "me": 0.0,
+   "accuracy": 0.9537815126050421,
+   "brier": 0.046218487394957986,
+   "n": 238,
+   "ece": 0.046218487394957986,
+   "n_indeterminate": 0
+  },
+  "CLSI 2020": {
+   "bacc": 0.5,
+   "sens": 0.0,
+   "spec": 1.0,
+   "vme": 1.0,
+   "me": 0.0,
+   "accuracy": 0.9537815126050421,
+   "brier": 0.046218487394957986,
+   "n": 238,
+   "ece": 0.046218487394957986,
+   "n_indeterminate": 0
+  }
+ },
+ "locked_test_cluster_disjoint": {
+  "CLSI 2026": {
+   "bacc": 0.5,
+   "sens": 0.0,
+   "spec": 1.0,
+   "vme": 1.0,
+   "me": 0.0,
+   "accuracy": 0.9578059071729957,
+   "brier": 0.04219409282700422,
+   "n": 237,
+   "ece": 0.04219409282700422,
+   "n_indeterminate": 0
+  },
+  "CLSI 2020": {
+   "bacc": 0.5,
+   "sens": 0.0,
+   "spec": 1.0,
+   "vme": 1.0,
+   "me": 0.0,
+   "accuracy": 0.9578059071729957,
+   "brier": 0.04219409282700422,
+   "n": 237,
+   "ece": 0.04219409282700422,
+   "n_indeterminate": 0
+  }
+ },
+ "external_temporal": {
+  "CLSI 2026": {
+   "bacc": 0.5,
+   "sens": 0.0,
+   "spec": 1.0,
+   "vme": 1.0,
+   "me": 0.0,
+   "accuracy": 0.7204030226700252,
+   "brier": 0.2795969773299748,
+   "n": 397,
+   "ece": 0.2795969773299748,
+   "n_indeterminate": 31
+  },
+  "CLSI 2020": {
+   "bacc": 0.5,
+   "sens": 0.0,
+   "spec": 1.0,
+   "vme": 1.0,
+   "me": 0.0,
+   "accuracy": 0.7204030226700252,
+   "brier": 0.2795969773299748,
+   "n": 397,
+   "ece": 0.2795969773299748,
+   "n_indeterminate": 31
+  }
+ },
+ "external_temporal_cluster_disjoint": {
+  "CLSI 2026": {
+   "bacc": 0.5,
+   "sens": 0.0,
+   "spec": 1.0,
+   "vme": 1.0,
+   "me": 0.0,
+   "accuracy": 0.7204030226700252,
+   "brier": 0.2795969773299748,
+   "n": 397,
+   "ece": 0.2795969773299748,
+   "n_indeterminate": 31
+  },
+  "CLSI 2020": {
+   "bacc": 0.5,
+   "sens": 0.0,
+   "spec": 1.0,
+   "vme": 1.0,
+   "me": 0.0,
+   "accuracy": 0.7204030226700252,
+   "brier": 0.2795969773299748,
+   "n": 397,
+   "ece": 0.2795969773299748,
+   "n_indeterminate": 31
+  }
+ }
+}

@@ -1,0 +1,1 @@
+Pseudomonas_aeruginosa__meropenem binary_clsi2020 seed=9 seconds=0.2 tuning_seconds=2.9

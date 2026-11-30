@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__cefoxitin abl_aft_exactified seed=1 seconds=0.4 tuning_seconds=8.7

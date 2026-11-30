@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__ampicillin-sulbactam aft_hier_mono seed=9 seconds=0.7 tuning_seconds=7.9

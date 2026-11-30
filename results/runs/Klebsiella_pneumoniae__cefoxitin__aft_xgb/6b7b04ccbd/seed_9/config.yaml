@@ -1,0 +1,20 @@
+commit: b3cab0e11222b6e6e8866b56aa351a72dcd01cd3
+config_hash: 6b7b04ccbd
+data: data/frozen/mic_long_v1.parquet
+drug: cefoxitin
+method: aft_xgb
+mode: full
+params:
+  colsample: 0.8
+  dist: normal
+  eta: 0.3
+  max_depth: 4
+  min_child_weight: 1
+  n_estimators: 100
+  reg_lambda: 1
+  scale: 0.5
+  subsample: 0.9
+release: true
+seed: 9
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

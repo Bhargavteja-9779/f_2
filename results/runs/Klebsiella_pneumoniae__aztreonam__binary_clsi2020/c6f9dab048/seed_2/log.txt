@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__aztreonam binary_clsi2020 seed=2 seconds=0.2 tuning_seconds=4.3

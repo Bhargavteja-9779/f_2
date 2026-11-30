@@ -1,0 +1,1 @@
+Pseudomonas_aeruginosa__piperacillin-tazobactam binary_deposited seed=2 seconds=0.2 tuning_seconds=3.2

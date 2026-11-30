@@ -1,0 +1,18 @@
+commit: 76f1c609a111b72ba21cd1b226da80a69456d589
+config_hash: ee6f6138b9
+data: data/frozen/mic_long_v1.parquet
+drug: aztreonam
+method: reg_exact_hier
+mode: full
+params:
+  colsample: 0.8
+  eta: 0.3
+  max_depth: 4
+  min_child_weight: 3
+  n_estimators: 600
+  reg_lambda: 1
+  subsample: 0.9
+release: true
+seed: 5
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

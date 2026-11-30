@@ -1,0 +1,1 @@
+Escherichia_coli__kanamycin binary_deposited seed=7 seconds=0.2 tuning_seconds=2.5

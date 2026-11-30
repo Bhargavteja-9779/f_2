@@ -1,0 +1,1 @@
+Staphylococcus_aureus__erythromycin majority seed=5 seconds=0.1 tuning_seconds=0.0

@@ -1,0 +1,1 @@
+Staphylococcus_aureus__linezolid binary_harmonised seed=9 seconds=0.4 tuning_seconds=5.3

@@ -1,0 +1,34 @@
+{
+ "locked_test": {
+  "EA": {
+   "ea_interval": 0.9455252918287937,
+   "n": 257,
+   "ea_exact": 0.9455252918287937,
+   "n_exact": 257
+  }
+ },
+ "locked_test_cluster_disjoint": {
+  "EA": {
+   "ea_interval": 0.9453125,
+   "n": 256,
+   "ea_exact": 0.9453125,
+   "n_exact": 256
+  }
+ },
+ "external_temporal": {
+  "EA": {
+   "ea_interval": 0.8725490196078431,
+   "n": 204,
+   "ea_exact": 0.877906976744186,
+   "n_exact": 172
+  }
+ },
+ "external_temporal_cluster_disjoint": {
+  "EA": {
+   "ea_interval": 0.8725490196078431,
+   "n": 204,
+   "ea_exact": 0.877906976744186,
+   "n_exact": 172
+  }
+ }
+}

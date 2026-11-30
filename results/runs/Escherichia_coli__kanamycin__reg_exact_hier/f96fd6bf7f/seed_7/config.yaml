@@ -1,0 +1,18 @@
+commit: b3cab0e11222b6e6e8866b56aa351a72dcd01cd3
+config_hash: f96fd6bf7f
+data: data/frozen/mic_long_v1.parquet
+drug: kanamycin
+method: reg_exact_hier
+mode: full
+params:
+  colsample: 0.5
+  eta: 0.1
+  max_depth: 4
+  min_child_weight: 1
+  n_estimators: 300
+  reg_lambda: 0.1
+  subsample: 0.9
+release: true
+seed: 7
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv

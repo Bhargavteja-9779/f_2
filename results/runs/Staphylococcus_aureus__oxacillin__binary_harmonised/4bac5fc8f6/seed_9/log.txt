@@ -1,0 +1,1 @@
+Staphylococcus_aureus__oxacillin binary_harmonised seed=9 seconds=0.2 tuning_seconds=3.4

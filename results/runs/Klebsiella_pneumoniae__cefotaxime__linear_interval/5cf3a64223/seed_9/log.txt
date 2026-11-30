@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__cefotaxime linear_interval seed=9 seconds=0.6 tuning_seconds=5.5

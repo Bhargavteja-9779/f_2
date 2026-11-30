@@ -1,0 +1,1 @@
+Pseudomonas_aeruginosa__imipenem binary_deposited seed=2 seconds=0.2 tuning_seconds=2.6

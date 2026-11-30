@@ -1,0 +1,1 @@
+Pseudomonas_aeruginosa__ciprofloxacin binary_deposited seed=6 seconds=0.3 tuning_seconds=3.4

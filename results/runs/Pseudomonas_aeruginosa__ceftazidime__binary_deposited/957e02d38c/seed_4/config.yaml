@@ -1,0 +1,18 @@
+commit: 76f1c609a111b72ba21cd1b226da80a69456d589
+config_hash: 957e02d38c
+data: data/frozen/mic_long_v1.parquet
+drug: ceftazidime
+method: binary_deposited
+mode: full
+params:
+  colsample: 0.5
+  eta: 0.3
+  max_depth: 4
+  min_child_weight: 3
+  n_estimators: 300
+  reg_lambda: 0.1
+  subsample: 0.9
+release: true
+seed: 4
+species: Pseudomonas aeruginosa
+splits: data/splits/isolate_splits.csv

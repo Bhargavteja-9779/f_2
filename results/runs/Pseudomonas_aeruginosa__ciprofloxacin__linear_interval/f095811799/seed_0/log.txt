@@ -1,0 +1,1 @@
+Pseudomonas_aeruginosa__ciprofloxacin linear_interval seed=0 seconds=0.5 tuning_seconds=9.4

@@ -1,0 +1,1 @@
+Staphylococcus_aureus__erythromycin binary_harmonised_hier seed=5 seconds=0.4 tuning_seconds=5.1

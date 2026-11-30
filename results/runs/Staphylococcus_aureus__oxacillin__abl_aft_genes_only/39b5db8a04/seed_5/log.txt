@@ -1,0 +1,1 @@
+Staphylococcus_aureus__oxacillin abl_aft_genes_only seed=5 seconds=0.2 tuning_seconds=4.2

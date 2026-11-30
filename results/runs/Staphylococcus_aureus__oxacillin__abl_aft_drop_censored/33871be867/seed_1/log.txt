@@ -1,0 +1,1 @@
+Staphylococcus_aureus__oxacillin abl_aft_drop_censored seed=1 seconds=0.3 tuning_seconds=3.7

@@ -1,0 +1,18 @@
+commit: 76f1c609a111b72ba21cd1b226da80a69456d589
+config_hash: 09a0f84066
+data: data/frozen/mic_long_v1.parquet
+drug: meropenem
+method: binary_clsi2020
+mode: full
+params:
+  colsample: 0.8
+  eta: 0.3
+  max_depth: 2
+  min_child_weight: 3
+  n_estimators: 600
+  reg_lambda: 1
+  subsample: 0.7
+release: true
+seed: 8
+species: Pseudomonas aeruginosa
+splits: data/splits/isolate_splits.csv

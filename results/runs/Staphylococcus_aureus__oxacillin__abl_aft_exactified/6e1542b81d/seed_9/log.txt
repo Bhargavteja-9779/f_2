@@ -1,0 +1,1 @@
+Staphylococcus_aureus__oxacillin abl_aft_exactified seed=9 seconds=0.5 tuning_seconds=6.1

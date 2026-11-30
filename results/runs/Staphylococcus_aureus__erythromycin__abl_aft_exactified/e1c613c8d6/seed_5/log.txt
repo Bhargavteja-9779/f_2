@@ -1,0 +1,1 @@
+Staphylococcus_aureus__erythromycin abl_aft_exactified seed=5 seconds=0.5 tuning_seconds=5.2

@@ -1,0 +1,18 @@
+commit: 76f1c609a111b72ba21cd1b226da80a69456d589
+config_hash: 3d486ced56
+data: data/frozen/mic_long_v1.parquet
+drug: imipenem
+method: multiclass_xgb
+mode: full
+params:
+  colsample: 1.0
+  eta: 0.03
+  max_depth: 4
+  min_child_weight: 3
+  n_estimators: 300
+  reg_lambda: 0.1
+  subsample: 0.9
+release: true
+seed: 9
+species: Pseudomonas aeruginosa
+splits: data/splits/isolate_splits.csv

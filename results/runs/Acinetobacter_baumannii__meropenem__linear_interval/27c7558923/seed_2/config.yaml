@@ -1,0 +1,12 @@
+commit: 76f1c609a111b72ba21cd1b226da80a69456d589
+config_hash: 27c7558923
+data: data/frozen/mic_long_v1.parquet
+drug: meropenem
+method: linear_interval
+mode: full
+params:
+  l2: 0.1
+release: true
+seed: 2
+species: Acinetobacter baumannii
+splits: data/splits/isolate_splits.csv

@@ -1,0 +1,1 @@
+Staphylococcus_aureus__erythromycin binary_clsi2020 seed=1 seconds=0.2 tuning_seconds=2.8

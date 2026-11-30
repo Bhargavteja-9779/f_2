@@ -1,0 +1,1 @@
+Pseudomonas_aeruginosa__ciprofloxacin aft_hier_mono seed=0 seconds=0.5 tuning_seconds=7.0

@@ -1,0 +1,20 @@
+commit: 76f1c609a111b72ba21cd1b226da80a69456d589
+config_hash: 39b5db8a04
+data: data/frozen/mic_long_v1.parquet
+drug: oxacillin
+method: abl_aft_genes_only
+mode: full
+params:
+  colsample: 1.0
+  dist: normal
+  eta: 0.1
+  max_depth: 3
+  min_child_weight: 1
+  n_estimators: 300
+  reg_lambda: 10
+  scale: 1.5
+  subsample: 0.9
+release: true
+seed: 9
+species: Staphylococcus aureus
+splits: data/splits/isolate_splits.csv

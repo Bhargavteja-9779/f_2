@@ -1,0 +1,1 @@
+Pseudomonas_aeruginosa__levofloxacin majority seed=0 seconds=0.1 tuning_seconds=0.0

@@ -1,0 +1,9 @@
+212 units, workers=4
+Escherichia_coli__gentamicin reg_exact_hier 83s
+Escherichia_coli__gentamicin aft_hier 88s
+Escherichia_coli__gentamicin binary_harmonised_hier 109s
+Escherichia_coli__gentamicin aft_hier_mono 162s
+Escherichia_coli__ampicillin aft_hier_mono 104s
+Escherichia_coli__ampicillin aft_hier 121s
+Escherichia_coli__ampicillin binary_harmonised_hier 116s
+Escherichia_coli__ampicillin reg_exact_hier 92s

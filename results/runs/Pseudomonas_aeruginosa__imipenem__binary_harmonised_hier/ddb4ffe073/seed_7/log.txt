@@ -1,0 +1,1 @@
+Pseudomonas_aeruginosa__imipenem binary_harmonised_hier seed=7 seconds=0.4 tuning_seconds=5.5

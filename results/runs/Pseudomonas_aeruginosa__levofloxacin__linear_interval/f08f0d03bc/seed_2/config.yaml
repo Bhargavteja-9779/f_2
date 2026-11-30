@@ -1,0 +1,12 @@
+commit: 76f1c609a111b72ba21cd1b226da80a69456d589
+config_hash: f08f0d03bc
+data: data/frozen/mic_long_v1.parquet
+drug: levofloxacin
+method: linear_interval
+mode: full
+params:
+  l2: 1
+release: true
+seed: 2
+species: Pseudomonas aeruginosa
+splits: data/splits/isolate_splits.csv

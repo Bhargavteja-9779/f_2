@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__cefoxitin abl_aft_genes_only seed=7 seconds=0.3 tuning_seconds=7.4

@@ -1,0 +1,1 @@
+Staphylococcus_aureus__oxacillin aft_hier_mono seed=3 seconds=0.3 tuning_seconds=9.2

@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__cefotaxime abl_aft_exactified seed=2 seconds=0.3 tuning_seconds=5.8

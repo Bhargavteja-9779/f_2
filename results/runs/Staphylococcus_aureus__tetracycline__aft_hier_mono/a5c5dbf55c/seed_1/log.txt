@@ -1,0 +1,1 @@
+Staphylococcus_aureus__tetracycline aft_hier_mono seed=1 seconds=0.2 tuning_seconds=3.9

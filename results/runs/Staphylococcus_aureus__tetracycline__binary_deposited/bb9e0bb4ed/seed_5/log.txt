@@ -1,0 +1,1 @@
+Staphylococcus_aureus__tetracycline binary_deposited seed=5 seconds=0.1 tuning_seconds=2.5

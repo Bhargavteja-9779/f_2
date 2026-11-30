@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__aztreonam reg_exact_hier seed=5 seconds=0.8 tuning_seconds=9.3
