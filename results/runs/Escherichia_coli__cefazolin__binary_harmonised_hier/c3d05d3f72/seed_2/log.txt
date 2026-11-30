@@ -1,0 +1,1 @@
+Escherichia_coli__cefazolin binary_harmonised_hier seed=2 seconds=0.8 tuning_seconds=27.5

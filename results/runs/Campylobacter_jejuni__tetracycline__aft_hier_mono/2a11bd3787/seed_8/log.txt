@@ -1,0 +1,1 @@
+Campylobacter_jejuni__tetracycline aft_hier_mono seed=8 seconds=1.2 tuning_seconds=12.3

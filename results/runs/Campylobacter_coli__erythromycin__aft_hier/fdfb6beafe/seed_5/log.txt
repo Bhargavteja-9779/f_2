@@ -1,0 +1,1 @@
+Campylobacter_coli__erythromycin aft_hier seed=5 seconds=0.8 tuning_seconds=7.7

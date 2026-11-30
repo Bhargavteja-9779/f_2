@@ -1,0 +1,1 @@
+Campylobacter_coli__erythromycin aft_hier_mono seed=2 seconds=1.0 tuning_seconds=5.3

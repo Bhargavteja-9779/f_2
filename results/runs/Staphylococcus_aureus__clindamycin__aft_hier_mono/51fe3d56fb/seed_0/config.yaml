@@ -1,0 +1,20 @@
+commit: fa0ae23d2329dde1f38f0f4e37d1d9256b7c4190
+config_hash: 51fe3d56fb
+data: data/frozen/mic_long_v1.parquet
+drug: clindamycin
+method: aft_hier_mono
+mode: full
+params:
+  colsample: 1.0
+  dist: normal
+  eta: 0.3
+  max_depth: 6
+  min_child_weight: 3
+  n_estimators: 100
+  reg_lambda: 10
+  scale: 1.5
+  subsample: 0.7
+release: true
+seed: 0
+species: Staphylococcus aureus
+splits: data/splits/isolate_splits.csv

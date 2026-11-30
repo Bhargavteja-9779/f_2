@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__levofloxacin aft_hier_mono seed=3 seconds=1.2 tuning_seconds=16.0

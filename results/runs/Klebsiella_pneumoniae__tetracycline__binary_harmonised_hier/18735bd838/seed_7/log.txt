@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__tetracycline binary_harmonised_hier seed=7 seconds=0.2 tuning_seconds=13.0

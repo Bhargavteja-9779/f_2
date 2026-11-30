@@ -7,7 +7,3 @@ __pycache__/
 .venv/
 
 
-# TEMPORARY while a release run is in progress (auto-committed with git add -f every 15 min); remove after run
-results/runs/
-results/release_A1_fresh.log
-results/release_A1_main.log

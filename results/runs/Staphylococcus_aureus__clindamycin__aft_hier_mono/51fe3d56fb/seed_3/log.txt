@@ -1,0 +1,1 @@
+Staphylococcus_aureus__clindamycin aft_hier_mono seed=3 seconds=0.3 tuning_seconds=10.8

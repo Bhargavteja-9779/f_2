@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__tobramycin aft_hier seed=5 seconds=0.3 tuning_seconds=10.7

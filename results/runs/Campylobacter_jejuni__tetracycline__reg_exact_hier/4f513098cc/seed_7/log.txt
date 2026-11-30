@@ -1,0 +1,1 @@
+Campylobacter_jejuni__tetracycline reg_exact_hier seed=7 seconds=0.3 tuning_seconds=9.9

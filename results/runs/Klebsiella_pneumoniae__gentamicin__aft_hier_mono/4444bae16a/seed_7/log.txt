@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__gentamicin aft_hier_mono seed=7 seconds=0.5 tuning_seconds=19.4

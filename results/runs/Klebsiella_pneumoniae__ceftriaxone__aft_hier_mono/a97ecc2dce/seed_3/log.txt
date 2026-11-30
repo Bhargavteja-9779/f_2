@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__ceftriaxone aft_hier_mono seed=3 seconds=0.9 tuning_seconds=23.5

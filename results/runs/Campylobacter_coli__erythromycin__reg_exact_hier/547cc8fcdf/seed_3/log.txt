@@ -1,0 +1,1 @@
+Campylobacter_coli__erythromycin reg_exact_hier seed=3 seconds=0.4 tuning_seconds=4.4
