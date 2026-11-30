@@ -173,3 +173,5 @@ timestamp_utc,commit,task,method,sets,reason
 2026-11-30T05:41:20+00:00,41ea9b7627366428812e3ae50cae745f13db7ed8,Escherichia_coli__cefoxitin,aft_xgb,locked_test+external_temporal,"prereg-v1 release run (resumed after thread fix)"
 2026-11-30T05:41:35+00:00,41ea9b7627366428812e3ae50cae745f13db7ed8,Escherichia_coli__chloramphenicol,multiclass_xgb,locked_test+external_temporal,"prereg-v1 release run (resumed after thread fix)"
 2026-11-30T05:41:43+00:00,41ea9b7627366428812e3ae50cae745f13db7ed8,Escherichia_coli__cefoxitin,binary_deposited,locked_test+external_temporal,"prereg-v1 release run (resumed after thread fix)"
+2026-11-30T08:39:37+00:00,2cfd66e0799c2a802182b518db0d605a85b6ab12,Escherichia_coli__chloramphenicol,multiclass_xgb,locked_test+external_temporal,"prereg-v1 release run (resumed after worker restart)"
+2026-11-30T08:39:39+00:00,2cfd66e0799c2a802182b518db0d605a85b6ab12,Escherichia_coli__cefoxitin,binary_deposited,locked_test+external_temporal,"prereg-v1 release run (resumed after worker restart)"
