@@ -436,3 +436,12 @@ Escherichia_coli__chloramphenicol binary_eucast2026 SKIPPED (labels unavailable 
 Escherichia_coli__cefoxitin aft_xgb 0s
 Escherichia_coli__cefoxitin reg_exact_xgb 0s
 Escherichia_coli__cefoxitin binary_deposited 3s
+Escherichia_coli__cefoxitin binary_harmonised 24s
+Escherichia_coli__cefoxitin amrfinder_rule 2s
+Escherichia_coli__cefoxitin majority 2s
+Escherichia_coli__cefoxitin abl_aft_drop_censored 23s
+Escherichia_coli__chloramphenicol multiclass_xgb 66s
+Escherichia_coli__cefoxitin abl_aft_exactified 40s
+Escherichia_coli__cefoxitin abl_aft_genes_only 39s
+Escherichia_coli__cefoxitin binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Escherichia_coli__cefoxitin linear_interval 108s

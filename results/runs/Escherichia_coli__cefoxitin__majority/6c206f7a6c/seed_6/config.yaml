@@ -1,0 +1,11 @@
+commit: d75ec989b632c292f46df2b77a0aa73f8520e317
+config_hash: 6c206f7a6c
+data: data/frozen/mic_long_v1.parquet
+drug: cefoxitin
+method: majority
+mode: full
+params: {}
+release: true
+seed: 6
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv
