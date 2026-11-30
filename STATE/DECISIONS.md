@@ -10,3 +10,6 @@
 - Reason: highest score (32/35); public data large (43.5k antibiograms with raw MICs); CPU-feasible; real gap per searches; strong fit to section Antimicrobials, Resistance and Chemotherapy.
 - Condition: abandon if the empirical share of legacy-interpreted MIC records is negligible.
 - Breakpoint source: AMR R package clinical_breakpoints (CLSI/EUCAST 2011–2026), pinned commit bcd1d06444fb059aea149820634447d36f69c681.
+
+## 2026-11-30T04:39:46Z — D2b: Empirical condition for C1 satisfied
+- Development-stage descriptive check (no models, no test set): 2.6% of 254,990 interpretable MIC-based calls disagree with CLSI/EUCAST 2026; pairs with revised breakpoints 5–48% (K. pneumoniae amikacin 27%, polymyxin B 42%, Campylobacter jejuni ciprofloxacin 48%, A. baumannii tobramycin 16%). Topic retained.
