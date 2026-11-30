@@ -10,3 +10,4 @@
 - 2026-11-30T04:51:33Z F.4 leakage audit generated (within-species submitter overlap 0; PDS cluster overlap locked_test 51.5%, external 14.9% → sensitivity analyses).
 - 2026-11-30T04:55:39Z E.6 gate (a) on planned study PASS (45 vs ref median 31; self-scored). Siblings rechecked (all plant science). topic-frozen.
 - 2026-11-30T05:00:30Z F.2 PREREGISTRATION.md written; run_all.py, models, rules, tests (11 pass), quick mode OK (~40 s).
+- 2026-11-30T08:39:39Z worker restart killed run at 1709 seed units; resumed.
