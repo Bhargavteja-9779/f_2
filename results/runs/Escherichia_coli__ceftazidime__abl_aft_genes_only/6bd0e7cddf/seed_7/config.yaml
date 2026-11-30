@@ -1,0 +1,20 @@
+commit: f85f782a35e401f0720c6b701f29b2006be889c0
+config_hash: 6bd0e7cddf
+data: data/frozen/mic_long_v1.parquet
+drug: ceftazidime
+method: abl_aft_genes_only
+mode: full
+params:
+  colsample: 0.8
+  dist: normal
+  eta: 0.1
+  max_depth: 4
+  min_child_weight: 1
+  n_estimators: 100
+  reg_lambda: 0.1
+  scale: 1.0
+  subsample: 0.7
+release: true
+seed: 7
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv
