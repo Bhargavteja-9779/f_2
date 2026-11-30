@@ -1,0 +1,31 @@
+{
+ "captions": {
+  "Figure 1": "Figure 1. Study overview. Public NCBI BioSample antibiograms were linked to AMRFinderPlus genotypes from NCBI Pathogen Detection, frozen, and split by submitting laboratory (locked test) and submission date (external temporal set). Interval-censored accelerated-failure-time (AFT) models of the latent MIC were trained and re-interpreted under CLSI 2020, CLSI 2026 and EUCAST 2026 breakpoints.",
+  "Figure 2": "Figure 2. Public genome\u2013MIC data are mostly censored and inconsistently interpreted. (A) Share of MIC records that are exact, censored at the lowest tested concentration, or censored at the highest, by species. (B) Distinct lower panel limits per analysed species\u2013drug task. (C) Share of deposited CLSI calls that disagree with the same-standard CLSI 2026 re-interpretation, for the twelve most affected tasks (tasks with at least 200 comparable records). Overall disagreement 2.7% of 249,167 comparable calls.",
+  "Figure 3": "Figure 3. Per-task differences in balanced accuracy on held-out laboratories (CLSI 2026). (A) Pre-registered v1: the AFT model with determinant features minus each comparator, 53 tasks. (B) Amendment A1: the AFT model with catalogue-hierarchical features minus each comparator, 16 fresh tasks never previously evaluated. Each point is one task; orange bars are medians; numbers are win/loss counts.",
+  "Figure 4": "Figure 4. The gain from modelling censoring scales with right-censoring. Per-task difference in balanced accuracy between the censored likelihood and censored-as-exact regression, against the share of right-censored (> x) training MICs, with determinant features (A) and hierarchical features (B). Spearman \u03c1 and p in the legend.",
+  "Figure 5": "Figure 5. Breakpoint portability on the locked test. Balanced accuracy of the AFT model re-thresholded to the target edition, compared with binary classifiers trained on the source or target edition, for three breakpoint-change scenarios (tasks with a changed breakpoint). Black bars are medians.",
+  "Figure 6": "Figure 6. Error analysis and determinant contributions. (A) Categorical error rate of the AFT models by distance between observed MIC and the susceptible breakpoint. (B) Mean absolute TreeSHAP contribution (log2 MIC units) of the top features of the hierarchical model for Klebsiella pneumoniae with levofloxacin; blue marks features whose catalogue subclass covers the drug.",
+  "Figure 7": "Figure 7. Learning curve over training laboratories. Mean balanced accuracy on the locked test (\u00b1 95% confidence interval across tasks) as a function of the fraction of training submitter groups used."
+ },
+ "front": {
+  "article_type": "Original Research",
+  "running_title": "Censoring-aware genome-to-MIC prediction",
+  "authors": "[Author One]1, [Author Two]2*",
+  "affiliations": [
+   "1 [Department, Institution, City, Country]",
+   "2 [Department, Institution, City, Country]"
+  ],
+  "correspondence": "* Correspondence: [Corresponding Author], [email@institution.edu]",
+  "keywords": "antimicrobial resistance, minimum inhibitory concentration, machine learning, whole-genome sequencing, clinical breakpoints, censored data, genomic surveillance"
+ },
+ "back": {
+  "Data Availability Statement": "The datasets analysed for this study are publicly available: antibiograms and genotypes from NCBI BioSample and NCBI Pathogen Detection (https://www.ncbi.nlm.nih.gov/pathogens/), and clinical breakpoints from the AMR R package. All code, the frozen analysis dataset, split files, configuration hashes, per-seed results and the test-access log are available at [REPOSITORY URL] and archived at [Zenodo DOI].",
+  "Ethics Statement": "This study used only publicly available, de-identified bacterial isolate data deposited in NCBI archives. No new human or animal data were collected and no ethical approval was required.",
+  "Author Contributions": "[CRediT roles by author initials, e.g. AO: conceptualization, methodology, software, formal analysis, writing \u2013 original draft. AT: supervision, writing \u2013 review and editing. All authors approved the submitted version.]",
+  "Funding": "[Funding sources and grant numbers, or: The authors declare that no funds, grants, or other support were received during the preparation of this manuscript.]",
+  "Conflict of Interest": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
+  "Generative AI Statement": "The authors declare that generative AI was used in the preparation of this manuscript. An autonomous research agent built on Anthropic's Claude (Claude Opus, Anthropic; accessed via the Claude Code environment, 2026) was used to assemble and analyse the public datasets, implement and run the models and statistical analyses, generate the figures and tables from the results files, and draft the text. All datasets, code, numerical results, figures and citations were verified by the authors against the primary sources and the machine-generated results files, and the authors take full responsibility for the content of the article.",
+  "Acknowledgments": "The authors thank the laboratories and surveillance programmes that deposit antimicrobial susceptibility data in public archives, and the maintainers of NCBI Pathogen Detection, AMRFinderPlus and the AMR R package."
+ }
+}
