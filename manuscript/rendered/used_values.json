@@ -5,7 +5,7 @@
 "{{data.n_dropped_dups}}": "1380",
 "{{data.n_records}}": "419410",
 "{{data.n_isolates}}": "30475",
-"{{access::n_lines|,}}": "1,186",
+"{{access::n_lines|,}}": "1,341",
 "{{access::n_release_invocations}}": "6",
 "{{tasks::n_fresh_pa}}": "6",
 "{{data::n_records|,}}": "419,410",
