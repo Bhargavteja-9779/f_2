@@ -1,0 +1,11 @@
+commit: 645af163d16c352dcd1c6bd569ae75787831be9e
+config_hash: 2483ebf62d
+data: data/frozen/mic_long_v1.parquet
+drug: tetracycline
+method: amrfinder_rule
+mode: full
+params: {}
+release: true
+seed: 8
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv
