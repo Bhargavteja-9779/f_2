@@ -1,0 +1,18 @@
+commit: 1526dab154e86fbf77a608f01a510c8c4b8637e9
+config_hash: 88688197e4
+data: data/frozen/mic_long_v1.parquet
+drug: tetracycline
+method: reg_exact_xgb
+mode: full
+params:
+  colsample: 0.8
+  eta: 0.1
+  max_depth: 2
+  min_child_weight: 3
+  n_estimators: 100
+  reg_lambda: 0.1
+  subsample: 0.7
+release: true
+seed: 0
+species: Campylobacter jejuni
+splits: data/splits/isolate_splits.csv

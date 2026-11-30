@@ -1,0 +1,1 @@
+Campylobacter_jejuni__ciprofloxacin aft_xgb seed=0 seconds=0.6 tuning_seconds=9.2

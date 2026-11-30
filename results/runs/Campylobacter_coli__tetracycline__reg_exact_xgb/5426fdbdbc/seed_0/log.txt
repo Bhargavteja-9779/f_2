@@ -1,0 +1,1 @@
+Campylobacter_coli__tetracycline reg_exact_xgb seed=0 seconds=0.2 tuning_seconds=2.7

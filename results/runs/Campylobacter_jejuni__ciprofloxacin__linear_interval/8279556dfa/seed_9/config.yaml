@@ -1,0 +1,12 @@
+commit: 1526dab154e86fbf77a608f01a510c8c4b8637e9
+config_hash: 8279556dfa
+data: data/frozen/mic_long_v1.parquet
+drug: ciprofloxacin
+method: linear_interval
+mode: full
+params:
+  l2: 0.01
+release: true
+seed: 9
+species: Campylobacter jejuni
+splits: data/splits/isolate_splits.csv

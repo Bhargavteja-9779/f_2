@@ -1,0 +1,1 @@
+Campylobacter_jejuni__ciprofloxacin amrfinder_rule seed=0 seconds=0.1 tuning_seconds=0.0

@@ -1,0 +1,1 @@
+Escherichia_coli__piperacillin-tazobactam abl_aft_exactified seed=5 seconds=1.1 tuning_seconds=22.7

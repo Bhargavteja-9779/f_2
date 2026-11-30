@@ -1,0 +1,1 @@
+Escherichia_coli__cefepime amrfinder_rule seed=2 seconds=0.2 tuning_seconds=0.0

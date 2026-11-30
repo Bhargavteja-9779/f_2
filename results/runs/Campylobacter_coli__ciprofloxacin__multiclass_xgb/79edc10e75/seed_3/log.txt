@@ -1,0 +1,1 @@
+Campylobacter_coli__ciprofloxacin multiclass_xgb seed=3 seconds=2.0 tuning_seconds=21.1

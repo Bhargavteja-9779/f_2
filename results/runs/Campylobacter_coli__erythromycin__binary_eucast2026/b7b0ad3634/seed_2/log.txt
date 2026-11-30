@@ -1,0 +1,1 @@
+Campylobacter_coli__erythromycin binary_eucast2026 seed=2 seconds=0.2 tuning_seconds=2.1

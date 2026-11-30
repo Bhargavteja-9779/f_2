@@ -1,0 +1,1 @@
+Escherichia_coli__piperacillin-tazobactam abl_aft_genes_only seed=0 seconds=1.3 tuning_seconds=18.0

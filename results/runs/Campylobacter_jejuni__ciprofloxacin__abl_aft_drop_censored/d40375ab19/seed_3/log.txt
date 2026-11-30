@@ -1,0 +1,1 @@
+Campylobacter_jejuni__ciprofloxacin abl_aft_drop_censored seed=3 seconds=0.7 tuning_seconds=10.8

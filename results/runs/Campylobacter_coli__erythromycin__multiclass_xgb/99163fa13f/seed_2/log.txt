@@ -1,0 +1,1 @@
+Campylobacter_coli__erythromycin multiclass_xgb seed=2 seconds=0.9 tuning_seconds=18.6

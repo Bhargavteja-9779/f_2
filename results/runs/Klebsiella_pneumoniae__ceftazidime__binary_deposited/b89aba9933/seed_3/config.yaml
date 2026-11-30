@@ -1,0 +1,18 @@
+commit: 1526dab154e86fbf77a608f01a510c8c4b8637e9
+config_hash: b89aba9933
+data: data/frozen/mic_long_v1.parquet
+drug: ceftazidime
+method: binary_deposited
+mode: full
+params:
+  colsample: 0.5
+  eta: 0.03
+  max_depth: 6
+  min_child_weight: 3
+  n_estimators: 600
+  reg_lambda: 10
+  subsample: 0.9
+release: true
+seed: 3
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

@@ -1,0 +1,1 @@
+Campylobacter_coli__erythromycin binary_harmonised seed=0 seconds=0.1 tuning_seconds=2.5

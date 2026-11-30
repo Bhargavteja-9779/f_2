@@ -1,0 +1,20 @@
+commit: 1526dab154e86fbf77a608f01a510c8c4b8637e9
+config_hash: ffcf783c48
+data: data/frozen/mic_long_v1.parquet
+drug: cefepime
+method: aft_xgb
+mode: full
+params:
+  colsample: 0.8
+  dist: normal
+  eta: 0.3
+  max_depth: 3
+  min_child_weight: 10
+  n_estimators: 100
+  reg_lambda: 1
+  scale: 0.5
+  subsample: 0.7
+release: true
+seed: 6
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv
