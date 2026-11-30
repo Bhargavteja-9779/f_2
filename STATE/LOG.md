@@ -7,3 +7,4 @@
 - 2026-11-30T04:39:46Z Empirical check C1: 254,990 interpretable MIC records (26,696 isolates); 2.6% deposited calls disagree with current edition; affected pairs 5–48% (scripts/empirical_check.py). Condition satisfied. PD genotype download started.
 - 2026-11-30T04:43:14Z Genotypes linked: 32,041 isolates (8 taxgroups, PD versions in data/derived/pd_versions.json). Censoring: 58.4% of 431,961 genome-linked MIC records; up to 10 distinct lower panel limits per drug.
 - 2026-11-30T04:45:40Z E.4 matrix (53 verified papers) + synthesis; E.5 novelty map written.
+- 2026-11-30T04:51:33Z F.4 leakage audit generated (within-species submitter overlap 0; PDS cluster overlap locked_test 51.5%, external 14.9% → sensitivity analyses).
