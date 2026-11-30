@@ -1,0 +1,20 @@
+commit: 60b2370a09ca0d4b2ef4bbb27a64bd8c71f3382f
+config_hash: fb9e47e39e
+data: data/frozen/mic_long_v1.parquet
+drug: cefotaxime
+method: aft_xgb
+mode: full
+params:
+  colsample: 0.5
+  dist: logistic
+  eta: 0.1
+  max_depth: 4
+  min_child_weight: 10
+  n_estimators: 300
+  reg_lambda: 1
+  scale: 1.5
+  subsample: 0.9
+release: true
+seed: 8
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv

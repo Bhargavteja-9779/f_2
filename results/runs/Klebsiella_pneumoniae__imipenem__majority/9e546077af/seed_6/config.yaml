@@ -1,0 +1,11 @@
+commit: 60b2370a09ca0d4b2ef4bbb27a64bd8c71f3382f
+config_hash: 9e546077af
+data: data/frozen/mic_long_v1.parquet
+drug: imipenem
+method: majority
+mode: full
+params: {}
+release: true
+seed: 6
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

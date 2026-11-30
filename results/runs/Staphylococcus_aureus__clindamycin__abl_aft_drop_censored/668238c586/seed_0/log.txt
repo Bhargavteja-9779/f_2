@@ -1,0 +1,1 @@
+Staphylococcus_aureus__clindamycin abl_aft_drop_censored seed=0 seconds=0.1 tuning_seconds=2.3

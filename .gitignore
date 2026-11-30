@@ -6,7 +6,3 @@ __pycache__/
 *.egg-info/
 .venv/
 
-# TEMPORARY while the release run is in progress (auto-committed with git add -f every 15 min); remove after run
-results/runs/
-results/release_v1.log
-results/test_access_log.csv

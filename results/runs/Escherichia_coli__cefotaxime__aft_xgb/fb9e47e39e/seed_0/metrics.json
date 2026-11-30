@@ -1,0 +1,130 @@
+{
+ "locked_test": {
+  "CLSI 2026": {
+   "bacc": 0.5,
+   "sens": 1.0,
+   "spec": 0.0,
+   "vme": 0.0,
+   "me": 1.0,
+   "accuracy": 0.7424242424242424,
+   "brier": 0.19874444761626686,
+   "n": 330,
+   "ece": 0.14789149802823554,
+   "n_indeterminate": 0
+  },
+  "CLSI 2020": {
+   "bacc": 0.5,
+   "sens": 1.0,
+   "spec": 0.0,
+   "vme": 0.0,
+   "me": 1.0,
+   "accuracy": 0.7424242424242424,
+   "brier": 0.19874444761626686,
+   "n": 330,
+   "ece": 0.14789149802823554,
+   "n_indeterminate": 0
+  },
+  "EA": {
+   "ea_interval": 0.3484848484848485,
+   "n": 330,
+   "ea_exact": 0.34513274336283184,
+   "n_exact": 113
+  }
+ },
+ "locked_test_cluster_disjoint": {
+  "CLSI 2026": {
+   "bacc": 0.5,
+   "sens": 1.0,
+   "spec": 0.0,
+   "vme": 0.0,
+   "me": 1.0,
+   "accuracy": 0.7348242811501597,
+   "brier": 0.20382456143829797,
+   "n": 313,
+   "ece": 0.154214244871137,
+   "n_indeterminate": 0
+  },
+  "CLSI 2020": {
+   "bacc": 0.5,
+   "sens": 1.0,
+   "spec": 0.0,
+   "vme": 0.0,
+   "me": 1.0,
+   "accuracy": 0.7348242811501597,
+   "brier": 0.20382456143829797,
+   "n": 313,
+   "ece": 0.154214244871137,
+   "n_indeterminate": 0
+  },
+  "EA": {
+   "ea_interval": 0.33226837060702874,
+   "n": 313,
+   "ea_exact": 0.34513274336283184,
+   "n_exact": 113
+  }
+ },
+ "external_temporal": {
+  "CLSI 2026": {
+   "bacc": 0.5,
+   "sens": 1.0,
+   "spec": 0.0,
+   "vme": 0.0,
+   "me": 1.0,
+   "accuracy": 0.1509433962264151,
+   "brier": 0.7234919545280252,
+   "n": 159,
+   "ece": 0.7729536679011988,
+   "n_indeterminate": 0
+  },
+  "CLSI 2020": {
+   "bacc": 0.5,
+   "sens": 1.0,
+   "spec": 0.0,
+   "vme": 0.0,
+   "me": 1.0,
+   "accuracy": 0.1509433962264151,
+   "brier": 0.7234919545280252,
+   "n": 159,
+   "ece": 0.7729536679011988,
+   "n_indeterminate": 0
+  },
+  "EA": {
+   "ea_interval": 0.08176100628930817,
+   "n": 159,
+   "ea_exact": 0.0,
+   "n_exact": 11
+  }
+ },
+ "external_temporal_cluster_disjoint": {
+  "CLSI 2026": {
+   "bacc": 0.5,
+   "sens": 1.0,
+   "spec": 0.0,
+   "vme": 0.0,
+   "me": 1.0,
+   "accuracy": 0.14556962025316456,
+   "brier": 0.7280666993611893,
+   "n": 158,
+   "ece": 0.7780110981766512,
+   "n_indeterminate": 0
+  },
+  "CLSI 2020": {
+   "bacc": 0.5,
+   "sens": 1.0,
+   "spec": 0.0,
+   "vme": 0.0,
+   "me": 1.0,
+   "accuracy": 0.14556962025316456,
+   "brier": 0.7280666993611893,
+   "n": 158,
+   "ece": 0.7780110981766512,
+   "n_indeterminate": 0
+  },
+  "EA": {
+   "ea_interval": 0.08227848101265822,
+   "n": 158,
+   "ea_exact": 0.0,
+   "n_exact": 10
+  }
+ }
+}

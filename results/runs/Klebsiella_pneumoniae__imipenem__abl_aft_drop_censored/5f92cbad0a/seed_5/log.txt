@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__imipenem abl_aft_drop_censored seed=5 seconds=0.8 tuning_seconds=5.3

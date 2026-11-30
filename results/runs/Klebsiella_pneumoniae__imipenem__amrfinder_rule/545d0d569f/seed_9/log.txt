@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__imipenem amrfinder_rule seed=9 seconds=0.1 tuning_seconds=0.0

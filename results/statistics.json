@@ -1,0 +1,1781 @@
+{
+ "RQ2_locked_test_bacc": {
+  "family": "RQ2",
+  "eval_set": "locked_test",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 53,
+    "mean_prop": 0.874991959324745,
+    "mean_comp": 0.8358216441794966,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.0007658899034159727,
+     0.007655330750466427
+    ],
+    "ci_one_sided_975_lower": -0.0007658899034159727,
+    "wins": 26,
+    "losses": 21,
+    "p_raw": 0.06253828816966057,
+    "rank_biserial": 0.2669461914744934,
+    "p_holm": 0.06253828816966057,
+    "significant": false
+   },
+   {
+    "comparator": "abl_aft_exactified",
+    "n_tasks": 53,
+    "mean_prop": 0.874991959324745,
+    "mean_comp": 0.8362672479379961,
+    "median_diff": 0.0007194244604318278,
+    "ci95": [
+     -0.00048076923076911804,
+     0.009648692409597093
+    ],
+    "ci_one_sided_975_lower": -0.00048076923076911804,
+    "wins": 28,
+    "losses": 20,
+    "p_raw": 0.030454295345897497,
+    "rank_biserial": 0.3228511530398323,
+    "p_holm": 0.060908590691794995,
+    "significant": false
+   },
+   {
+    "comparator": "abl_aft_drop_censored",
+    "n_tasks": 53,
+    "mean_prop": 0.874991959324745,
+    "mean_comp": 0.6844258583441004,
+    "median_diff": 0.13624503686897338,
+    "ci95": [
+     0.07247967479674788,
+     0.2406882591093117
+    ],
+    "ci_one_sided_975_lower": 0.07247967479674788,
+    "wins": 43,
+    "losses": 5,
+    "p_raw": 6.046697963475226e-09,
+    "rank_biserial": 0.9252271139063591,
+    "p_holm": 1.814009389042568e-08,
+    "significant": true
+   }
+  ]
+ },
+ "RQ2_locked_test_EA": {
+  "family": "RQ2-EA",
+  "eval_set": "locked_test",
+  "edition": "EA",
+  "metric": "ea_interval",
+  "results": [
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 53,
+    "mean_prop": 0.835987095314657,
+    "mean_comp": 0.810667737731877,
+    "median_diff": 0.0037014925373133334,
+    "ci95": [
+     -0.001549529607083655,
+     0.023040152963671234
+    ],
+    "ci_one_sided_975_lower": -0.001549529607083655,
+    "wins": 31,
+    "losses": 22,
+    "p_raw": 0.05416979750789815,
+    "rank_biserial": 0.3039832285115304,
+    "p_holm": 0.1389571523204786,
+    "significant": false
+   },
+   {
+    "comparator": "abl_aft_exactified",
+    "n_tasks": 53,
+    "mean_prop": 0.835987095314657,
+    "mean_comp": 0.812014533011508,
+    "median_diff": 0.004276615104640613,
+    "ci95": [
+     -0.0007163703900238128,
+     0.024858757062146852
+    ],
+    "ci_one_sided_975_lower": -0.0007163703900238128,
+    "wins": 32,
+    "losses": 21,
+    "p_raw": 0.03473928808011965,
+    "rank_biserial": 0.3333333333333333,
+    "p_holm": 0.1389571523204786,
+    "significant": false
+   },
+   {
+    "comparator": "abl_aft_drop_censored",
+    "n_tasks": 53,
+    "mean_prop": 0.835987095314657,
+    "mean_comp": 0.5877206244279355,
+    "median_diff": 0.20029069767441876,
+    "ci95": [
+     0.14113402061855673,
+     0.27561643835616445
+    ],
+    "ci_one_sided_975_lower": 0.14113402061855673,
+    "wins": 47,
+    "losses": 6,
+    "p_raw": 6.867442957786626e-09,
+    "rank_biserial": 0.9147449336128581,
+    "p_holm": 3.433721478893313e-08,
+    "significant": true
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 53,
+    "mean_prop": 0.835987095314657,
+    "mean_comp": 0.8149796966195131,
+    "median_diff": 0.015372424722662537,
+    "ci95": [
+     -0.00519402985074624,
+     0.027487684729063933
+    ],
+    "ci_one_sided_975_lower": -0.00519402985074624,
+    "wins": 32,
+    "losses": 21,
+    "p_raw": 0.04218307557009955,
+    "rank_biserial": 0.32075471698113206,
+    "p_holm": 0.1389571523204786,
+    "significant": false
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 53,
+    "mean_prop": 0.835987095314657,
+    "mean_comp": 0.844250949126258,
+    "median_diff": -0.001136363636363602,
+    "ci95": [
+     -0.008139534883720989,
+     0.0033057851239668423
+    ],
+    "ci_one_sided_975_lower": -0.008139534883720989,
+    "wins": 25,
+    "losses": 28,
+    "p_raw": 0.2407992895827087,
+    "rank_biserial": -0.18518518518518517,
+    "p_holm": 0.2407992895827087,
+    "significant": false
+   }
+  ]
+ },
+ "RQ4_locked_test_bacc": {
+  "family": "RQ4",
+  "eval_set": "locked_test",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 53,
+    "mean_prop": 0.874991959324745,
+    "mean_comp": 0.8358216441794966,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.0007658899034159727,
+     0.007655330750466427
+    ],
+    "ci_one_sided_975_lower": -0.0007658899034159727,
+    "wins": 26,
+    "losses": 21,
+    "p_raw": 0.06253828816966057,
+    "rank_biserial": 0.2669461914744934,
+    "p_holm": 0.31269144084830286,
+    "significant": false
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 53,
+    "mean_prop": 0.874991959324745,
+    "mean_comp": 0.8513031700294352,
+    "median_diff": 0.0007044495170799303,
+    "ci95": [
+     0.0,
+     0.0067708333333333925
+    ],
+    "ci_one_sided_975_lower": 0.0,
+    "wins": 29,
+    "losses": 19,
+    "p_raw": 0.050112772905400185,
+    "rank_biserial": 0.3018867924528302,
+    "p_holm": 0.30067663743240114,
+    "significant": false
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 53,
+    "mean_prop": 0.874991959324745,
+    "mean_comp": 0.8691791853236323,
+    "median_diff": 0.00020810685285277408,
+    "ci95": [
+     -0.0007721494109761418,
+     0.0075433038828178756
+    ],
+    "ci_one_sided_975_lower": -0.0007721494109761418,
+    "wins": 27,
+    "losses": 21,
+    "p_raw": 0.3506415550296669,
+    "rank_biserial": 0.14814814814814814,
+    "p_holm": 0.6774333876840005,
+    "significant": false
+   },
+   {
+    "comparator": "binary_deposited",
+    "n_tasks": 52,
+    "mean_prop": 0.8765126991446965,
+    "mean_comp": 0.8629749045736322,
+    "median_diff": 0.0018048534913516767,
+    "ci95": [
+     -0.0003915781188508771,
+     0.00738653572215664
+    ],
+    "ci_one_sided_975_lower": -0.0003915781188508771,
+    "wins": 27,
+    "losses": 19,
+    "p_raw": 0.1001207023196463,
+    "rank_biserial": 0.2532656023222061,
+    "p_holm": 0.4004828092785852,
+    "significant": false
+   },
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 53,
+    "mean_prop": 0.874991959324745,
+    "mean_comp": 0.8578375554315016,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.0012674409852568846,
+     0.0038596491228071184
+    ],
+    "ci_one_sided_975_lower": -0.0012674409852568846,
+    "wins": 26,
+    "losses": 23,
+    "p_raw": 0.2631100017818627,
+    "rank_biserial": 0.16561844863731656,
+    "p_holm": 0.6774333876840005,
+    "significant": false
+   },
+   {
+    "comparator": "amrfinder_rule",
+    "n_tasks": 53,
+    "mean_prop": 0.874991959324745,
+    "mean_comp": 0.8449355815347901,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.006013956416044297,
+     0.02556233062330615
+    ],
+    "ci_one_sided_975_lower": -0.006013956416044297,
+    "wins": 26,
+    "losses": 26,
+    "p_raw": 0.22581112922800017,
+    "rank_biserial": 0.18588399720475193,
+    "p_holm": 0.6774333876840005,
+    "significant": false
+   },
+   {
+    "comparator": "majority",
+    "n_tasks": 53,
+    "mean_prop": 0.874991959324745,
+    "mean_comp": 0.5,
+    "median_diff": 0.4046806451612903,
+    "ci95": [
+     0.3810558711479277,
+     0.43250338962159485
+    ],
+    "ci_one_sided_975_lower": 0.3810558711479277,
+    "wins": 51,
+    "losses": 1,
+    "p_raw": 3.7149102960965286e-10,
+    "rank_biserial": 0.9965059399021663,
+    "p_holm": 2.60043720726757e-09,
+    "significant": true
+   }
+  ]
+ },
+ "ABL_locked_test_bacc": {
+  "family": "ablation",
+  "eval_set": "locked_test",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "abl_aft_genes_only",
+    "n_tasks": 53,
+    "mean_prop": 0.874991959324745,
+    "mean_comp": 0.8273405835538116,
+    "median_diff": 0.004561822546618299,
+    "ci95": [
+     0.0,
+     0.0230434782608695
+    ],
+    "ci_one_sided_975_lower": 0.0,
+    "wins": 33,
+    "losses": 18,
+    "p_raw": 0.002464798362451058,
+    "rank_biserial": 0.4723969252271139,
+    "p_holm": 0.002464798362451058,
+    "significant": true
+   }
+  ]
+ },
+ "RQ3_locked_test_clsi2020_to_2026": {
+  "family": "RQ3",
+  "eval_set": "locked_test",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_clsi2020",
+    "n_tasks": 11,
+    "mean_prop": 0.8598881081805693,
+    "mean_comp": 0.8261457983565511,
+    "median_diff": 0.00985151342090218,
+    "ci95": [
+     -0.008202884259830068,
+     0.0968493404226679
+    ],
+    "ci_one_sided_975_lower": -0.008202884259830068,
+    "wins": 7,
+    "losses": 3,
+    "p_raw": 0.130859375,
+    "rank_biserial": 0.5303030303030303,
+    "p_holm": 0.26171875,
+    "significant": false
+   },
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 11,
+    "mean_prop": 0.8598881081805693,
+    "mean_comp": 0.8524416072364367,
+    "median_diff": -0.00029651270966690735,
+    "ci95": [
+     -0.013519924098671643,
+     0.03010752688172036
+    ],
+    "ci_one_sided_975_lower": -0.013519924098671643,
+    "wins": 5,
+    "losses": 6,
+    "p_raw": 0.7001953125,
+    "rank_biserial": 0.15151515151515152,
+    "p_holm": 0.7001953125,
+    "significant": false
+   }
+  ]
+ },
+ "RQ3_locked_test_clsi2026_to_eucast2026": {
+  "family": "RQ3",
+  "eval_set": "locked_test",
+  "edition": "EUCAST 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 18,
+    "mean_prop": 0.8549753828968093,
+    "mean_comp": 0.836792002879823,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.016000000000000014,
+     0.05028857872874465
+    ],
+    "ci_one_sided_975_lower": -0.016000000000000014,
+    "wins": 8,
+    "losses": 8,
+    "p_raw": 0.6050949464540121,
+    "rank_biserial": 0.11695906432748537,
+    "p_holm": 0.6050949464540121,
+    "significant": false
+   },
+   {
+    "comparator": "binary_eucast2026",
+    "n_tasks": 18,
+    "mean_prop": 0.8549753828968093,
+    "mean_comp": 0.7871875764386773,
+    "median_diff": 0.005177101134068607,
+    "ci95": [
+     -0.012483282674772056,
+     0.09426556991774404
+    ],
+    "ci_one_sided_975_lower": -0.012483282674772056,
+    "wins": 9,
+    "losses": 7,
+    "p_raw": 0.08793560714236243,
+    "rank_biserial": 0.4093567251461988,
+    "p_holm": 0.17587121428472485,
+    "significant": false
+   }
+  ]
+ },
+ "RQ3_locked_test_eucast2026_to_clsi2026": {
+  "family": "RQ3",
+  "eval_set": "locked_test",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_eucast2026",
+    "n_tasks": 18,
+    "mean_prop": 0.8615684614745462,
+    "mean_comp": 0.7860689231020765,
+    "median_diff": 0.012253886271193282,
+    "ci95": [
+     -0.007906413924548994,
+     0.12914570921793078
+    ],
+    "ci_one_sided_975_lower": -0.007906413924548994,
+    "wins": 10,
+    "losses": 6,
+    "p_raw": 0.038607051842430073,
+    "rank_biserial": 0.5146198830409356,
+    "p_holm": 0.038607051842430073,
+    "significant": true
+   }
+  ]
+ },
+ "RQ3_tasks": {
+  "clsi2020_vs_2026_differ": [
+   "Escherichia_coli__gentamicin",
+   "Salmonella_enterica__gentamicin",
+   "Escherichia_coli__amikacin",
+   "Escherichia_coli__piperacillin-tazobactam",
+   "Escherichia_coli__tobramycin",
+   "Klebsiella_pneumoniae__piperacillin-tazobactam",
+   "Klebsiella_pneumoniae__gentamicin",
+   "Klebsiella_pneumoniae__amikacin",
+   "Acinetobacter_baumannii__gentamicin",
+   "Acinetobacter_baumannii__amikacin",
+   "Klebsiella_pneumoniae__tobramycin"
+  ],
+  "clsi2026_vs_eucast2026_differ": [
+   "Escherichia_coli__trimethoprim-sulfamethoxazole",
+   "Escherichia_coli__ceftazidime",
+   "Escherichia_coli__piperacillin-tazobactam",
+   "Escherichia_coli__cefepime",
+   "Escherichia_coli__levofloxacin",
+   "Escherichia_coli__aztreonam",
+   "Campylobacter_jejuni__ciprofloxacin",
+   "Campylobacter_jejuni__tetracycline",
+   "Klebsiella_pneumoniae__ceftazidime",
+   "Campylobacter_coli__ciprofloxacin",
+   "Campylobacter_coli__erythromycin",
+   "Campylobacter_coli__tetracycline",
+   "Klebsiella_pneumoniae__piperacillin-tazobactam",
+   "Acinetobacter_baumannii__ciprofloxacin",
+   "Acinetobacter_baumannii__imipenem",
+   "Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole",
+   "Klebsiella_pneumoniae__ertapenem",
+   "Klebsiella_pneumoniae__cefepime",
+   "Klebsiella_pneumoniae__levofloxacin",
+   "Klebsiella_pneumoniae__imipenem",
+   "Staphylococcus_aureus__clindamycin"
+  ]
+ },
+ "RQ2_external_temporal_bacc": {
+  "family": "RQ2",
+  "eval_set": "external_temporal",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 50,
+    "mean_prop": 0.8335503499624434,
+    "mean_comp": 0.7966515121717848,
+    "median_diff": 0.003088327030288718,
+    "ci95": [
+     0.0,
+     0.01783602150537633
+    ],
+    "ci_one_sided_975_lower": 0.0,
+    "wins": 27,
+    "losses": 13,
+    "p_raw": 0.01934652552640764,
+    "rank_biserial": 0.3827450980392157,
+    "p_holm": 0.01934652552640764,
+    "significant": true
+   },
+   {
+    "comparator": "abl_aft_exactified",
+    "n_tasks": 50,
+    "mean_prop": 0.8335503499624434,
+    "mean_comp": 0.7891783449162132,
+    "median_diff": 0.002345366438642249,
+    "ci95": [
+     0.0,
+     0.023254129237902155
+    ],
+    "ci_one_sided_975_lower": 0.0,
+    "wins": 28,
+    "losses": 12,
+    "p_raw": 0.007182556267971193,
+    "rank_biserial": 0.4392156862745098,
+    "p_holm": 0.014365112535942385,
+    "significant": true
+   },
+   {
+    "comparator": "abl_aft_drop_censored",
+    "n_tasks": 50,
+    "mean_prop": 0.8335503499624434,
+    "mean_comp": 0.6419612133856926,
+    "median_diff": 0.17495792089526768,
+    "ci95": [
+     0.11254986424161034,
+     0.29206593927893737
+    ],
+    "ci_one_sided_975_lower": 0.11254986424161034,
+    "wins": 43,
+    "losses": 2,
+    "p_raw": 1.2368336148260599e-08,
+    "rank_biserial": 0.952156862745098,
+    "p_holm": 3.7105008444781795e-08,
+    "significant": true
+   }
+  ]
+ },
+ "RQ2_external_temporal_EA": {
+  "family": "RQ2-EA",
+  "eval_set": "external_temporal",
+  "edition": "EA",
+  "metric": "ea_interval",
+  "results": [
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 51,
+    "mean_prop": 0.7514402610435212,
+    "mean_comp": 0.7070139755265016,
+    "median_diff": 0.02640000000000009,
+    "ci95": [
+     0.002023121387283333,
+     0.05127272727272725
+    ],
+    "ci_one_sided_975_lower": 0.002023121387283333,
+    "wins": 33,
+    "losses": 14,
+    "p_raw": 0.005384092376061339,
+    "rank_biserial": 0.4539969834087481,
+    "p_holm": 0.021536369504245357,
+    "significant": true
+   },
+   {
+    "comparator": "abl_aft_exactified",
+    "n_tasks": 51,
+    "mean_prop": 0.7514402610435212,
+    "mean_comp": 0.7047073964579604,
+    "median_diff": 0.011956521739130421,
+    "ci95": [
+     0.0003076923076923421,
+     0.030933333333333368
+    ],
+    "ci_one_sided_975_lower": 0.0003076923076923421,
+    "wins": 33,
+    "losses": 16,
+    "p_raw": 0.01201539412868495,
+    "rank_biserial": 0.40648567119155354,
+    "p_holm": 0.03604618238605485,
+    "significant": true
+   },
+   {
+    "comparator": "abl_aft_drop_censored",
+    "n_tasks": 51,
+    "mean_prop": 0.7514402610435212,
+    "mean_comp": 0.4386631196900322,
+    "median_diff": 0.2505747126436782,
+    "ci95": [
+     0.17837837837837833,
+     0.44
+    ],
+    "ci_one_sided_975_lower": 0.17837837837837833,
+    "wins": 44,
+    "losses": 4,
+    "p_raw": 6.046697963475226e-09,
+    "rank_biserial": 0.9457013574660633,
+    "p_holm": 3.023348981737613e-08,
+    "significant": true
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 51,
+    "mean_prop": 0.7514402610435212,
+    "mean_comp": 0.7190142895122611,
+    "median_diff": -0.00036900369003678435,
+    "ci95": [
+     -0.018918918918918948,
+     0.019230769230769273
+    ],
+    "ci_one_sided_975_lower": -0.018918918918918948,
+    "wins": 23,
+    "losses": 26,
+    "p_raw": 0.5606227671812862,
+    "rank_biserial": 0.083710407239819,
+    "p_holm": 1.0,
+    "significant": false
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 51,
+    "mean_prop": 0.7514402610435212,
+    "mean_comp": 0.753982066005464,
+    "median_diff": 0.0020618556701030855,
+    "ci95": [
+     -0.0029333333333332323,
+     0.0223853211009174
+    ],
+    "ci_one_sided_975_lower": -0.0029333333333332323,
+    "wins": 27,
+    "losses": 21,
+    "p_raw": 0.5937980034175235,
+    "rank_biserial": 0.09200603318250378,
+    "p_holm": 1.0,
+    "significant": false
+   }
+  ]
+ },
+ "RQ4_external_temporal_bacc": {
+  "family": "RQ4",
+  "eval_set": "external_temporal",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 50,
+    "mean_prop": 0.8335503499624434,
+    "mean_comp": 0.7966515121717848,
+    "median_diff": 0.003088327030288718,
+    "ci95": [
+     0.0,
+     0.018045917729432315
+    ],
+    "ci_one_sided_975_lower": 0.0,
+    "wins": 27,
+    "losses": 13,
+    "p_raw": 0.01934652552640764,
+    "rank_biserial": 0.3827450980392157,
+    "p_holm": 0.11607915315844583,
+    "significant": false
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 50,
+    "mean_prop": 0.8335503499624434,
+    "mean_comp": 0.8197329365363957,
+    "median_diff": 0.0,
+    "ci95": [
+     0.0,
+     0.016945821368339498
+    ],
+    "ci_one_sided_975_lower": 0.0,
+    "wins": 24,
+    "losses": 17,
+    "p_raw": 0.09849567190609901,
+    "rank_biserial": 0.24941176470588236,
+    "p_holm": 0.492478359530495,
+    "significant": false
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 50,
+    "mean_prop": 0.8335503499624434,
+    "mean_comp": 0.8419832392204216,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.010309348953119912,
+     0.0
+    ],
+    "ci_one_sided_975_lower": -0.010309348953119912,
+    "wins": 17,
+    "losses": 24,
+    "p_raw": 0.12149621743974659,
+    "rank_biserial": -0.23686274509803923,
+    "p_holm": 0.492478359530495,
+    "significant": false
+   },
+   {
+    "comparator": "binary_deposited",
+    "n_tasks": 49,
+    "mean_prop": 0.8358081802337859,
+    "mean_comp": 0.8336863125149491,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.0005574003795066895,
+     0.008610461229946464
+    ],
+    "ci_one_sided_975_lower": -0.0005574003795066895,
+    "wins": 22,
+    "losses": 19,
+    "p_raw": 0.6736479904300765,
+    "rank_biserial": 0.07265306122448979,
+    "p_holm": 0.8509728411197552,
+    "significant": false
+   },
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 50,
+    "mean_prop": 0.8335503499624434,
+    "mean_comp": 0.8287765571988784,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.0004437869822484508,
+     0.005379060593097951
+    ],
+    "ci_one_sided_975_lower": -0.0004437869822484508,
+    "wins": 23,
+    "losses": 18,
+    "p_raw": 0.4254864205598776,
+    "rank_biserial": 0.13176470588235295,
+    "p_holm": 0.8509728411197552,
+    "significant": false
+   },
+   {
+    "comparator": "amrfinder_rule",
+    "n_tasks": 50,
+    "mean_prop": 0.8335503499624434,
+    "mean_comp": 0.8023386905604459,
+    "median_diff": 0.014199319436803526,
+    "ci95": [
+     0.0,
+     0.06788306451612902
+    ],
+    "ci_one_sided_975_lower": 0.0,
+    "wins": 27,
+    "losses": 17,
+    "p_raw": 0.10476978589554828,
+    "rank_biserial": 0.26509803921568625,
+    "p_holm": 0.492478359530495,
+    "significant": false
+   },
+   {
+    "comparator": "majority",
+    "n_tasks": 50,
+    "mean_prop": 0.8335503499624434,
+    "mean_comp": 0.5,
+    "median_diff": 0.3763229289781885,
+    "ci95": [
+     0.3082201986106652,
+     0.40071485200845663
+    ],
+    "ci_one_sided_975_lower": 0.3082201986106652,
+    "wins": 49,
+    "losses": 0,
+    "p_raw": 1.1098341111028545e-09,
+    "rank_biserial": 0.9992156862745099,
+    "p_holm": 7.768838777719981e-09,
+    "significant": true
+   }
+  ]
+ },
+ "ABL_external_temporal_bacc": {
+  "family": "ablation",
+  "eval_set": "external_temporal",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "abl_aft_genes_only",
+    "n_tasks": 50,
+    "mean_prop": 0.8335503499624434,
+    "mean_comp": 0.8085504339706857,
+    "median_diff": 0.0004955977325306615,
+    "ci95": [
+     -0.009095247858574962,
+     0.004439866065408138
+    ],
+    "ci_one_sided_975_lower": -0.009095247858574962,
+    "wins": 25,
+    "losses": 21,
+    "p_raw": 0.4947105686499643,
+    "rank_biserial": 0.11058823529411765,
+    "p_holm": 0.4947105686499643,
+    "significant": false
+   }
+  ]
+ },
+ "RQ3_external_temporal_clsi2020_to_2026": {
+  "family": "RQ3",
+  "eval_set": "external_temporal",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_clsi2020",
+    "n_tasks": 11,
+    "mean_prop": 0.8301939037715684,
+    "mean_comp": 0.8054499927029604,
+    "median_diff": 0.004934048222097864,
+    "ci95": [
+     0.0,
+     0.07152023121387296
+    ],
+    "ci_one_sided_975_lower": 0.0,
+    "wins": 8,
+    "losses": 2,
+    "p_raw": 0.16015625,
+    "rank_biserial": 0.5303030303030303,
+    "p_holm": 0.3203125,
+    "significant": false
+   },
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 11,
+    "mean_prop": 0.8301939037715684,
+    "mean_comp": 0.808586764535018,
+    "median_diff": 0.006441233140655145,
+    "ci95": [
+     -0.014359383306751572,
+     0.03513963599378278
+    ],
+    "ci_one_sided_975_lower": -0.014359383306751572,
+    "wins": 6,
+    "losses": 4,
+    "p_raw": 0.431640625,
+    "rank_biserial": 0.2878787878787879,
+    "p_holm": 0.431640625,
+    "significant": false
+   }
+  ]
+ },
+ "RQ3_external_temporal_clsi2026_to_eucast2026": {
+  "family": "RQ3",
+  "eval_set": "external_temporal",
+  "edition": "EUCAST 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 18,
+    "mean_prop": 0.8371068109435754,
+    "mean_comp": 0.856713297977998,
+    "median_diff": -0.00711506961506958,
+    "ci95": [
+     -0.03438723767174856,
+     0.0
+    ],
+    "ci_one_sided_975_lower": -0.03438723767174856,
+    "wins": 4,
+    "losses": 11,
+    "p_raw": 0.3066241230648338,
+    "rank_biserial": -0.3333333333333333,
+    "p_holm": 0.6132482461296676,
+    "significant": false
+   },
+   {
+    "comparator": "binary_eucast2026",
+    "n_tasks": 18,
+    "mean_prop": 0.8371068109435754,
+    "mean_comp": 0.8050483527560592,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.014326146210204227,
+     0.04572383657898521
+    ],
+    "ci_one_sided_975_lower": -0.014326146210204227,
+    "wins": 7,
+    "losses": 8,
+    "p_raw": 0.5700608835629815,
+    "rank_biserial": 0.09941520467836257,
+    "p_holm": 0.6132482461296676,
+    "significant": false
+   }
+  ]
+ },
+ "RQ3_external_temporal_eucast2026_to_clsi2026": {
+  "family": "RQ3",
+  "eval_set": "external_temporal",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_eucast2026",
+    "n_tasks": 18,
+    "mean_prop": 0.8691162368678671,
+    "mean_comp": 0.802969330655749,
+    "median_diff": 0.02208406965358467,
+    "ci95": [
+     -0.0013608428446004739,
+     0.12127213420316862
+    ],
+    "ci_one_sided_975_lower": -0.0013608428446004739,
+    "wins": 10,
+    "losses": 5,
+    "p_raw": 0.019877958489914162,
+    "rank_biserial": 0.5672514619883041,
+    "p_holm": 0.019877958489914162,
+    "significant": true
+   }
+  ]
+ },
+ "RQ2_locked_test_cluster_disjoint_bacc": {
+  "family": "RQ2",
+  "eval_set": "locked_test_cluster_disjoint",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 53,
+    "mean_prop": 0.8714608201850579,
+    "mean_comp": 0.833409287528992,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.0006626506024095535,
+     0.004761904761904745
+    ],
+    "ci_one_sided_975_lower": -0.0006626506024095535,
+    "wins": 23,
+    "losses": 24,
+    "p_raw": 0.14712664516543517,
+    "rank_biserial": 0.1872816212438854,
+    "p_holm": 0.14712664516543517,
+    "significant": false
+   },
+   {
+    "comparator": "abl_aft_exactified",
+    "n_tasks": 53,
+    "mean_prop": 0.8714608201850579,
+    "mean_comp": 0.833103658100359,
+    "median_diff": 0.001079852230747469,
+    "ci95": [
+     0.0,
+     0.009623015873015839
+    ],
+    "ci_one_sided_975_lower": 0.0,
+    "wins": 29,
+    "losses": 19,
+    "p_raw": 0.0296760410898619,
+    "rank_biserial": 0.3312368972746331,
+    "p_holm": 0.0593520821797238,
+    "significant": false
+   },
+   {
+    "comparator": "abl_aft_drop_censored",
+    "n_tasks": 53,
+    "mean_prop": 0.8714608201850579,
+    "mean_comp": 0.6826346409318531,
+    "median_diff": 0.14955100161178914,
+    "ci95": [
+     0.0705882352941174,
+     0.23726708074534164
+    ],
+    "ci_one_sided_975_lower": 0.0705882352941174,
+    "wins": 44,
+    "losses": 4,
+    "p_raw": 3.258274084071478e-09,
+    "rank_biserial": 0.9461914744933613,
+    "p_holm": 9.774822252214434e-09,
+    "significant": true
+   }
+  ]
+ },
+ "RQ2_locked_test_cluster_disjoint_EA": {
+  "family": "RQ2-EA",
+  "eval_set": "locked_test_cluster_disjoint",
+  "edition": "EA",
+  "metric": "ea_interval",
+  "results": [
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 53,
+    "mean_prop": 0.82302661564427,
+    "mean_comp": 0.7942953929852901,
+    "median_diff": 0.004155495978552248,
+    "ci95": [
+     -0.002183141297756208,
+     0.02304483837330551
+    ],
+    "ci_one_sided_975_lower": -0.002183141297756208,
+    "wins": 30,
+    "losses": 22,
+    "p_raw": 0.09380232494618884,
+    "rank_biserial": 0.26275331935709295,
+    "p_holm": 0.18760464989237768,
+    "significant": false
+   },
+   {
+    "comparator": "abl_aft_exactified",
+    "n_tasks": 53,
+    "mean_prop": 0.82302661564427,
+    "mean_comp": 0.7967722958815301,
+    "median_diff": 0.005732484076433009,
+    "ci95": [
+     -0.0018518518518516602,
+     0.022292993630573243
+    ],
+    "ci_one_sided_975_lower": -0.0018518518518516602,
+    "wins": 32,
+    "losses": 21,
+    "p_raw": 0.04494688668489625,
+    "rank_biserial": 0.3165618448637317,
+    "p_holm": 0.179787546739585,
+    "significant": false
+   },
+   {
+    "comparator": "abl_aft_drop_censored",
+    "n_tasks": 53,
+    "mean_prop": 0.82302661564427,
+    "mean_comp": 0.5794923272898742,
+    "median_diff": 0.22361809045226133,
+    "ci95": [
+     0.14028708133971302,
+     0.27082366589327156
+    ],
+    "ci_one_sided_975_lower": 0.14028708133971302,
+    "wins": 46,
+    "losses": 7,
+    "p_raw": 1.8450911370593665e-08,
+    "rank_biserial": 0.8881900768693222,
+    "p_holm": 9.225455685296832e-08,
+    "significant": true
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 53,
+    "mean_prop": 0.82302661564427,
+    "mean_comp": 0.799728574079633,
+    "median_diff": 0.018352450469238724,
+    "ci95": [
+     -0.0008042895442359477,
+     0.030260764099454107
+    ],
+    "ci_one_sided_975_lower": -0.0008042895442359477,
+    "wins": 33,
+    "losses": 20,
+    "p_raw": 0.04886816144868859,
+    "rank_biserial": 0.3109713487071978,
+    "p_holm": 0.179787546739585,
+    "significant": false
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 53,
+    "mean_prop": 0.82302661564427,
+    "mean_comp": 0.8342910050526106,
+    "median_diff": -0.00272892662219526,
+    "ci95": [
+     -0.006734006734006703,
+     0.0046511627906975495
+    ],
+    "ci_one_sided_975_lower": -0.006734006734006703,
+    "wins": 23,
+    "losses": 30,
+    "p_raw": 0.2268925283034473,
+    "rank_biserial": -0.19077568134171907,
+    "p_holm": 0.2268925283034473,
+    "significant": false
+   }
+  ]
+ },
+ "RQ4_locked_test_cluster_disjoint_bacc": {
+  "family": "RQ4",
+  "eval_set": "locked_test_cluster_disjoint",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 53,
+    "mean_prop": 0.8714608201850579,
+    "mean_comp": 0.833409287528992,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.0006626506024095535,
+     0.004761904761904745
+    ],
+    "ci_one_sided_975_lower": -0.0006626506024095535,
+    "wins": 23,
+    "losses": 24,
+    "p_raw": 0.14712664516543517,
+    "rank_biserial": 0.1872816212438854,
+    "p_holm": 0.5885065806617407,
+    "significant": false
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 53,
+    "mean_prop": 0.8714608201850579,
+    "mean_comp": 0.8458551871031572,
+    "median_diff": 0.0020011513816581283,
+    "ci95": [
+     0.0,
+     0.010311986316584365
+    ],
+    "ci_one_sided_975_lower": 0.0,
+    "wins": 29,
+    "losses": 19,
+    "p_raw": 0.013833008122015064,
+    "rank_biserial": 0.37037037037037035,
+    "p_holm": 0.08299804873209038,
+    "significant": false
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 53,
+    "mean_prop": 0.8714608201850579,
+    "mean_comp": 0.865153383504838,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.0013756917615120878,
+     0.008162439287641488
+    ],
+    "ci_one_sided_975_lower": -0.0013756917615120878,
+    "wins": 25,
+    "losses": 23,
+    "p_raw": 0.3722217449886599,
+    "rank_biserial": 0.12858141160027953,
+    "p_holm": 0.7444434899773198,
+    "significant": false
+   },
+   {
+    "comparator": "binary_deposited",
+    "n_tasks": 52,
+    "mean_prop": 0.8731832856298879,
+    "mean_comp": 0.8598512864890466,
+    "median_diff": 0.001579902151531365,
+    "ci95": [
+     0.0,
+     0.010122829910359621
+    ],
+    "ci_one_sided_975_lower": 0.0,
+    "wins": 29,
+    "losses": 17,
+    "p_raw": 0.05247043711431601,
+    "rank_biserial": 0.3098693759071118,
+    "p_holm": 0.26235218557158,
+    "significant": false
+   },
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 53,
+    "mean_prop": 0.8714608201850579,
+    "mean_comp": 0.8523009067406911,
+    "median_diff": 0.00033783783783780663,
+    "ci95": [
+     -0.0006826896574088082,
+     0.0068149210903872826
+    ],
+    "ci_one_sided_975_lower": -0.0006826896574088082,
+    "wins": 27,
+    "losses": 22,
+    "p_raw": 0.15060889167788377,
+    "rank_biserial": 0.21593291404612158,
+    "p_holm": 0.5885065806617407,
+    "significant": false
+   },
+   {
+    "comparator": "amrfinder_rule",
+    "n_tasks": 53,
+    "mean_prop": 0.8714608201850579,
+    "mean_comp": 0.8482606164239199,
+    "median_diff": -0.0009259259259259967,
+    "ci95": [
+     -0.009767662399241317,
+     0.02068972516542844
+    ],
+    "ci_one_sided_975_lower": -0.009767662399241317,
+    "wins": 24,
+    "losses": 28,
+    "p_raw": 0.5599992175038162,
+    "rank_biserial": 0.08665269042627533,
+    "p_holm": 0.7444434899773198,
+    "significant": false
+   },
+   {
+    "comparator": "majority",
+    "n_tasks": 53,
+    "mean_prop": 0.8714608201850579,
+    "mean_comp": 0.5,
+    "median_diff": 0.40094509450945104,
+    "ci95": [
+     0.37843749999999987,
+     0.42376689806357337
+    ],
+    "ci_one_sided_975_lower": 0.37843749999999987,
+    "wins": 51,
+    "losses": 1,
+    "p_raw": 3.7149102960965286e-10,
+    "rank_biserial": 0.9965059399021663,
+    "p_holm": 2.60043720726757e-09,
+    "significant": true
+   }
+  ]
+ },
+ "ABL_locked_test_cluster_disjoint_bacc": {
+  "family": "ablation",
+  "eval_set": "locked_test_cluster_disjoint",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "abl_aft_genes_only",
+    "n_tasks": 53,
+    "mean_prop": 0.8714608201850579,
+    "mean_comp": 0.8215467036164699,
+    "median_diff": 0.006228040695365089,
+    "ci95": [
+     0.0,
+     0.01514689578713957
+    ],
+    "ci_one_sided_975_lower": 0.0,
+    "wins": 31,
+    "losses": 19,
+    "p_raw": 0.005042948789367611,
+    "rank_biserial": 0.43116701607267643,
+    "p_holm": 0.005042948789367611,
+    "significant": true
+   }
+  ]
+ },
+ "RQ3_locked_test_cluster_disjoint_clsi2020_to_2026": {
+  "family": "RQ3",
+  "eval_set": "locked_test_cluster_disjoint",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_clsi2020",
+    "n_tasks": 11,
+    "mean_prop": 0.8460573424829089,
+    "mean_comp": 0.8210581877768249,
+    "median_diff": 0.0009433962264150386,
+    "ci95": [
+     -0.015219703788560635,
+     0.07401315789473684
+    ],
+    "ci_one_sided_975_lower": -0.015219703788560635,
+    "wins": 6,
+    "losses": 3,
+    "p_raw": 0.25,
+    "rank_biserial": 0.4090909090909091,
+    "p_holm": 0.5,
+    "significant": false
+   },
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 11,
+    "mean_prop": 0.8460573424829089,
+    "mean_comp": 0.840431692842508,
+    "median_diff": -0.0002723970944311649,
+    "ci95": [
+     -0.014656235182550992,
+     0.032995951417004066
+    ],
+    "ci_one_sided_975_lower": -0.014656235182550992,
+    "wins": 5,
+    "losses": 6,
+    "p_raw": 0.8310546875,
+    "rank_biserial": 0.09090909090909091,
+    "p_holm": 0.8310546875,
+    "significant": false
+   }
+  ]
+ },
+ "RQ3_locked_test_cluster_disjoint_clsi2026_to_eucast2026": {
+  "family": "RQ3",
+  "eval_set": "locked_test_cluster_disjoint",
+  "edition": "EUCAST 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 18,
+    "mean_prop": 0.8531042111444468,
+    "mean_comp": 0.8333757888616065,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.013037330316742035,
+     0.05505691311612365
+    ],
+    "ci_one_sided_975_lower": -0.013037330316742035,
+    "wins": 8,
+    "losses": 8,
+    "p_raw": 0.46911315243545415,
+    "rank_biserial": 0.16374269005847952,
+    "p_holm": 0.46911315243545415,
+    "significant": false
+   },
+   {
+    "comparator": "binary_eucast2026",
+    "n_tasks": 18,
+    "mean_prop": 0.8531042111444468,
+    "mean_comp": 0.7851750447893568,
+    "median_diff": 0.005217665173572139,
+    "ci95": [
+     -0.005684447692120287,
+     0.10212804106977713
+    ],
+    "ci_one_sided_975_lower": -0.005684447692120287,
+    "wins": 9,
+    "losses": 7,
+    "p_raw": 0.07873081119613402,
+    "rank_biserial": 0.42105263157894735,
+    "p_holm": 0.15746162239226805,
+    "significant": false
+   }
+  ]
+ },
+ "RQ3_locked_test_cluster_disjoint_eucast2026_to_clsi2026": {
+  "family": "RQ3",
+  "eval_set": "locked_test_cluster_disjoint",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_eucast2026",
+    "n_tasks": 18,
+    "mean_prop": 0.8583549978205892,
+    "mean_comp": 0.7832455414759039,
+    "median_diff": 0.010979112599479812,
+    "ci95": [
+     -0.005684447692120287,
+     0.13785540588199463
+    ],
+    "ci_one_sided_975_lower": -0.005684447692120287,
+    "wins": 10,
+    "losses": 6,
+    "p_raw": 0.038607051842430073,
+    "rank_biserial": 0.5146198830409356,
+    "p_holm": 0.038607051842430073,
+    "significant": true
+   }
+  ]
+ },
+ "RQ2_external_temporal_cluster_disjoint_bacc": {
+  "family": "RQ2",
+  "eval_set": "external_temporal_cluster_disjoint",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 40,
+    "mean_prop": 0.8355014990254219,
+    "mean_comp": 0.7849766658982553,
+    "median_diff": 0.011328293456047966,
+    "ci95": [
+     0.0,
+     0.02479404363812926
+    ],
+    "ci_one_sided_975_lower": 0.0,
+    "wins": 25,
+    "losses": 12,
+    "p_raw": 0.0110207829891988,
+    "rank_biserial": 0.4585365853658537,
+    "p_holm": 0.0218484673691481,
+    "significant": true
+   },
+   {
+    "comparator": "abl_aft_exactified",
+    "n_tasks": 40,
+    "mean_prop": 0.8355014990254219,
+    "mean_comp": 0.7799774840190363,
+    "median_diff": 0.004939080791952044,
+    "ci95": [
+     0.0,
+     0.027726646422410683
+    ],
+    "ci_one_sided_975_lower": 0.0,
+    "wins": 23,
+    "losses": 13,
+    "p_raw": 0.01092423368457405,
+    "rank_biserial": 0.44390243902439025,
+    "p_holm": 0.0218484673691481,
+    "significant": true
+   },
+   {
+    "comparator": "abl_aft_drop_censored",
+    "n_tasks": 40,
+    "mean_prop": 0.8355014990254219,
+    "mean_comp": 0.6307999299726459,
+    "median_diff": 0.1801072401943358,
+    "ci95": [
+     0.12805678967797557,
+     0.3006902356902357
+    ],
+    "ci_one_sided_975_lower": 0.12805678967797557,
+    "wins": 35,
+    "losses": 3,
+    "p_raw": 2.1652130358366637e-07,
+    "rank_biserial": 0.95,
+    "p_holm": 6.495639107509992e-07,
+    "significant": true
+   }
+  ]
+ },
+ "RQ2_external_temporal_cluster_disjoint_EA": {
+  "family": "RQ2-EA",
+  "eval_set": "external_temporal_cluster_disjoint",
+  "edition": "EA",
+  "metric": "ea_interval",
+  "results": [
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 40,
+    "mean_prop": 0.7131325910678287,
+    "mean_comp": 0.6452489598894922,
+    "median_diff": 0.03418569254185699,
+    "ci95": [
+     0.01739610389610388,
+     0.062128636745740484
+    ],
+    "ci_one_sided_975_lower": 0.01739610389610388,
+    "wins": 30,
+    "losses": 9,
+    "p_raw": 0.0016114318526958744,
+    "rank_biserial": 0.5768292682926829,
+    "p_holm": 0.004834295558087624,
+    "significant": true
+   },
+   {
+    "comparator": "abl_aft_exactified",
+    "n_tasks": 40,
+    "mean_prop": 0.7131325910678287,
+    "mean_comp": 0.6402235921352899,
+    "median_diff": 0.030466666666666642,
+    "ci95": [
+     0.008062937062937009,
+     0.05245820433436538
+    ],
+    "ci_one_sided_975_lower": 0.008062937062937009,
+    "wins": 29,
+    "losses": 9,
+    "p_raw": 0.0010744747340788944,
+    "rank_biserial": 0.598780487804878,
+    "p_holm": 0.004297898936315578,
+    "significant": true
+   },
+   {
+    "comparator": "abl_aft_drop_censored",
+    "n_tasks": 40,
+    "mean_prop": 0.7131325910678287,
+    "mean_comp": 0.3781350866208963,
+    "median_diff": 0.37459057071960294,
+    "ci95": [
+     0.16936638496882178,
+     0.48723689655664487
+    ],
+    "ci_one_sided_975_lower": 0.16936638496882178,
+    "wins": 37,
+    "losses": 3,
+    "p_raw": 3.0740920919924974e-10,
+    "rank_biserial": 0.9609756097560975,
+    "p_holm": 1.5370460459962487e-09,
+    "significant": true
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 40,
+    "mean_prop": 0.7131325910678287,
+    "mean_comp": 0.6555352056018708,
+    "median_diff": 0.005509574683598195,
+    "ci95": [
+     -0.010762444136230565,
+     0.042448357915983836
+    ],
+    "ci_one_sided_975_lower": -0.010762444136230565,
+    "wins": 23,
+    "losses": 17,
+    "p_raw": 0.14608894804041483,
+    "rank_biserial": 0.2658536585365854,
+    "p_holm": 0.29217789608082967,
+    "significant": false
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 40,
+    "mean_prop": 0.7131325910678287,
+    "mean_comp": 0.7119308764130275,
+    "median_diff": 0.007377562897305012,
+    "ci95": [
+     -0.01571672771672772,
+     0.03137965084725314
+    ],
+    "ci_one_sided_975_lower": -0.01571672771672772,
+    "wins": 22,
+    "losses": 18,
+    "p_raw": 0.617864971896779,
+    "rank_biserial": 0.09268292682926829,
+    "p_holm": 0.617864971896779,
+    "significant": false
+   }
+  ]
+ },
+ "RQ4_external_temporal_cluster_disjoint_bacc": {
+  "family": "RQ4",
+  "eval_set": "external_temporal_cluster_disjoint",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "reg_exact_xgb",
+    "n_tasks": 40,
+    "mean_prop": 0.8355014990254219,
+    "mean_comp": 0.7849766658982553,
+    "median_diff": 0.011328293456047966,
+    "ci95": [
+     0.0,
+     0.02479404363812926
+    ],
+    "ci_one_sided_975_lower": 0.0,
+    "wins": 25,
+    "losses": 12,
+    "p_raw": 0.0110207829891988,
+    "rank_biserial": 0.4585365853658537,
+    "p_holm": 0.06612469793519281,
+    "significant": false
+   },
+   {
+    "comparator": "multiclass_xgb",
+    "n_tasks": 40,
+    "mean_prop": 0.8355014990254219,
+    "mean_comp": 0.818712173894698,
+    "median_diff": 0.007263304477053256,
+    "ci95": [
+     -0.00046875000000001776,
+     0.019688863410832536
+    ],
+    "ci_one_sided_975_lower": -0.00046875000000001776,
+    "wins": 23,
+    "losses": 14,
+    "p_raw": 0.08684260681118355,
+    "rank_biserial": 0.3097560975609756,
+    "p_holm": 0.43421303405591777,
+    "significant": false
+   },
+   {
+    "comparator": "linear_interval",
+    "n_tasks": 40,
+    "mean_prop": 0.8355014990254219,
+    "mean_comp": 0.8412674927184766,
+    "median_diff": 0.0,
+    "ci95": [
+     -0.010639838301820692,
+     0.005783790621130047
+    ],
+    "ci_one_sided_975_lower": -0.010639838301820692,
+    "wins": 18,
+    "losses": 18,
+    "p_raw": 0.5505061472379065,
+    "rank_biserial": -0.09268292682926829,
+    "p_holm": 0.5505061472379065,
+    "significant": false
+   },
+   {
+    "comparator": "binary_deposited",
+    "n_tasks": 40,
+    "mean_prop": 0.8355014990254219,
+    "mean_comp": 0.8294427255646493,
+    "median_diff": 0.0006624927198602415,
+    "ci95": [
+     -0.00245947136262753,
+     0.01370192307692314
+    ],
+    "ci_one_sided_975_lower": -0.00245947136262753,
+    "wins": 20,
+    "losses": 16,
+    "p_raw": 0.2263885523962469,
+    "rank_biserial": 0.2073170731707317,
+    "p_holm": 0.5253330363480336,
+    "significant": false
+   },
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 40,
+    "mean_prop": 0.8355014990254219,
+    "mean_comp": 0.8224779176780398,
+    "median_diff": 0.0035237283319124457,
+    "ci95": [
+     -0.0009699803377475891,
+     0.012032585470085455
+    ],
+    "ci_one_sided_975_lower": -0.0009699803377475891,
+    "wins": 22,
+    "losses": 16,
+    "p_raw": 0.1751110121160112,
+    "rank_biserial": 0.2426829268292683,
+    "p_holm": 0.5253330363480336,
+    "significant": false
+   },
+   {
+    "comparator": "amrfinder_rule",
+    "n_tasks": 40,
+    "mean_prop": 0.8355014990254219,
+    "mean_comp": 0.7930678374488046,
+    "median_diff": 0.015136110884927279,
+    "ci95": [
+     -0.0012230634828188647,
+     0.09218664657982656
+    ],
+    "ci_one_sided_975_lower": -0.0012230634828188647,
+    "wins": 24,
+    "losses": 14,
+    "p_raw": 0.09681178430743008,
+    "rank_biserial": 0.30365853658536585,
+    "p_holm": 0.43421303405591777,
+    "significant": false
+   },
+   {
+    "comparator": "majority",
+    "n_tasks": 40,
+    "mean_prop": 0.8355014990254219,
+    "mean_comp": 0.5,
+    "median_diff": 0.3747759511174018,
+    "ci95": [
+     0.30477976190476197,
+     0.391163830330261
+    ],
+    "ci_one_sided_975_lower": 0.30477976190476197,
+    "wins": 39,
+    "losses": 0,
+    "p_raw": 5.255295360476943e-08,
+    "rank_biserial": 0.998780487804878,
+    "p_holm": 3.67870675233386e-07,
+    "significant": true
+   }
+  ]
+ },
+ "ABL_external_temporal_cluster_disjoint_bacc": {
+  "family": "ablation",
+  "eval_set": "external_temporal_cluster_disjoint",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "abl_aft_genes_only",
+    "n_tasks": 40,
+    "mean_prop": 0.8355014990254219,
+    "mean_comp": 0.8147450602677789,
+    "median_diff": 0.003704209607218012,
+    "ci95": [
+     -0.006958055757328108,
+     0.020563973063973062
+    ],
+    "ci_one_sided_975_lower": -0.006958055757328108,
+    "wins": 24,
+    "losses": 16,
+    "p_raw": 0.2948169606661395,
+    "rank_biserial": 0.1926829268292683,
+    "p_holm": 0.2948169606661395,
+    "significant": false
+   }
+  ]
+ },
+ "RQ3_external_temporal_cluster_disjoint_clsi2020_to_2026": {
+  "family": "RQ3",
+  "eval_set": "external_temporal_cluster_disjoint",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_clsi2020",
+    "n_tasks": 10,
+    "mean_prop": 0.8113263249479449,
+    "mean_comp": 0.7889981296569097,
+    "median_diff": 0.009516712700211594,
+    "ci95": [
+     -0.023622870165691923,
+     0.061632108827230914
+    ],
+    "ci_one_sided_975_lower": -0.023622870165691923,
+    "wins": 8,
+    "losses": 2,
+    "p_raw": 0.232421875,
+    "rank_biserial": 0.45454545454545453,
+    "p_holm": 0.46484375,
+    "significant": false
+   },
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 10,
+    "mean_prop": 0.8113263249479449,
+    "mean_comp": 0.7844636917508521,
+    "median_diff": 0.01180487936817054,
+    "ci95": [
+     -0.01565797453001838,
+     0.036576376820279366
+    ],
+    "ci_one_sided_975_lower": -0.01565797453001838,
+    "wins": 6,
+    "losses": 4,
+    "p_raw": 0.431640625,
+    "rank_biserial": 0.3090909090909091,
+    "p_holm": 0.46484375,
+    "significant": false
+   }
+  ]
+ },
+ "RQ3_external_temporal_cluster_disjoint_clsi2026_to_eucast2026": {
+  "family": "RQ3",
+  "eval_set": "external_temporal_cluster_disjoint",
+  "edition": "EUCAST 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_harmonised",
+    "n_tasks": 16,
+    "mean_prop": 0.8231883797210429,
+    "mean_comp": 0.8462516804485116,
+    "median_diff": -0.01761765962265882,
+    "ci95": [
+     -0.038386975343497,
+     0.0
+    ],
+    "ci_one_sided_975_lower": -0.038386975343497,
+    "wins": 4,
+    "losses": 11,
+    "p_raw": 0.3066241230648338,
+    "rank_biserial": -0.3161764705882353,
+    "p_holm": 0.6132482461296676,
+    "significant": false
+   },
+   {
+    "comparator": "binary_eucast2026",
+    "n_tasks": 16,
+    "mean_prop": 0.8231883797210429,
+    "mean_comp": 0.7890015369508381,
+    "median_diff": -0.004945585057116397,
+    "ci95": [
+     -0.024824355971897027,
+     0.09097035040431256
+    ],
+    "ci_one_sided_975_lower": -0.024824355971897027,
+    "wins": 7,
+    "losses": 8,
+    "p_raw": 0.6909447568979337,
+    "rank_biserial": 0.09558823529411764,
+    "p_holm": 0.6909447568979337,
+    "significant": false
+   }
+  ]
+ },
+ "RQ3_external_temporal_cluster_disjoint_eucast2026_to_clsi2026": {
+  "family": "RQ3",
+  "eval_set": "external_temporal_cluster_disjoint",
+  "edition": "CLSI 2026",
+  "metric": "bacc",
+  "results": [
+   {
+    "comparator": "binary_eucast2026",
+    "n_tasks": 16,
+    "mean_prop": 0.8620633450643467,
+    "mean_comp": 0.7869839126740609,
+    "median_diff": 0.035167207990190685,
+    "ci95": [
+     -0.0027615149080760237,
+     0.126975051975052
+    ],
+    "ci_one_sided_975_lower": -0.0027615149080760237,
+    "wins": 10,
+    "losses": 5,
+    "p_raw": 0.030908013652429556,
+    "rank_biserial": 0.5955882352941176,
+    "p_holm": 0.030908013652429556,
+    "significant": true
+   }
+  ]
+ },
+ "RQ3_noninferiority_vs_binary_harmonised": {
+  "margin": -0.02,
+  "lower_bound": -0.0012674409852568846,
+  "noninferior": true
+ }
+}

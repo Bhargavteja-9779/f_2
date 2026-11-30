@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__tobramycin binary_harmonised seed=9 seconds=0.7 tuning_seconds=6.1

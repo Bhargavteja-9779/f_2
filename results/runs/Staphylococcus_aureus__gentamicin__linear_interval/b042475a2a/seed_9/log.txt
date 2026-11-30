@@ -1,0 +1,1 @@
+Staphylococcus_aureus__gentamicin linear_interval seed=9 seconds=0.8 tuning_seconds=4.1

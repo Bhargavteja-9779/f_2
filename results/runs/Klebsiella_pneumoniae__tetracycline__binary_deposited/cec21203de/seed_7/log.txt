@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__tetracycline binary_deposited seed=7 seconds=0.1 tuning_seconds=5.4

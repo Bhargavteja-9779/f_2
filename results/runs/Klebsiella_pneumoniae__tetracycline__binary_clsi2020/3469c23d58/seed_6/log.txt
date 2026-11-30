@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__tetracycline binary_clsi2020 seed=6 seconds=0.2 tuning_seconds=5.4
