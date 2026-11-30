@@ -1,0 +1,10 @@
+# Normalisation of BioSample owner names into submitter groups (laboratory/programme level).
+# Regex (case-insensitive) -> group. First match wins. Unmatched owners keep their own name.
+- ["^fda[- ]?cvm|center for veterinary medicine", "FDA-CVM"]
+- ["cfsan|center for food safety", "FDA-CFSAN"]
+- ["^fda$", "FDA (unspecified centre)"]
+- ["pulsenet|centers for disease control|^cdc", "CDC"]
+- ["usda|fsis", "USDA-FSIS"]
+- ["walter reed|mrsn|multidrug-resistant organism reposi", "WRAIR-MRSN"]
+- ["public health agency of canada|national microbiology laboratory", "PHAC"]
+- ["canadian food inspection", "CFIA"]

@@ -1,0 +1,1409 @@
+[
+{
+"doi": "10.3389/fmicb.2026.1842717",
+"title": "Utilizing whole genome sequencing data for machine learning driven prediction of antibiotic resistance in Escherichia coli",
+"date": "2026-04-28",
+"cited": 6,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1877073",
+"title": "Machine learning\u2013driven prediction of antimicrobial resistance in Staphylococcus aureus using genomic and allelic signatures",
+"date": "2026-11-04",
+"cited": 4,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1828991",
+"title": "Whole-genome sequencing reveals lineage-associated drug resistance and enables machine learning\u2013based prediction in Mycobacterium tuberculosis clinical isolates",
+"date": "2026-07-22",
+"cited": 0,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1891518",
+"title": "Genomic variant-driven prediction of azole resistance in Aspergillus fumigatus using GWAS and machine learning",
+"date": "2026-07-07",
+"cited": 0,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1789841",
+"title": "Rapid prediction of vancomycin-resistant Enterococcus faecium using MALDI-TOF mass spectrometry and machine learning",
+"date": "2026-06-16",
+"cited": 4,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2024.1507537",
+"title": "Machine learning-enhanced assessment of potential probiotics from healthy calves for the treatment of neonatal calf diarrhea",
+"date": "2024-12-09",
+"cited": 18,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1815762",
+"title": "Genomic characterization of respiratory Elizabethkingia: antimicrobial resistance and strain relatedness",
+"date": "2026-04-10",
+"cited": 3,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2025.1640322",
+"title": "Genomic analysis of the Staphylococcus pseudintermedius mobilome associated with antimicrobial resistance",
+"date": "2025-10-08",
+"cited": 4,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1952096",
+"title": "Species distribution, antimicrobial resistance, and putative virulence factor profiles of Aeromonas isolates from extra-intestinal clinical specimens: a whole-genome sequencing study",
+"date": "2026-09-23",
+"cited": 0,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2025.1535420",
+"title": "Genomic and phenotypic insight into antimicrobial resistance of Pseudomonas fluorescens from King George Island, Antarctica",
+"date": "2025-03-03",
+"cited": 13,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1931489",
+"title": "Whole-genome sequencing-based characterization of antimicrobial resistance determinants and phenotype\u2013genotype concordance in uropathogenic Escherichia coli isolates from ICU patients in Saudi Arabia",
+"date": "2026-10-30",
+"cited": 0,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1992546",
+"title": "Antimicrobial resistance profiles and interspecies molecular heterogeneity among clinical isolates of Flavobacteriales",
+"date": "2026-11-19",
+"cited": 0,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2025.1597580",
+"title": "Genomic insights into antimicrobial resistance and virulence of E. coli in central Ethiopia: a one health approach",
+"date": "2025-06-10",
+"cited": 18,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1881800",
+"title": "Precision antimicrobials: the next paradigm shift after broad-spectrum therapy",
+"date": "2026-07-16",
+"cited": 2,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2025.1705320",
+"title": "Generative AI in microbial evolution and resistance: toward robust, explainable, and equitable predictions",
+"date": "2025-12-05",
+"cited": 8,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1841627",
+"title": "Integrative phenotypic and functional genomic characterization of virulence and antimicrobial resistance in Salmonella enterica isolates from reptiles",
+"date": "2026-05-20",
+"cited": 1,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2025.1640252",
+"title": "HoloMoA: a holography and deep learning tool for the identification of antimicrobial mechanisms of action and the detection of novel MoA",
+"date": "2025-08-22",
+"cited": 6,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1702466",
+"title": "Genome and drug resistance analysis of Mycobacterium abscessus complex on tropical islands in China",
+"date": "2026-02-04",
+"cited": 2,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1976579",
+"title": "A phenotypic state variable for antimicrobial resistance: MIC-distribution entropy exposes population heterogeneity and phenotypically quiet genomic reservoirs",
+"date": "2026-11-04",
+"cited": 0,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2025.1587421",
+"title": "Molecular characterization of clinical non-typhoidal Salmonella isolates shows high antimicrobial resistance burden in Jiangsu, China",
+"date": "2025-05-30",
+"cited": 6,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1840000",
+"title": "Genomic characterization of antimicrobial resistance, virulence, and transmission of non-typhoidal Salmonella from retail red meat in Hunan, China",
+"date": "2026-05-29",
+"cited": 0,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2025.1549260",
+"title": "Bioinformatics combined with machine learning unravels differences among environmental, seafood, and clinical isolates of Vibrio parahaemolyticus",
+"date": "2025-03-19",
+"cited": 7,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1842956",
+"title": "Large-scale comparative genomics and structure\u2013function analysis enables characterization of known and novel genetic determinants of antimicrobial resistance in bacterial pathogens",
+"date": "2026-06-16",
+"cited": 1,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2025.1461293",
+"title": "Topological data analysis captures horizontal gene transfer in antimicrobial resistance gene families among clinically relevant bacteria",
+"date": "2025-05-07",
+"cited": 2,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2025.1680165",
+"title": "Optimizing sample preparation for culture-free nanopore sequencing to enable rapid pathogen and antimicrobial resistance profiling in bovine mastitis",
+"date": "2025-11-06",
+"cited": 4,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2025.1620677",
+"title": "Evaluating the effects of hospital wastewater treatment on bacterial composition and antimicrobial resistome",
+"date": "2025-10-02",
+"cited": 5,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2025.1582121",
+"title": "Molecular characterization, comparative genome analysis and resistance determinants of three clinical Elizabethkingia miricola strains isolated from Michigan",
+"date": "2025-07-09",
+"cited": 3,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1909491",
+"title": "Plasmid-resolved genomics and machine learning-assisted profiling reveal Enterobacter soli as an overlooked host of a blaNDM-1-bearing IncX3 plasmid",
+"date": "2026-08-04",
+"cited": 0,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1991208",
+"title": "Lineage-aware evaluation of machine learning for observed cross-genus occurrence of IncC plasmids in public databases",
+"date": "2026-11-11",
+"cited": 0,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1806062",
+"title": "Laboratory tests for bovine respiratory bacteria and antimicrobial resistance in commercial feedlot cattle: comparing culture, long-read metagenomics, and recombinase polymerase amplification",
+"date": "2026-05-20",
+"cited": 0,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1735375",
+"title": "Comparative machine learning analysis of saliva and plaque microbiomes in Kuwaitis with type 1 diabetes",
+"date": "2026-03-27",
+"cited": 3,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1843407",
+"title": "New potential antimicrobial peptides with mirror-symmetrical structure in fungi and insects",
+"date": "2026-06-29",
+"cited": 0,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2025.1691658",
+"title": "Machine learning reveals microbial interactions driving plastic degradation across plastisphere environments",
+"date": "2026-01-23",
+"cited": 5,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1750824",
+"title": "Antimicrobial use on Campylobacter revealed by next-generation sequencing in patients with common variable immunodeficiency",
+"date": "2026-04-01",
+"cited": 1,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1875505",
+"title": "Genomic surveillance reveals escalating antimicrobial resistance and plasmid diversity in clinical Salmonella 1,4,[5],12:i:- ST34 isolates from Guizhou Province, China",
+"date": "2026-08-28",
+"cited": 0,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2025.1715949",
+"title": "Characterization of a new lytic bacteriophage vB_RanS_GDF21 and its endolysin LysGDF21 with antimicrobial activity against Riemerella anatipestifer",
+"date": "2026-01-13",
+"cited": 2,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2025.1496685",
+"title": "Genomic characterization of antimicrobial-resistant Salmonella enterica in chicken meat from wet markets in Metro Manila, Philippines",
+"date": "2025-02-13",
+"cited": 17,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1782552",
+"title": "Integrated analysis of MALDI-TOF MS and whole-genome sequencing for subtyping Salmonella",
+"date": "2026-03-09",
+"cited": 1,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2025.1657431",
+"title": "DHCLHAM: microbe-drug interaction prediction based on dual-hypergraph contrastive learning framework with hierarchical attention mechanism",
+"date": "2025-10-03",
+"cited": 1,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2026.1992959",
+"title": "Comparative genomics of Mycobacterium wolinskyi: phylogenomic relationships, pan-genome structure, and clinically relevant genomic features",
+"date": "2026-11-20",
+"cited": 0,
+"q": "machine learning antimicrobial resistance prediction genome"
+},
+{
+"doi": "10.3389/fmicb.2025.1688772",
+"title": "Determining the minimum inhibitory concentrations of pyrazinamide against Mycobacterium tuberculosis clinical isolates at a neutral pH of 6.8 using the broth microdilution method",
+"date": "2025-10-21",
+"cited": 0,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2024.1512091",
+"title": "Prediction and analysis of toxic and side effects of tigecycline based on deep learning",
+"date": "2024-12-17",
+"cited": 7,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1929307",
+"title": "Long-read sequencing of clinical multidrug-resistant Mycobacterium tuberculosis reveals a novel ethA structural variant conferring ethionamide resistance",
+"date": "2026-10-27",
+"cited": 0,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1645341",
+"title": "Optimal Effective Concentration Combinations and synergy evaluations for binary antimicrobial combinations in vitro",
+"date": "2025-10-01",
+"cited": 7,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1847318",
+"title": "Network pharmacological prediction on metabolites of dominant endophytic strains from Salvia plebeia R. Br.",
+"date": "2026-06-29",
+"cited": 0,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1675089",
+"title": "Sublethal concentrations of antibiotics enhance transmission of antibiotic resistance genes in environmental Escherichia coli",
+"date": "2025-10-23",
+"cited": 9,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1539807",
+"title": "Environmental concentrations of copper and iron can alter the evolution of antimicrobial resistance of E. coli against ciprofloxacin and doxycycline",
+"date": "2025-03-05",
+"cited": 12,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1828630",
+"title": "Toward precision detection of pyrazinamide resistance: critical concentration assessment and rapid molecular method validation",
+"date": "2026-05-25",
+"cited": 0,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1582703",
+"title": "Rapid extended-spectrum beta-lactamase-confirmation by using a machine learning model directly on routine automated susceptibility testing results",
+"date": "2025-04-30",
+"cited": 5,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1648850",
+"title": "Computational prediction of CNP0387675 as a non-nucleoside inhibitor of MraY, from natural product-based multi-template screening against Pseudomonas aeruginosa",
+"date": "2025-09-05",
+"cited": 2,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1569217",
+"title": "Real-time evaluation of antibacterial efficacy using bioluminescent assays for Pseudomonas aeruginosa and Staphylococcus aureus",
+"date": "2025-08-29",
+"cited": 3,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1835243",
+"title": "N-nonyloxypentyl-L-deoxynojirimycin reduces Stenotrophomonas maltophilia virulence in vitro and in Galleria mellonella infection model",
+"date": "2026-05-29",
+"cited": 0,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1722083",
+"title": "Naringin as a non-antibiotic agent for multi-species oral biofilm control: in vitro antimicrobial mechanisms and in vivo safety in a rat caries model",
+"date": "2025-12-10",
+"cited": 3,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1766173",
+"title": "Regulation of drug resistance to enrofloxacin in Pasteurella multocida strains from cattle by quorum-sensing acyl-homoserine lactone signaling molecules",
+"date": "2026-01-26",
+"cited": 1,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1961127",
+"title": "Optimization of extraction conditions for total flavonoids from Clerodendrum cyrtophyllum Turcz. and its antibacterial activity and mechanism against Staphylococcus aureus",
+"date": "2026-09-21",
+"cited": 0,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1567921",
+"title": "Overall in vitro, in vivo, and in silico evaluation of Olea europaea and Ficus carica leaf extracts for antimicrobial activity against multidrug-resistant pathogens",
+"date": "2025-05-19",
+"cited": 11,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1919329",
+"title": "Screening of Forsythia suspensa-derived compounds identifies amentoflavone as a ciprofloxacin-potentiating candidate against MRSA",
+"date": "2026-09-03",
+"cited": 0,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1646319",
+"title": "Molecular characterization of carbapenem-resistant and carbapenem-sensitive Acinetobacter baumannii isolates from an intensive care unit in Ningbo, China",
+"date": "2025-09-03",
+"cited": 6,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1726554",
+"title": "Unlocking the potential of Pseudomonas aeruginosa QS intermediates as antimicrobial synergists against three multidrug-resistant enteric bacteria",
+"date": "2026-03-05",
+"cited": 0,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1873087",
+"title": "Freshwater cyanobacteria as a reservoir of antibiotic resistance: a multiphasic approach from phenotypic to genomic analysis",
+"date": "2026-11-23",
+"cited": 0,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1791060",
+"title": "Single-walled carbon nanotubes as a nano-weapons against biofilm of Pseudomonas aeruginosa",
+"date": "2026-04-10",
+"cited": 0,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1845514",
+"title": "Bioremediation of complex chlorinated-solvent impacted groundwater",
+"date": "2026-09-17",
+"cited": 0,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1769010",
+"title": "Spirulina platensis as a novel natural antimicrobial against macrolide-resistant Mycoplasma gallisepticum in poultry",
+"date": "2026-02-18",
+"cited": 2,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1553885",
+"title": "Development of extensive growth and growth boundary models for mesophilic and psychrotolerant Bacillus cereus in dairy products (Part 1)",
+"date": "2025-03-21",
+"cited": 14,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1796090",
+"title": "From computational screening to in vitro validation: exploring antimicrobial peptides against Pseudomonas aeruginosa",
+"date": "2026-06-11",
+"cited": 1,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1891583",
+"title": "Integrated computational and experimental evaluation of natural products targeting PGM/AlgC and HisIE in multidrug-resistant respiratory pathogens",
+"date": "2026-08-03",
+"cited": 0,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1750216",
+"title": "In vitro study on anti-Helicobacter pylori effects of DL-3-n-butylphthalide-loaded silk fibroin nanoparticles",
+"date": "2026-01-12",
+"cited": 1,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1834116",
+"title": "Antimicrobial activity and mechanistic insights into the tick peptide persulcatusin against vancomycin-susceptible and vancomycin-resistant Enterococcus faecium strains",
+"date": "2026-05-04",
+"cited": 2,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1841770",
+"title": "A traditional botanical formula attenuates acute pharyngitis in mice through anti-inflammatory and anti-staphylococcal activities",
+"date": "2026-05-22",
+"cited": 0,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2024.1493843",
+"title": "Deciphering supramolecular arrangements, micellization patterns, and antimicrobial potential of bacterial rhamnolipids under extreme treatments of temperature and electrolyte",
+"date": "2024-11-13",
+"cited": 12,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1871422",
+"title": "Clinical characteristics, drug resistance profiles, and inflammatory cytokine signatures in newly treated versus retreated MDR/RR-TB patients: associations with treatment outcomes",
+"date": "2026-07-01",
+"cited": 0,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1833569",
+"title": "Clindamycin susceptibility and virulence characterization of Listeria monocytogenes strains isolated from meat and meat-processing environments",
+"date": "2026-05-21",
+"cited": 1,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1754063",
+"title": "Recovery of organic waste from a wastewater treatment plant, improved with plant growth promoting bacteria: model of Quercus suber L.",
+"date": "2026-05-29",
+"cited": 1,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1716549",
+"title": "The microevolutionary trajectory of endemic multidrug-resistant tuberculosis strains in Portugal toward increased drug resistance levels and its clinical significance",
+"date": "2026-01-21",
+"cited": 0,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1928624",
+"title": "Antifungal susceptibility and genomic profile associated with biosynthetic gene clusters of bovine mastitis-derived Aspergillus fumigatus DAH1043FM",
+"date": "2026-09-30",
+"cited": 0,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2024.1480322",
+"title": "Distinct chromosomal mutation associated with cefiderocol resistance in Acinetobacter baumannii: a combined bioinformatics and mass spectrometry approach to unveil and validate the in vivo-acquired chemoresistance",
+"date": "2024-12-18",
+"cited": 4,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1540210",
+"title": "A One Health approach for the genomic characterization of antibiotic-resistant Campylobacter isolates using Nanopore whole-genome sequencing",
+"date": "2025-01-29",
+"cited": 7,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1546020",
+"title": "Screening and transcriptomic analysis of anti-Sporothrix globosa targeting AbaA",
+"date": "2025-04-29",
+"cited": 1,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1617631",
+"title": "Synthetic niclosamide-loaded controlled-release nanospheres with high solubility and stability exerting multiple effects against Clostridioides difficile",
+"date": "2025-07-30",
+"cited": 1,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2024.1451170",
+"title": "Lactiplantibacillus plantarum inhibited the growth of primary liver cancer by inducing early apoptosis and senescence, in vitro",
+"date": "2024-11-11",
+"cited": 8,
+"q": "minimum inhibitory concentration prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1473150",
+"title": "Whole-genome sequencing-based species classification, multilocus sequence typing, and antibiotic resistance mechanisms of the clinical Aeromonas complex",
+"date": "2025-02-25",
+"cited": 8,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2025.1685741",
+"title": "Whole genome sequencing as a reliable alternative for Salmonella serotyping: a comparative study with the gold-standard method",
+"date": "2025-11-26",
+"cited": 4,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1802485",
+"title": "BCS2.0: a capture sequencing platform for rapid differential diagnosis of bacterial infections and antimicrobial resistance",
+"date": "2026-04-20",
+"cited": 1,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2025.1683995",
+"title": "Genomic dissection of the antimicrobial resistance epidemiology of Salmonella Typhimurium",
+"date": "2025-11-20",
+"cited": 7,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1945070",
+"title": "Targeted next-generation sequencing: a promising approach for pathogen and antimicrobial resistance gene detection in urinary tract infections",
+"date": "2026-09-30",
+"cited": 0,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2025.1715467",
+"title": "Evaluation of four DNA extraction kits for implementation of nanopore sequencing in routine surveillance of antimicrobial resistance in low-resource settings",
+"date": "2025-11-25",
+"cited": 5,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1851551",
+"title": "Genome-wide investigation of outbreak-associated Vibrio cholerae in Gujarat, India identifies antimicrobial resistance genes, virulence determinants, and mobile genetic elements",
+"date": "2026-07-02",
+"cited": 0,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2024.1500886",
+"title": "Whole-genome sequencing and genomic analysis of four Akkermansia strains newly isolated from human feces",
+"date": "2024-12-16",
+"cited": 5,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2025.1589971",
+"title": "Whole-genome probe capture sequencing reveals genomic diversity and characteristics of Mycoplasma pneumoniae in Nanjing, China",
+"date": "2025-05-14",
+"cited": 3,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2025.1729295",
+"title": "Genomic characterization, antimicrobial resistance, and virulence profiling of Escherichia coli isolated from diarrheic calves in Gansu, China",
+"date": "2026-01-06",
+"cited": 1,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1716432",
+"title": "Wildlife as sentinel of antimicrobial resistance in Klebsiella spp. with genomic insights into Klebsiella pneumoniae in Northern Italy",
+"date": "2026-04-16",
+"cited": 1,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1957049",
+"title": "Antimicrobial resistance in environment and wastewaters of a swine slaughterhouse \u2013 tracking ESKAPE bacteria and ESBL-/carbapenemase-producing Escherichia coli",
+"date": "2026-10-28",
+"cited": 0,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1845444",
+"title": "Phenotypic, PCR, and whole-genome sequencing characterization of carbapenem-resistant Acinetobacter baumannii in Makkah and Riyadh, Saudi Arabia: AST discordance and local genomic micro-clusters",
+"date": "2026-06-22",
+"cited": 1,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1927798",
+"title": "Slaughtered pigs as reservoirs of One Health-relevant antimicrobial resistance genes in Klebsiella pneumoniae from Brazil",
+"date": "2026-09-09",
+"cited": 0,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1882940",
+"title": "Whole-genome characterization of seven multidrug-resistant Neisseria gonorrhoeae isolates from a single tertiary center in Beijing",
+"date": "2026-07-15",
+"cited": 0,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2025.1669089",
+"title": "Towards decentralization of Salmonella serotyping and risk assessment in poultry production environments with nanopore sequencing",
+"date": "2025-10-15",
+"cited": 7,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1823138",
+"title": "Phylogenomic and comparative genomic analyses of Aeromonas spp. from South American aquatic systems reveal extensive genomic diversity, antimicrobial resistance, and predicted human pathogenicity",
+"date": "2026-06-16",
+"cited": 2,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1917698",
+"title": "Antimicrobial resistance and genomic characterization of Salmonella Minnesota, ESBL-producing Escherichia coli, and ESKAPE pathogens isolated from Brazilian broiler chicken carcasses",
+"date": "2026-09-15",
+"cited": 1,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2025.1628592",
+"title": "Molecular characteristics and antimicrobial susceptibility of carbapenem-resistant Klebsiella pneumoniae in a multicenter study in Ningbo, China",
+"date": "2025-07-21",
+"cited": 8,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1891649",
+"title": "Whole-genome characterisation of high-risk ST131 and the emerging ST1193 UPEC lineages in Romanian patients with recurrent urinary tract infections",
+"date": "2026-08-12",
+"cited": 0,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1796882",
+"title": "Beyond AMR and virulence databases: genome wide associations of closely related Vibrio alginolyticus and emerging Vibrio diabolicus provide framework for identifying novel genetic markers",
+"date": "2026-07-09",
+"cited": 0,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1854040",
+"title": "Nanopore sequencing in suitcase lab enables improved detection of \u03b2-lactamase genes in food-borne E. coli",
+"date": "2026-07-16",
+"cited": 0,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1898372",
+"title": "Antimicrobial susceptibility and virulence traits of Escherichia coli in healthy South American camelids in Germany",
+"date": "2026-07-21",
+"cited": 0,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1768089",
+"title": "Hybrid plasmids: genetic diversity and hypervirulent phenotype of Klebsiella pneumoniae",
+"date": "2026-04-29",
+"cited": 2,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1848618",
+"title": "Phenotypic and genomic analysis of antimicrobial resistant Escherichia coli isolates obtained from starter-phase broilers of commercial chicken farms in central Ethiopia",
+"date": "2026-06-19",
+"cited": 1,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1941652",
+"title": "An experimentally validated manually curated genome-scale metabolic model of Enterococcus faecium TX0016 reproduces high-throughput phenotyping data",
+"date": "2026-10-09",
+"cited": 1,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1945657",
+"title": "Genetic organization and mobile-element basis of \u03b2-lactam resistance in a polyclonal respiratory Haemophilus influenzae population",
+"date": "2026-09-29",
+"cited": 0,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2025.1666838",
+"title": "Mycobacterium tuberculosis genomic surveillance in Mexico. Characterization of variants in drug resistance and efflux pump genes",
+"date": "2025-10-15",
+"cited": 1,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1909810",
+"title": "Genomic insights into Aeromonas infections in diarrheal patients: high diversity, emerging resistance, and potential outbreak in Beijing",
+"date": "2026-08-24",
+"cited": 0,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2026.1787569",
+"title": "Genomic epidemiology of Salmonella Typhimurium in Guizhou, China (2019\u20132023): high prevalence of MDR, plasmid-associated resistance, and shared genomic lineages",
+"date": "2026-09-09",
+"cited": 0,
+"q": "genotype phenotype concordance antimicrobial resistance whole genome sequencing"
+},
+{
+"doi": "10.3389/fmicb.2025.1546744",
+"title": "Whole-genome analysis and antimicrobial resistance phenotype of Vagococcus fluvialis isolated from wild Niviventer",
+"date": "2025-04-16",
+"cited": 3,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1910820",
+"title": "Whole-genome analysis and phenotypic antimicrobial resistance of Staphylococcus aureus isolated from foods in Northern Kazakhstan",
+"date": "2026-08-07",
+"cited": 3,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1807989",
+"title": "Leveraging whole-genome sequencing for microbial contamination tracking and risk assessment in pharmaceutical manufacturing",
+"date": "2026-04-15",
+"cited": 1,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1550544",
+"title": "Immunoprotective test and whole-genome sequencing analysis of the attenuated S02 strain of Streptococcus iniae",
+"date": "2025-06-03",
+"cited": 0,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2024.1498653",
+"title": "Whole-genome sequencing and secondary metabolite exploration of the novel Bacillus velezensis BN with broad-spectrum antagonistic activity against fungal plant pathogens",
+"date": "2025-01-03",
+"cited": 26,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2024.1504625",
+"title": "Unveiling the whole genomic features and potential probiotic characteristics of novel Lactiplantibacillus plantarum HMX2",
+"date": "2024-11-14",
+"cited": 35,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1625659",
+"title": "Evaluation of probiotic potential, safety assessment and whole genome sequencing of Lactiplantibacillus plantarum strain MOVIN isolated from toddy sample",
+"date": "2025-07-10",
+"cited": 5,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1848650",
+"title": "Whole-genome sequencing and characterization of Pseudomonas stutzeri P1 endophyte isolated from potato unveils plant growth-promoting and other traits",
+"date": "2026-08-21",
+"cited": 0,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1788677",
+"title": "Whole-genome sequencing-based characterization of resistome and virulome in Klebsiella pneumoniae isolated from ready-to-eat foods",
+"date": "2026-04-15",
+"cited": 2,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1730485",
+"title": "Whole-genome sequencing identifies persistent transmission of a high-risk ST2 Acinetobacter baumannii clone in a Guangzhou Hospital",
+"date": "2026-02-18",
+"cited": 9,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1579175",
+"title": "Whole genome sequencing reveals virulence\u2013mobile element linkages and phylogenetic diversity in multidrug-resistant Escherichia coli from Nigeria",
+"date": "2025-05-07",
+"cited": 24,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1681506",
+"title": "Molecular epidemiology and antimicrobial resistance profiles of Pseudomonas aeruginosa causing bloodstream infections in neutropenic cancer patients",
+"date": "2025-09-30",
+"cited": 5,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2024.1393824",
+"title": "Comparison of three source attribution methods applied to whole genome sequencing data of monophasic and biphasic Salmonella Typhimurium isolates from the British Isles and Denmark",
+"date": "2024-11-14",
+"cited": 3,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1628784",
+"title": "Antimicrobial resistance and biofilm formation in rarely reported Salmonella enterica serovars from patients presenting with gastroenteritis in Nairobi, Kenya",
+"date": "2025-06-25",
+"cited": 8,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1579154",
+"title": "Virulence and mutations analysis based on the whole genome of a Brazilian Corynebacterium diphtheriae strain isolated from a cutaneous infection",
+"date": "2025-10-15",
+"cited": 0,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2024.1452942",
+"title": "Antimicrobial resistance, virulence factors and phylogenetic profiles of Vibrio parahaemolyticus in the eastern coast of Shenzhen",
+"date": "2024-11-11",
+"cited": 9,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1614301",
+"title": "Overcoming challenges in metagenomic AMR surveillance with nanopore sequencing: a case study on fluoroquinolone resistance",
+"date": "2025-07-23",
+"cited": 14,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1662113",
+"title": "Antimicrobial resistance reservoirs in salmon and broiler processing environments, sidestreams, and waste discharges",
+"date": "2025-09-16",
+"cited": 4,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1771106",
+"title": "Genomic and metabolomic insights into the antimicrobial and therapeutic potential of Lactiplantibacillus plantarum UTNGt28L isolated from Amazonian star apple",
+"date": "2026-02-18",
+"cited": 5,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2026.1973011",
+"title": "Whole-genome sequencing and biocontrol functional analysis of Pseudomonas chlororaphis XZL-8 for controlling poplar canker pathogen Cytospora chrysosperma",
+"date": "2026-10-02",
+"cited": 0,
+"q": "whole genome sequencing antimicrobial resistance prediction"
+},
+{
+"doi": "10.3389/fmicb.2025.1515576",
+"title": "Comparative genomic and antimicrobial resistance profiles of Salmonella strains isolated from pork and human sources in Sichuan, China",
+"date": "2025-03-03",
+"cited": 5,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2026.1927801",
+"title": "Biological and genomic characterization of Escherichia phage KBU_SV1 active against carbapenem-resistant Escherichia coli",
+"date": "2026-10-15",
+"cited": 0,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2025.1693785",
+"title": "The global prevalence, formation, and evolutionary inference of bacteria co-carrying the blaNDM and mcr resistance genes",
+"date": "2025-11-17",
+"cited": 2,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2025.1715907",
+"title": "Penetrating the biofilm barrier: characterization of Escherichia phage vB_EcoS-TPF103dw and harnessing depolymerase to combat Shiga toxin-producing Escherichia coli O103 biofilm",
+"date": "2025-11-27",
+"cited": 6,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2025.1527546",
+"title": "Genomic analysis of multidrug-resistant Escherichia coli isolated from dairy cows in Shihezi city, Xinjiang, China",
+"date": "2025-02-26",
+"cited": 2,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2026.1828982",
+"title": "Characterization of a lytic Salmonella phage GF04 within the Jerseyvirus lineage and identification of yjiK_2 as a candidate phage receptor",
+"date": "2026-05-14",
+"cited": 1,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2024.1502593",
+"title": "High activity and specificity of bacteriophage cocktails against carbapenem-resistant Klebsiella pneumoniae belonging to the high-risk clones CG258 and ST307",
+"date": "2024-12-09",
+"cited": 7,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2025.1550742",
+"title": "Molecular epidemiology of New Delhi metallo-\u03b2-lactamase-producing Escherichia coli in retail market chickens, Shandong, China",
+"date": "2025-04-22",
+"cited": 6,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2026.1909709",
+"title": "Genome-guided isolation and characterization of a novel bacteriophage infecting Escherichia coli reveal a putative new genus",
+"date": "2026-08-20",
+"cited": 0,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2026.1772995",
+"title": "Clonal and plasmid-mediated dissemination of CTX-M-14\u2013producing Escherichia coli within a single cattle farm in Japan",
+"date": "2026-02-18",
+"cited": 1,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2026.1836952",
+"title": "Genomic profiling of ESBL/AmpC-producing Escherichia coli from backyard poultry: resistome, virulome, plasmidome, and CRISPR-Cas insights",
+"date": "2026-05-29",
+"cited": 1,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2026.1868543",
+"title": "Targeted isolation of TolC-dependent phages reveals dual strategies for combating multidrug-resistant avian Escherichia coli: from evolutionary trade-offs to antibiotic synergy",
+"date": "2026-07-14",
+"cited": 2,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2025.1689335",
+"title": "Transcriptional regulatory factor AHA_4052 regulates aminoglycoside resistance in Aeromonas hydrophila",
+"date": "2025-11-25",
+"cited": 0,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2026.1699056",
+"title": "A hidden reservoir of antibiotic resistance genes: transferable plasmids in community air and wastewater",
+"date": "2026-03-05",
+"cited": 3,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2026.1873249",
+"title": "A correlation analysis between arsenic and mercury resistance and the spread of antibiotic resistance genes in bacteria isolated from a highly contaminated brownfield",
+"date": "2026-08-27",
+"cited": 0,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2026.1765554",
+"title": "Characterization of a novel aminoglycoside resistance gene, aadA34, identified from Serratia ureilytica S24",
+"date": "2026-03-18",
+"cited": 1,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2026.1742578",
+"title": "Shotgun metagenomics reveals the prevalence and mobility of antibiotic resistance genes in the West Bay of the human-impacted Laguna Lake",
+"date": "2026-01-22",
+"cited": 3,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2026.1810754",
+"title": "Automatic detection and quantification of antimicrobial inhibition zones using YOLO11n with post-hoc interpretability validation",
+"date": "2026-04-28",
+"cited": 1,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2025.1565888",
+"title": "Fourier-transform infrared spectroscopy for rapid Streptococcus pneumoniae serotyping in a tertiary care general hospital",
+"date": "2025-04-23",
+"cited": 5,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2026.1740847",
+"title": "Characterization and genomic analysis of DSF2: a novel lytic phage infecting multidrug-resistant Shigella",
+"date": "2026-04-24",
+"cited": 0,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2025.1593872",
+"title": "Genomic epidemiology and resistome dynamics of Enterobacter species in a Portuguese Open Air Laboratory: the emergence of the FRI-8 carbapenemase",
+"date": "2025-07-31",
+"cited": 6,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2025.1649307",
+"title": "Phenotypic and genotypic characterization of antibiotic-resistant bacteria from Swiss ready-to-eat meat products",
+"date": "2025-09-10",
+"cited": 8,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2026.1859561",
+"title": "Emergence of carbapenem-resistant Phytobacter diazotrophicus in hospital effluent in Brazil",
+"date": "2026-07-03",
+"cited": 0,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2024.1481112",
+"title": "Microbial characteristics of bile in gallstone patients: a comprehensive analysis of 9,939 cases",
+"date": "2024-12-19",
+"cited": 13,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2025.1722119",
+"title": "Isolation and characterization of novel lytic bacteriophages against (fluoro)quinolone-resistant Campylobacter strains",
+"date": "2026-01-02",
+"cited": 3,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2025.1567913",
+"title": "Detecting plasmid-mediated dissemination of blaKPC-3 and blaOXA-48-like genes in Enterobacterales across Finnish healthcare organizations using hybrid genome assembly",
+"date": "2025-06-17",
+"cited": 3,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2026.1935516",
+"title": "High-fat diet induces an adaptive dysbiosis in the gut microbiota, associated with oxidative stress and the gut resistome profile in a rat model",
+"date": "2026-10-06",
+"cited": 0,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2024.1443292",
+"title": "Comparative metagenomics of microbial communities and resistome in southern farming systems: implications for antimicrobial stewardship and public health",
+"date": "2024-11-26",
+"cited": 11,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2025.1497650",
+"title": "Programming CRISPRi to control the lifecycle of bacteriophage T7",
+"date": "2025-02-12",
+"cited": 3,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2025.1638702",
+"title": "Biological characterization and antibacterial effects of a novel virulent Acinetobacter baumannii phage strain vB_Aba_QH4 in vitro and in vivo",
+"date": "2025-09-26",
+"cited": 6,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2025.1538265",
+"title": "Enhancing bloodstream infection diagnostics: a novel filtration and targeted next-generation sequencing approach for precise pathogen identification",
+"date": "2025-03-20",
+"cited": 8,
+"q": "machine learning resistance Klebsiella Escherichia Salmonella"
+},
+{
+"doi": "10.3389/fmicb.2026.1898300",
+"title": "Diagnostic performance of deep learning-based vaginal microecological morphology assessment for bacterial vaginosis and vulvovaginal candidiasis",
+"date": "2026-08-07",
+"cited": 0,
+"q": "antimicrobial susceptibility prediction deep learning"
+},
+{
+"doi": "10.3389/fmicb.2026.1967486",
+"title": "CIT8, a machine learning-optimized antimicrobial peptide, exhibits potent activity against carbapenem-resistant Acinetobacter baumannii",
+"date": "2026-10-19",
+"cited": 0,
+"q": "antimicrobial susceptibility prediction deep learning"
+},
+{
+"doi": "10.3389/fmicb.2026.1807076",
+"title": "Development and validation of a machine learning\u2013based early warning model for carbapenem-resistant Klebsiella pneumoniae bloodstream infections using non-carbapenem susceptibility profiles",
+"date": "2026-04-01",
+"cited": 3,
+"q": "antimicrobial susceptibility prediction deep learning"
+},
+{
+"doi": "10.3389/fmicb.2026.1795951",
+"title": "TRACE: reconstructing fragmented microbial landscapes for high-resolution antimicrobial resistance surveillance",
+"date": "2026-03-17",
+"cited": 0,
+"q": "antimicrobial susceptibility prediction deep learning"
+},
+{
+"doi": "10.3389/fmicb.2026.1842380",
+"title": "tsAMP: a strain-level antimicrobial peptide identification framework based on large language models and pathogen genomic variation",
+"date": "2026-07-02",
+"cited": 1,
+"q": "antimicrobial susceptibility prediction deep learning"
+},
+{
+"doi": "10.3389/fmicb.2024.1508030",
+"title": "The clinical prediction model to distinguish between colonization and infection by Klebsiella pneumoniae",
+"date": "2025-01-23",
+"cited": 8,
+"q": "antimicrobial susceptibility prediction deep learning"
+},
+{
+"doi": "10.3389/fmicb.2025.1728860",
+"title": "Genetic identification of mutations and MLST types associated with decreased susceptibility to ceftriaxone in Neisseria gonorrhoeae",
+"date": "2026-01-21",
+"cited": 1,
+"q": "antimicrobial susceptibility prediction deep learning"
+},
+{
+"doi": "10.3389/fmicb.2026.1713836",
+"title": "Genome mining strategies to unlock the metabolic potential of Streptomyces sp. VITGV100 (MCC 4961) for next-generation antimicrobial discovery",
+"date": "2026-05-14",
+"cited": 2,
+"q": "antimicrobial susceptibility prediction deep learning"
+},
+{
+"doi": "10.3389/fmicb.2026.1899081",
+"title": "Computational mapping of resistance-relevant signals in proteins using deep and classical feature spaces",
+"date": "2026-08-19",
+"cited": 0,
+"q": "antimicrobial susceptibility prediction deep learning"
+},
+{
+"doi": "10.3389/fmicb.2026.1775344",
+"title": "Development of a predictive model using automated machine learning for Carbapenem-resistant Organisms (CRO) infections in hospitalized patients",
+"date": "2026-04-01",
+"cited": 1,
+"q": "antimicrobial susceptibility prediction deep learning"
+},
+{
+"doi": "10.3389/fmicb.2026.1828313",
+"title": "Legionella pelazae sp. nov. and Legionella navarrensis sp. nov., two novel Legionella species, reveal deep genomic diversification within engineered water systems",
+"date": "2026-09-09",
+"cited": 1,
+"q": "antimicrobial susceptibility prediction deep learning"
+},
+{
+"doi": "10.3389/fmicb.2026.2025257",
+"title": "A proposed multi-task machine learning strategy for dual-target quorum sensing inhibitor discovery in diabetic foot ulcer biofilms",
+"date": "2026-11-23",
+"cited": 0,
+"q": "antimicrobial susceptibility prediction deep learning"
+},
+{
+"doi": "10.3389/fmicb.2025.1628952",
+"title": "Predicting antibiotic resistance genes and bacterial phenotypes based on protein language models",
+"date": "2025-09-08",
+"cited": 11,
+"q": "antimicrobial susceptibility prediction deep learning"
+},
+{
+"doi": "10.3389/fmicb.2026.1953496",
+"title": "Characterization of novel Klebsiella pneumoniae phages isolated from hospital wastewater in Mumbai, India",
+"date": "2026-10-09",
+"cited": 0,
+"q": "antimicrobial susceptibility prediction deep learning"
+},
+{
+"doi": "10.3389/fmicb.2025.1669531",
+"title": "Urban wastewater overflows as hotspots for dissemination of bacteria producing extended-spectrum \u03b2-lactamases and carbapenemases in the Suqu\u00eda River, Argentina",
+"date": "2025-09-24",
+"cited": 10,
+"q": "antimicrobial susceptibility prediction deep learning"
+},
+{
+"doi": "10.3389/fmicb.2026.1920982",
+"title": "Genomic safety, bacteriocinogenic potential, and probiotic-associated traits of Enterococcus lactis LBM-M3D isolated from the swine gastrointestinal tract",
+"date": "2026-09-03",
+"cited": 0,
+"q": "antimicrobial susceptibility prediction deep learning"
+},
+{
+"doi": "10.3389/fmicb.2026.1950193",
+"title": "Genomic insight into the antibiotic-resistant determinants of Escherichia coli from small ruminants and manure in North West Province, South Africa",
+"date": "2026-09-28",
+"cited": 0,
+"q": "antimicrobial susceptibility prediction deep learning"
+},
+{
+"doi": "10.3389/fmicb.2025.1596720",
+"title": "Beyond clinical genomics: addressing critical gaps in One Health AMR surveillance",
+"date": "2025-04-28",
+"cited": 31,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2026.1940877",
+"title": "Genomic insights into population structure, resistome, virulome, and mobilome of multidrug-resistant Pseudomonas aeruginosa",
+"date": "2026-10-22",
+"cited": 0,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2026.2002985",
+"title": "Clinical and public genomic comparisons of carbapenem resistance in Pseudomonas aeruginosa",
+"date": "2026-11-05",
+"cited": 0,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2025.1575426",
+"title": "Genomic epidemiology of antimicrobial resistance determinants in Chinese swine farm Escherichia coli isolates",
+"date": "2025-04-02",
+"cited": 5,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2026.1783172",
+"title": "Genomic insights into the global dissemination of linezolid resistance genes in Enterococcus faecium",
+"date": "2026-04-07",
+"cited": 1,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2026.1851170",
+"title": "A comparative genomic approach to identify determinants of meropenem resistance in Klebsiella pneumoniae using pan-genome-wide association analysis",
+"date": "2026-06-19",
+"cited": 2,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2025.1751256",
+"title": "Genomic profiling of Elizabethkingia anophelis clinical isolates from a Shanghai hospital: phylogenetic divergence coexists with heterogeneous antibiotic resistance and virulence determinants",
+"date": "2026-01-16",
+"cited": 2,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2025.1562222",
+"title": "Genomic analysis of carbapenem-resistant Klebsiella pneumoniae blood isolates from nationwide surveillance in South Korea",
+"date": "2025-05-06",
+"cited": 15,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2026.1933141",
+"title": "One Health genomic surveillance of Klebsiella pneumoniae in Belgium demonstrates large genomic diversity, presence of ESBLs and carbapenemases and circulation of clones across sectors",
+"date": "2026-10-07",
+"cited": 0,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2026.1974062",
+"title": "Fluoroquinolone resistance-associated determinants in ciprofloxacin-susceptible Shigella isolates from Senegal",
+"date": "2026-10-07",
+"cited": 0,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2025.1561624",
+"title": "Unraveling the genomic epidemiology and plasmid-mediated carbapenem resistance of Klebsiella pasteurii",
+"date": "2025-03-17",
+"cited": 2,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2026.1959697",
+"title": "Prevalence, molecular characterization, and resistance patterns of cefotaxime-resistant Escherichia coli carrying ESBL-associated determinants in slaughtered pigs in a Metropolitan Andean setting, Quito, Ecuador",
+"date": "2026-11-23",
+"cited": 0,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2026.1780969",
+"title": "Environmental resistome of culturable gram-negative bacilli from the Yaque del Norte River: baseline genomic evidence for one health surveillance",
+"date": "2026-04-21",
+"cited": 0,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2025.1599555",
+"title": "Genomic analysis and antimicrobial resistance in human- and poultry-derived Campylobacter jejuni isolates from Hangzhou, China",
+"date": "2025-06-23",
+"cited": 11,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2026.1854839",
+"title": "Genomic phylogeny, taxonomic classification, genetic landscape, and antibiotic resistance of clinical Stenotrophomonas isolates",
+"date": "2026-07-13",
+"cited": 0,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2026.1987490",
+"title": "Carbapenem-resistant Enterobacter cloacae complex: genetic determinants of resistance and molecular epidemiology",
+"date": "2026-11-26",
+"cited": 0,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2026.1797725",
+"title": "Single-cell genomic profiling of antimicrobial resistance in Escherichia coli from the Densu River, Ghana",
+"date": "2026-04-23",
+"cited": 1,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2025.1678153",
+"title": "Genomic insights into diversity, antimicrobial resistance and virulence of Glaesserella parasuis from diseased swine in Peru",
+"date": "2025-09-23",
+"cited": 4,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2025.1595652",
+"title": "Comprehensive regional study of ESBL Escherichia coli: genomic insights into antimicrobial resistance and inter-source dissemination of ESBL genes",
+"date": "2025-06-10",
+"cited": 26,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2026.1916332",
+"title": "Global distribution and genomic characteristics of linezolid resistance gene-positive Enterococcus faecium among humans, animals, and the environment",
+"date": "2026-08-10",
+"cited": 1,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2026.1758288",
+"title": "Emergence and genomic characterization of hypervirulent ST23/K1 Klebsiella pneumoniae: local epidemiology and global context",
+"date": "2026-02-02",
+"cited": 2,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2025.1669035",
+"title": "Antimicrobial resistance and genomic characterization of Staphylococcus aureus in ready-to-eat foods from Mangaung Metro Municipality",
+"date": "2025-12-05",
+"cited": 7,
+"q": "resistance determinants genomic surveillance public database"
+},
+{
+"doi": "10.3389/fmicb.2026.1871161",
+"title": "A hospital-based genomic analysis reveals predominance of ST215 Mycobacterium tuberculosis with low drug resistance",
+"date": "2026-07-01",
+"cited": 0,
+"q": "resistance determinants genomic surveillance public database"
+}
+]
