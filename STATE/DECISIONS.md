@@ -18,3 +18,8 @@
 - Alternatives: abandon AMR area (C8 source attribution: crowded — PLoS Genet 2021, J Infect 2024, Front Microbiol 2025, mgen 2026); genotype-anchored ECOFFs (AAC 2016 genotypic cutoffs for Salmonella exists); MIC-effect catalogue (Lancet Microbe 2025 exists for E. coli).
 - Chosen because: (i) ~60% of public MIC records are censored (<=, <, >, >=) with heterogeneous panel ranges — existing genome→MIC ML treats censored values as exact or as classes (Nguyen 2018; mgen 2024 10.1099/mgen.0.001222; npj 2026); (ii) no prior use of interval-censored likelihood boosting (AFT) for MIC found (searches logged); (iii) MIC-level prediction can be re-interpreted under any breakpoint edition, addressing the drift problem constructively; (iv) the audit becomes motivation/RQ1, credited to prior works.
 - Must pass E.5 novelty map and E.6 benchmark gate before topic-frozen.
+
+## 2026-11-30 — D4: Novelty iteration 1 (E.6.5) after mixed v1 results
+- Alternatives (≥5): U1 catalogue-hierarchical features; U2 monotone MIC constraints for drug-relevant determinants; U3 breakpoint-uncertainty abstention (ATU-style); U4 submitter-balanced reweighting; U5 pooled multi-species model; U6 rule-as-feature stacking.
+- Prior-art check: monotone constraints and ATU-style abstention for genomic AMR prediction: no hits; hierarchical naming features: a 2026 Zenodo preregistration tests exact-name+subclass naming (cited).
+- Chosen: U1 (inner CV +0.0095, p = 0.008), U2 tested and dropped; U3 kept as a pre-specified secondary analysis. Confirmation on a fresh never-evaluated task set (PREREGISTRATION amendment A1).

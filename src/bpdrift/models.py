@@ -42,7 +42,7 @@ def _steps(rows):
 # ---------------- proposed: interval-censored AFT boosting ----------------
 class AFTBoost:
     name = "aft_xgb"
-    def __init__(self, seed=0, dist="normal", scale=1.0, max_depth=4, eta=0.1, n_estimators=300, min_child_weight=1.0, reg_lambda=1.0, subsample=0.8, colsample=0.8, drop_censored=False):
+    def __init__(self, seed=0, dist="normal", scale=1.0, max_depth=4, eta=0.1, n_estimators=300, min_child_weight=1.0, reg_lambda=1.0, subsample=0.8, colsample=0.8, drop_censored=False, monotone=None):
         self.p = locals(); self.p.pop("self")
     def fit(self, X, rows):
         lo, hi = _bounds(rows)
@@ -53,6 +53,8 @@ class AFTBoost:
                    aft_loss_distribution_scale=self.p["scale"], tree_method="hist", max_depth=self.p["max_depth"], eta=self.p["eta"],
                    min_child_weight=self.p["min_child_weight"], reg_lambda=self.p["reg_lambda"], subsample=self.p["subsample"],
                    colsample_bytree=self.p["colsample"], seed=self.p["seed"], nthread=1, verbosity=0)
+        if self.p.get("monotone") is not None:
+            prm["monotone_constraints"] = "(" + ",".join(str(int(v)) for v in self.p["monotone"]) + ")"
         self.m = xgb.train(prm, d, num_boost_round=self.p["n_estimators"]); return self
     def predict(self, X):
         mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location

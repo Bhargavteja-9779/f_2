@@ -1,0 +1,17 @@
+species,drug,n_train,n_locked_test,n_external,train_submitters,clsi2026_S,clsi2026_R,minority_share_train,selected
+Escherichia coli,kanamycin,1131,77,1,3,16.0,64.0,0.137,True
+Klebsiella pneumoniae,cefoxitin,629,92,258,10,8.0,32.0,0.375,True
+Staphylococcus aureus,oxacillin,499,238,428,9,2.0,4.0,0.453,True
+Staphylococcus aureus,erythromycin,497,256,392,11,0.5,8.0,0.357,True
+Klebsiella pneumoniae,cefotaxime,458,134,10,6,1.0,4.0,0.078,True
+Acinetobacter baumannii,meropenem,457,195,96,6,2.0,8.0,0.46,True
+Staphylococcus aureus,linezolid,446,257,204,11,4.0,8.0,0.061,True
+Klebsiella pneumoniae,aztreonam,399,112,92,6,4.0,16.0,0.145,True
+Pseudomonas aeruginosa,ciprofloxacin,393,136,161,8,0.5,2.0,0.103,True
+Pseudomonas aeruginosa,piperacillin-tazobactam,325,137,86,5,16.0,64.0,0.315,True
+Pseudomonas aeruginosa,imipenem,309,129,118,6,2.0,8.0,0.139,True
+Klebsiella pneumoniae,ampicillin-sulbactam,308,51,107,6,8.0,32.0,0.14,True
+Staphylococcus aureus,tetracycline,297,257,193,8,4.0,16.0,0.125,True
+Pseudomonas aeruginosa,ceftazidime,261,140,138,7,8.0,32.0,0.498,True
+Pseudomonas aeruginosa,levofloxacin,244,140,4,6,1.0,4.0,0.143,True
+Pseudomonas aeruginosa,meropenem,200,141,148,8,2.0,8.0,0.265,True

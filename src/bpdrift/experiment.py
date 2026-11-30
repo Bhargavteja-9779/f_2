@@ -36,7 +36,15 @@ METHODS = {
  # portability baselines: binary models trained under another breakpoint edition, never retrained
  "binary_clsi2020": (M.BinaryXGB, {"label_source": "CLSI 2020"}, SPACE, "CLSI 2020"),
  "binary_eucast2026": (M.BinaryXGB, {"label_source": "EUCAST 2026"}, SPACE, "EUCAST 2026"),
+ # novelty iteration 1 (PREREGISTRATION amendment A1): catalogue-hierarchical features (+ monotone constraints)
+ "aft_hier_mono": (M.AFTBoost, {}, SPACE_AFT, None),
+ "abl_aft_hier": (M.AFTBoost, {}, SPACE_AFT, None),
+ "aft_hier": (M.AFTBoost, {}, SPACE_AFT, None),   # proposed v2 (= AFT + catalogue-hierarchical features)
+ "binary_harmonised_hier": (M.BinaryXGB, {"label_source": PRIMARY_EDITION}, SPACE, PRIMARY_EDITION),
+ "reg_exact_hier": (M.RegExact, {}, SPACE, None),
 }
+HIER = {"aft_hier", "aft_hier_mono", "abl_aft_hier", "binary_harmonised_hier", "reg_exact_hier"}
+MONO = {"aft_hier_mono"}
 
 def chash(d):
     return hashlib.sha1(json.dumps(d, sort_keys=True, default=str).encode()).hexdigest()[:10]
@@ -72,6 +80,9 @@ def make_model(method, params, seed, drug):
 
 def fit_predict(method, params, seed, Xtr, rtr, Xte, rte, species, drug):
     kind = METHODS[method][3]
+    if method in MONO:
+        from .hierfeat import monotone_vector
+        params = dict(params, monotone=monotone_vector(_LAST_VOCAB[0], drug))
     m = make_model(method, params, seed, drug)
     if isinstance(m, ClassRule): return m.predict_rows(rte)
     if isinstance(m, M.BinaryXGB):
@@ -95,7 +106,12 @@ def evaluate(pb, rte, species, drug, editions=EVAL_EDITIONS):
         out["EA"] = dict(ea_interval=ea_all, n=n_all, ea_exact=ea_ex, n_exact=n_ex)
     return out
 
+_LAST_VOCAB = [None]
 def features(rtr, rte, method):
+    if method in HIER:
+        from .hierfeat import hier_matrix
+        drug = rtr.drug.iloc[0]
+        Xtr, vocab = hier_matrix(rtr, drug); Xte, _ = hier_matrix(rte, drug, vocab=vocab); _LAST_VOCAB[0] = vocab; return Xtr, Xte, len(vocab)
     if METHODS[method][3] == "genes_only":
         strip = lambda df: df.assign(AMR_genotypes=df.AMR_genotypes.fillna("").map(lambda s: ",".join(t for t in str(s).strip('"').split(",") if "=POINT" not in t)))
         rtr, rte = strip(rtr), strip(rte)

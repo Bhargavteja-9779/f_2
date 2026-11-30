@@ -99,11 +99,11 @@ def main():
     ap.add_argument("--release", action="store_true"); ap.add_argument("--reason", default="")
     ap.add_argument("--resume", action="store_true", default=True)
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) - 0))
-    ap.add_argument("--methods", default=""); ap.add_argument("--tasks", default="")
+    ap.add_argument("--methods", default=""); ap.add_argument("--tasks", default=""); ap.add_argument("--taskset", default="main", choices=["main", "fresh"])
     a = ap.parse_args()
     if a.release and not a.reason.strip():
         sys.exit("Refusing: --release requires --reason (test-set lock, MASTER_PROMPT F.2b)")
-    t = pd.read_csv(TASKS); t = t[t.selected]
+    t = pd.read_csv(TASKS if a.taskset == "main" else "data/splits/task_selection_fresh.csv"); t = t[t.selected]
     methods = list(E.METHODS)
     if a.mode == "quick":
         cfg = dict(mode="quick", n_configs=2, n_folds=2, seeds=[0, 1], out="results/runs_quick", release=False, reason="")

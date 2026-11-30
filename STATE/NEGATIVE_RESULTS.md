@@ -6,3 +6,7 @@
 - Frontiers in Microbiology 2025 Opinion 10.3389/fmicb.2025.1674968 raises breakpoint drift as a surveillance confounder (conceptual).
 - Lancet Microbe 2025 10.1016/j.lanmic.2025.101183 uses interval regression of AMRFinder determinants on E. coli MICs (single centre).
 - Consequence: an audit alone would be a combination of known parts → reframed (DECISIONS D3).
+
+## 2026-11-30 — v1 release: censored likelihood not superior on the primary locked test
+- AFT vs censored-as-exact regression: median Δ balanced accuracy +0.000 (Holm p = 0.0625, 26/21 tasks); gains concentrated in right-censored K. pneumoniae / levofloxacin tasks. Supported on the external temporal set only. RQ3 portability supported for EUCAST→CLSI only. Reported unchanged.
+## 2026-11-30 — monotone constraints (iteration 1) add no gain on inner CV (−0.0019, p = 0.55); dropped from the method, kept as ablation.

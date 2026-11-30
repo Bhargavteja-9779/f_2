@@ -1,0 +1,14 @@
+method,fit_eval_s_median,tuning_s_median
+abl_aft_drop_censored,0.3,5.3
+abl_aft_exactified,0.5,9.7
+abl_aft_genes_only,0.4,9.1
+aft_xgb,0.5,9.4
+amrfinder_rule,0.1,0.0
+binary_clsi2020,0.4,7.2
+binary_deposited,0.4,6.8
+binary_eucast2026,0.3,5.75
+binary_harmonised,0.4,6.9
+linear_interval,0.9,15.0
+majority,0.1,0.0
+multiclass_xgb,3.0,63.3
+reg_exact_xgb,0.4,7.3
