@@ -1,0 +1,1 @@
+Salmonella_enterica__amoxicillin-clavulanic_acid aft_hier seed=4 seconds=3.0 tuning_seconds=51.3

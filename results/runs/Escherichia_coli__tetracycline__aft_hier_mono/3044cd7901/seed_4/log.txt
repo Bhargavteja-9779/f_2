@@ -1,0 +1,1 @@
+Escherichia_coli__tetracycline aft_hier_mono seed=4 seconds=6.2 tuning_seconds=83.1

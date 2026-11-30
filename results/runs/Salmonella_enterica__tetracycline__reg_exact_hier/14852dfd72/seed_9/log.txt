@@ -1,0 +1,1 @@
+Salmonella_enterica__tetracycline reg_exact_hier seed=9 seconds=0.7 tuning_seconds=38.2

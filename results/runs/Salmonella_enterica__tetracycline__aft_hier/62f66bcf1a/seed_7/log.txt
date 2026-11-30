@@ -1,0 +1,1 @@
+Salmonella_enterica__tetracycline aft_hier seed=7 seconds=1.1 tuning_seconds=44.1

@@ -1,0 +1,1 @@
+Salmonella_enterica__tetracycline binary_harmonised_hier seed=6 seconds=0.7 tuning_seconds=39.2

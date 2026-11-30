@@ -1,0 +1,1 @@
+Escherichia_coli__amoxicillin-clavulanic_acid aft_hier seed=8 seconds=2.8 tuning_seconds=70.6

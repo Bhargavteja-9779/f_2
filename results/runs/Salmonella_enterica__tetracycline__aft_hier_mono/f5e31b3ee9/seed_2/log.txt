@@ -1,0 +1,1 @@
+Salmonella_enterica__tetracycline aft_hier_mono seed=2 seconds=2.3 tuning_seconds=62.3

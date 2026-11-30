@@ -1,0 +1,1 @@
+Escherichia_coli__ceftriaxone aft_hier seed=0 seconds=3.2 tuning_seconds=79.5

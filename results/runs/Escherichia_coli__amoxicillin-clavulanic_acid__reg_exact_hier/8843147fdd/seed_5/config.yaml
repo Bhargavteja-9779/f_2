@@ -1,0 +1,18 @@
+commit: ce88f181e065a7f5cb4673e5bac3cd5b8fc0f038
+config_hash: 8843147fdd
+data: data/frozen/mic_long_v1.parquet
+drug: amoxicillin-clavulanic acid
+method: reg_exact_hier
+mode: full
+params:
+  colsample: 0.5
+  eta: 0.03
+  max_depth: 6
+  min_child_weight: 3
+  n_estimators: 600
+  reg_lambda: 0.1
+  subsample: 0.9
+release: true
+seed: 5
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv

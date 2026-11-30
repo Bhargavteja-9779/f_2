@@ -1,0 +1,18 @@
+commit: ce88f181e065a7f5cb4673e5bac3cd5b8fc0f038
+config_hash: 0c13f7adcb
+data: data/frozen/mic_long_v1.parquet
+drug: tetracycline
+method: reg_exact_hier
+mode: full
+params:
+  colsample: 0.8
+  eta: 0.1
+  max_depth: 2
+  min_child_weight: 1
+  n_estimators: 100
+  reg_lambda: 10
+  subsample: 0.7
+release: true
+seed: 2
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv

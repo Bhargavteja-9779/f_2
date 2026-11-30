@@ -1,0 +1,1 @@
+Salmonella_enterica__ceftriaxone binary_harmonised_hier seed=5 seconds=1.6 tuning_seconds=39.6

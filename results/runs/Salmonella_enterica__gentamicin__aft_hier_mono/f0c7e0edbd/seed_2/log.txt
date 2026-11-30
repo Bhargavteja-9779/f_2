@@ -1,0 +1,1 @@
+Salmonella_enterica__gentamicin aft_hier_mono seed=2 seconds=1.5 tuning_seconds=44.2
