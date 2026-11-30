@@ -57,3 +57,5 @@ Escherichia_coli__chloramphenicol aft_hier_mono 56s
 Escherichia_coli__chloramphenicol binary_harmonised_hier 49s
 Escherichia_coli__chloramphenicol aft_hier 77s
 Escherichia_coli__chloramphenicol reg_exact_hier 70s
+Escherichia_coli__cefoxitin aft_hier 55s
+Escherichia_coli__cefoxitin binary_harmonised_hier 63s
