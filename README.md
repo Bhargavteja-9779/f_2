@@ -1,4 +1,4 @@
-# Censoring-aware genome-to-MIC prediction from public NCBI data
+# Censored MICs in genome-based susceptibility prediction: a multi-laboratory benchmark on public NCBI data
 
 Code and data pipeline for a study of predicting antimicrobial minimum inhibitory concentrations (MICs) from AMRFinderPlus genotypes using heterogeneous, mostly censored public NCBI data, with evaluation across held-out submitting laboratories, later submissions and breakpoint editions.
 
@@ -12,20 +12,10 @@ Network access to raw.githubusercontent.com (AMR package tables) and ftp.ncbi.nl
 ## Reproducing the reported (amendment A2) results
 The analysis dataset is `data/frozen/mic_long_v2.parquet` (derived from the frozen v1 file by `python3 scripts/make_qc_v2.py`; checksums in `data/SHA256SUMS`). All per-seed results are committed under `results/runs_v2/`, so tables, figures and manuscript numbers can be regenerated without re-training:
 ```bash
-python3 scripts/summarise_runs.py results/runs_v2 results/raw_results_v2.csv
-python3 scripts/statistics_v2.py
-python3 scripts/audit_rq1.py
-python3 scripts/mechanism_censoring.py
-python3 scripts/extra_analyses.py --part errors --method aft_hier
-python3 scripts/extra_analyses.py --part shap --method aft_hier
-python3 scripts/extra_analyses.py --part subgroups
-python3 scripts/extra_analyses.py --part cost
-python3 scripts/make_tables.py && python3 scripts/make_figures.py
-python3 scripts/collect_values.py && python3 scripts/render_manuscript.py
-python3 scripts/check_numbers.py manuscript/rendered/manuscript.md manuscript/rendered/used_values.json
-python3 scripts/style_lint.py manuscript/rendered/manuscript.md
-node manuscript/build/build_docx.js   # Final_Manuscript.docx (needs the docx npm package)
+make analysis   # statistics, post hoc comparisons, audit, error/SHAP/subgroup/cost analyses from results/runs_v2 (about 15 min on 4 cores)
+make paper      # tables, figures, manuscript values, render, strict number check, style lint, similarity, DOCX and PDF
 ```
+`make paper` needs the `docx` npm package (`npm install docx`) and LibreOffice for the PDF. `scripts/check_numbers.py` fails if any number in the manuscript did not come from `results/manuscript_values.json`.
 Re-training from scratch (about 3 h on 4 CPU cores) evaluates the locked test sets and appends to `results/test_access_log.csv`; it requires a reason:
 ```bash
 PYTHONHASHSEED=0 python3 run_all.py --mode full --release --reason "<why>" --workers 4 --methods <list>

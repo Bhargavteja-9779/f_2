@@ -26,3 +26,15 @@
 
 ## 2026-12-01T22:04:19Z — Framing after A2 results
 Decision: keep the project (section 10 failure clause not triggered: RQ2 met on interval-aware EA, Holm p = 0.002, locked and external), but reframe the manuscript as a corrected pre-registered benchmark with a mostly negative method result (see results/V2_DECISION.md). Alternatives: (a) return to E.6.5 for a new method iteration — rejected for now because the decision rule is formally met and the A1 iteration already failed to confirm on fresh tasks; further iterations on twice-evaluated test sets would increase the garden-of-forking-paths risk; (b) claim RQ2 success on EA alone — rejected as misleading given the exact-only EA reversal. Reason: honesty and reviewer FATAL items R11/R12.
+
+## 2026-12-02 — D5: Manuscript v2 framing and title (H.2)
+- Framing: a corrected, preregistered benchmark. Headline findings ordered by evidence strength: (1) discarding censored MICs is harmful (registered RQ2 family, Holm p < 0.001, locked and external); (2) interval likelihood vs collapse-to-exact: no bAcc gain; interval-aware EA gain with exact-EA loss (registered secondary metrics, both reported); (3) hierarchical features help every learner (post hoc PH1, labelled), A1 fresh confirmation n.s.; (4) corrected rule ≈ learners on bAcc with lower VME; (5) RQ3 not supported. Rejected alternative: claiming RQ2 success from interval-aware EA alone (misleading given exact-EA reversal).
+- Prior art: Shuaibu 2026 (Zenodo 10.5281/zenodo.23279195, verified via Zenodo API) argues censored likelihood is required (K. pneumoniae, log-likelihood scoring). Positioned as complementary: we test categorical/EA endpoints across 7 species with held-out submitters.
+- Title candidates (scored 1–5 on finding-led, clarity, search terms, specificity, no hype, no acronyms, length; total /35):
+  1. Retaining censored MICs matters more than modelling them as intervals: a multi-laboratory benchmark of genome-based susceptibility prediction (31) ← chosen (finding-led; MIC is standard in the journal; 20 words, slightly above the 18-word target, accepted for specificity)
+  2. Censored MICs in public genome–phenotype data: keep them, but an interval likelihood does not improve susceptibility calls (29)
+  3. Do censored-likelihood models improve genome-based antimicrobial susceptibility prediction across laboratories? (28; question-led but hides the main positive finding)
+  4. Keeping censored minimum inhibitory concentrations, not modelling them as intervals, drives genome-based susceptibility prediction (27; "drives" overstates)
+  5. A preregistered benchmark of censoring, features and breakpoints in genome-to-MIC prediction from NCBI data (26; descriptive, no finding)
+  Other 20 candidates (method-name titles, "portable" titles from v1, "breakpoint drift" titles) scored ≤ 24 or overclaimed relative to v2 results; list kept in the session log.
+- Running title: "Censored MICs in genome-based susceptibility prediction".
