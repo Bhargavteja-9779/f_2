@@ -29,3 +29,4 @@
 - 2026-12-01T22:20:29Z session 4: new personal env f_2 (NCBI FTP etc.); get_data OK, 17 tests pass, quick mode OK, verify_state OK.
 - 2026-12-01T22:24:07Z v2 secondary analyses (audit, mechanism, ci, errors, shap, cost, subgroups, predcost) + posthoc_v2 (labelled post hoc: features help all learners; ML vs corrected rule) + v2 tables.
 - 2026-12-01T22:26:12Z v2 figures (forest plots with species-cluster CIs; learning curve and v1 mechanism dropped from main; FigS1 exploratory).
+- 2026-12-01T23:47:09Z manuscript v2 written (reframed: retain censored MICs; interval likelihood no bAcc gain; EA definition reverses ranking; features > learners; corrected rule; RQ3 n.s.). New refs verified (Shuaibu 2026 Zenodo etc.), uncited refs fixed. Strict check_numbers 0 unmatched, style_lint OK, similarity OK. DOCX + Supplementary DOCX + PDFs rebuilt.

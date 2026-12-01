@@ -15,12 +15,21 @@ def dc(doi):  # DataCite fallback (OSF, Zenodo)
         return dict(title=[a["titles"][0]["title"]], author=[{"family": c.get("familyName", c.get("name")), "given": c.get("givenName", "")} for c in a["creators"]],
                     issued={"date-parts": [[a["publicationYear"]]]}, **{"container-title": [a.get("publisher", "")]}, type="preprint", publisher=a.get("publisher"))
     except Exception: return None
+def zen(doi):  # Zenodo API fallback for 10.5281/zenodo.N (DataCite host not reachable from the sandbox)
+    if not doi.lower().startswith("10.5281/zenodo."): return None
+    t = subprocess.run(["curl", "-s", "--max-time", "40", f"https://zenodo.org/api/records/{doi.split('.')[-1]}"], capture_output=True).stdout
+    try:
+        a = json.loads(t)["metadata"]
+        return dict(title=[a["title"]], author=[{"family": c["name"].split(",")[0].strip(), "given": (c["name"].split(",")[1].strip() if "," in c["name"] else "")} for c in a["creators"]],
+                    issued={"date-parts": [[int(a["publication_date"][:4])]]}, **{"container-title": ["Zenodo"]}, type="dataset", publisher="Zenodo")
+    except Exception: return None
 rows = []; refs = []
 for line in open("manuscript/references/cited_dois.txt"):
     doi = line.split("#")[0].strip()
     if not doi: continue
     m = cr(doi); src = "crossref"
     if m is None: m = dc(doi); src = "datacite"
+    if m is None: m = zen(doi); src = "zenodo"
     now = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
     if m is None: rows.append(dict(doi=doi, verified=False, source="none", accessed_utc=now)); continue
     au = m.get("author", []); yr = (m.get("issued", {}).get("date-parts") or [[None]])[0][0] or (m.get("published", {}).get("date-parts") or [[None]])[0][0]

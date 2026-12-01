@@ -1,0 +1,129 @@
+{
+ "main": [
+  [
+   "tables/Table1_data.csv",
+   "Table 1. Analysis data set by species: isolates, MIC records, drugs, submitter groups, share of censored records, isolates per split, and number of main and amendment-A1 tasks.",
+   null
+  ],
+  [
+   "tables/Table2_methods.csv",
+   "Table 2. Performance of each method over the 53 main tasks (CLSI 2026; per-task metrics averaged over 10 seeds, then summarised over tasks). VME and ME are standard very-major and major error rates; pooled values pool isolates across tasks; tasks meeting limits = VME ≤ 1.5% and ME ≤ 3%; EA = essential agreement (interval-aware, and on exactly measured MICs).",
+   [
+    "eval_set",
+    "method",
+    "tasks",
+    "bacc_median",
+    "bacc_mean",
+    "VME_pooled",
+    "ME_pooled",
+    "tasks_VME_le_1_5_and_ME_le_3",
+    "ECE_median",
+    "EA_interval_median",
+    "EA_exact_median"
+   ]
+  ],
+  [
+   "tables/Table3_censoring.csv",
+   "Table 3. RQ2: AFT model with interval-censored likelihood versus alternative handling of censored MICs. Mean and median paired differences over tasks (AFT minus comparator), species-cluster bootstrap 95% CI of the mean, wins/losses/ties, Holm-adjusted Wilcoxon p within the preregistered family.",
+   [
+    "eval_set",
+    "metric",
+    "comparison",
+    "tasks",
+    "mean_diff",
+    "species_cluster_ci95",
+    "median_diff",
+    "wins_losses_ties",
+    "p_holm"
+   ]
+  ],
+  [
+   "tables/Table4_comparators.csv",
+   "Table 4. RQ4 comparators and ablations (balanced accuracy, CLSI 2026). Columns as in Table 3.",
+   [
+    "eval_set",
+    "question",
+    "comparison",
+    "tasks",
+    "mean_diff",
+    "species_cluster_ci95",
+    "median_diff",
+    "wins_losses_ties",
+    "p_holm"
+   ]
+  ],
+  [
+   "tables/Table5_portability.csv",
+   "Table 5. RQ3 breakpoint portability: AFT re-thresholded under the target edition versus classifiers trained on the source edition (preregistered family) and retrained for the target edition (descriptive).",
+   [
+    "eval_set",
+    "question",
+    "scenario",
+    "tasks",
+    "AFT_mean",
+    "comparator_mean",
+    "mean_diff",
+    "species_cluster_ci95",
+    "wins_losses_ties",
+    "p_holm"
+   ]
+  ],
+  [
+   "tables/Table6_hierarchical.csv",
+   "Table 6. Amendment A1 (hierarchical features) on the 53 main tasks and the 15 A1 tasks, with the A2 learner controls (descriptive). Columns as in Table 3.",
+   [
+    "task_set",
+    "eval_set",
+    "family",
+    "comparison",
+    "tasks",
+    "mean_diff",
+    "species_cluster_ci95",
+    "wins_losses_ties",
+    "p_holm"
+   ]
+  ]
+ ],
+ "supp": [
+  [
+   "tables/TableS1_search_spaces.csv",
+   "Supplementary Table S1. Hyperparameter search spaces (12 random configurations per method and task).",
+   null
+  ],
+  [
+   "tables/TableS2_per_task_bacc_locked_test.csv",
+   "Supplementary Table S2. Balanced accuracy per task on the locked test (CLSI 2026), with the isolate-bootstrap 95% CI of the AFT model.",
+   null
+  ],
+  [
+   "tables/TableS3_v1_to_v2.csv",
+   "Supplementary Table S3. Main estimates in the first (v1) analysis and the corrected (A2) analysis.",
+   null
+  ],
+  [
+   "tables/TableS4_per_species.csv",
+   "Supplementary Table S4. Median balanced accuracy over tasks per species (locked test).",
+   null
+  ],
+  [
+   "tables/TableS5_per_submitter_spread.csv",
+   "Supplementary Table S5. Spread of balanced accuracy across held-out submitter groups within tasks.",
+   null
+  ],
+  [
+   "tables/TableS6_cost.csv",
+   "Supplementary Table S6. Computational cost on a 4-core CPU: tuning and fit-and-evaluate time per task (all tasks), fit time, prediction time per isolate, serialised model size and peak Python memory (5 tasks).",
+   null
+  ],
+  [
+   "tables/TableS7_mechanism_exploratory.csv",
+   "Supplementary Table S7. Exploratory correlation between censoring and the AFT gain over censored-as-exact regression.",
+   null
+  ],
+  [
+   "tables/TableS8_posthoc.csv",
+   "Supplementary Table S8. Post hoc comparisons from stored predictions: hierarchical versus allele-level features within each learner (PH1) and hierarchical learners versus the AMRFinderPlus rule (PH2).",
+   null
+  ]
+ ]
+}

@@ -13,9 +13,13 @@ body = re.sub("⟦[^⟧]*⟧", " ", txt)
 body = re.sub(r"(?m)^#{1,6}\s.*$", " ", body)
 body = re.sub(r"https?://\S+|doi:\s*\S+|10\.\d{4,9}/\S+", " ", body)
 body = re.sub(r"SHA-256|CO2|16S|ISO 20776-\d|M100|M52|log2|3\.13|XGBoost \S+|AMRFinderPlus (?:versions? )?[\d. and]+|database [\d-]+\.\d|20\d\d-\d\d-\d\d(\.\d)?", " ", body)
+body = re.sub(r"(Sections?|Figures?|Tables?)\s+\d+(\.\d+)?[A-Z]?[–-]\d+(\.\d+)?[A-Z]?", " ", body)      # ranges of sections/figures
 body = re.sub(r"(Sections?|Figures?|Tables?|Supplementary (?:Tables?|Figures?)|equation|amendment|Amendment|RQ|A|D)\s*S?\d+(\.\d+)?([A-Z])?", " ", body)
 body = re.sub(r"\((?:[A-Z][^()]*?\d{4}[a-z]?;?\s*)+\)", " ", body)
 body = re.sub(r"[A-Z][a-z]+(?: et al\.)?(?: and [A-Z][a-z]+)?,? \d{4}[a-z]?", " ", body)
+body = re.sub(r"\b(OXA|CTX-M|TEM|SHV|KPC|NDM)-\d+", " ", body)                                          # gene/allele names
+body = re.sub(r"95% (CI|confidence)", " ", body)
+body = re.sub(r'such as "≤25" for "≤0\.25"', " ", body)                                              # illustrative parsing example
 nums = re.findall(r"(?<![\w.])-?\d[\d,]*\.?\d*(?![\w])", body)
 bad = [x.rstrip(".,") for x in nums if not (re.fullmatch(r"(19|20)\d\d", x.rstrip(".,")) or re.fullmatch(r"\d", x.rstrip(".,")))]
 print(f"numbers outside placeholders: {len(nums)}; not structural: {len(bad)}"); print(sorted(set(bad)))

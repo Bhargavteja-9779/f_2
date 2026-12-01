@@ -16,6 +16,7 @@ def rep(m):
     if fmt == "pct1": s = f"{100 * v:.1f}%"
     elif fmt == "pct0": s = f"{100 * v:.0f}%"
     elif fmt == "p": s = ("< 0.001" if v < 0.001 else f"{v:.3f}") if v < 0.1 else f"{v:.2f}"
+    elif fmt == "pe": s = ("< 0.001" if v < 0.001 else f"= {v:.3f}") if v < 0.1 else f"= {v:.2f}"
     elif fmt == "sci": s = f"{v:.1e}"
     elif fmt: s = format(v, fmt)
     else: s = str(v)
@@ -26,3 +27,7 @@ marked = re.sub(r"\{\{([^}]+)\}\}", lambda m: "\u27e6" + rep(m) + "\u27e7", src)
 open("manuscript/rendered/manuscript_marked.md", "w", encoding="utf-8").write(marked)
 open("manuscript/rendered/manuscript.md", "w", encoding="utf-8").write(out); json.dump(used, open("manuscript/rendered/used_values.json", "w"), indent=0, ensure_ascii=False)
 left = re.findall(r"\{\{[^}]+\}\}", out); print(f"rendered {len(used)} placeholders; unresolved {len(left)}")
+
+# abstract for the DOCX builder (manuscript/build/abstract.txt) = rendered '## Abstract' section
+ab = re.search(r"## Abstract\n(.*?)\n\*\*Keywords", out, re.S); open("manuscript/build/abstract.txt", "w", encoding="utf-8").write(ab.group(1).strip() + "\n")
+print("abstract words:", len(ab.group(1).split()))

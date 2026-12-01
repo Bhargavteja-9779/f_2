@@ -4,7 +4,7 @@ Barnwal, A., Cho, H., and Hocking, T. (2022). Survival Regression with Accelerat
 
 Batisti Biffignandi, G., Chindelevitch, L., Corbella, M., Feil, E.J., Sassera, D., and Lees, J.A. (2024). Optimising machine learning prediction of minimum inhibitory concentrations in Klebsiella pneumoniae. Microbial Genomics 10. doi: 10.1099/mgen.0.001222
 
-Berends, M.S., Luz, C.F., Friedrich, A.W., Sinha, B.N.M., Albers, C.J., and Glasner, C. (2022). AMR: An R Package for Working with Antimicrobial Resistance Data. Journal of Statistical Software 104. doi: 10.18637/jss.v104.i03
+Berends, M.S., Luz, C.F., Friedrich, A.W., Sinha, B.N.M., Albers, C.J., and Glasner, C. (2022). AMR : An R Package for Working with Antimicrobial Resistance Data. Journal of Statistical Software 104. doi: 10.18637/jss.v104.i03
 
 Bortolaia, V., Kaas, R.S., Ruppe, E., Roberts, M.C., Schwarz, S., Cattoir, V., et al. (2020). ResFinder 4.0 for predictions of phenotypes from genotypes. Journal of Antimicrobial Chemotherapy 75, 3491-3500. doi: 10.1093/jac/dkaa345
 
@@ -28,6 +28,8 @@ Holt, K.E., Berends, M.S., Chindelevitch, L., Couto, N., Duncan, D.B., Dyson, Z.
 
 Hu, K., Meyer, F., Deng, Z.L., Asgari, E., Kuo, T.H., Münch, P.C., et al. (2024). Assessing computational predictions of antimicrobial resistance phenotypes from microbial genomes. Briefings in Bioinformatics 25, bbae206. doi: 10.1093/bib/bbae206
 
+Humphries, R.M., Ambler, J., Mitchell, S.L., Castanheira, M., Dingle, T., Hindler, J.A., et al. (2018). CLSI Methods Development and Standardization Working Group Best Practices for Evaluation of Antimicrobial Susceptibility Tests. Journal of Clinical Microbiology 56, e01934-17. doi: 10.1128/JCM.01934-17
+
 Kahlmeter, G., and Turnidge, J. (2023). Wild-type distributions of minimum inhibitory concentrations and epidemiological cut-off values—laboratory and clinical utility. Clinical Microbiology Reviews 36, e00100-22. doi: 10.1128/cmr.00100-22
 
 Kim, J.I., Maguire, F., Tsang, K.K., Gouliouris, T., Peacock, S.J., McAllister, T.A., et al. (2022). Machine Learning for Antimicrobial Resistance Prediction: Current Practice, Limitations, and Clinical Perspective. Clinical Microbiology Reviews 35, e00179-21. doi: 10.1128/cmr.00179-21
@@ -36,13 +38,15 @@ Lipworth, S., Chau, K., Oakley, S., Barrett, L., Crook, D., Peto, T., et al. (20
 
 McDermott, P.F., Tyson, G.H., Kabera, C., Chen, Y., Li, C., Folster, J.P., et al. (2016). Whole-Genome Sequencing for Detecting Antimicrobial Resistance in Nontyphoidal Salmonella. Antimicrobial Agents and Chemotherapy 60, 5515-5520. doi: 10.1128/AAC.01030-16
 
+Michael, A., Kelman, T., and Pitesky, M. (2020). Overview of Quantitative Methodologies to Understand Antimicrobial Resistance via Minimum Inhibitory Concentration. Animals 10, 1405. doi: 10.3390/ani10081405
+
 Nguyen, M., Brettin, T., Long, S.W., Musser, J.M., Olsen, R.J., Olson, R., et al. (2018). Developing an in silico minimum inhibitory concentration panel test for Klebsiella pneumoniae. Scientific Reports 8, 421. doi: 10.1038/s41598-017-18972-w
 
 Nguyen, M., Long, S.W., McDermott, P.F., Olsen, R.J., Olson, R., Stevens, R.L., et al. (2019). Using Machine Learning To Predict Antimicrobial MICs and Associated Genomic Features for Nontyphoidal Salmonella. Journal of Clinical Microbiology 57, e01260-18. doi: 10.1128/JCM.01260-18
 
-Rohin Paidisetty (2026). Two clocks: how much do AMR catalogue version and breakpoint edition each change genotype-phenotype discordance for the same E. coli and K. pneumoniae isolates in NCBI Pathogen Detection?. OSF Registries. doi: 10.17605/osf.io/aeqy9 [Preprint]
-
 Sallam, M. (2025). Breakpoint drift: a hidden confounder in antimicrobial resistance surveillance?. Frontiers in Microbiology 16, 1674968. doi: 10.3389/fmicb.2025.1674968
+
+Shuaibu, I.I. (2026). Censored MIC values require a censored likelihood: data, code and results. Zenodo. doi: 10.5281/zenodo.23279195
 
 Tamma, P.D., Harris, P.N.A., Mathers, A.J., Wenzler, E., and Humphries, R.M. (2022). Breaking Down the Breakpoints: Rationale for the 2022 Clinical and Laboratory Standards Institute Revised Piperacillin-Tazobactam Breakpoints Against Enterobacterales. Clinical Infectious Diseases 77, 1585-1590. doi: 10.1093/cid/ciac688
 
@@ -50,10 +54,12 @@ Tamma, P.D., Harris, P.N.A., Mathers, A.J., Wenzler, E., and Humphries, R.M. (20
 
 The CRyPTIC consortium (2024). Quantitative drug susceptibility testing for Mycobacterium tuberculosis using unassembled sequencing data and machine learning. PLOS Computational Biology 20, e1012260. doi: 10.1371/journal.pcbi.1012260
 
+van de Kassteele, J., van Santen-Verheuvel, M.G., Koedijk, F.D.H., van Dam, A.P., van der Sande, M.A.B., and de Neeling, A.J. (2012). New Statistical Technique for Analyzing MIC-Based Susceptibility Data. Antimicrobial Agents and Chemotherapy 56, 1557-1563. doi: 10.1128/AAC.05777-11
+
 Van, T.T., Minejima, E., Chiu, C.A., and Butler-Wu, S.M. (2019). Don't Get Wound Up: Revised Fluoroquinolone Breakpoints for Enterobacteriaceae and Pseudomonas aeruginosa. Journal of Clinical Microbiology 57, e02072-18. doi: 10.1128/jcm.02072-18
 
 VanOeffelen, M., Nguyen, M., Aytan-Aktug, D., Brettin, T., Dietrich, E.M., Kenyon, R.W., et al. (2021). A genomic data resource for predicting antimicrobial resistance from laboratory-derived antimicrobial susceptibility phenotypes. Briefings in Bioinformatics 22, bbab313. doi: 10.1093/bib/bbab313
 
-Weis, C., Cuénod, A., Rieck, B., Dubuis, O., Graf, S., Lang, C., et al. (2022). Direct antimicrobial resistance prediction from clinical MALDI-TOF mass spectra using machine learning. Nature Medicine 28, 164-174. doi: 10.1038/s41591-021-01619-9
-
 Yu, Y., Wheeler, N.E., and Barquist, L. (2025). Biased sampling driven by bacterial population structure confounds machine learning prediction of antimicrobial resistance. PLOS Biology 23, e3003539. doi: 10.1371/journal.pbio.3003539
+
+Zhang, M., Wang, C., and O’Connor, A. (2020). A hierarchical Bayesian latent class mixture model with censorship for detection of linear temporal changes in antibiotic resistance. PLOS ONE 15, e0220427. doi: 10.1371/journal.pone.0220427

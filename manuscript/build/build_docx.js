@@ -28,23 +28,27 @@ for(let i=0;i<lines.length;i++){
   else { body.push(new Paragraph({children:runs(ln),spacing:{after:120},alignment:AlignmentType.JUSTIFIED})); }
 }
 // ---- tables from CSV (editable) ----
-function csvTable(path,title){
-  const rows=fs.readFileSync(R+path,"utf8").trim().split("\n").map(r=>{const out=[];let cur="",q=false;for(const c of r){if(c==='"')q=!q;else if(c===","&&!q){out.push(cur);cur="";}else cur+=c;}out.push(cur);return out;});
-  const ncol=rows[0].length; const tw=9360; const cw=Math.floor(tw/ncol);
+function csvTable(path,title,cols){
+  let rows=fs.readFileSync(R+path,"utf8").trim().split("\n").map(r=>{const out=[];let cur="",q=false;for(const c of r){if(c==='"')q=!q;else if(c===","&&!q){out.push(cur);cur="";}else cur+=c;}out.push(cur);return out;});
+  if(cols){const idx=cols.map(c=>rows[0].indexOf(c)); rows=rows.map(r=>idx.map(i=>r[i]));}
+  const ncol=rows[0].length; const tw=12960;
+  const L=rows[0].map((_,j)=>Math.min(34,Math.max(9,...rows.map((r,ri)=>String(r[j]||'').length*(ri===0?0.8:1)))));
+  const tot=L.reduce((a,b)=>a+b,0); const W=L.map(l=>Math.floor(tw*l/tot));
   const fmt=c=>/^-?\d+\.\d{4,}$/.test(c.trim())?(+c).toFixed(3):c;
   const trs=rows.map((cells,ri)=>{
-    const tcs=cells.map(c0=>{
+    const tcs=cells.map((c0,ci)=>{
       const c=(ri===0?c0:fmt(c0)).replace(/\*\*/g,"");
-      return new TableCell({width:{size:cw,type:WidthType.DXA},shading:ri===0?{type:ShadingType.CLEAR,fill:"E7EFF9"}:undefined,children:[new Paragraph({children:[new TextRun({text:c,bold:ri===0,size:15})]})]});
+      return new TableCell({width:{size:W[ci],type:WidthType.DXA},shading:ri===0?{type:ShadingType.CLEAR,fill:"E7EFF9"}:undefined,children:[new Paragraph({children:[new TextRun({text:c,bold:ri===0,size:15})]})]});
     });
     return new TableRow({tableHeader:ri===0,children:tcs});
   });
   return [new Paragraph({spacing:{before:200,after:60},children:[new TextRun({text:title,bold:true,size:16})]}),
-          new Table({columnWidths:Array(ncol).fill(cw),width:{size:tw,type:WidthType.DXA},rows:trs})];
+          new Table({columnWidths:W,width:{size:tw,type:WidthType.DXA},rows:trs})];
 }
 // ---- assemble ----
 const children=[];
-children.push(new Paragraph({heading:HeadingLevel.TITLE,children:[new TextRun("Censoring-aware prediction of antimicrobial MICs from bacterial genomes transfers across laboratories and breakpoint editions")]}));
+const TITLE=md.split("\n")[0].replace(/^#\s*/,"").trim();
+children.push(new Paragraph({heading:HeadingLevel.TITLE,children:[new TextRun(TITLE)]}));
 children.push(new Paragraph({children:runs(matter.front.authors)}));
 matter.front.affiliations.forEach(a=>children.push(new Paragraph({children:[new TextRun({text:a,size:18})]})));
 children.push(new Paragraph({children:[new TextRun({text:matter.front.correspondence,size:18})]}));
@@ -59,18 +63,14 @@ for(const [k,v] of Object.entries(matter.back)){ children.push(new Paragraph({he
 children.push(new Paragraph({heading:HeadingLevel.HEADING_1,children:[new TextRun("References")]}));
 refs.forEach(r=>children.push(new Paragraph({spacing:{after:60},children:[new TextRun({text:r,size:18})]})));
 // tables
-children.push(new Paragraph({heading:HeadingLevel.HEADING_1,pageBreakBefore:true,children:[new TextRun("Tables")]}));
-[["tables/Table1_data.csv","Table 1. Linked dataset by species: isolates, MIC records, drugs, submitter groups, censoring, split sizes and number of analysed tasks."],
- ["tables/Table2_main.csv","Table 2. Pre-registered v1 comparison on held-out laboratories and the external temporal set (CLSI 2026; medians over tasks; differences are AFT minus comparator)."],
- ["tables/Table3_portability.csv","Table 3. Breakpoint portability: AFT re-thresholded versus binary classifiers trained on another edition."],
- ["tables/Table4_ablation.csv","Table 4. Ablations of the proposed model (RQ2 and component removal)."],
- ["tables/Table5_amendment_A1.csv","Table 5. Amendment A1: catalogue-hierarchical features on the fresh confirmation tasks (primary) and the v1 tasks (post hoc)."]
-].forEach(([p,t])=>csvTable(p,t).forEach(x=>children.push(x)));
+const tabs=[new Paragraph({heading:HeadingLevel.HEADING_1,children:[new TextRun("Tables")]})];
+const TABLES=JSON.parse(fs.readFileSync(R+"manuscript/build/tables.json"));
+TABLES.main.forEach(([p,t,c])=>csvTable(p,t,c).forEach(x=>tabs.push(x)));
 // figure legends
 children.push(new Paragraph({heading:HeadingLevel.HEADING_1,pageBreakBefore:true,children:[new TextRun("Figure Legends")]}));
-for(const [k,v] of Object.entries(matter.captions)) children.push(new Paragraph({spacing:{after:120},alignment:AlignmentType.JUSTIFIED,children:[new TextRun(v)]}));
+for(const [k,v] of Object.entries(matter.captions)) if(!k.startsWith("Figure S")) children.push(new Paragraph({spacing:{after:120},alignment:AlignmentType.JUSTIFIED,children:[new TextRun(v)]}));
 
-const doc=new Document({creator:"autonomous research agent",title:"Censoring-aware genome-to-MIC prediction",
+const doc=new Document({creator:"autonomous research agent",title:TITLE,
   styles:{default:{
     document:{run:{font:"Times New Roman",size:22}},
     title:{run:{font:"Arial",size:34,bold:true},paragraph:{spacing:{after:200}}},
@@ -78,5 +78,20 @@ const doc=new Document({creator:"autonomous research agent",title:"Censoring-awa
     heading2:{run:{font:"Arial",size:23,bold:true},paragraph:{spacing:{before:180,after:100},keepNext:true}},
     heading3:{run:{font:"Arial",size:21,bold:true,italics:true},paragraph:{spacing:{before:140,after:80},keepNext:true}},
   }},
-  sections:[{properties:{page:{size:{width:12240,height:15840},margin:{top:1440,bottom:1440,left:1440,right:1440}}},children}]});
+  sections:[{properties:{page:{size:{width:12240,height:15840},margin:{top:1440,bottom:1440,left:1440,right:1440}}},children},
+            {properties:{page:{size:{width:12240,height:15840,orientation:"landscape"},margin:{top:1080,bottom:1080,left:1440,right:1440}}},children:tabs}]});
 Packer.toBuffer(doc).then(b=>{fs.writeFileSync(R+"manuscript/Final_Manuscript.docx",b);console.log("wrote",b.length,"bytes");});
+// ---- Supplementary Material (tables S1-S8, Figure S1 legend, Supplementary Methods = registered protocol with amendments) ----
+const sup=[new Paragraph({heading:HeadingLevel.TITLE,children:[new TextRun("Supplementary Material")]}), new Paragraph({children:[new TextRun({text:TITLE,italics:true})]})];
+sup.push(new Paragraph({heading:HeadingLevel.HEADING_1,children:[new TextRun("Supplementary Tables")]}));
+TABLES.supp.forEach(([p,t,c])=>csvTable(p,t,c).forEach(x=>sup.push(x)));
+sup.push(new Paragraph({heading:HeadingLevel.HEADING_1,pageBreakBefore:true,children:[new TextRun("Supplementary Figure Legends")]}));
+for(const [k,v] of Object.entries(matter.captions)) if(k.startsWith("Figure S")) sup.push(new Paragraph({alignment:AlignmentType.JUSTIFIED,children:[new TextRun(v)]}));
+sup.push(new Paragraph({heading:HeadingLevel.HEADING_1,pageBreakBefore:true,children:[new TextRun("Supplementary Methods: registered protocol, deviations and amendments")]}));
+sup.push(new Paragraph({children:[new TextRun({text:"Verbatim copy of experiments/PREREGISTRATION.md (Git history of the repository gives the registration timestamps).",italics:true,size:18})]}));
+fs.readFileSync(R+"experiments/PREREGISTRATION.md","utf8").split("\n").forEach(ln=>{ if(!ln.trim())return;
+  if(/^#{1,4}\s/.test(ln)) sup.push(new Paragraph({heading:HeadingLevel.HEADING_2,children:runs(ln.replace(/^#+\s*/,""))}));
+  else sup.push(new Paragraph({spacing:{after:80},children:runs(ln.replace(/^[-*]\s+/,"• ").replace(/`/g,""))})); });
+const sdoc=new Document({creator:"autonomous research agent",title:"Supplementary Material",styles:doc.styles||undefined,
+  sections:[{properties:{page:{size:{width:12240,height:15840,orientation:"landscape"},margin:{top:1080,bottom:1080,left:1080,right:1080}}},children:sup}]});
+Packer.toBuffer(sdoc).then(b=>{fs.writeFileSync(R+"manuscript/Supplementary_Material.docx",b);console.log("wrote supplementary",b.length,"bytes");});

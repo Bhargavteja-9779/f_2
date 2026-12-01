@@ -7068,7 +7068,115 @@
    }
   },
   "PH2_locked_test_bacc": {
-   "amrfinder_rule": {
+   "aft_hier": {
+    "label": null,
+    "taskset": "main",
+    "eval_set": "locked_test",
+    "edition": "CLSI 2026",
+    "metric": "bacc",
+    "prop": "aft_hier",
+    "n_tasks": 53,
+    "n_species": 7,
+    "mean_prop": 0.9013493052360018,
+    "mean_comp": 0.8894464141016478,
+    "median_prop": 0.936734693877551,
+    "median_comp": 0.9054005310248268,
+    "mean_diff": 0.011902891134353761,
+    "median_diff": 0.00019920318725097363,
+    "median_diff_ci95": [
+     -0.0024725274725275748,
+     0.02667063861117569
+    ],
+    "median_diff_lower_975": -0.0024725274725275748,
+    "mean_diff_species_ci95": [
+     -0.005204305742659792,
+     0.028630922825856886
+    ],
+    "wins": 27,
+    "losses": 24,
+    "ties": 2,
+    "p_wilcoxon": 0.1411196584389672,
+    "p_sign": 0.7797679305530743,
+    "loso_p_max": 0.34981561894315516,
+    "loso_mean_diff_range": [
+     0.007893925863467842,
+     0.014733255261736898
+    ],
+    "p_holm": 0.5644786337558688
+   },
+   "binary_harmonised_hier": {
+    "label": null,
+    "taskset": "main",
+    "eval_set": "locked_test",
+    "edition": "CLSI 2026",
+    "metric": "bacc",
+    "prop": "binary_harmonised_hier",
+    "n_tasks": 53,
+    "n_species": 7,
+    "mean_prop": 0.8854363079776155,
+    "mean_comp": 0.8894464141016478,
+    "median_prop": 0.9250477169284979,
+    "median_comp": 0.9054005310248268,
+    "mean_diff": -0.004010106124032135,
+    "median_diff": 0.0015479876160992,
+    "median_diff_ci95": [
+     -0.0010956175298805215,
+     0.018499784761084936
+    ],
+    "median_diff_lower_975": -0.0010956175298805215,
+    "mean_diff_species_ci95": [
+     -0.036761373214197875,
+     0.027339236105691247
+    ],
+    "wins": 29,
+    "losses": 20,
+    "ties": 4,
+    "p_wilcoxon": 0.3321156693998423,
+    "p_sign": 0.2528697301676033,
+    "loso_p_max": 0.8307759897121659,
+    "loso_mean_diff_range": [
+     -0.010220363836246691,
+     0.003405622278541633
+    ],
+    "p_holm": 0.7312250696398108
+   },
+   "logistic_hier": {
+    "label": null,
+    "taskset": "main",
+    "eval_set": "locked_test",
+    "edition": "CLSI 2026",
+    "metric": "bacc",
+    "prop": "logistic_hier",
+    "n_tasks": 53,
+    "n_species": 7,
+    "mean_prop": 0.887269867419501,
+    "mean_comp": 0.8894464141016478,
+    "median_prop": 0.9250477169284979,
+    "median_comp": 0.9054005310248268,
+    "mean_diff": -0.0021765466821468257,
+    "median_diff": -0.0005216484089723972,
+    "median_diff_ci95": [
+     -0.0027472527472528485,
+     0.02146634211851617
+    ],
+    "median_diff_lower_975": -0.0027472527472528485,
+    "mean_diff_species_ci95": [
+     -0.03579094891403255,
+     0.023406727057752895
+    ],
+    "wins": 24,
+    "losses": 27,
+    "ties": 2,
+    "p_wilcoxon": 0.5996428760826902,
+    "p_sign": 0.7797679305530743,
+    "loso_p_max": 0.829329182521754,
+    "loso_mean_diff_range": [
+     -0.007717415929191334,
+     0.0043103157462974166
+    ],
+    "p_holm": 0.7312250696398108
+   },
+   "aft_xgb": {
     "label": null,
     "taskset": "main",
     "eval_set": "locked_test",
@@ -7106,7 +7214,115 @@
    }
   },
   "PH2_locked_test_vme": {
-   "amrfinder_rule": {
+   "aft_hier": {
+    "label": null,
+    "taskset": "main",
+    "eval_set": "locked_test",
+    "edition": "CLSI 2026",
+    "metric": "vme_std",
+    "prop": "aft_hier",
+    "n_tasks": 53,
+    "n_species": 7,
+    "mean_prop": 0.0880068595929261,
+    "mean_comp": 0.06490924391330637,
+    "median_prop": 0.04615384615384608,
+    "median_comp": 0.0273722627737226,
+    "mean_diff": 0.023097615679619748,
+    "median_diff": 0.00368852459016393,
+    "median_diff_ci95": [
+     0.0,
+     0.016129032258064502
+    ],
+    "median_diff_lower_975": 0.0,
+    "mean_diff_species_ci95": [
+     -0.019997227596225988,
+     0.07042012192521589
+    ],
+    "wins": 30,
+    "losses": 13,
+    "ties": 10,
+    "p_wilcoxon": 0.05563326653098666,
+    "p_sign": 0.0137181850586785,
+    "loso_p_max": 0.7185667307022461,
+    "loso_mean_diff_range": [
+     -0.0059487683147563504,
+     0.03655815877417018
+    ],
+    "p_holm": 0.16689979959295997
+   },
+   "binary_harmonised_hier": {
+    "label": null,
+    "taskset": "main",
+    "eval_set": "locked_test",
+    "edition": "CLSI 2026",
+    "metric": "vme_std",
+    "prop": "binary_harmonised_hier",
+    "n_tasks": 53,
+    "n_species": 7,
+    "mean_prop": 0.10498741804343104,
+    "mean_comp": 0.06490924391330637,
+    "median_prop": 0.04590163934426224,
+    "median_comp": 0.0273722627737226,
+    "mean_diff": 0.04007817413012467,
+    "median_diff": 0.003571428571428538,
+    "median_diff_ci95": [
+     0.0,
+     0.017857142857142898
+    ],
+    "median_diff_lower_975": 0.0,
+    "mean_diff_species_ci95": [
+     -0.020403931672597596,
+     0.1078914683990508
+    ],
+    "wins": 27,
+    "losses": 13,
+    "ties": 13,
+    "p_wilcoxon": 0.1127227321432755,
+    "p_sign": 0.03847730828420026,
+    "loso_p_max": 0.7970684943591221,
+    "loso_mean_diff_range": [
+     0.005332943050904041,
+     0.059062029925576714
+    ],
+    "p_holm": 0.16689979959295997
+   },
+   "logistic_hier": {
+    "label": null,
+    "taskset": "main",
+    "eval_set": "locked_test",
+    "edition": "CLSI 2026",
+    "metric": "vme_std",
+    "prop": "logistic_hier",
+    "n_tasks": 53,
+    "n_species": 7,
+    "mean_prop": 0.09709163489498568,
+    "mean_comp": 0.06490924391330637,
+    "median_prop": 0.0454545454545454,
+    "median_comp": 0.0273722627737226,
+    "mean_diff": 0.03218239098167929,
+    "median_diff": 0.0038910505836576084,
+    "median_diff_ci95": [
+     0.0,
+     0.009174311926605505
+    ],
+    "median_diff_lower_975": 0.0,
+    "mean_diff_species_ci95": [
+     -0.010227330106974387,
+     0.08695185223782671
+    ],
+    "wins": 29,
+    "losses": 13,
+    "ties": 11,
+    "p_wilcoxon": 0.06334045881003546,
+    "p_sign": 0.019520472782460274,
+    "loso_p_max": 0.6377328900501884,
+    "loso_mean_diff_range": [
+     0.01675101799297222,
+     0.04342836016611868
+    ],
+    "p_holm": 0.16689979959295997
+   },
+   "aft_xgb": {
     "label": null,
     "taskset": "main",
     "eval_set": "locked_test",
@@ -7290,7 +7506,115 @@
    }
   },
   "PH2_external_temporal_bacc": {
-   "amrfinder_rule": {
+   "aft_hier": {
+    "label": null,
+    "taskset": "main",
+    "eval_set": "external_temporal",
+    "edition": "CLSI 2026",
+    "metric": "bacc",
+    "prop": "aft_hier",
+    "n_tasks": 50,
+    "n_species": 7,
+    "mean_prop": 0.8734802921865635,
+    "mean_comp": 0.8372824782696057,
+    "median_prop": 0.8941370275540774,
+    "median_comp": 0.8702143542933878,
+    "mean_diff": 0.03619781391695765,
+    "median_diff": 0.0060522941923081275,
+    "median_diff_ci95": [
+     0.0,
+     0.05669242273180464
+    ],
+    "median_diff_lower_975": 0.0,
+    "mean_diff_species_ci95": [
+     -0.012405540674153585,
+     0.06442282818070309
+    ],
+    "wins": 28,
+    "losses": 12,
+    "ties": 10,
+    "p_wilcoxon": 0.004566618075769866,
+    "p_sign": 0.01658900337497471,
+    "loso_p_max": 0.14853614643738033,
+    "loso_mean_diff_range": [
+     0.018593539863220317,
+     0.040896979628222356
+    ],
+    "p_holm": 0.018266472303079463
+   },
+   "binary_harmonised_hier": {
+    "label": null,
+    "taskset": "main",
+    "eval_set": "external_temporal",
+    "edition": "CLSI 2026",
+    "metric": "bacc",
+    "prop": "binary_harmonised_hier",
+    "n_tasks": 50,
+    "n_species": 7,
+    "mean_prop": 0.8558678459693811,
+    "mean_comp": 0.8372824782696057,
+    "median_prop": 0.8961103909885604,
+    "median_comp": 0.8702143542933878,
+    "mean_diff": 0.018585367699775236,
+    "median_diff": 0.011257003004357058,
+    "median_diff_ci95": [
+     0.0,
+     0.04743768650153479
+    ],
+    "median_diff_lower_975": 0.0,
+    "mean_diff_species_ci95": [
+     -0.05972789964650509,
+     0.05465423937909363
+    ],
+    "wins": 29,
+    "losses": 9,
+    "ties": 12,
+    "p_wilcoxon": 0.01236071834555668,
+    "p_sign": 0.0016580525261815637,
+    "loso_p_max": 0.19243418492041608,
+    "loso_mean_diff_range": [
+     -0.00599998459524768,
+     0.02811147116752356
+    ],
+    "p_holm": 0.03708215503667004
+   },
+   "logistic_hier": {
+    "label": null,
+    "taskset": "main",
+    "eval_set": "external_temporal",
+    "edition": "CLSI 2026",
+    "metric": "bacc",
+    "prop": "logistic_hier",
+    "n_tasks": 50,
+    "n_species": 7,
+    "mean_prop": 0.8546556947369642,
+    "mean_comp": 0.8372824782696057,
+    "median_prop": 0.8855087483037549,
+    "median_comp": 0.8702143542933878,
+    "mean_diff": 0.017373216467358253,
+    "median_diff": 0.006679764031191249,
+    "median_diff_ci95": [
+     0.0,
+     0.03793361306917938
+    ],
+    "median_diff_lower_975": 0.0,
+    "mean_diff_species_ci95": [
+     -0.06350918597402125,
+     0.056767936213719145
+    ],
+    "wins": 28,
+    "losses": 14,
+    "ties": 8,
+    "p_wilcoxon": 0.048915548496974784,
+    "p_sign": 0.04355852192384191,
+    "loso_p_max": 0.7842886020465609,
+    "loso_mean_diff_range": [
+     -0.012910103978559417,
+     0.026511976424107117
+    ],
+    "p_holm": 0.09783109699394957
+   },
+   "aft_xgb": {
     "label": null,
     "taskset": "main",
     "eval_set": "external_temporal",
@@ -7328,7 +7652,115 @@
    }
   },
   "PH2_external_temporal_vme": {
-   "amrfinder_rule": {
+   "aft_hier": {
+    "label": null,
+    "taskset": "main",
+    "eval_set": "external_temporal",
+    "edition": "CLSI 2026",
+    "metric": "vme_std",
+    "prop": "aft_hier",
+    "n_tasks": 50,
+    "n_species": 7,
+    "mean_prop": 0.10641559970318029,
+    "mean_comp": 0.08894616997337604,
+    "median_prop": 0.047393939393939336,
+    "median_comp": 0.03869047619047615,
+    "mean_diff": 0.01746942972980424,
+    "median_diff": 0.0021575091575091643,
+    "median_diff_ci95": [
+     0.0,
+     0.017227913397268216
+    ],
+    "median_diff_lower_975": 0.0,
+    "mean_diff_species_ci95": [
+     -0.03776924636457014,
+     0.05778384403434036
+    ],
+    "wins": 28,
+    "losses": 7,
+    "ties": 15,
+    "p_wilcoxon": 0.012210255486935433,
+    "p_sign": 0.0005082604475319386,
+    "loso_p_max": 0.1589900610113243,
+    "loso_mean_diff_range": [
+     0.006448458265978743,
+     0.02878353580667467
+    ],
+    "p_holm": 0.0366307664608063
+   },
+   "binary_harmonised_hier": {
+    "label": null,
+    "taskset": "main",
+    "eval_set": "external_temporal",
+    "edition": "CLSI 2026",
+    "metric": "vme_std",
+    "prop": "binary_harmonised_hier",
+    "n_tasks": 50,
+    "n_species": 7,
+    "mean_prop": 0.12212190870470119,
+    "mean_comp": 0.08894616997337604,
+    "median_prop": 0.0465367965367965,
+    "median_comp": 0.03869047619047615,
+    "mean_diff": 0.033175738731325136,
+    "median_diff": 0.0,
+    "median_diff_ci95": [
+     0.0,
+     0.014357522670084945
+    ],
+    "median_diff_lower_975": 0.0,
+    "mean_diff_species_ci95": [
+     -0.03230242575474431,
+     0.12248482528627626
+    ],
+    "wins": 24,
+    "losses": 7,
+    "ties": 19,
+    "p_wilcoxon": 0.025482669410315743,
+    "p_sign": 0.003326892852783203,
+    "loso_p_max": 0.24613691576742636,
+    "loso_mean_diff_range": [
+     0.01376127755273269,
+     0.04597990985063361
+    ],
+    "p_holm": 0.04986944187599906
+   },
+   "logistic_hier": {
+    "label": null,
+    "taskset": "main",
+    "eval_set": "external_temporal",
+    "edition": "CLSI 2026",
+    "metric": "vme_std",
+    "prop": "logistic_hier",
+    "n_tasks": 50,
+    "n_species": 7,
+    "mean_prop": 0.1225777121790612,
+    "mean_comp": 0.08894616997337604,
+    "median_prop": 0.04454228145327615,
+    "median_comp": 0.03869047619047615,
+    "mean_diff": 0.03363154220568512,
+    "median_diff": 0.0,
+    "median_diff_ci95": [
+     0.0,
+     0.019233686254285103
+    ],
+    "median_diff_lower_975": 0.0,
+    "mean_diff_species_ci95": [
+     -0.02827118803377251,
+     0.12118438919440715
+    ],
+    "wins": 24,
+    "losses": 9,
+    "ties": 17,
+    "p_wilcoxon": 0.02493472093799953,
+    "p_sign": 0.013530986849218607,
+    "loso_p_max": 0.3811632511856291,
+    "loso_mean_diff_range": [
+     0.013834026054898618,
+     0.04569960741162498
+    ],
+    "p_holm": 0.04986944187599906
+   },
+   "aft_xgb": {
     "label": null,
     "taskset": "main",
     "eval_set": "external_temporal",
@@ -7594,6 +8026,50 @@
   "aft_max_range": 0.5192307692307692,
   "n_tasks_multi": 44
  },
+ "human": {
+  "aft_hier@all": 0.9413265306122448,
+  "aft_hier@human": 0.9136500419149672,
+  "aft_hier@non_human": 0.96,
+  "aft_xgb@all": 0.9132653061224488,
+  "aft_xgb@human": 0.8534218016578448,
+  "aft_xgb@non_human": 0.929753332311935,
+  "amrfinder_rule@all": 0.9054005310248268,
+  "amrfinder_rule@human": 0.8904334743430594,
+  "amrfinder_rule@non_human": 0.929951690821256,
+  "binary_deposited@all": 0.8791196003405825,
+  "binary_deposited@human": 0.8166666666666667,
+  "binary_deposited@non_human": 0.9294063192137321,
+  "binary_harmonised@all": 0.8737421952764456,
+  "binary_harmonised@human": 0.8318759500515196,
+  "binary_harmonised@non_human": 0.9239313620346254,
+  "binary_harmonised_hier@all": 0.925047716928498,
+  "binary_harmonised_hier@human": 0.9007007201707662,
+  "binary_harmonised_hier@non_human": 0.946875,
+  "linear_interval@all": 0.8937698597225452,
+  "linear_interval@human": 0.8574704721443852,
+  "linear_interval@non_human": 0.9178762414056532,
+  "linear_interval_hier@all": 0.9329791420700512,
+  "linear_interval_hier@human": 0.9088828886822594,
+  "linear_interval_hier@non_human": 0.9493212669683256,
+  "logistic_hier@all": 0.925047716928498,
+  "logistic_hier@human": 0.8793878740307312,
+  "logistic_hier@non_human": 0.9428879310344828,
+  "reg_exact_hier@all": 0.9304604486422668,
+  "reg_exact_hier@human": 0.8929383477449485,
+  "reg_exact_hier@non_human": 0.9515086206896552,
+  "reg_exact_xgb@all": 0.8817065192838556,
+  "reg_exact_xgb@human": 0.8328646291052306,
+  "reg_exact_xgb@non_human": 0.9164300392303382,
+  "n_tasks_human": 40
+ },
+ "overlap": {
+  "locked_test@bioproject_acc": 0.6433619384149419,
+  "locked_test@PDS_acc": 0.515017667844523,
+  "locked_test@no_cluster": 0.24785461887935387,
+  "external_temporal@bioproject_acc": 0.017594369801663467,
+  "external_temporal@PDS_acc": 0.1490722968650032,
+  "external_temporal@no_cluster": 0.5121561100447857
+ },
  "access": {
   "n_lines": 2628,
   "n_reasons": 7,
@@ -7628,6 +8104,14 @@
   "n_seeds": 10,
   "min_count": 5,
   "cores": 4,
-  "margin": "0.02"
+  "margin": "0.02",
+  "qc_tol": "0.15",
+  "min_train": 500,
+  "min_test": 100,
+  "min_minority": "5%",
+  "fresh_train": 200,
+  "fresh_test": 50,
+  "vme_limit": "1.5%",
+  "me_limit": "3%"
  }
 }

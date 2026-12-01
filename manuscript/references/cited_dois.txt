@@ -6,8 +6,8 @@
 10.1371/journal.pcbi.1007349 # Hicks 2019
 10.1128/cmr.00179-21 # Kim 2022
 10.1093/bib/bbae206 # Hu 2024
-10.1128/JCM.01260-18 # Nguyen 2018a
-10.1038/s41598-017-18972-w # Nguyen 2018b
+10.1128/JCM.01260-18 # Nguyen 2019 (Salmonella, JCM)
+10.1038/s41598-017-18972-w # Nguyen 2018 (K. pneumoniae, Sci Rep)
 10.1099/mgen.0.001222 # Batisti Biffignandi 2024
 10.1038/s44259-026-00217-4 # Gerada 2026
 10.1016/j.cmi.2019.03.007 # Cusack 2019
@@ -17,7 +17,6 @@
 10.1016/j.lanmic.2025.101183 # Lipworth 2025
 10.64898/2026.06.28.734076 # Aselstyne 2026
 10.3389/fmicb.2025.1674968 # Sallam 2025
-10.17605/osf.io/aeqy9 # Paidisetty 2026
 10.1371/journal.pbio.3003539 # Yu 2025
 10.1080/10618600.2022.2067548 # Barnwal 2022
 10.1145/2939672.2939785 # Chen 2016
@@ -27,4 +26,8 @@
 10.1128/cmr.00100-22 # Kahlmeter 2023
 10.1128/msphere.00647-26 # Elseifi 2026
 10.1093/bib/bbab313 # VanOeffelen 2021
-10.1038/s41591-021-01619-9 # Weis 2022
+10.5281/zenodo.23279195 # Shuaibu 2026 (prior art, censored likelihood K. pneumoniae)
+10.3390/ani10081405 # Michael 2020 (AFT / censored models for MIC)
+10.1128/AAC.05777-11 # van de Kassteele 2012 (censored MIC statistics)
+10.1371/journal.pone.0220427 # Zhang 2020 (latent class mixture with censorship)
+10.1128/JCM.01934-17 # Humphries 2018 (AST evaluation criteria)

@@ -16,17 +16,17 @@ S = json.load(open("results/statistics_v2.json"))
 t = pd.read_csv("data/splits/task_selection.csv"); f = pd.read_csv("data/splits/task_selection_fresh.csv")
 V["tasks"] = dict(n_main=int(t.selected.sum()), n_main_species=int(t[t.selected].species.nunique()), n_fresh_registered=len(f),
                   n_fresh=int(S["A1_fresh_locked_test"]["results"][0]["n_tasks"]), n_rq3_2020=len(S["RQ3_tasks"]["clsi2020_vs_2026_differ"]), n_rq3_eu=len(S["RQ3_tasks"]["clsi2026_vs_eucast2026_differ"]))
-def flat(rows):
+def flat(rows, by="comparator"):
     out = {}
     for r in rows:
         if "p_holm" not in r: continue
-        k = r["comparator"] if r["metric"] in ("bacc", "vme_std") else f"{r['metric']}@{r['comparator']}"
+        k = r[by] if r["metric"] in ("bacc", "vme_std") else f"{r['metric']}@{r['comparator']}"
         out[k] = {kk: vv for kk, vv in r.items() if kk not in ("loso", "comparator")}
     return out
 V["S"] = {k: flat(v["results"]) for k, v in S.items() if isinstance(v, dict) and "results" in v}
 V["NI"] = {k: {kk: vv for kk, vv in v.items() if kk != "detail"} for k, v in S.items() if k.startswith("NI_")}
 V["ms"] = S["method_summary"]; V["sp"] = S["per_species_locked_test"]
-V["PH"] = {k: flat(v) for k, v in json.load(open("results/posthoc_v2.json")).items()}
+V["PH"] = {k: flat(v, "prop" if k.startswith("PH2") else "comparator") for k, v in json.load(open("results/posthoc_v2.json")).items()}
 V["mech"] = {k.replace("|", "@"): v for k, v in json.load(open("results/mechanism_censoring_v2.json")).items()}
 def err(m):
     e = json.load(open(f"results/error_analysis_{m}_v2.json")); bd = {int(r["dist"]): r for r in e["by_distance"]}
@@ -41,6 +41,18 @@ V["shap"] = dict(median_relevant_share=float(share.median()), n_tasks_below_half
 C = pd.read_csv("tables/TableS6_cost.csv").set_index("method"); V["cost"] = {m: {k: (None if pd.isna(v) else float(v)) for k, v in r.items()} for m, r in C.iterrows()}
 P = pd.read_csv("results/per_submitter_v2.csv"); g = P[P.method == "aft_xgb"].groupby("task").bacc.agg(["count", "min", "max"]); g = g[g["count"] >= 2]
 V["sub"] = dict(aft_min=float(P[P.method == "aft_xgb"].bacc.min()), aft_max=float(P[P.method == "aft_xgb"].bacc.max()), aft_median_range=float((g["max"] - g["min"]).median()), aft_max_range=float((g["max"] - g["min"]).max()), n_tasks_multi=int(len(g)))
+H = pd.read_csv("results/subgroup_human_v2.csv").groupby(["method", "subgroup"]).bacc.median()
+V["human"] = {f"{m}@{g}": float(v) for (m, g), v in H.items()}
+V["human"]["n_tasks_human"] = int(pd.read_csv("results/subgroup_human_v2.csv").query("subgroup == 'human' and method == 'aft_xgb'").shape[0])
+G = pd.read_csv("data/derived/pd_genotypes.csv.gz", usecols=["biosample_acc", "bioproject_acc", "PDS_acc"]).drop_duplicates("biosample_acc").rename(columns={"biosample_acc": "biosample"})
+Z = s.merge(G, on="biosample", how="left"); ov = {}
+for ev in ["locked_test", "external_temporal"]:
+    tr = Z[Z.split == "train"]; te = Z[Z.split == ev]
+    for col in ["bioproject_acc", "PDS_acc"]:
+        trs = set(zip(tr.species, tr[col].dropna())) if False else set((a, b) for a, b in zip(tr.species, tr[col]) if isinstance(b, str))
+        ov[f"{ev}@{col}"] = float(np.mean([(a, b) in trs for a, b in zip(te.species, te[col])]))
+    ov[f"{ev}@no_cluster"] = float(te.PDS_acc.isna().mean())
+V["overlap"] = ov
 log = pd.read_csv("results/test_access_log.csv")
 V["access"] = dict(n_lines=len(log), n_reasons=int(log.reason.nunique()), **{k: int(v) for k, v in log.reason.str.replace(r"\s*\(.*\)", "", regex=True).value_counts().items()})
 V["access"]["n_v1"] = int(log.reason.str.startswith("prereg-v1").sum())
@@ -48,6 +60,6 @@ T = pd.read_csv("results/task_level_v2.csv"); x = T[(T.taskset == "main") & (T.e
 V["hdr"] = dict(aft_q1=float(x.aft_xgb.quantile(.25)), aft_q3=float(x.aft_xgb.quantile(.75)), hier_q1=float(x.aft_hier.quantile(.25)), hier_q3=float(x.aft_hier.quantile(.75)),
                 n_aft_below_075=int((x.aft_xgb < 0.75).sum()), n_hier_below_075=int((x.aft_hier < 0.75).sum()))
 V["const"] = dict(py="3.13", xgb="3.4.1", skl="1.9.1", scipy="1.18.1", statsmodels="0.15.0", db="2026-10-29.1", amr_commit="bcd1d06",
-                  n_boot=10000, n_boot_task=2000, seed=20261130, n_configs=12, n_folds=5, n_seeds=10, min_count=5, cores=4, margin="0.02")
+                  n_boot=10000, n_boot_task=2000, seed=20261130, n_configs=12, n_folds=5, n_seeds=10, min_count=5, cores=4, margin="0.02", qc_tol="0.15", min_train=500, min_test=100, min_minority="5%", fresh_train=200, fresh_test=50, vme_limit="1.5%", me_limit="3%")
 json.dump(V, open("results/manuscript_values.json", "w"), indent=1, default=lambda o: float(o) if isinstance(o, (np.floating, np.integer)) else str(o))
 print("keys:", list(V))
