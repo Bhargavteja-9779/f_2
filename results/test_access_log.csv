@@ -1351,3 +1351,5 @@ timestamp_utc,commit,task,method,sets,reason
 2026-12-01T16:20:42+00:00,91bdfca854da385a55a8c99c6a922f1873beaa9b,Escherichia_coli__gentamicin,abl_aft_exactified,locked_test+external_temporal,"A2 corrected re-analysis"
 2026-12-01T16:21:24+00:00,91bdfca854da385a55a8c99c6a922f1873beaa9b,Escherichia_coli__gentamicin,abl_aft_genes_only,locked_test+external_temporal,"A2 corrected re-analysis"
 2026-12-01T16:21:37+00:00,91bdfca854da385a55a8c99c6a922f1873beaa9b,Escherichia_coli__gentamicin,binary_clsi2020,locked_test+external_temporal,"A2 corrected re-analysis"
+2026-12-01T16:22:42+00:00,de825f0d2f11bc6ac3d92b3f8a18f499f291f19f,Escherichia_coli__gentamicin,abl_aft_hier,locked_test+external_temporal,"A2 corrected re-analysis"
+2026-12-01T16:23:13+00:00,de825f0d2f11bc6ac3d92b3f8a18f499f291f19f,Escherichia_coli__gentamicin,binary_harmonised_hier,locked_test+external_temporal,"A2 corrected re-analysis"
