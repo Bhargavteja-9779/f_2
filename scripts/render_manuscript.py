@@ -22,5 +22,7 @@ def rep(m):
     s = s.replace("-", "−") if s.startswith("-") else s
     used[m.group(0)] = s; return s
 out = re.sub(r"\{\{([^}]+)\}\}", rep, src)
+marked = re.sub(r"\{\{([^}]+)\}\}", lambda m: "\u27e6" + rep(m) + "\u27e7", src)   # for check_numbers.py: values from results are bracketed
+open("manuscript/rendered/manuscript_marked.md", "w", encoding="utf-8").write(marked)
 open("manuscript/rendered/manuscript.md", "w", encoding="utf-8").write(out); json.dump(used, open("manuscript/rendered/used_values.json", "w"), indent=0, ensure_ascii=False)
 left = re.findall(r"\{\{[^}]+\}\}", out); print(f"rendered {len(used)} placeholders; unresolved {len(left)}")

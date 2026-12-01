@@ -1,48 +1,53 @@
 #!/usr/bin/env python3
-"""Collect every value that may appear in the manuscript from machine-generated results into results/manuscript_values.json."""
+"""Collect every value that may appear in the manuscript (v2 = amendment A2 corrected analysis) from machine-generated files
+into results/manuscript_values.json. Placeholders in manuscript/source/manuscript.md use '::' as path separator."""
 import json, os
 import numpy as np, pandas as pd
 V = {}
-A = json.load(open("results/audit_rq1.json")); V["audit"] = {k: v for k, v in A.items() if k != "by_species"}; V["audit"]["n_biosamples_raw"] = 43544; V["audit"]["n_antibiogram_rows_raw"] = 554881
-V["audit"]["n_linked_isolates_pd"] = 32041
-d = pd.read_parquet("data/frozen/mic_long_v1.parquet"); s = pd.read_csv("data/splits/isolate_splits.csv")
-V["data"] = dict(n_records=len(d), n_isolates=int(d.biosample.nunique()), n_dropped_dups=1380, n_submitter_groups=int(d.submitter.nunique()),
-                 n_species_drug_pairs=int(d.groupby(["species", "drug"]).ngroups), **{f"n_{k}": int(v) for k, v in s.split.value_counts().items()})
+A = json.load(open("results/audit_rq1.json")); V["audit"] = {k: v for k, v in A.items() if k not in ("by_species", "disagree_by_pair_top")}
+V["audit"]["top"] = {f"{r['species']}@{r['drug']}": r for r in A["disagree_by_pair_top"]}
+B = json.load(open("data/derived/build_counts.json")); V["build"] = {k: v for k, v in B.items() if not k.startswith("_")}
+V["build"]["n_linked_isolates_pd"] = int(pd.read_csv("data/derived/pd_genotypes.csv.gz", usecols=["biosample_acc"]).biosample_acc.nunique())
+d1 = pd.read_parquet("data/frozen/mic_long_v1.parquet", columns=["biosample"]); d = pd.read_parquet("data/frozen/mic_long_v2.parquet"); s = pd.read_csv("data/splits/isolate_splits.csv")
+s = s[s.biosample.isin(d.biosample)]
+V["data"] = dict(n_records=len(d), n_isolates=int(d.biosample.nunique()), n_records_v1=len(d1), n_removed_qc=len(d1) - len(d), share_removed_qc=(len(d1) - len(d)) / len(d1),
+                 n_submitter_groups=int(d.submitter.nunique()), **{f"n_{k}": int(v) for k, v in s.split.value_counts().items()})
+S = json.load(open("results/statistics_v2.json"))
 t = pd.read_csv("data/splits/task_selection.csv"); f = pd.read_csv("data/splits/task_selection_fresh.csv")
-V["tasks"] = dict(n_main=int(t.selected.sum()), n_main_species=int(t[t.selected].species.nunique()), n_fresh=len(f), n_fresh_pa=int((f.species == "Pseudomonas aeruginosa").sum()))
-def flat(prefix, S):
+V["tasks"] = dict(n_main=int(t.selected.sum()), n_main_species=int(t[t.selected].species.nunique()), n_fresh_registered=len(f),
+                  n_fresh=int(S["A1_fresh_locked_test"]["results"][0]["n_tasks"]), n_rq3_2020=len(S["RQ3_tasks"]["clsi2020_vs_2026_differ"]), n_rq3_eu=len(S["RQ3_tasks"]["clsi2026_vs_eucast2026_differ"]))
+def flat(rows):
     out = {}
-    for k, v in S.items():
-        if isinstance(v, dict) and "results" in v:
-            out[k] = {r["comparator"]: {kk: vv for kk, vv in r.items() if kk != "comparator"} for r in v["results"] if "p_holm" in r}
-        else: out[k] = v
+    for r in rows:
+        if "p_holm" not in r: continue
+        k = r["comparator"] if r["metric"] in ("bacc", "vme_std") else f"{r['metric']}@{r['comparator']}"
+        out[k] = {kk: vv for kk, vv in r.items() if kk not in ("loso", "comparator")}
     return out
-V["v1"] = flat("v1", json.load(open("results/statistics.json")))
-V["A1"] = flat("A1", json.load(open("results/statistics_A1.json")))
-_m = json.load(open("results/mechanism_censoring.json")); V["mech"] = {}
-for kk, vv in _m.items():
-    ts, pair = kk.split("|", 1); V["mech"].setdefault(ts, {})[pair] = vv
-E = json.load(open("results/error_analysis.json")); EH = json.load(open("results/error_analysis_aft_hier.json"))
-def err(e): 
-    bd = {int(r["dist"]): r for r in e["by_distance"]}
+V["S"] = {k: flat(v["results"]) for k, v in S.items() if isinstance(v, dict) and "results" in v}
+V["NI"] = {k: {kk: vv for kk, vv in v.items() if kk != "detail"} for k, v in S.items() if k.startswith("NI_")}
+V["ms"] = S["method_summary"]; V["sp"] = S["per_species_locked_test"]
+V["PH"] = {k: flat(v) for k, v in json.load(open("results/posthoc_v2.json")).items()}
+V["mech"] = {k.replace("|", "@"): v for k, v in json.load(open("results/mechanism_censoring_v2.json")).items()}
+def err(m):
+    e = json.load(open(f"results/error_analysis_{m}_v2.json")); bd = {int(r["dist"]): r for r in e["by_distance"]}
     return dict(vme_no_det=e["vme_without_known_determinant"], me_with_det=e["me_with_determinant"], within1=e["error_within_1_dilution_of_breakpoint"],
                 err_plus1=bd[1]["error_rate"], err_0=bd[0]["error_rate"], err_minus2=bd[-2]["error_rate"])
-V["err"] = dict(v1=err(E), hier=err(EH))
-for m in ["aft_xgb", "aft_hier"]:
-    S = pd.read_csv(f"results/shap_top10_{m}.csv"); S = S[~S.determinant.isin(["__n_amr_tokens", "N:n_tokens"])]
-    V.setdefault("shap", {})[m] = dict(share_relevant=float(S.subclass_covers_drug.mean()), share_rank1_relevant=float(S[S["rank"] == 1].subclass_covers_drug.mean()))
-C = pd.read_csv("results/cost_summary.csv").set_index("method"); V["cost"] = {m: dict(fit=float(r.fit_eval_s_median), tune=float(r.tuning_s_median)) for m, r in C.iterrows()}
-log = pd.read_csv("results/test_access_log.csv"); V["access"] = dict(n_lines=len(log), n_release_invocations=int(log.reason.nunique()))
-T = pd.read_csv("results/raw_results.csv"); main = set(f"{r.species.replace(' ', '_')}__{r.drug.replace(' ', '_')}" for r in t[t.selected].itertuples())
-x = T[(T.task.isin(main)) & (T.edition == "CLSI 2026") & (T.eval_set == "locked_test")].groupby(["task", "method"]).bacc.mean().unstack()
-V["v1_tasks"] = dict(aft_ge_090=int((x.aft_xgb >= 0.9).sum()), reg_exact_collapse=int((x.reg_exact_xgb < 0.75).sum()),
-                     rule_beats_all_ml=int(((x.amrfinder_rule > x[["aft_xgb", "binary_harmonised", "reg_exact_xgb", "linear_interval", "multiclass_xgb", "binary_deposited"]].max(1) + 0.05)).sum()))
-if os.path.exists("results/learning_curve.csv"):
-    L = pd.read_csv("results/learning_curve.csv").groupby(["method", "frac", "task"]).bacc.mean().groupby(["method", "frac"]).mean()
-    V["lcurve"] = {f"{m}|{fr}": float(v) for (m, fr), v in L.items()}
-V["hdr"] = dict(aft_locked_median=float(x.aft_xgb.median()), aft_locked_q1=float(x.aft_xgb.quantile(.25)), aft_locked_q3=float(x.aft_xgb.quantile(.75)))
+V["err"] = dict(aft=err("aft_xgb"), hier=err("aft_hier"))
+Sh = pd.read_csv("results/shap_top10_aft_hier_v2.csv"); Sh = Sh[Sh.determinant != "N:n_tokens"]
+share = Sh.groupby("task").apply(lambda g: (g.mean_abs_log2 * g.subclass_covers_drug).sum() / g.mean_abs_log2.sum())
+r1 = Sh[Sh["rank"] == Sh.groupby("task")["rank"].transform("min")]
+V["shap"] = dict(median_relevant_share=float(share.median()), n_tasks_below_half=int((share < 0.5).sum()), n_tasks=int(len(share)),
+                 rank1_relevant=float(r1.subclass_covers_drug.mean()), rank1_rule_hit=float((r1.determinant == "R:rule_hit").mean()))
+C = pd.read_csv("tables/TableS6_cost.csv").set_index("method"); V["cost"] = {m: {k: (None if pd.isna(v) else float(v)) for k, v in r.items()} for m, r in C.iterrows()}
+P = pd.read_csv("results/per_submitter_v2.csv"); g = P[P.method == "aft_xgb"].groupby("task").bacc.agg(["count", "min", "max"]); g = g[g["count"] >= 2]
+V["sub"] = dict(aft_min=float(P[P.method == "aft_xgb"].bacc.min()), aft_max=float(P[P.method == "aft_xgb"].bacc.max()), aft_median_range=float((g["max"] - g["min"]).median()), aft_max_range=float((g["max"] - g["min"]).max()), n_tasks_multi=int(len(g)))
+log = pd.read_csv("results/test_access_log.csv")
+V["access"] = dict(n_lines=len(log), n_reasons=int(log.reason.nunique()), **{k: int(v) for k, v in log.reason.str.replace(r"\s*\(.*\)", "", regex=True).value_counts().items()})
+V["access"]["n_v1"] = int(log.reason.str.startswith("prereg-v1").sum())
+T = pd.read_csv("results/task_level_v2.csv"); x = T[(T.taskset == "main") & (T.edition == "CLSI 2026") & (T.eval_set == "locked_test")].pivot(index="task", columns="method", values="bacc")
+V["hdr"] = dict(aft_q1=float(x.aft_xgb.quantile(.25)), aft_q3=float(x.aft_xgb.quantile(.75)), hier_q1=float(x.aft_hier.quantile(.25)), hier_q3=float(x.aft_hier.quantile(.75)),
+                n_aft_below_075=int((x.aft_xgb < 0.75).sum()), n_hier_below_075=int((x.aft_hier < 0.75).sum()))
 V["const"] = dict(py="3.13", xgb="3.4.1", skl="1.9.1", scipy="1.18.1", statsmodels="0.15.0", db="2026-10-29.1", amr_commit="bcd1d06",
-                  n_boot=10000, n_boot_task=2000, seed=20261130, n_configs=12, n_folds=5, n_seeds=10, min_count=5, cores=4,
-                  margin="0.02", pyarrow="26.0.1")
+                  n_boot=10000, n_boot_task=2000, seed=20261130, n_configs=12, n_folds=5, n_seeds=10, min_count=5, cores=4, margin="0.02")
 json.dump(V, open("results/manuscript_values.json", "w"), indent=1, default=lambda o: float(o) if isinstance(o, (np.floating, np.integer)) else str(o))
 print("keys:", list(V))
