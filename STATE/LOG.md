@@ -16,3 +16,4 @@
 - 2026-11-30T10:25:47Z Manuscript Results+Discussion+Conclusion drafted; 68 placeholders render from results; check_numbers 0 unmatched; style_lint OK; similarity only org names. Novelty iteration 1 analysed (figs 3-7, tables 1-5).
 - 2026-12-01T15:47:04Z session 2: C.0 resume from claude/epic-ritchie-4zb9sj -> claude/continue-reviews; env rebuilt (new env f_2 allows NCBI FTP); get_data OK, 11 tests pass, quick mode OK, verify_state OK.
 - 2026-12-01T15:57:45Z J R00 (desk: reject, placeholders/statements) and R01 (domain: reject; EUCAST I handling, censored EA, intrinsic genes in rules) reviews received.
+- 2026-12-01T15:57:52Z J R10 (AE: major/reject boundary) and R11 (rejector: reject; FATAL prereg failure clause / Holm family split) received.
