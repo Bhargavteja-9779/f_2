@@ -21,3 +21,4 @@
 - 2026-12-01T15:59:11Z J R02 (novelty: major; possible prior art Zenodo 23279195) and R03 (stats: reject; K. pneumoniae drives gain, Holm families) final.
 - 2026-12-01T16:08:54Z J R08 (repro: major; hash() seeding, EUCAST non-meningitis rows) and R09 (writing: major) final.
 - 2026-12-01T16:11:47Z J R04 (code: reject; FATAL '>x' coded 4x + WRAIR decimal-loss MICs drive censoring gains) and R05 (data: reject) final.
+- 2026-12-01T16:12:58Z J R06 (compute: major) R07 (competitor: major) final; 174 issues merged into REVIEW/issues.csv (12 FATAL, 67 MAJOR, 59 MODERATE, 36 MINOR).

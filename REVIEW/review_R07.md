@@ -13,26 +13,26 @@
 
 ## Results of my control on training CV for the 16 fresh tasks (no test access)
 
-Fifteen tasks had at least one scorable fold. I report the mean over tasks of the best inner-CV balanced accuracy each method reached, and the paired difference against AFT-hier.
+All 16 tasks had at least one scorable fold. I report the mean over tasks of the best inner-CV balanced accuracy each method reached, and the paired difference against AFT-hier.
 
 | Method (features) | Mean best inner-CV BA | Δ vs AFT-hier: mean / median, W/L, Wilcoxon p |
 |---|---|---|
-| AFT-hier (paper `tuning.json`, 12 configs) | 0.793 | – |
-| Binary XGBoost, hierarchical (paper, 12 configs) | 0.776 | −0.016 / 0.000, 5/7, p = 0.14 |
-| **L2 logistic regression, hierarchical (reviewer, 5 C values)** | 0.774 | −0.018 / **0.000**, 6/7, p = 0.97 |
-| **Linear interval (Tobit) regression, hierarchical (reviewer, 5 L2 values)** | 0.760 | −0.032 / −0.019, 4/10, p = 0.12 |
-| Linear interval regression, v1 features (paper) | 0.729 | – |
-| L2 logistic regression, v1 features (reviewer) | 0.759 | −0.034 / −0.013, 4/10, p = 0.056 |
-| AFT v1 (paper) | 0.771 | – |
+| AFT-hier (paper `tuning.json`, 12 configs) | 0.796 | – |
+| Binary XGBoost, hierarchical (paper, 12 configs) | 0.775 | −0.020 / −0.003, 5/8, p = 0.075 |
+| **L2 logistic regression, hierarchical (reviewer, 5 C values)** | 0.777 | −0.019 / **−0.001**, 6/8, p = 0.73 |
+| **Linear interval (Tobit) regression, hierarchical (reviewer, 5 L2 values)** | 0.762 | −0.033 / −0.024, 4/11, p = 0.078 |
+| Linear interval regression, v1 features (paper) | 0.733 | – |
+| L2 logistic regression, v1 features (reviewer) | 0.759 | −0.036 / −0.014, 4/11, p = 0.031 |
+| AFT v1 (paper) | 0.768 | – |
 
 **What this shows:**
 
 - The hierarchical features improve *every* learner on the fresh tasks:
-  - linear interval: +0.031;
-  - logistic regression: +0.015;
-  - binary XGBoost: +0.029;
-  - AFT: +0.022.
-- A five-value L2 logistic regression with the same features has a median difference of exactly 0.000 from AFT-hier.
+  - linear interval: +0.029;
+  - logistic regression: +0.018;
+  - binary XGBoost: +0.028;
+  - AFT: +0.028.
+- A five-value L2 logistic regression with the same features has a median difference of only −0.001 from AFT-hier (p = 0.73).
 - AFT-hier keeps a small mean lead. That lead is inflated, because the max over 12 random configurations in a 9-dimensional space is more optimistic than the max over 5 grid points.
 - The censoring-aware linear model with hierarchical features is the weakest of the four learners. On these small tasks, whatever advantage AFT-hier has comes from non-linear trees plus the features, not from the censored likelihood.
 
@@ -46,7 +46,7 @@ Fifteen tasks had at least one scorable fold. I report the mean over tasks of th
 - Every fresh-task method scores 0.50 on three tasks (*P. aeruginosa*–imipenem, *S. aureus*–linezolid, *E. coli*–kanamycin), so tuning there was uninformative.
 - The "five-fold grouped CV" in §2.9 is, for most fresh tasks, model selection on one to three folds.
 
-The run over the 53 main tasks was still incomplete when I wrote this (the shared host was heavily loaded). Only two main tasks had finished, which is too few to report. The script `/tmp/reviewer_R07/control.py` reproduces the whole analysis.
+The run over the 53 main tasks was still incomplete when I wrote this (the shared host was heavily loaded). Only five main tasks had finished, which is too few to report. The script `/tmp/reviewer_R07/control.py` reproduces the whole analysis.
 
 ## The competing explanation, in one paragraph
 
@@ -96,7 +96,7 @@ The paper's own numbers already show that the censored likelihood adds little on
 - **Evidence:**
   - `HIER = {"aft_hier", "aft_hier_mono", "abl_aft_hier", "binary_harmonised_hier", "reg_exact_hier"}`. `linear_interval` and `multiclass_xgb` never receive hierarchical features. No logistic or ordinal model exists anywhere in the code.
   - Linear interval regression was the strongest v1 comparator on EA (0.871 vs 0.862, Table 2). It is exactly the "interval regression with the same features" control that separates "censored likelihood" from "trees" from "features".
-  - My training-CV control shows that hierarchical features lift it by +0.031 and that L2 logistic regression with them sits at a median difference of 0.000 from AFT-hier.
+  - My training-CV control shows that hierarchical features lift it by +0.029 and that L2 logistic regression with them sits at a median difference of −0.001 from AFT-hier (p = 0.73).
 - **Why it matters:** without this control, nobody can tell whether AFT-hier's edge comes from the interval likelihood, from boosting, or from the rule-laden features. This is the experiment a competing group would run first.
 - **How to run it in this codebase (exact steps):**
   1. In `src/bpdrift/models.py`, add a `LogisticL2` class with the `BinaryXGB` API: `fit(X, rows, y)` standardises X and fits `sklearn.linear_model.LogisticRegression(C=C, max_iter=2000)`; `predict` returns `PredBundle(step=nan, p_ns_fixed=p)`.

@@ -1,6 +1,6 @@
 {
   "phase": "P7_review",
-  "step": "E.6_rescore_then_reviews",
+  "step": "J.3_author_fixes_R00-R13",
   "status": "in_progress",
   "completed_steps": [
     "C.1",
@@ -18,9 +18,10 @@
     "F.2",
     "G.impl",
     "G.exp",
-    "H"
+    "H",
+    "J.R00-R13"
   ],
-  "next_action": "E.6.3 fresh-agent re-score of our paper (gate b); build Final_Manuscript.docx; then J review rounds R0-R13",
+  "next_action": "Author mode for R00-R13: write amendment A2 (error corrections), fix code (comparator coding, data QC, EUCAST I/rows, hash seed, rule intrinsic genes), rerun to results/runs_v2, redo statistics with preregistered Holm families, rewrite manuscript claims",
   "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
   "topic": "Censoring-aware genome-to-MIC prediction from heterogeneous public NCBI data, portable across laboratory panels and breakpoint editions (interval-censored AFT boosting on AMRFinderPlus determinants)",
   "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -29,10 +30,10 @@
     "NCBI Pathogen Detection metadata (AMR_genotypes, SNP clusters)",
     "AMR R package clinical_breakpoints (CLSI/EUCAST 2011-2026)"
   ],
-  "review_round": 0,
-  "open_fatal": 0,
-  "open_major": 0,
-  "open_moderate": 0,
+  "review_round": 13,
+  "open_fatal": 12,
+  "open_major": 67,
+  "open_moderate": 59,
   "novelty_iteration": 1,
   "benchmark_score": 45,
   "benchmark_gate_passed": true,
