@@ -143,7 +143,7 @@ The rule's balanced accuracy is therefore exactly or nearly 0.5 on these tasks (
 ### R04-6 — MAJOR — Error-rate definitions are non-standard, and the proposed model has the highest VME of the ML methods (§2.10, Table 2, §3.5; `metrics.py:40-47`, `experiment.py:52-57`)
 
 **Evidence.**
-- **Non-standard VME/ME.** "VME" is computed as NS (I or R) called S, and "ME" as S called NS. CLSI M23 and ISO 20776-2 define VME as R called S and ME as S called R, with errors involving I counted separately as minor errors. Folding I into "very major" makes the error profile impossible to compare with regulatory acceptance criteria (VME ≤1.5% (FDA ≤1.5%), ME ≤3%).
+- **Non-standard VME/ME.** "VME" is computed as NS (I or R) called S, and "ME" as S called NS. CLSI M23 and ISO 20776-2 define VME as R called S and ME as S called R, with errors involving I counted separately as minor errors. Folding I into "very major" makes the error profile impossible to compare with regulatory acceptance criteria (e.g. VME ≤1.5%, ME ≤3%).
 - **The error-analysis peak is the I category.** The 56% error rate "one step above the breakpoint" (§3.5; `error_analysis.json`, dist = +1) is largely the I category, i.e. minor errors in standard terms.
 - **AFT's VME is the highest.** On the locked test, AFT's median "VME" is 0.090, higher than binary_harmonised (0.070), multiclass (0.080), reg_exact (0.067) and the rule (0.029). The text does not mention this, although the paper's own patterns file flags resistant-class recall as a clinical-safety issue.
 
