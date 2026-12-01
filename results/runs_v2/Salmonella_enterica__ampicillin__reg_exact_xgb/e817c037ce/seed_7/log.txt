@@ -1,0 +1,1 @@
+Salmonella_enterica__ampicillin reg_exact_xgb seed=7 seconds=1.2 tuning_seconds=15.9

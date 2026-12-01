@@ -1,0 +1,1 @@
+Salmonella_enterica__ceftriaxone abl_aft_genes_only seed=9 seconds=1.4 tuning_seconds=24.9

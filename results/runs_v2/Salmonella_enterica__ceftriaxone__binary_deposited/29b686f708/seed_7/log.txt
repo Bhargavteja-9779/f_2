@@ -1,0 +1,1 @@
+Salmonella_enterica__ceftriaxone binary_deposited seed=7 seconds=1.1 tuning_seconds=17.0

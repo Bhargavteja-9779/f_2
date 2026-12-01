@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__amikacin abl_aft_hier seed=3 seconds=1.1 tuning_seconds=18.0

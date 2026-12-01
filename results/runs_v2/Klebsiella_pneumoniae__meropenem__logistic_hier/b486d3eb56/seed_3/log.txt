@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__meropenem logistic_hier seed=3 seconds=0.5 tuning_seconds=5.6

@@ -1,0 +1,172 @@
+{
+ "best": {
+  "colsample": 0.8,
+  "eta": 0.3,
+  "max_depth": 6,
+  "min_child_weight": 3,
+  "n_estimators": 300,
+  "reg_lambda": 1,
+  "subsample": 0.9
+ },
+ "history": [
+  {
+   "config": {
+    "colsample": 0.8,
+    "eta": 0.03,
+    "max_depth": 4,
+    "min_child_weight": 10,
+    "n_estimators": 100,
+    "reg_lambda": 0.1,
+    "subsample": 0.9
+   },
+   "inner_bacc": 0.504095604865823,
+   "n_folds": 3
+  },
+  {
+   "config": {
+    "colsample": 1.0,
+    "eta": 0.03,
+    "max_depth": 6,
+    "min_child_weight": 10,
+    "n_estimators": 600,
+    "reg_lambda": 10,
+    "subsample": 0.7
+   },
+   "inner_bacc": 0.6238156366526072,
+   "n_folds": 3
+  },
+  {
+   "config": {
+    "colsample": 0.5,
+    "eta": 0.1,
+    "max_depth": 6,
+    "min_child_weight": 3,
+    "n_estimators": 300,
+    "reg_lambda": 10,
+    "subsample": 0.9
+   },
+   "inner_bacc": 0.6194296717403264,
+   "n_folds": 3
+  },
+  {
+   "config": {
+    "colsample": 0.8,
+    "eta": 0.3,
+    "max_depth": 6,
+    "min_child_weight": 3,
+    "n_estimators": 300,
+    "reg_lambda": 1,
+    "subsample": 0.9
+   },
+   "inner_bacc": 0.6369735313894492,
+   "n_folds": 3
+  },
+  {
+   "config": {
+    "colsample": 0.8,
+    "eta": 0.3,
+    "max_depth": 6,
+    "min_child_weight": 3,
+    "n_estimators": 100,
+    "reg_lambda": 1,
+    "subsample": 0.7
+   },
+   "inner_bacc": 0.6320068463842533,
+   "n_folds": 3
+  },
+  {
+   "config": {
+    "colsample": 0.5,
+    "eta": 0.03,
+    "max_depth": 3,
+    "min_child_weight": 1,
+    "n_estimators": 100,
+    "reg_lambda": 0.1,
+    "subsample": 0.9
+   },
+   "inner_bacc": 0.5128675346903845,
+   "n_folds": 3
+  },
+  {
+   "config": {
+    "colsample": 0.5,
+    "eta": 0.1,
+    "max_depth": 6,
+    "min_child_weight": 10,
+    "n_estimators": 300,
+    "reg_lambda": 1,
+    "subsample": 0.9
+   },
+   "inner_bacc": 0.6147533467815881,
+   "n_folds": 3
+  },
+  {
+   "config": {
+    "colsample": 0.5,
+    "eta": 0.03,
+    "max_depth": 6,
+    "min_child_weight": 3,
+    "n_estimators": 600,
+    "reg_lambda": 10,
+    "subsample": 0.7
+   },
+   "inner_bacc": 0.6191393116938688,
+   "n_folds": 3
+  },
+  {
+   "config": {
+    "colsample": 1.0,
+    "eta": 0.1,
+    "max_depth": 4,
+    "min_child_weight": 1,
+    "n_estimators": 300,
+    "reg_lambda": 0.1,
+    "subsample": 0.9
+   },
+   "inner_bacc": 0.6311357662448805,
+   "n_folds": 3
+  },
+  {
+   "config": {
+    "colsample": 0.8,
+    "eta": 0.03,
+    "max_depth": 6,
+    "min_child_weight": 1,
+    "n_estimators": 600,
+    "reg_lambda": 1,
+    "subsample": 0.7
+   },
+   "inner_bacc": 0.6191393116938688,
+   "n_folds": 3
+  },
+  {
+   "config": {
+    "colsample": 1.0,
+    "eta": 0.3,
+    "max_depth": 3,
+    "min_child_weight": 10,
+    "n_estimators": 300,
+    "reg_lambda": 0.1,
+    "subsample": 0.9
+   },
+   "inner_bacc": 0.6241059966990647,
+   "n_folds": 3
+  },
+  {
+   "config": {
+    "colsample": 0.8,
+    "eta": 0.03,
+    "max_depth": 4,
+    "min_child_weight": 10,
+    "n_estimators": 100,
+    "reg_lambda": 0.1,
+    "subsample": 0.9
+   },
+   "inner_bacc": 0.504095604865823,
+   "n_folds": 3
+  }
+ ],
+ "n_configs": 12,
+ "n_folds": 5,
+ "seconds": 11.2
+}

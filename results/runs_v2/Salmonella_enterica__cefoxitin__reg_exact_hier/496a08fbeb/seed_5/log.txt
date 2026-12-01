@@ -1,0 +1,1 @@
+Salmonella_enterica__cefoxitin reg_exact_hier seed=5 seconds=3.3 tuning_seconds=43.6

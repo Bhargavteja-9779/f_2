@@ -1,0 +1,94 @@
+{
+ "best": {
+  "l2": 1
+ },
+ "history": [
+  {
+   "config": {
+    "l2": 10
+   },
+   "inner_bacc": 0.7379213918324348,
+   "n_folds": 2
+  },
+  {
+   "config": {
+    "l2": 1
+   },
+   "inner_bacc": 0.7540039970254695,
+   "n_folds": 2
+  },
+  {
+   "config": {
+    "l2": 0.01
+   },
+   "inner_bacc": 0.6748698642870422,
+   "n_folds": 2
+  },
+  {
+   "config": {
+    "l2": 100
+   },
+   "inner_bacc": 0.5772727272727273,
+   "n_folds": 2
+  },
+  {
+   "config": {
+    "l2": 0.1
+   },
+   "inner_bacc": 0.671568445188077,
+   "n_folds": 2
+  },
+  {
+   "config": {
+    "l2": 10
+   },
+   "inner_bacc": 0.7379213918324348,
+   "n_folds": 2
+  },
+  {
+   "config": {
+    "l2": 0.01
+   },
+   "inner_bacc": 0.6748698642870422,
+   "n_folds": 2
+  },
+  {
+   "config": {
+    "l2": 0.01
+   },
+   "inner_bacc": 0.6748698642870422,
+   "n_folds": 2
+  },
+  {
+   "config": {
+    "l2": 0.1
+   },
+   "inner_bacc": 0.671568445188077,
+   "n_folds": 2
+  },
+  {
+   "config": {
+    "l2": 10
+   },
+   "inner_bacc": 0.7379213918324348,
+   "n_folds": 2
+  },
+  {
+   "config": {
+    "l2": 0.1
+   },
+   "inner_bacc": 0.671568445188077,
+   "n_folds": 2
+  },
+  {
+   "config": {
+    "l2": 0.1
+   },
+   "inner_bacc": 0.671568445188077,
+   "n_folds": 2
+  }
+ ],
+ "n_configs": 12,
+ "n_folds": 5,
+ "seconds": 9.1
+}

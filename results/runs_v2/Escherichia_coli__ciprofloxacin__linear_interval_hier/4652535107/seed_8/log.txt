@@ -1,0 +1,1 @@
+Escherichia_coli__ciprofloxacin linear_interval_hier seed=8 seconds=10.1 tuning_seconds=83.3

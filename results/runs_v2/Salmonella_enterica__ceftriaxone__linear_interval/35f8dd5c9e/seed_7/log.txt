@@ -1,0 +1,1 @@
+Salmonella_enterica__ceftriaxone linear_interval seed=7 seconds=1.1 tuning_seconds=26.1

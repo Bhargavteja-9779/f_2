@@ -1,0 +1,1 @@
+Salmonella_enterica__gentamicin abl_aft_hier seed=9 seconds=1.8 tuning_seconds=48.8

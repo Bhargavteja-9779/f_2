@@ -1,0 +1,1 @@
+Escherichia_coli__trimethoprim-sulfamethoxazole binary_deposited seed=5 seconds=2.1 tuning_seconds=29.5

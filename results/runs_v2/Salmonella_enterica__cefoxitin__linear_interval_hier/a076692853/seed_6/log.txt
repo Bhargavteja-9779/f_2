@@ -1,0 +1,1 @@
+Salmonella_enterica__cefoxitin linear_interval_hier seed=6 seconds=2.5 tuning_seconds=63.4

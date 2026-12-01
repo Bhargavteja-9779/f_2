@@ -1,0 +1,1 @@
+Escherichia_coli__amikacin binary_deposited seed=8 seconds=0.6 tuning_seconds=11.0

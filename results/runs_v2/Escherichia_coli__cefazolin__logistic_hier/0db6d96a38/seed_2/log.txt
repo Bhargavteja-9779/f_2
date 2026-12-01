@@ -1,0 +1,1 @@
+Escherichia_coli__cefazolin logistic_hier seed=2 seconds=0.9 tuning_seconds=14.5

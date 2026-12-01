@@ -1,0 +1,1 @@
+Acinetobacter_baumannii__ciprofloxacin binary_eucast2026 seed=6 seconds=0.4 tuning_seconds=4.7

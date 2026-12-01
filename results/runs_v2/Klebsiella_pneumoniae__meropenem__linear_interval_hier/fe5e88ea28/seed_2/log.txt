@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__meropenem linear_interval_hier seed=2 seconds=0.5 tuning_seconds=16.7

@@ -1,0 +1,1 @@
+Salmonella_enterica__cefoxitin abl_aft_genes_only seed=8 seconds=1.7 tuning_seconds=33.0

@@ -1,0 +1,1 @@
+Escherichia_coli__cefepime linear_interval_hier seed=5 seconds=4.2 tuning_seconds=58.8

@@ -1,0 +1,1 @@
+Salmonella_enterica__ampicillin aft_hier seed=0 seconds=0.9 tuning_seconds=50.4

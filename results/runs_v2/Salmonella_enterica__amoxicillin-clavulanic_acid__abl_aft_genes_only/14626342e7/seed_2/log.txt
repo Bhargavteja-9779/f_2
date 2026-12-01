@@ -1,0 +1,1 @@
+Salmonella_enterica__amoxicillin-clavulanic_acid abl_aft_genes_only seed=2 seconds=1.8 tuning_seconds=28.0

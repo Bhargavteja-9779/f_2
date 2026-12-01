@@ -1,0 +1,1 @@
+Salmonella_enterica__ampicillin amrfinder_rule seed=9 seconds=0.3 tuning_seconds=0.0

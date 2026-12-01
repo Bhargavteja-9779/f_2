@@ -1,0 +1,1 @@
+Escherichia_coli__cefoxitin abl_aft_drop_censored seed=0 seconds=0.6 tuning_seconds=27.1

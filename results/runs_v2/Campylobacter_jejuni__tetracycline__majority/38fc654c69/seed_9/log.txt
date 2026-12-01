@@ -1,0 +1,1 @@
+Campylobacter_jejuni__tetracycline majority seed=9 seconds=0.2 tuning_seconds=0.0

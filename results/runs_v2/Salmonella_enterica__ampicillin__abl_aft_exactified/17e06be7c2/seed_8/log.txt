@@ -1,0 +1,1 @@
+Salmonella_enterica__ampicillin abl_aft_exactified seed=8 seconds=1.2 tuning_seconds=24.0

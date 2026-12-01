@@ -1,0 +1,1 @@
+Campylobacter_jejuni__tetracycline abl_aft_drop_censored seed=9 seconds=0.6 tuning_seconds=9.1

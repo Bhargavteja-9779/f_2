@@ -1,0 +1,1 @@
+Escherichia_coli__cefoxitin logistic_hier seed=6 seconds=0.9 tuning_seconds=21.2

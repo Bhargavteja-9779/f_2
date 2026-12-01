@@ -1,0 +1,1 @@
+Campylobacter_coli__erythromycin abl_aft_drop_censored seed=8 seconds=0.4 tuning_seconds=4.4

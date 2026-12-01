@@ -1,0 +1,1 @@
+Campylobacter_coli__erythromycin linear_interval_hier seed=9 seconds=0.8 tuning_seconds=5.2

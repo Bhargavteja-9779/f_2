@@ -1,0 +1,1 @@
+Campylobacter_jejuni__ciprofloxacin abl_aft_genes_only seed=9 seconds=0.4 tuning_seconds=8.3

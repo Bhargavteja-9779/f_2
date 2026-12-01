@@ -1,0 +1,1 @@
+Campylobacter_jejuni__tetracycline aft_xgb seed=3 seconds=0.9 tuning_seconds=10.7

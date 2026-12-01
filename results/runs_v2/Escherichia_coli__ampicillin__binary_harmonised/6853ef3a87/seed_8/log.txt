@@ -1,0 +1,1 @@
+Escherichia_coli__ampicillin binary_harmonised seed=8 seconds=2.5 tuning_seconds=32.8

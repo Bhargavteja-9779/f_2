@@ -1,0 +1,1 @@
+Salmonella_enterica__tetracycline linear_interval seed=0 seconds=1.6 tuning_seconds=28.7

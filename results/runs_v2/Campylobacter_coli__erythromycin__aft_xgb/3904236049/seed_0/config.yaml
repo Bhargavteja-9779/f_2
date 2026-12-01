@@ -1,0 +1,20 @@
+commit: 16089992207d18c6b5ecddf93d9a0a239ba8fdce
+config_hash: '3904236049'
+data: data/frozen/mic_long_v2.parquet
+drug: erythromycin
+method: aft_xgb
+mode: full
+params:
+  colsample: 1.0
+  dist: logistic
+  eta: 0.03
+  max_depth: 4
+  min_child_weight: 1
+  n_estimators: 600
+  reg_lambda: 0.1
+  scale: 1.5
+  subsample: 0.7
+release: true
+seed: 0
+species: Campylobacter coli
+splits: data/splits/isolate_splits.csv

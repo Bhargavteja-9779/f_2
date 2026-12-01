@@ -1,0 +1,1 @@
+Salmonella_enterica__ceftriaxone abl_aft_hier seed=7 seconds=3.7 tuning_seconds=54.5

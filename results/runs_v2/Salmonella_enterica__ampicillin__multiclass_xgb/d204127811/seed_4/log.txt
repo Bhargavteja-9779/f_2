@@ -1,0 +1,1 @@
+Salmonella_enterica__ampicillin multiclass_xgb seed=4 seconds=11.9 tuning_seconds=132.9

@@ -1,0 +1,1 @@
+Campylobacter_jejuni__ciprofloxacin multiclass_xgb seed=6 seconds=1.0 tuning_seconds=41.8

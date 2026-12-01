@@ -1,0 +1,1 @@
+Salmonella_enterica__gentamicin majority seed=2 seconds=0.2 tuning_seconds=0.0

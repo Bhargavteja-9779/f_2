@@ -1,0 +1,1 @@
+Campylobacter_coli__erythromycin binary_clsi2020 seed=3 seconds=0.2 tuning_seconds=3.0

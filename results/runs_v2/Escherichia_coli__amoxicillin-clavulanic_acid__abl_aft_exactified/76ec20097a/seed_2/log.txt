@@ -1,0 +1,1 @@
+Escherichia_coli__amoxicillin-clavulanic_acid abl_aft_exactified seed=2 seconds=0.7 tuning_seconds=46.8

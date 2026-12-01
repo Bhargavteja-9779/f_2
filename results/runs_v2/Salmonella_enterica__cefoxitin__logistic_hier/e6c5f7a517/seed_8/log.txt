@@ -1,0 +1,1 @@
+Salmonella_enterica__cefoxitin logistic_hier seed=8 seconds=0.6 tuning_seconds=9.3

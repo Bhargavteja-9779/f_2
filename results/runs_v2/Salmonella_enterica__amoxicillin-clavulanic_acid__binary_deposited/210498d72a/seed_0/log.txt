@@ -1,0 +1,1 @@
+Salmonella_enterica__amoxicillin-clavulanic_acid binary_deposited seed=0 seconds=0.7 tuning_seconds=13.7

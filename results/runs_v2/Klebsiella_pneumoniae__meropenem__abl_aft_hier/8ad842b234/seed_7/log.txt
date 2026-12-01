@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__meropenem abl_aft_hier seed=7 seconds=1.6 tuning_seconds=15.6

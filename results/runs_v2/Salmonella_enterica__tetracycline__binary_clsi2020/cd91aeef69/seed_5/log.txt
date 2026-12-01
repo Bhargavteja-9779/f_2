@@ -1,0 +1,1 @@
+Salmonella_enterica__tetracycline binary_clsi2020 seed=5 seconds=0.5 tuning_seconds=15.0

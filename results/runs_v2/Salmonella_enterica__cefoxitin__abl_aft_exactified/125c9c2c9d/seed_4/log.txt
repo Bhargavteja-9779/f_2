@@ -1,0 +1,1 @@
+Salmonella_enterica__cefoxitin abl_aft_exactified seed=4 seconds=1.1 tuning_seconds=30.4

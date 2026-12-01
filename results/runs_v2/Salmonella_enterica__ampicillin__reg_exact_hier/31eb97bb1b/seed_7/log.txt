@@ -1,0 +1,1 @@
+Salmonella_enterica__ampicillin reg_exact_hier seed=7 seconds=1.9 tuning_seconds=31.1

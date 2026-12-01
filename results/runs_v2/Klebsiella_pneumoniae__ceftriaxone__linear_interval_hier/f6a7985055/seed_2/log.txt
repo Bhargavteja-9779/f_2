@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__ceftriaxone linear_interval_hier seed=2 seconds=1.7 tuning_seconds=20.6

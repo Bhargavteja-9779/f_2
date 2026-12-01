@@ -1,0 +1,1 @@
+Acinetobacter_baumannii__ciprofloxacin binary_harmonised_hier seed=4 seconds=0.6 tuning_seconds=7.4

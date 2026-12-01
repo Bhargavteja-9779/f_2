@@ -1,0 +1,1 @@
+Salmonella_enterica__ceftriaxone binary_clsi2020 seed=6 seconds=1.0 tuning_seconds=15.1

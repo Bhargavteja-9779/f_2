@@ -1,0 +1,1 @@
+Acinetobacter_baumannii__ciprofloxacin abl_aft_genes_only seed=3 seconds=0.3 tuning_seconds=5.6

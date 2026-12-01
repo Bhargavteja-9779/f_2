@@ -1,0 +1,1 @@
+Salmonella_enterica__ampicillin binary_deposited seed=1 seconds=0.9 tuning_seconds=19.7

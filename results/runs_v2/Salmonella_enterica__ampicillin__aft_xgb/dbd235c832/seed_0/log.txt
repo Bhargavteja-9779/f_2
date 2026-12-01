@@ -1,0 +1,1 @@
+Salmonella_enterica__ampicillin aft_xgb seed=0 seconds=0.5 tuning_seconds=33.9

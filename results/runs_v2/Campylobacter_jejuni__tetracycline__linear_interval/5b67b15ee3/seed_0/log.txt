@@ -1,0 +1,1 @@
+Campylobacter_jejuni__tetracycline linear_interval seed=0 seconds=0.7 tuning_seconds=7.7

@@ -1,0 +1,1 @@
+Escherichia_coli__ceftriaxone logistic_hier seed=7 seconds=0.9 tuning_seconds=21.7

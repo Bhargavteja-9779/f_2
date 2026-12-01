@@ -1,0 +1,1 @@
+Salmonella_enterica__ceftriaxone amrfinder_rule seed=7 seconds=0.4 tuning_seconds=0.0

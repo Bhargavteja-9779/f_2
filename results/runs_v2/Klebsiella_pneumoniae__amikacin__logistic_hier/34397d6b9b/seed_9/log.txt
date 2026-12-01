@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__amikacin logistic_hier seed=9 seconds=0.3 tuning_seconds=6.8

@@ -1,0 +1,1 @@
+Salmonella_enterica__ampicillin linear_interval seed=0 seconds=1.8 tuning_seconds=25.1

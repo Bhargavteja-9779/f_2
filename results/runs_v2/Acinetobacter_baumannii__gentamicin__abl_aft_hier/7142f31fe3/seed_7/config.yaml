@@ -1,0 +1,20 @@
+commit: 16089992207d18c6b5ecddf93d9a0a239ba8fdce
+config_hash: 7142f31fe3
+data: data/frozen/mic_long_v2.parquet
+drug: gentamicin
+method: abl_aft_hier
+mode: full
+params:
+  colsample: 0.8
+  dist: normal
+  eta: 0.03
+  max_depth: 2
+  min_child_weight: 10
+  n_estimators: 300
+  reg_lambda: 0.1
+  scale: 1.0
+  subsample: 0.9
+release: true
+seed: 7
+species: Acinetobacter baumannii
+splits: data/splits/isolate_splits.csv

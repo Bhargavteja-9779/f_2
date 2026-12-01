@@ -1,0 +1,1 @@
+Campylobacter_coli__ciprofloxacin reg_exact_xgb seed=7 seconds=0.4 tuning_seconds=3.4

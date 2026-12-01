@@ -1,0 +1,11 @@
+commit: 16089992207d18c6b5ecddf93d9a0a239ba8fdce
+config_hash: 617371d3fe
+data: data/frozen/mic_long_v2.parquet
+drug: levofloxacin
+method: majority
+mode: full
+params: {}
+release: true
+seed: 9
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv

@@ -1,0 +1,1 @@
+Salmonella_enterica__ampicillin binary_clsi2020 seed=0 seconds=0.5 tuning_seconds=13.4

@@ -1,0 +1,1 @@
+Salmonella_enterica__gentamicin binary_deposited seed=7 seconds=0.5 tuning_seconds=12.4

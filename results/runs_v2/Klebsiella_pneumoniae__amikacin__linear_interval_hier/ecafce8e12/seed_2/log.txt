@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__amikacin linear_interval_hier seed=2 seconds=0.4 tuning_seconds=26.7

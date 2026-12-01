@@ -1,0 +1,1 @@
+Salmonella_enterica__amoxicillin-clavulanic_acid abl_aft_drop_censored seed=4 seconds=0.8 tuning_seconds=15.7

@@ -1,0 +1,20 @@
+commit: 16089992207d18c6b5ecddf93d9a0a239ba8fdce
+config_hash: 8da99d66dc
+data: data/frozen/mic_long_v2.parquet
+drug: aztreonam
+method: aft_xgb
+mode: full
+params:
+  colsample: 0.8
+  dist: normal
+  eta: 0.1
+  max_depth: 4
+  min_child_weight: 3
+  n_estimators: 600
+  reg_lambda: 1
+  scale: 1.0
+  subsample: 0.9
+release: true
+seed: 8
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv
