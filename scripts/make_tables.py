@@ -1,82 +1,148 @@
 #!/usr/bin/env python3
-"""All tables, generated only from results/ and data files -> tables/*.csv and tables/*.md"""
+"""All tables (v2 = amendment A2 corrected analysis), generated only from results/ and data files -> tables/*.csv and tables/*.md
+v1/A1 tables are kept in git history (tag review-R13) and superseded; see Supplementary Table S3 for the v1 -> v2 change log."""
 import json, sys; sys.path.insert(0, "src")
 import numpy as np, pandas as pd
 from bpdrift import experiment as E
-LAB = {"aft_hier": "AFT, hierarchical features", "reg_exact_hier": "Regression (censored as exact), hierarchical", "binary_harmonised_hier": "Binary CLSI 2026, hierarchical", "aft_hier_mono": "AFT, hierarchical + monotone", "aft_xgb": "AFT boosting, determinant features (v1)", "reg_exact_xgb": "Regression, censored as exact", "multiclass_xgb": "MIC multiclass", "linear_interval": "Linear interval regression",
+LAB = {"aft_hier": "AFT, hierarchical features", "reg_exact_hier": "Regression (censored as exact), hierarchical", "binary_harmonised_hier": "Binary CLSI 2026, hierarchical",
+       "linear_interval_hier": "Linear interval regression, hierarchical", "logistic_hier": "Logistic regression CLSI 2026, hierarchical", "abl_aft_hier": "AFT, hierarchical, without rule column",
+       "aft_xgb": "AFT (interval likelihood)", "reg_exact_xgb": "Regression, censored as exact", "multiclass_xgb": "MIC multiclass", "linear_interval": "Linear interval regression",
        "binary_deposited": "Binary, deposited labels", "binary_harmonised": "Binary, CLSI 2026 labels", "amrfinder_rule": "AMRFinderPlus class rule", "majority": "Majority",
        "abl_aft_drop_censored": "AFT, censored records dropped", "abl_aft_exactified": "AFT, censored collapsed to exact", "abl_aft_genes_only": "AFT, genes only",
        "binary_clsi2020": "Binary, CLSI 2020 labels", "binary_eucast2026": "Binary, EUCAST 2026 labels"}
+S = json.load(open("results/statistics_v2.json")) if __name__ == "__main__" else None
 def out(df, name, floatfmt=".3f"):
     df.to_csv(f"tables/{name}.csv", index=False); open(f"tables/{name}.md", "w").write(df.to_markdown(index=False, floatfmt=floatfmt) + "\n")
+def fp(p): return "<0.001" if p < 0.001 else f"{p:.3f}"
+def ci(v): return f"[{v[0]:+.3f}, {v[1]:+.3f}]"
+def comp_rows(key, extra=None):
+    rows = []
+    for r in S[key]["results"]:
+        if "p_holm" not in r: continue
+        rows.append(dict(**(extra or {}), comparison=f"{LAB[r['prop']]} vs {LAB[r['comparator']]}", metric={"bacc": "balanced accuracy", "ea_interval": "EA (interval-aware)", "ea_exact": "EA (exact MICs only)"}[r["metric"]] + ("" if r["edition"] in ("EA", "CLSI 2026") else f", {r['edition']}"),
+                         tasks=r["n_tasks"], species=r["n_species"], mean_diff=r["mean_diff"], species_cluster_ci95=ci(r["mean_diff_species_ci95"]), median_diff=r["median_diff"],
+                         wins_losses_ties=f"{r['wins']}/{r['losses']}/{r['ties']}", p_wilcoxon=fp(r["p_wilcoxon"]), p_sign=fp(r["p_sign"]), p_holm=fp(r["p_holm"]), loso_p_max=fp(r["loso_p_max"])))
+    return rows
 
 def t1_data():
-    d = pd.read_parquet("data/frozen/mic_long_v1.parquet"); s = pd.read_csv("data/splits/isolate_splits.csv"); t = pd.read_csv("data/splits/task_selection.csv")
+    d = pd.read_parquet("data/frozen/mic_long_v2.parquet"); s = pd.read_csv("data/splits/isolate_splits.csv"); t = pd.read_csv("data/splits/task_selection.csv")
     d["cens"] = d.measurement_sign.isin(["<=", "<", ">", ">="])
     g = d.groupby("species").agg(isolates=("biosample", "nunique"), mic_records=("lo", "size"), drugs=("drug", "nunique"), submitter_groups=("submitter", "nunique"), censored=("cens", "mean")).reset_index()
-    sp = pd.crosstab(s.species, s.split).reset_index()
+    s = s[s.biosample.isin(d.biosample)]; sp = pd.crosstab(s.species, s.split).reset_index()
     nt = t[t.selected].groupby("species").size().rename("tasks").reset_index()
-    T = g.merge(sp, on="species").merge(nt, on="species", how="left").fillna({"tasks": 0})
-    T["tasks"] = T.tasks.astype(int); T = T[["species", "isolates", "mic_records", "drugs", "submitter_groups", "censored", "train", "locked_test", "external_temporal", "tasks"]]
-    out(T, "Table1_data")
+    f = pd.read_csv("data/splits/task_selection_fresh.csv"); nf = f.groupby("species").size().rename("A1_tasks").reset_index()
+    T = g.merge(sp, on="species").merge(nt, on="species", how="left").merge(nf, on="species", how="left").fillna({"tasks": 0, "A1_tasks": 0})
+    T["tasks"] = T.tasks.astype(int); T["A1_tasks"] = T.A1_tasks.astype(int)
+    out(T[["species", "isolates", "mic_records", "drugs", "submitter_groups", "censored", "train", "locked_test", "external_temporal", "tasks", "A1_tasks"]], "Table1_data")
 
-def t2_main():
-    T = pd.read_csv("results/task_level.csv"); S = json.load(open("results/statistics.json"))
+def t2_methods():
+    """Per-method summary over the 53 main tasks, locked test, CLSI 2026 (seed-averaged per task)."""
     rows = []
     for evset in ["locked_test", "external_temporal"]:
-        x = T[(T.eval_set == evset) & (T.edition == "CLSI 2026")]; ea = T[(T.eval_set == evset) & (T.edition == "EA")]
-        st = {r["comparator"]: r for r in S[f"RQ4_{evset}_bacc"]["results"] + S[f"RQ2_{evset}_bacc"]["results"] if "p_holm" in r}
-        for m in ["aft_xgb", "binary_harmonised", "binary_deposited", "reg_exact_xgb", "multiclass_xgb", "linear_interval", "amrfinder_rule", "majority"]:
-            a = x[x.method == m]
-            if a.empty: continue
-            e = ea[ea.method == m]
-            r = st.get(m, {})
-            rows.append(dict(eval_set=evset, method=LAB[m], tasks=len(a), bacc_median=a.bacc.median(), bacc_IQR=f"{a.bacc.quantile(.25):.3f}–{a.bacc.quantile(.75):.3f}",
-                             sensitivity=a.sens.median(), specificity=a.spec.median(), VME=a.vme.median(), ME=a.me.median(), brier=a.brier.median(),
-                             EA=(e.ea_interval.median() if len(e) else np.nan),
-                             diff_vs_AFT=("" if m == "aft_xgb" else f"{-r.get('median_diff', np.nan):+.3f} [{-r.get('ci95', [np.nan]*2)[1]:+.3f}, {-r.get('ci95', [np.nan]*2)[0]:+.3f}]" if r else ""),
-                             wins_losses_AFT=("" if m == "aft_xgb" or not r else f"{r['wins']}/{r['losses']}"), p_holm=("" if m == "aft_xgb" or not r else f"{r['p_holm']:.2g}")))
-    out(pd.DataFrame(rows), "Table2_main")
+        M = S["method_summary"][f"main_{evset}"]
+        for m in ["aft_xgb", "abl_aft_exactified", "reg_exact_xgb", "linear_interval", "multiclass_xgb", "binary_deposited", "binary_harmonised", "amrfinder_rule", "abl_aft_drop_censored",
+                  "aft_hier", "reg_exact_hier", "linear_interval_hier", "binary_harmonised_hier", "logistic_hier", "majority"]:
+            x = M[m]
+            rows.append(dict(eval_set=evset, method=LAB[m], tasks=x["n_tasks"], bacc_median=x["bacc_median"], bacc_mean=x["bacc_mean"], VME_median=x["vme_std_median"], ME_median=x["me_std_median"],
+                             VME_pooled=x["vme_std_pooled"], ME_pooled=x["me_std_pooled"], tasks_VME_le_1_5_and_ME_le_3=x["tasks_meeting_fda"], ECE_median=x["ece_median"],
+                             EA_interval_median=x.get("ea_interval_median"), EA_exact_median=x.get("ea_exact_median")))
+    out(pd.DataFrame(rows), "Table2_methods")
 
-def t3_portability():
-    S = json.load(open("results/statistics.json")); rows = []
-    for key, lab in [("clsi2020_to_2026", "CLSI 2020 → CLSI 2026"), ("clsi2026_to_eucast2026", "CLSI 2026 → EUCAST 2026"), ("eucast2026_to_clsi2026", "EUCAST 2026 → CLSI 2026")]:
-        for evset in ["locked_test", "external_temporal"]:
-            for r in S[f"RQ3_{evset}_{key}"]["results"]:
-                if "p_holm" not in r: continue
-                rows.append(dict(scenario=lab, eval_set=evset, comparator=LAB[r["comparator"]], tasks=r["n_tasks"], AFT_mean=r["mean_prop"], comparator_mean=r["mean_comp"],
-                                 median_diff=r["median_diff"], ci95=f"[{r['ci95'][0]:+.3f}, {r['ci95'][1]:+.3f}]", wins_losses=f"{r['wins']}/{r['losses']}", p_holm=f"{r['p_holm']:.2g}"))
-    out(pd.DataFrame(rows), "Table3_portability")
-
-def t4_ablation():
-    S = json.load(open("results/statistics.json")); rows = []
+def t3_censoring():
+    rows = []
     for evset in ["locked_test", "external_temporal", "locked_test_cluster_disjoint"]:
-        for fam, metric in [(f"RQ2_{evset}_bacc", "balanced accuracy"), (f"RQ2_{evset}_EA", "essential agreement"), (f"ABL_{evset}_bacc", "balanced accuracy")]:
-            for r in S[fam]["results"]:
-                if "p_holm" not in r: continue
-                rows.append(dict(eval_set=evset, metric=metric, comparator=LAB[r["comparator"]], tasks=r["n_tasks"], AFT=r["mean_prop"], comparator_value=r["mean_comp"],
-                                 median_diff=r["median_diff"], ci95=f"[{r['ci95'][0]:+.3f}, {r['ci95'][1]:+.3f}]", wins_losses=f"{r['wins']}/{r['losses']}", p_holm=f"{r['p_holm']:.2g}"))
-    out(pd.DataFrame(rows), "Table4_ablation")
+        rows += comp_rows(f"RQ2_{evset}", dict(question="RQ2", eval_set=evset)) + comp_rows(f"RQ2EA_{evset}", dict(question="RQ2 (EA, secondary)", eval_set=evset))
+    out(pd.DataFrame(rows), "Table3_censoring")
 
-def t5_A1():
-    S = json.load(open("results/statistics_A1.json")); rows = []
-    for ts, lab in [("fresh", "16 fresh tasks (confirmation)"), ("main_posthoc", "53 v1 tasks (post hoc)")]:
-        for evset in ["locked_test", "external_temporal", "locked_test_cluster_disjoint"]:
-            for fam in ["A1H1", "A1H2", "A1_all"]:
-                for r in S[f"{fam}_{ts}_{evset}"]["results"]:
-                    if "p_holm" not in r or r["comparator"] in ("majority",): continue
-                    rows.append(dict(task_set=lab, eval_set=evset, family=fam.replace("A1_all", "A1 descriptive"), comparator=LAB[r["comparator"]], tasks=r["n_tasks"],
-                                     AFT_hier_mean=r["mean_prop"], comparator_mean=r["mean_comp"], mean_diff=r["mean_diff"], median_diff=r["median_diff"],
-                                     ci95_median=f"[{r['ci95'][0]:+.3f}, {r['ci95'][1]:+.3f}]", wins_losses=f"{r['wins']}/{r['losses']}", p_holm=f"{r['p_holm']:.2g}"))
-    out(pd.DataFrame(rows), "Table5_amendment_A1")
+def t4_comparators():
+    rows = []
+    for evset in ["locked_test", "external_temporal"]:
+        rows += comp_rows(f"RQ4_{evset}", dict(question="RQ4", eval_set=evset)) + comp_rows(f"ABL_{evset}", dict(question="ablation", eval_set=evset))
+    out(pd.DataFrame(rows), "Table4_comparators")
+
+def t5_portability():
+    rows = []
+    for evset in ["locked_test", "external_temporal"]:
+        for key, q in [(f"RQ3_{evset}", "RQ3 (stale classifier)"), (f"RQ3ref_{evset}", "reference (retrained classifier)")]:
+            for r in S[key]["results"]:
+                if "p_holm" not in r: continue
+                rows.append(dict(question=q, eval_set=evset, scenario=r["label"], comparator=LAB[r["comparator"]], tasks=r["n_tasks"], AFT_mean=r["mean_prop"], comparator_mean=r["mean_comp"],
+                                 mean_diff=r["mean_diff"], species_cluster_ci95=ci(r["mean_diff_species_ci95"]), median_diff=r["median_diff"],
+                                 wins_losses_ties=f"{r['wins']}/{r['losses']}/{r['ties']}", p_holm=fp(r["p_holm"])))
+    out(pd.DataFrame(rows), "Table5_portability")
+
+def t6_hier():
+    rows = []
+    for ts in ["main", "fresh"]:
+        for evset in ["locked_test", "external_temporal"]:
+            for key, q in [(f"A1_{ts}_{evset}", "A1 (registered)"), (f"A2ctrl_{ts}_{evset}", "A2 controls (descriptive)")]:
+                for r in comp_rows(key, dict(task_set={"main": "53 main tasks", "fresh": "15 A1 tasks"}[ts], family=q, eval_set=evset)):
+                    if q.startswith("A2") and "binary_harmonised_hier" in r["comparison"] or q.startswith("A2") and "reg_exact_hier" in r["comparison"]: continue   # shown under A1
+                    rows.append(r)
+    out(pd.DataFrame(rows), "Table6_hierarchical")
 
 def s1_space():
     rows = [dict(method=LAB[m], search_space="; ".join(f"{k}: {v}" for k, v in sorted(sp.items())) or "none (no tuning)") for m, (_, _, sp, _) in E.METHODS.items() if m in LAB]
     out(pd.DataFrame(rows), "TableS1_search_spaces")
 
 def s2_pertask():
-    T = pd.read_csv("results/task_level.csv"); x = T[(T.eval_set == "locked_test") & (T.edition == "CLSI 2026")].pivot(index="task", columns="method", values="bacc").reset_index()
-    out(x, "TableS2_per_task_bacc_locked_test")
+    T = pd.read_csv("results/task_level_v2.csv"); x = T[(T.eval_set == "locked_test") & (T.edition == "CLSI 2026") & (T.taskset == "main")]
+    x = x.pivot(index="task", columns="method", values="bacc")[["aft_xgb", "abl_aft_exactified", "reg_exact_xgb", "linear_interval", "binary_harmonised", "amrfinder_rule", "aft_hier", "binary_harmonised_hier", "logistic_hier"]].reset_index()
+    C = pd.read_csv("results/task_ci_v2.csv"); C = C[(C.eval_set == "locked_test") & (C.method == "aft_xgb")][["task", "n", "ci_lo", "ci_hi"]].rename(columns={"n": "n_test_AFT", "ci_lo": "AFT_ci_lo", "ci_hi": "AFT_ci_hi"})
+    out(x.merge(C, on="task", how="left"), "TableS2_per_task_bacc_locked_test")
+
+def s3_changes():
+    """v1 -> v2: headline comparisons before and after the A2 corrections (same task set, locked test, CLSI 2026)."""
+    V1 = json.load(open("results/statistics.json")); rows = []
+    def v1(fam, comp):
+        for r in V1[fam]["results"]:
+            if r.get("comparator") == comp and "p_holm" in r: return r
+    for fam1, key2, comp, lab in [("RQ2_locked_test_bacc", "RQ2_locked_test", "reg_exact_xgb", "RQ2 bAcc: AFT vs censored-as-exact regression"),
+                                  ("RQ2_locked_test_bacc", "RQ2_locked_test", "abl_aft_exactified", "RQ2 bAcc: AFT vs AFT exactified"),
+                                  ("RQ2_external_temporal_bacc", "RQ2_external_temporal", "reg_exact_xgb", "RQ2 bAcc external: AFT vs censored-as-exact regression"),
+                                  ("RQ4_locked_test_bacc", "RQ4_locked_test", "amrfinder_rule", "RQ4 bAcc: AFT vs AMRFinderPlus rule"),
+                                  ("RQ4_locked_test_bacc", "RQ4_locked_test", "binary_harmonised", "RQ4 bAcc: AFT vs binary CLSI 2026")]:
+        a = v1(fam1, comp); b = [r for r in S[key2]["results"] if r["comparator"] == comp][0]
+        rows.append(dict(comparison=lab, v1_mean_AFT=a["mean_prop"], v1_mean_comparator=a["mean_comp"], v1_p_holm=fp(a["p_holm"]),
+                         v2_mean_AFT=b["mean_prop"], v2_mean_comparator=b["mean_comp"], v2_p_holm=fp(b["p_holm"])))
+    out(pd.DataFrame(rows), "TableS3_v1_to_v2")
+
+def s4_species():
+    rows = []
+    for sp, v in S["per_species_locked_test"].items():
+        for m in ["aft_xgb", "reg_exact_xgb", "binary_harmonised", "amrfinder_rule", "aft_hier", "binary_harmonised_hier"]:
+            rows.append(dict(species=sp.replace("_", " "), method=LAB[m], median_bacc=v.get(m, np.nan)))
+    x = pd.DataFrame(rows).pivot(index="species", columns="method", values="median_bacc").reset_index()
+    t = pd.read_csv("data/splits/task_selection.csv"); n = t[t.selected].groupby("species").size().rename("tasks").reset_index()
+    out(n.merge(x, on="species"), "TableS4_per_species")
+
+def s5_submitter():
+    P = pd.read_csv("results/per_submitter_v2.csv")
+    g = P.groupby(["task", "method"]).bacc.agg(["count", "min", "max"]).reset_index(); g["range"] = g["max"] - g["min"]; g = g[g["count"] >= 2]
+    s = g.groupby("method").agg(tasks_with_2plus_test_submitters=("task", "size"), median_within_task_range=("range", "median"), max_within_task_range=("range", "max")).reset_index()
+    s["method"] = s.method.map(LAB); out(s, "TableS5_per_submitter_spread")
+
+def s6_cost():
+    C = pd.read_csv("results/cost_raw_v2.csv"); per_task = C.groupby(["task", "method"]).agg(tune=("tuning_seconds", "first"), fit=("fit_eval_seconds", "median")).reset_index()
+    a = per_task.groupby("method").agg(tuning_s_median_per_task=("tune", "median"), fit_eval_s_median=("fit", "median")).reset_index()
+    P = pd.read_csv("results/pred_cost_v2.csv").groupby("method").agg(fit_s_median=("fit_s", "median"), predict_ms_per_isolate=("predict_ms_per_isolate", "median"), model_kb=("model_bytes", lambda v: np.median(v) / 1e3), peak_python_mem_mb=("peak_python_mem_mb", "median")).reset_index()
+    x = a.merge(P, on="method", how="left"); x = x[x.method.isin(LAB)]; x["method"] = x.method.map(LAB); out(x, "TableS6_cost", floatfmt=".2f")
+
+def s7_mechanism():
+    J = json.load(open("results/mechanism_censoring_v2.json")); rows = []
+    for k, v in J.items():
+        ts, pair = k.split("|"); rows.append(dict(task_set=ts, pair=pair, tasks=v["n"], rho_ambiguous=v["rho_ambiguous"], p_ambiguous=fp(v["p_ambiguous"]), rho_right=v["rho_right"], p_right=fp(v["p_right"])))
+    out(pd.DataFrame(rows), "TableS7_mechanism_exploratory")
+
+def s8_posthoc():
+    P = json.load(open("results/posthoc_v2.json")); rows = []
+    for k, v in P.items():
+        for r in v:
+            if "p_holm" in r: rows.append(dict(family=k.split("_")[0], eval_set="external_temporal" if "external" in k else "locked_test", metric="VME (standard)" if k.endswith("vme") else "balanced accuracy",
+                                               comparison=f"{LAB[r['prop']]} vs {LAB[r['comparator']]}", tasks=r["n_tasks"], mean_diff=r["mean_diff"], species_cluster_ci95=ci(r["mean_diff_species_ci95"]),
+                                               wins_losses_ties=f"{r['wins']}/{r['losses']}/{r['ties']}", p_holm=fp(r["p_holm"])))
+    out(pd.DataFrame(rows), "TableS8_posthoc")
 
 if __name__ == "__main__":
-    for f in (sys.argv[1:] or ["t1_data", "t2_main", "t3_portability", "t4_ablation", "t5_A1", "s1_space", "s2_pertask"]): globals()[f]()
+    for f in (sys.argv[1:] or ["t1_data", "t2_methods", "t3_censoring", "t4_comparators", "t5_portability", "t6_hier", "s1_space", "s2_pertask", "s3_changes", "s4_species", "s5_submitter", "s6_cost", "s7_mechanism", "s8_posthoc"]):
+        globals()[f]()

@@ -1,0 +1,101 @@
+{
+ "n_records": 417895,
+ "n_isolates": 30444,
+ "n_species": 8,
+ "n_species_drug": 450,
+ "censored_share": 0.5796144964644229,
+ "censored_share_ci": [
+  0.57647,
+  0.58068525
+ ],
+ "left_censored_share": 0.3902200313475873,
+ "right_censored_share": 0.18939446511683558,
+ "median_left_limits_per_task_selected": 5.0,
+ "max_left_limits_per_task": 11,
+ "n_compared_calls": 254803,
+ "disagree_share": 0.027542846826764205,
+ "disagree_ci": [
+  0.026871740128648406,
+  0.028190405921437345
+ ],
+ "s_flip_share": 0.018512340906504242,
+ "s_flip_ci": [
+  0.01795897222560174,
+  0.019022637096109542
+ ],
+ "r_flip_share": 0.013296546743955135,
+ "r_flip_ci": [
+  0.012853066879118379,
+  0.013728350922084905
+ ],
+ "disagree_by_pair_top": [
+  {
+   "species": "Pseudomonas aeruginosa",
+   "drug": "polymyxin b",
+   "n": 140,
+   "disagree": 1.0,
+   "s_flip": 0.9928571428571429,
+   "r_flip": 0.007142857142857143
+  },
+  {
+   "species": "Pseudomonas aeruginosa",
+   "drug": "colistin",
+   "n": 152,
+   "disagree": 0.881578947368421,
+   "s_flip": 0.881578947368421,
+   "r_flip": 0.0
+  },
+  {
+   "species": "Escherichia coli",
+   "drug": "polymyxin b",
+   "n": 131,
+   "disagree": 0.7557251908396947,
+   "s_flip": 0.7557251908396947,
+   "r_flip": 0.007633587786259542
+  },
+  {
+   "species": "Campylobacter coli",
+   "drug": "ciprofloxacin",
+   "n": 1426,
+   "disagree": 0.514726507713885,
+   "s_flip": 0.514726507713885,
+   "r_flip": 0.0
+  },
+  {
+   "species": "Campylobacter jejuni",
+   "drug": "ciprofloxacin",
+   "n": 2993,
+   "disagree": 0.48245907116605413,
+   "s_flip": 0.48078850651520216,
+   "r_flip": 0.0020046775810223854
+  },
+  {
+   "species": "Klebsiella pneumoniae",
+   "drug": "polymyxin b",
+   "n": 350,
+   "disagree": 0.4228571428571429,
+   "s_flip": 0.42,
+   "r_flip": 0.008571428571428572
+  },
+  {
+   "species": "Klebsiella pneumoniae",
+   "drug": "amikacin",
+   "n": 686,
+   "disagree": 0.2653061224489796,
+   "s_flip": 0.1457725947521866,
+   "r_flip": 0.21137026239067055
+  },
+  {
+   "species": "Staphylococcus aureus",
+   "drug": "doxycycline",
+   "n": 128,
+   "disagree": 0.1953125,
+   "s_flip": 0.1640625,
+   "r_flip": 0.1953125
+  }
+ ],
+ "tasks_disagree_ge_10pct": 22,
+ "selected_tasks_median_censored": 0.7671957671957672,
+ "selected_tasks_median_indeterminate_clsi2026": 0.0006013229104028864,
+ "selected_tasks_median_clsi_vs_eucast_S_flip": 0.0
+}

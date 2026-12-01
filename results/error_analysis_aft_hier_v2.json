@@ -1,0 +1,146 @@
+{
+ "by_rule_hit": [
+  {
+   "rule_hit": 0,
+   "y": 0,
+   "error": "correct",
+   "share": 0.9949583640174474
+  },
+  {
+   "rule_hit": 0,
+   "y": 0,
+   "error": "ME",
+   "share": 0.00504163598255254
+  },
+  {
+   "rule_hit": 0,
+   "y": 1,
+   "error": "VME",
+   "share": 0.7397129186602871
+  },
+  {
+   "rule_hit": 0,
+   "y": 1,
+   "error": "correct",
+   "share": 0.2602870813397129
+  },
+  {
+   "rule_hit": 1,
+   "y": 0,
+   "error": "correct",
+   "share": 0.8127853881278538
+  },
+  {
+   "rule_hit": 1,
+   "y": 0,
+   "error": "ME",
+   "share": 0.1872146118721461
+  },
+  {
+   "rule_hit": 1,
+   "y": 1,
+   "error": "correct",
+   "share": 0.9670413251077495
+  },
+  {
+   "rule_hit": 1,
+   "y": 1,
+   "error": "VME",
+   "share": 0.03295867489225049
+  }
+ ],
+ "by_distance": [
+  {
+   "dist": -4.0,
+   "n": 916.0,
+   "error_rate": 0.0032751091703056767
+  },
+  {
+   "dist": -3.0,
+   "n": 791.0,
+   "error_rate": 0.006321112515802781
+  },
+  {
+   "dist": -2.0,
+   "n": 6613.0,
+   "error_rate": 0.004385301678512022
+  },
+  {
+   "dist": -1.0,
+   "n": 5245.0,
+   "error_rate": 0.00896091515729266
+  },
+  {
+   "dist": 0.0,
+   "n": 2515.0,
+   "error_rate": 0.0775347912524851
+  },
+  {
+   "dist": 1.0,
+   "n": 1037.0,
+   "error_rate": 0.5515911282545806
+  },
+  {
+   "dist": 2.0,
+   "n": 912.0,
+   "error_rate": 0.12609649122807018
+  },
+  {
+   "dist": 3.0,
+   "n": 598.0,
+   "error_rate": 0.0903010033444816
+  },
+  {
+   "dist": 4.0,
+   "n": 924.0,
+   "error_rate": 0.050865800865800864
+  }
+ ],
+ "by_species": [
+  {
+   "species": "Acinetobacter baumannii",
+   "n": 927.0,
+   "vme_rate": 0.05573770491803279,
+   "me_rate": 0.08201892744479496
+  },
+  {
+   "species": "Campylobacter coli",
+   "n": 1140.0,
+   "vme_rate": 0.015151515151515152,
+   "me_rate": 0.00228310502283105
+  },
+  {
+   "species": "Campylobacter jejuni",
+   "n": 1232.0,
+   "vme_rate": 0.021413276231263382,
+   "me_rate": 0.00784313725490196
+  },
+  {
+   "species": "Escherichia coli",
+   "n": 20660.0,
+   "vme_rate": 0.12909124154324375,
+   "me_rate": 0.021262589691264565
+  },
+  {
+   "species": "Klebsiella pneumoniae",
+   "n": 3080.0,
+   "vme_rate": 0.05934718100890208,
+   "me_rate": 0.11326164874551971
+  },
+  {
+   "species": "Salmonella enterica",
+   "n": 23041.0,
+   "vme_rate": 0.06979405034324943,
+   "me_rate": 0.003963365647260457
+  },
+  {
+   "species": "Staphylococcus aureus",
+   "n": 513.0,
+   "vme_rate": 0.3076923076923077,
+   "me_rate": 0.08
+  }
+ ],
+ "vme_without_known_determinant": 0.6646603611349957,
+ "me_with_determinant": 0.7170111287758346,
+ "error_within_1_dilution_of_breakpoint": 0.7188378631677601
+}

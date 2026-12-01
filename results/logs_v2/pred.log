@@ -1,0 +1,9 @@
+                           fit_s  predict_ms_per_isolate  model_bytes
+method                                                               
+aft_hier                0.423189                0.011378     363795.0
+aft_xgb                 0.229500                0.007673     337138.0
+amrfinder_rule          0.000000                0.030960          0.0
+binary_harmonised_hier  0.187112                0.004796     135157.0
+linear_interval_hier    0.616566                0.002127       3224.0
+logistic_hier           0.065922                0.002022       2195.0
+reg_exact_hier          0.184094                0.004702     538652.0

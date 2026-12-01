@@ -1,0 +1,1790 @@
+{
+ "PH1_locked_test": [
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "locked_test",
+   "edition": "CLSI 2026",
+   "metric": "bacc",
+   "prop": "aft_hier",
+   "comparator": "aft_xgb",
+   "n_tasks": 53,
+   "n_species": 7,
+   "mean_prop": 0.9013493052360018,
+   "mean_comp": 0.8740300121668452,
+   "median_prop": 0.936734693877551,
+   "median_comp": 0.9113095238095237,
+   "mean_diff": 0.027319293069156314,
+   "median_diff": 0.013865182436611279,
+   "median_diff_ci95": [
+    0.003765836833657832,
+    0.024665775401069512
+   ],
+   "median_diff_lower_975": 0.003765836833657832,
+   "mean_diff_species_ci95": [
+    -0.0030579958557202173,
+    0.04652276048338796
+   ],
+   "wins": 38,
+   "losses": 10,
+   "ties": 5,
+   "p_wilcoxon": 3.907626806206914e-05,
+   "p_sign": 6.169640777642373e-05,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 48,
+     "mean_diff": 0.028770161085754257,
+     "p": 4.643192030166667e-05
+    },
+    "Campylobacter_coli": {
+     "n": 50,
+     "mean_diff": 0.028952956147811185,
+     "p": 4.413127905985993e-05
+    },
+    "Campylobacter_jejuni": {
+     "n": 51,
+     "mean_diff": 0.02839063789539773,
+     "p": 3.907626806206914e-05
+    },
+    "Escherichia_coli": {
+     "n": 33,
+     "mean_diff": 0.019050697120877647,
+     "p": 0.0016753664597188398
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 38,
+     "mean_diff": 0.02217365801762637,
+     "p": 0.010891349021482645
+    },
+    "Salmonella_enterica": {
+     "n": 47,
+     "mean_diff": 0.03233930098073101,
+     "p": 1.3926098063082313e-05
+    },
+    "Staphylococcus_aureus": {
+     "n": 51,
+     "mean_diff": 0.027838783687579152,
+     "p": 4.0874902654003364e-05
+    }
+   },
+   "loso_p_max": 0.010891349021482645,
+   "loso_mean_diff_range": [
+    0.019050697120877647,
+    0.03233930098073101
+   ],
+   "p_holm": 7.815253612413828e-05
+  },
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "locked_test",
+   "edition": "CLSI 2026",
+   "metric": "bacc",
+   "prop": "reg_exact_hier",
+   "comparator": "reg_exact_xgb",
+   "n_tasks": 53,
+   "n_species": 7,
+   "mean_prop": 0.8892143357481609,
+   "mean_comp": 0.854585355703204,
+   "median_prop": 0.9209641873278237,
+   "median_comp": 0.8761659600242278,
+   "mean_diff": 0.03462898004495653,
+   "median_diff": 0.016491804231574037,
+   "median_diff_ci95": [
+    0.005801319476540168,
+    0.03502472632339515
+   ],
+   "median_diff_lower_975": 0.005801319476540168,
+   "mean_diff_species_ci95": [
+    -0.00394330903562742,
+    0.053306606836808115
+   ],
+   "wins": 44,
+   "losses": 7,
+   "ties": 2,
+   "p_wilcoxon": 2.776001542903553e-06,
+   "p_sign": 1.2115257419509362e-07,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 48,
+     "mean_diff": 0.03383277850110366,
+     "p": 4.345799867425933e-06
+    },
+    "Campylobacter_coli": {
+     "n": 50,
+     "mean_diff": 0.03590741629262382,
+     "p": 6.395325407863627e-06
+    },
+    "Campylobacter_jejuni": {
+     "n": 51,
+     "mean_diff": 0.0359869792624058,
+     "p": 2.776001542903553e-06
+    },
+    "Escherichia_coli": {
+     "n": 33,
+     "mean_diff": 0.029226131559107037,
+     "p": 0.0035016033772684472
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 38,
+     "mean_diff": 0.02566606951100357,
+     "p": 0.00048710761189273816
+    },
+    "Salmonella_enterica": {
+     "n": 47,
+     "mean_diff": 0.0392525691306684,
+     "p": 3.79595727668778e-06
+    },
+    "Staphylococcus_aureus": {
+     "n": 51,
+     "mean_diff": 0.03868023131802413,
+     "p": 1.54429974258478e-07
+    }
+   },
+   "loso_p_max": 0.0035016033772684472,
+   "loso_mean_diff_range": [
+    0.02566606951100357,
+    0.0392525691306684
+   ],
+   "p_holm": 1.0920224708965403e-05
+  },
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "locked_test",
+   "edition": "CLSI 2026",
+   "metric": "bacc",
+   "prop": "linear_interval_hier",
+   "comparator": "linear_interval",
+   "n_tasks": 53,
+   "n_species": 7,
+   "mean_prop": 0.8969967112753351,
+   "mean_comp": 0.8661717290933721,
+   "median_prop": 0.9329791420700511,
+   "median_comp": 0.8937698597225452,
+   "mean_diff": 0.030824982181963053,
+   "median_diff": 0.013617886178861616,
+   "median_diff_ci95": [
+    0.006956521739130417,
+    0.031137909709338274
+   ],
+   "median_diff_lower_975": 0.006956521739130417,
+   "mean_diff_species_ci95": [
+    -0.004554843644041525,
+    0.053364110694531675
+   ],
+   "wins": 43,
+   "losses": 6,
+   "ties": 4,
+   "p_wilcoxon": 2.7300561772413507e-06,
+   "p_sign": 5.7277652842913085e-08,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 48,
+     "mean_diff": 0.031691699452876955,
+     "p": 1.2850304983919827e-05
+    },
+    "Campylobacter_coli": {
+     "n": 50,
+     "mean_diff": 0.032650495810257765,
+     "p": 4.159703309878034e-06
+    },
+    "Campylobacter_jejuni": {
+     "n": 51,
+     "mean_diff": 0.03194977139918289,
+     "p": 3.552874282321887e-06
+    },
+    "Escherichia_coli": {
+     "n": 33,
+     "mean_diff": 0.01455774517751047,
+     "p": 0.006035006473812041
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 38,
+     "mean_diff": 0.0309789489839016,
+     "p": 7.195054420722184e-06
+    },
+    "Salmonella_enterica": {
+     "n": 47,
+     "mean_diff": 0.034105043928005195,
+     "p": 1.1694450424220303e-05
+    },
+    "Staphylococcus_aureus": {
+     "n": 51,
+     "mean_diff": 0.03448307669397237,
+     "p": 5.277391205119473e-07
+    }
+   },
+   "loso_p_max": 0.006035006473812041,
+   "loso_mean_diff_range": [
+    0.01455774517751047,
+    0.03448307669397237
+   ],
+   "p_holm": 1.0920224708965403e-05
+  },
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "locked_test",
+   "edition": "CLSI 2026",
+   "metric": "bacc",
+   "prop": "binary_harmonised_hier",
+   "comparator": "binary_harmonised",
+   "n_tasks": 53,
+   "n_species": 7,
+   "mean_prop": 0.8854363079776155,
+   "mean_comp": 0.8586075622955546,
+   "median_prop": 0.9250477169284979,
+   "median_comp": 0.8747552257714235,
+   "mean_diff": 0.026828745682061103,
+   "median_diff": 0.013528355777834067,
+   "median_diff_ci95": [
+    0.0055588809956743646,
+    0.024666666666666837
+   ],
+   "median_diff_lower_975": 0.0055588809956743646,
+   "mean_diff_species_ci95": [
+    -0.007289562690238305,
+    0.04389415420298894
+   ],
+   "wins": 38,
+   "losses": 10,
+   "ties": 5,
+   "p_wilcoxon": 5.805855691683133e-05,
+   "p_sign": 6.169640777642373e-05,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 48,
+     "mean_diff": 0.028586790206926393,
+     "p": 8.811468823029467e-05
+    },
+    "Campylobacter_coli": {
+     "n": 50,
+     "mean_diff": 0.02843847042298477,
+     "p": 5.805855691683133e-05
+    },
+    "Campylobacter_jejuni": {
+     "n": 51,
+     "mean_diff": 0.0278992817798686,
+     "p": 6.055485596431161e-05
+    },
+    "Escherichia_coli": {
+     "n": 33,
+     "mean_diff": 0.01800830988559592,
+     "p": 0.013061605886398396
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 38,
+     "mean_diff": 0.021150879128804114,
+     "p": 0.0012590968963133687
+    },
+    "Salmonella_enterica": {
+     "n": 47,
+     "mean_diff": 0.028567885213223846,
+     "p": 0.00026758112023598753
+    },
+    "Staphylococcus_aureus": {
+     "n": 51,
+     "mean_diff": 0.03086058954705264,
+     "p": 6.583845518085247e-06
+    }
+   },
+   "loso_p_max": 0.013061605886398396,
+   "loso_mean_diff_range": [
+    0.01800830988559592,
+    0.03086058954705264
+   ],
+   "p_holm": 7.815253612413828e-05
+  }
+ ],
+ "PH2_locked_test_bacc": [
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "locked_test",
+   "edition": "CLSI 2026",
+   "metric": "bacc",
+   "prop": "aft_hier",
+   "comparator": "amrfinder_rule",
+   "n_tasks": 53,
+   "n_species": 7,
+   "mean_prop": 0.9013493052360018,
+   "mean_comp": 0.8894464141016478,
+   "median_prop": 0.936734693877551,
+   "median_comp": 0.9054005310248268,
+   "mean_diff": 0.011902891134353761,
+   "median_diff": 0.00019920318725097363,
+   "median_diff_ci95": [
+    -0.0024725274725275748,
+    0.02667063861117569
+   ],
+   "median_diff_lower_975": -0.0024725274725275748,
+   "mean_diff_species_ci95": [
+    -0.005204305742659792,
+    0.028630922825856886
+   ],
+   "wins": 27,
+   "losses": 24,
+   "ties": 2,
+   "p_wilcoxon": 0.1411196584389672,
+   "p_sign": 0.7797679305530743,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 48,
+     "mean_diff": 0.012860069197451038,
+     "p": 0.13021649938891294
+    },
+    "Campylobacter_coli": {
+     "n": 50,
+     "mean_diff": 0.01208344272348722,
+     "p": 0.16304897188319778
+    },
+    "Campylobacter_jejuni": {
+     "n": 51,
+     "mean_diff": 0.012584436347163766,
+     "p": 0.11036810693872007
+    },
+    "Escherichia_coli": {
+     "n": 33,
+     "mean_diff": 0.014733255261736898,
+     "p": 0.34981561894315516
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 38,
+     "mean_diff": 0.007893925863467842,
+     "p": 0.29252045056087816
+    },
+    "Salmonella_enterica": {
+     "n": 47,
+     "mean_diff": 0.010398793395112993,
+     "p": 0.17738115878779548
+    },
+    "Staphylococcus_aureus": {
+     "n": 51,
+     "mean_diff": 0.012685250457798567,
+     "p": 0.11260474216295435
+    }
+   },
+   "loso_p_max": 0.34981561894315516,
+   "loso_mean_diff_range": [
+    0.007893925863467842,
+    0.014733255261736898
+   ],
+   "p_holm": 0.5644786337558688
+  },
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "locked_test",
+   "edition": "CLSI 2026",
+   "metric": "bacc",
+   "prop": "binary_harmonised_hier",
+   "comparator": "amrfinder_rule",
+   "n_tasks": 53,
+   "n_species": 7,
+   "mean_prop": 0.8854363079776155,
+   "mean_comp": 0.8894464141016478,
+   "median_prop": 0.9250477169284979,
+   "median_comp": 0.9054005310248268,
+   "mean_diff": -0.004010106124032135,
+   "median_diff": 0.0015479876160992,
+   "median_diff_ci95": [
+    -0.0010956175298805215,
+    0.018499784761084936
+   ],
+   "median_diff_lower_975": -0.0010956175298805215,
+   "mean_diff_species_ci95": [
+    -0.036761373214197875,
+    0.027339236105691247
+   ],
+   "wins": 29,
+   "losses": 20,
+   "ties": 4,
+   "p_wilcoxon": 0.3321156693998423,
+   "p_sign": 0.2528697301676033,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 48,
+     "mean_diff": -0.004633079506912494,
+     "p": 0.36952665804091744
+    },
+    "Campylobacter_coli": {
+     "n": 50,
+     "mean_diff": -0.004778839864907325,
+     "p": 0.3971531798948428
+    },
+    "Campylobacter_jejuni": {
+     "n": 51,
+     "mean_diff": -0.003934171595392947,
+     "p": 0.29480739917430177
+    },
+    "Escherichia_coli": {
+     "n": 33,
+     "mean_diff": 0.003405622278541633,
+     "p": 0.1588554992851956
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 38,
+     "mean_diff": -0.00840905000154619,
+     "p": 0.8307759897121659
+    },
+    "Salmonella_enterica": {
+     "n": 47,
+     "mean_diff": -0.010220363836246691,
+     "p": 0.5459207569449831
+    },
+    "Staphylococcus_aureus": {
+     "n": 51,
+     "mean_diff": 0.0014563584053032025,
+     "p": 0.20793033893924417
+    }
+   },
+   "loso_p_max": 0.8307759897121659,
+   "loso_mean_diff_range": [
+    -0.010220363836246691,
+    0.003405622278541633
+   ],
+   "p_holm": 0.7312250696398108
+  },
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "locked_test",
+   "edition": "CLSI 2026",
+   "metric": "bacc",
+   "prop": "logistic_hier",
+   "comparator": "amrfinder_rule",
+   "n_tasks": 53,
+   "n_species": 7,
+   "mean_prop": 0.887269867419501,
+   "mean_comp": 0.8894464141016478,
+   "median_prop": 0.9250477169284979,
+   "median_comp": 0.9054005310248268,
+   "mean_diff": -0.0021765466821468257,
+   "median_diff": -0.0005216484089723972,
+   "median_diff_ci95": [
+    -0.0027472527472528485,
+    0.02146634211851617
+   ],
+   "median_diff_lower_975": -0.0027472527472528485,
+   "mean_diff_species_ci95": [
+    -0.03579094891403255,
+    0.023406727057752895
+   ],
+   "wins": 24,
+   "losses": 27,
+   "ties": 2,
+   "p_wilcoxon": 0.5996428760826902,
+   "p_sign": 0.7797679305530743,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 48,
+     "mean_diff": -0.002294420165335644,
+     "p": 0.6643839302751353
+    },
+    "Campylobacter_coli": {
+     "n": 50,
+     "mean_diff": -0.0028043071041869137,
+     "p": 0.6652274140014423
+    },
+    "Campylobacter_jejuni": {
+     "n": 51,
+     "mean_diff": -0.002047136285670178,
+     "p": 0.5472997358630189
+    },
+    "Escherichia_coli": {
+     "n": 33,
+     "mean_diff": -0.0013522099416733923,
+     "p": 0.829329182521754
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 38,
+     "mean_diff": -0.003944078882158118,
+     "p": 0.7773375530768246
+    },
+    "Salmonella_enterica": {
+     "n": 47,
+     "mean_diff": -0.007717415929191334,
+     "p": 0.7648483953929754
+    },
+    "Staphylococcus_aureus": {
+     "n": 51,
+     "mean_diff": 0.0043103157462974166,
+     "p": 0.3321156693998423
+    }
+   },
+   "loso_p_max": 0.829329182521754,
+   "loso_mean_diff_range": [
+    -0.007717415929191334,
+    0.0043103157462974166
+   ],
+   "p_holm": 0.7312250696398108
+  },
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "locked_test",
+   "edition": "CLSI 2026",
+   "metric": "bacc",
+   "prop": "aft_xgb",
+   "comparator": "amrfinder_rule",
+   "n_tasks": 53,
+   "n_species": 7,
+   "mean_prop": 0.8740300121668452,
+   "mean_comp": 0.8894464141016478,
+   "median_prop": 0.9113095238095237,
+   "median_comp": 0.9054005310248268,
+   "mean_diff": -0.015416401934802548,
+   "median_diff": -0.0065516400563255806,
+   "median_diff_ci95": [
+    -0.016701590040675618,
+    0.00776892430278886
+   ],
+   "median_diff_lower_975": -0.016701590040675618,
+   "mean_diff_species_ci95": [
+    -0.04392904604197548,
+    0.019188771906401215
+   ],
+   "wins": 22,
+   "losses": 30,
+   "ties": 1,
+   "p_wilcoxon": 0.24374168987993694,
+   "p_sign": 0.3317497633694906,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 48,
+     "mean_diff": -0.01591009188830322,
+     "p": 0.3007798581383696
+    },
+    "Campylobacter_coli": {
+     "n": 50,
+     "mean_diff": -0.016869513424323964,
+     "p": 0.21188992543607288
+    },
+    "Campylobacter_jejuni": {
+     "n": 51,
+     "mean_diff": -0.015806201548233968,
+     "p": 0.2648702686053157
+    },
+    "Escherichia_coli": {
+     "n": 33,
+     "mean_diff": -0.00431744185914075,
+     "p": 0.45448573750615706
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 38,
+     "mean_diff": -0.01427973215415853,
+     "p": 0.3774806885913661
+    },
+    "Salmonella_enterica": {
+     "n": 47,
+     "mean_diff": -0.021940507585618017,
+     "p": 0.1387696933884182
+    },
+    "Staphylococcus_aureus": {
+     "n": 51,
+     "mean_diff": -0.015153533229780579,
+     "p": 0.29939695803744193
+    }
+   },
+   "loso_p_max": 0.45448573750615706,
+   "loso_mean_diff_range": [
+    -0.021940507585618017,
+    -0.00431744185914075
+   ],
+   "p_holm": 0.7312250696398108
+  }
+ ],
+ "PH2_locked_test_vme": [
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "locked_test",
+   "edition": "CLSI 2026",
+   "metric": "vme_std",
+   "prop": "aft_hier",
+   "comparator": "amrfinder_rule",
+   "n_tasks": 53,
+   "n_species": 7,
+   "mean_prop": 0.0880068595929261,
+   "mean_comp": 0.06490924391330637,
+   "median_prop": 0.04615384615384608,
+   "median_comp": 0.0273722627737226,
+   "mean_diff": 0.023097615679619748,
+   "median_diff": 0.00368852459016393,
+   "median_diff_ci95": [
+    0.0,
+    0.016129032258064502
+   ],
+   "median_diff_lower_975": 0.0,
+   "mean_diff_species_ci95": [
+    -0.019997227596225988,
+    0.07042012192521589
+   ],
+   "wins": 30,
+   "losses": 13,
+   "ties": 10,
+   "p_wilcoxon": 0.05563326653098666,
+   "p_sign": 0.0137181850586785,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 48,
+     "mean_diff": 0.030231003070319933,
+     "p": 0.008524704824171165
+    },
+    "Campylobacter_coli": {
+     "n": 50,
+     "mean_diff": 0.022784025106584775,
+     "p": 0.08959030514910925
+    },
+    "Campylobacter_jejuni": {
+     "n": 51,
+     "mean_diff": 0.023485197246887742,
+     "p": 0.08248636434914026
+    },
+    "Escherichia_coli": {
+     "n": 33,
+     "mean_diff": -0.0059487683147563504,
+     "p": 0.7185667307022461
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 38,
+     "mean_diff": 0.03655815877417018,
+     "p": 0.015909418546086483
+    },
+    "Salmonella_enterica": {
+     "n": 47,
+     "mean_diff": 0.024963113768195485,
+     "p": 0.10700070598885747
+    },
+    "Staphylococcus_aureus": {
+     "n": 51,
+     "mean_diff": 0.023349809758559086,
+     "p": 0.06982427101196642
+    }
+   },
+   "loso_p_max": 0.7185667307022461,
+   "loso_mean_diff_range": [
+    -0.0059487683147563504,
+    0.03655815877417018
+   ],
+   "p_holm": 0.16689979959295997
+  },
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "locked_test",
+   "edition": "CLSI 2026",
+   "metric": "vme_std",
+   "prop": "binary_harmonised_hier",
+   "comparator": "amrfinder_rule",
+   "n_tasks": 53,
+   "n_species": 7,
+   "mean_prop": 0.10498741804343104,
+   "mean_comp": 0.06490924391330637,
+   "median_prop": 0.04590163934426224,
+   "median_comp": 0.0273722627737226,
+   "mean_diff": 0.04007817413012467,
+   "median_diff": 0.003571428571428538,
+   "median_diff_ci95": [
+    0.0,
+    0.017857142857142898
+   ],
+   "median_diff_lower_975": 0.0,
+   "mean_diff_species_ci95": [
+    -0.020403931672597596,
+    0.1078914683990508
+   ],
+   "wins": 27,
+   "losses": 13,
+   "ties": 13,
+   "p_wilcoxon": 0.1127227321432755,
+   "p_sign": 0.03847730828420026,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 48,
+     "mean_diff": 0.05078075580020378,
+     "p": 0.01092423368457405
+    },
+    "Campylobacter_coli": {
+     "n": 50,
+     "mean_diff": 0.04077236734036309,
+     "p": 0.17054177772143564
+    },
+    "Campylobacter_jejuni": {
+     "n": 51,
+     "mean_diff": 0.041131659950353644,
+     "p": 0.1490271110509829
+    },
+    "Escherichia_coli": {
+     "n": 33,
+     "mean_diff": 0.005332943050904041,
+     "p": 0.7970684943591221
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 38,
+     "mean_diff": 0.059062029925576714,
+     "p": 0.06786533759908721
+    },
+    "Salmonella_enterica": {
+     "n": 47,
+     "mean_diff": 0.046309842207134404,
+     "p": 0.07182989545928836
+    },
+    "Staphylococcus_aureus": {
+     "n": 51,
+     "mean_diff": 0.030865553507776616,
+     "p": 0.20967963433301573
+    }
+   },
+   "loso_p_max": 0.7970684943591221,
+   "loso_mean_diff_range": [
+    0.005332943050904041,
+    0.059062029925576714
+   ],
+   "p_holm": 0.16689979959295997
+  },
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "locked_test",
+   "edition": "CLSI 2026",
+   "metric": "vme_std",
+   "prop": "logistic_hier",
+   "comparator": "amrfinder_rule",
+   "n_tasks": 53,
+   "n_species": 7,
+   "mean_prop": 0.09709163489498568,
+   "mean_comp": 0.06490924391330637,
+   "median_prop": 0.0454545454545454,
+   "median_comp": 0.0273722627737226,
+   "mean_diff": 0.03218239098167929,
+   "median_diff": 0.0038910505836576084,
+   "median_diff_ci95": [
+    0.0,
+    0.009174311926605505
+   ],
+   "median_diff_lower_975": 0.0,
+   "mean_diff_species_ci95": [
+    -0.010227330106974387,
+    0.08695185223782671
+   ],
+   "wins": 29,
+   "losses": 13,
+   "ties": 11,
+   "p_wilcoxon": 0.06334045881003546,
+   "p_sign": 0.019520472782460274,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 48,
+     "mean_diff": 0.04073070181821827,
+     "p": 0.006837136647100572
+    },
+    "Campylobacter_coli": {
+     "n": 50,
+     "mean_diff": 0.03240283720301099,
+     "p": 0.10103879830847332
+    },
+    "Campylobacter_jejuni": {
+     "n": 51,
+     "mean_diff": 0.03292623824706727,
+     "p": 0.08781373356373429
+    },
+    "Escherichia_coli": {
+     "n": 33,
+     "mean_diff": 0.01675101799297222,
+     "p": 0.6377328900501884
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 38,
+     "mean_diff": 0.04342836016611868,
+     "p": 0.05709649524315731
+    },
+    "Salmonella_enterica": {
+     "n": 47,
+     "mean_diff": 0.03696777231288571,
+     "p": 0.04752294020313387
+    },
+    "Staphylococcus_aureus": {
+     "n": 51,
+     "mean_diff": 0.020372550105143838,
+     "p": 0.14659613618676182
+    }
+   },
+   "loso_p_max": 0.6377328900501884,
+   "loso_mean_diff_range": [
+    0.01675101799297222,
+    0.04342836016611868
+   ],
+   "p_holm": 0.16689979959295997
+  },
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "locked_test",
+   "edition": "CLSI 2026",
+   "metric": "vme_std",
+   "prop": "aft_xgb",
+   "comparator": "amrfinder_rule",
+   "n_tasks": 53,
+   "n_species": 7,
+   "mean_prop": 0.11681039843272727,
+   "mean_comp": 0.06490924391330637,
+   "median_prop": 0.0714285714285714,
+   "median_comp": 0.0273722627737226,
+   "mean_diff": 0.05190115451942088,
+   "median_diff": 0.018750000000000003,
+   "median_diff_ci95": [
+    0.0059405940594059806,
+    0.0307692307692308
+   ],
+   "median_diff_lower_975": 0.0059405940594059806,
+   "mean_diff_species_ci95": [
+    -0.00864392522280235,
+    0.10950249599261196
+   ],
+   "wins": 38,
+   "losses": 10,
+   "ties": 5,
+   "p_wilcoxon": 0.0004696726052884277,
+   "p_sign": 6.169640777642373e-05,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 48,
+     "mean_diff": 0.06164952819865691,
+     "p": 2.654226038912292e-05
+    },
+    "Campylobacter_coli": {
+     "n": 50,
+     "mean_diff": 0.053304726553017066,
+     "p": 0.000812130368153399
+    },
+    "Campylobacter_jejuni": {
+     "n": 51,
+     "mean_diff": 0.053418286629426166,
+     "p": 0.0006930128975220188
+    },
+    "Escherichia_coli": {
+     "n": 33,
+     "mean_diff": 0.007723800876423467,
+     "p": 0.11199148595825233
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 38,
+     "mean_diff": 0.06626903531429361,
+     "p": 0.0018078105448251663
+    },
+    "Salmonella_enterica": {
+     "n": 47,
+     "mean_diff": 0.05741739455661585,
+     "p": 0.0010299623781612566
+    },
+    "Staphylococcus_aureus": {
+     "n": 51,
+     "mean_diff": 0.05262930436985569,
+     "p": 0.0007084427201537998
+    }
+   },
+   "loso_p_max": 0.11199148595825233,
+   "loso_mean_diff_range": [
+    0.007723800876423467,
+    0.06626903531429361
+   ],
+   "p_holm": 0.0018786904211537108
+  }
+ ],
+ "PH1_external_temporal": [
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "external_temporal",
+   "edition": "CLSI 2026",
+   "metric": "bacc",
+   "prop": "aft_hier",
+   "comparator": "aft_xgb",
+   "n_tasks": 50,
+   "n_species": 7,
+   "mean_prop": 0.8734802921865635,
+   "mean_comp": 0.8338943429351167,
+   "median_prop": 0.8941370275540774,
+   "median_comp": 0.8716828986672768,
+   "mean_diff": 0.039585949251446984,
+   "median_diff": 0.023425360124782024,
+   "median_diff_ci95": [
+    0.002477542741234462,
+    0.03576933830382101
+   ],
+   "median_diff_lower_975": 0.002477542741234462,
+   "mean_diff_species_ci95": [
+    0.01260835582245085,
+    0.08687496421623726
+   ],
+   "wins": 32,
+   "losses": 11,
+   "ties": 7,
+   "p_wilcoxon": 8.696077900145188e-05,
+   "p_sign": 0.001913961001264397,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 46,
+     "mean_diff": 0.03965807932347541,
+     "p": 7.333974980221687e-05
+    },
+    "Campylobacter_coli": {
+     "n": 47,
+     "mean_diff": 0.04211271196962445,
+     "p": 8.696077900145188e-05
+    },
+    "Campylobacter_jejuni": {
+     "n": 48,
+     "mean_diff": 0.0412353638035906,
+     "p": 8.696077900145188e-05
+    },
+    "Escherichia_coli": {
+     "n": 30,
+     "mean_diff": 0.0503477471331028,
+     "p": 9.896561114846671e-05
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 36,
+     "mean_diff": 0.03802810673964942,
+     "p": 0.028181182907209452
+    },
+    "Salmonella_enterica": {
+     "n": 45,
+     "mean_diff": 0.03178538212482405,
+     "p": 0.00035361721701784984
+    },
+    "Staphylococcus_aureus": {
+     "n": 48,
+     "mean_diff": 0.03714857810774964,
+     "p": 0.00023906833611263913
+    }
+   },
+   "loso_p_max": 0.028181182907209452,
+   "loso_mean_diff_range": [
+    0.03178538212482405,
+    0.0503477471331028
+   ],
+   "p_holm": 0.0003478431160058075
+  },
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "external_temporal",
+   "edition": "CLSI 2026",
+   "metric": "bacc",
+   "prop": "reg_exact_hier",
+   "comparator": "reg_exact_xgb",
+   "n_tasks": 50,
+   "n_species": 7,
+   "mean_prop": 0.8557573018353333,
+   "mean_comp": 0.8264144927545055,
+   "median_prop": 0.876904069767442,
+   "median_comp": 0.8539857659622847,
+   "mean_diff": 0.029342809080827443,
+   "median_diff": 0.011368427703642436,
+   "median_diff_ci95": [
+    0.002169539335863946,
+    0.02889047345052752
+   ],
+   "median_diff_lower_975": 0.002169539335863946,
+   "mean_diff_species_ci95": [
+    0.003246849255397667,
+    0.057735417792093575
+   ],
+   "wins": 32,
+   "losses": 9,
+   "ties": 9,
+   "p_wilcoxon": 0.0004119850819194427,
+   "p_sign": 0.000430857042374555,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 46,
+     "mean_diff": 0.02771963950009424,
+     "p": 0.0003932548554014972
+    },
+    "Campylobacter_coli": {
+     "n": 47,
+     "mean_diff": 0.0312157543413058,
+     "p": 0.0004119850819194427
+    },
+    "Campylobacter_jejuni": {
+     "n": 48,
+     "mean_diff": 0.03056542612586192,
+     "p": 0.0004119850819194427
+    },
+    "Escherichia_coli": {
+     "n": 30,
+     "mean_diff": 0.03626929666151648,
+     "p": 0.0019200688528340584
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 36,
+     "mean_diff": 0.023000834013383226,
+     "p": 0.04757850903792886
+    },
+    "Salmonella_enterica": {
+     "n": 45,
+     "mean_diff": 0.028970076467874653,
+     "p": 0.0003315502728578562
+    },
+    "Staphylococcus_aureus": {
+     "n": 48,
+     "mean_diff": 0.028618667370406334,
+     "p": 0.0009001730774326844
+    }
+   },
+   "loso_p_max": 0.04757850903792886,
+   "loso_mean_diff_range": [
+    0.023000834013383226,
+    0.03626929666151648
+   ],
+   "p_holm": 0.0012359552457583281
+  },
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "external_temporal",
+   "edition": "CLSI 2026",
+   "metric": "bacc",
+   "prop": "linear_interval_hier",
+   "comparator": "linear_interval",
+   "n_tasks": 50,
+   "n_species": 7,
+   "mean_prop": 0.8625511814623263,
+   "mean_comp": 0.8421906995388179,
+   "median_prop": 0.8964408865627865,
+   "median_comp": 0.875,
+   "mean_diff": 0.020360481923508308,
+   "median_diff": 0.005703668089774905,
+   "median_diff_ci95": [
+    0.0,
+    0.011108704788073964
+   ],
+   "median_diff_lower_975": 0.0,
+   "mean_diff_species_ci95": [
+    -0.0022294346626284545,
+    0.06038349231366608
+   ],
+   "wins": 28,
+   "losses": 15,
+   "ties": 7,
+   "p_wilcoxon": 0.10054990301043217,
+   "p_sign": 0.0659940344557981,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 46,
+     "mean_diff": 0.019193980132052296,
+     "p": 0.14289325295180796
+    },
+    "Campylobacter_coli": {
+     "n": 47,
+     "mean_diff": 0.021660087152668414,
+     "p": 0.10054990301043217
+    },
+    "Campylobacter_jejuni": {
+     "n": 48,
+     "mean_diff": 0.021208835336987825,
+     "p": 0.10054990301043217
+    },
+    "Escherichia_coli": {
+     "n": 30,
+     "mean_diff": 0.02089319972848158,
+     "p": 0.3155263919366913
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 36,
+     "mean_diff": 0.02444919545926523,
+     "p": 0.26545303243391527
+    },
+    "Salmonella_enterica": {
+     "n": 45,
+     "mean_diff": 0.013962023365386024,
+     "p": 0.06753383562798193
+    },
+    "Staphylococcus_aureus": {
+     "n": 48,
+     "mean_diff": 0.02195656705826855,
+     "p": 0.07065459773944484
+    }
+   },
+   "loso_p_max": 0.3155263919366913,
+   "loso_mean_diff_range": [
+    0.013962023365386024,
+    0.02444919545926523
+   ],
+   "p_holm": 0.10054990301043217
+  },
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "external_temporal",
+   "edition": "CLSI 2026",
+   "metric": "bacc",
+   "prop": "binary_harmonised_hier",
+   "comparator": "binary_harmonised",
+   "n_tasks": 50,
+   "n_species": 7,
+   "mean_prop": 0.8558678459693811,
+   "mean_comp": 0.8295577854283306,
+   "median_prop": 0.8961103909885604,
+   "median_comp": 0.8664473702095363,
+   "mean_diff": 0.02631006054105047,
+   "median_diff": 0.01059491216062064,
+   "median_diff_ci95": [
+    0.0,
+    0.02236495388669313
+   ],
+   "median_diff_lower_975": 0.0,
+   "mean_diff_species_ci95": [
+    -0.00035518393402073306,
+    0.051176616048589633
+   ],
+   "wins": 29,
+   "losses": 12,
+   "ties": 9,
+   "p_wilcoxon": 0.009732461960708759,
+   "p_sign": 0.011507789735333063,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 46,
+     "mean_diff": 0.025735390062553022,
+     "p": 0.0065444638964183765
+    },
+    "Campylobacter_coli": {
+     "n": 47,
+     "mean_diff": 0.027989426107500503,
+     "p": 0.009732461960708759
+    },
+    "Campylobacter_jejuni": {
+     "n": 48,
+     "mean_diff": 0.02740631306359424,
+     "p": 0.009732461960708759
+    },
+    "Escherichia_coli": {
+     "n": 30,
+     "mean_diff": 0.026685337086825873,
+     "p": 0.03325039468686109
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 36,
+     "mean_diff": 0.02326394472427322,
+     "p": 0.17086648171401575
+    },
+    "Salmonella_enterica": {
+     "n": 45,
+     "mean_diff": 0.026671784439551028,
+     "p": 0.009257805034452329
+    },
+    "Staphylococcus_aureus": {
+     "n": 48,
+     "mean_diff": 0.025831077976546806,
+     "p": 0.008702132610326449
+    }
+   },
+   "loso_p_max": 0.17086648171401575,
+   "loso_mean_diff_range": [
+    0.02326394472427322,
+    0.027989426107500503
+   ],
+   "p_holm": 0.019464923921417517
+  }
+ ],
+ "PH2_external_temporal_bacc": [
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "external_temporal",
+   "edition": "CLSI 2026",
+   "metric": "bacc",
+   "prop": "aft_hier",
+   "comparator": "amrfinder_rule",
+   "n_tasks": 50,
+   "n_species": 7,
+   "mean_prop": 0.8734802921865635,
+   "mean_comp": 0.8372824782696057,
+   "median_prop": 0.8941370275540774,
+   "median_comp": 0.8702143542933878,
+   "mean_diff": 0.03619781391695765,
+   "median_diff": 0.0060522941923081275,
+   "median_diff_ci95": [
+    0.0,
+    0.05669242273180464
+   ],
+   "median_diff_lower_975": 0.0,
+   "mean_diff_species_ci95": [
+    -0.012405540674153585,
+    0.06442282818070309
+   ],
+   "wins": 28,
+   "losses": 12,
+   "ties": 10,
+   "p_wilcoxon": 0.004566618075769866,
+   "p_sign": 0.01658900337497471,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 46,
+     "mean_diff": 0.03966482725809943,
+     "p": 0.0022508088918501436
+    },
+    "Campylobacter_coli": {
+     "n": 47,
+     "mean_diff": 0.03560695871243077,
+     "p": 0.007074547978309022
+    },
+    "Campylobacter_jejuni": {
+     "n": 48,
+     "mean_diff": 0.037666145563242125,
+     "p": 0.005032367031844603
+    },
+    "Escherichia_coli": {
+     "n": 30,
+     "mean_diff": 0.018593539863220317,
+     "p": 0.14853614643738033
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 36,
+     "mean_diff": 0.035722228452437534,
+     "p": 0.02989135425663507
+    },
+    "Salmonella_enterica": {
+     "n": 45,
+     "mean_diff": 0.03880885849679598,
+     "p": 0.006234625012794835
+    },
+    "Staphylococcus_aureus": {
+     "n": 48,
+     "mean_diff": 0.040896979628222356,
+     "p": 0.00138503439833865
+    }
+   },
+   "loso_p_max": 0.14853614643738033,
+   "loso_mean_diff_range": [
+    0.018593539863220317,
+    0.040896979628222356
+   ],
+   "p_holm": 0.018266472303079463
+  },
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "external_temporal",
+   "edition": "CLSI 2026",
+   "metric": "bacc",
+   "prop": "binary_harmonised_hier",
+   "comparator": "amrfinder_rule",
+   "n_tasks": 50,
+   "n_species": 7,
+   "mean_prop": 0.8558678459693811,
+   "mean_comp": 0.8372824782696057,
+   "median_prop": 0.8961103909885604,
+   "median_comp": 0.8702143542933878,
+   "mean_diff": 0.018585367699775236,
+   "median_diff": 0.011257003004357058,
+   "median_diff_ci95": [
+    0.0,
+    0.04743768650153479
+   ],
+   "median_diff_lower_975": 0.0,
+   "mean_diff_species_ci95": [
+    -0.05972789964650509,
+    0.05465423937909363
+   ],
+   "wins": 29,
+   "losses": 9,
+   "ties": 12,
+   "p_wilcoxon": 0.01236071834555668,
+   "p_sign": 0.0016580525261815637,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 46,
+     "mean_diff": 0.024990133973185627,
+     "p": 0.005690467749055832
+    },
+    "Campylobacter_coli": {
+     "n": 47,
+     "mean_diff": 0.016870313800534584,
+     "p": 0.017497194374994803
+    },
+    "Campylobacter_jejuni": {
+     "n": 48,
+     "mean_diff": 0.019319847420343778,
+     "p": 0.014223993161078858
+    },
+    "Escherichia_coli": {
+     "n": 30,
+     "mean_diff": -0.00599998459524768,
+     "p": 0.19243418492041608
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 36,
+     "mean_diff": 0.01909845561247459,
+     "p": 0.0764744430757926
+    },
+    "Salmonella_enterica": {
+     "n": 45,
+     "mean_diff": 0.018864694269591534,
+     "p": 0.017495591614037645
+    },
+    "Staphylococcus_aureus": {
+     "n": 48,
+     "mean_diff": 0.02811147116752356,
+     "p": 0.0028352707474738155
+    }
+   },
+   "loso_p_max": 0.19243418492041608,
+   "loso_mean_diff_range": [
+    -0.00599998459524768,
+    0.02811147116752356
+   ],
+   "p_holm": 0.03708215503667004
+  },
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "external_temporal",
+   "edition": "CLSI 2026",
+   "metric": "bacc",
+   "prop": "logistic_hier",
+   "comparator": "amrfinder_rule",
+   "n_tasks": 50,
+   "n_species": 7,
+   "mean_prop": 0.8546556947369642,
+   "mean_comp": 0.8372824782696057,
+   "median_prop": 0.8855087483037549,
+   "median_comp": 0.8702143542933878,
+   "mean_diff": 0.017373216467358253,
+   "median_diff": 0.006679764031191249,
+   "median_diff_ci95": [
+    0.0,
+    0.03793361306917938
+   ],
+   "median_diff_lower_975": 0.0,
+   "mean_diff_species_ci95": [
+    -0.06350918597402125,
+    0.056767936213719145
+   ],
+   "wins": 28,
+   "losses": 14,
+   "ties": 8,
+   "p_wilcoxon": 0.048915548496974784,
+   "p_sign": 0.04355852192384191,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 46,
+     "mean_diff": 0.02473873502222247,
+     "p": 0.023777241730466296
+    },
+    "Campylobacter_coli": {
+     "n": 47,
+     "mean_diff": 0.015580791212856944,
+     "p": 0.0667122378033107
+    },
+    "Campylobacter_jejuni": {
+     "n": 48,
+     "mean_diff": 0.018099881143406688,
+     "p": 0.052923229959527286
+    },
+    "Escherichia_coli": {
+     "n": 30,
+     "mean_diff": -0.012910103978559417,
+     "p": 0.7842886020465609
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 36,
+     "mean_diff": 0.019419939030219543,
+     "p": 0.12708824029768626
+    },
+    "Salmonella_enterica": {
+     "n": 45,
+     "mean_diff": 0.019744490960204062,
+     "p": 0.042561967402495536
+    },
+    "Staphylococcus_aureus": {
+     "n": 48,
+     "mean_diff": 0.026511976424107117,
+     "p": 0.01241648085735425
+    }
+   },
+   "loso_p_max": 0.7842886020465609,
+   "loso_mean_diff_range": [
+    -0.012910103978559417,
+    0.026511976424107117
+   ],
+   "p_holm": 0.09783109699394957
+  },
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "external_temporal",
+   "edition": "CLSI 2026",
+   "metric": "bacc",
+   "prop": "aft_xgb",
+   "comparator": "amrfinder_rule",
+   "n_tasks": 50,
+   "n_species": 7,
+   "mean_prop": 0.8338943429351167,
+   "mean_comp": 0.8372824782696057,
+   "median_prop": 0.8716828986672768,
+   "median_comp": 0.8702143542933878,
+   "mean_diff": -0.003388135334489335,
+   "median_diff": 0.0009578544061302208,
+   "median_diff_ci95": [
+    -0.010621038706986496,
+    0.034558522877598585
+   ],
+   "median_diff_lower_975": -0.010621038706986496,
+   "mean_diff_species_ci95": [
+    -0.085624888073055,
+    0.041934972251263684
+   ],
+   "wins": 25,
+   "losses": 20,
+   "ties": 5,
+   "p_wilcoxon": 0.4067451542240288,
+   "p_sign": 0.5514843298025198,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 46,
+     "mean_diff": 6.747934624016046e-06,
+     "p": 0.384844599148347
+    },
+    "Campylobacter_coli": {
+     "n": 47,
+     "mean_diff": -0.006505753257193683,
+     "p": 0.5134141502179486
+    },
+    "Campylobacter_jejuni": {
+     "n": 48,
+     "mean_diff": -0.003569218240348483,
+     "p": 0.407340030205419
+    },
+    "Escherichia_coli": {
+     "n": 30,
+     "mean_diff": -0.03175420726988247,
+     "p": 0.41183950024590854
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 36,
+     "mean_diff": -0.0023058782872118827,
+     "p": 0.3271713975221079
+    },
+    "Salmonella_enterica": {
+     "n": 45,
+     "mean_diff": 0.00702347637197193,
+     "p": 0.2568547902207975
+    },
+    "Staphylococcus_aureus": {
+     "n": 48,
+     "mean_diff": 0.003748401520472712,
+     "p": 0.19635024964451986
+    }
+   },
+   "loso_p_max": 0.5134141502179486,
+   "loso_mean_diff_range": [
+    -0.03175420726988247,
+    0.00702347637197193
+   ],
+   "p_holm": 0.4067451542240288
+  }
+ ],
+ "PH2_external_temporal_vme": [
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "external_temporal",
+   "edition": "CLSI 2026",
+   "metric": "vme_std",
+   "prop": "aft_hier",
+   "comparator": "amrfinder_rule",
+   "n_tasks": 50,
+   "n_species": 7,
+   "mean_prop": 0.10641559970318029,
+   "mean_comp": 0.08894616997337604,
+   "median_prop": 0.047393939393939336,
+   "median_comp": 0.03869047619047615,
+   "mean_diff": 0.01746942972980424,
+   "median_diff": 0.0021575091575091643,
+   "median_diff_ci95": [
+    0.0,
+    0.017227913397268216
+   ],
+   "median_diff_lower_975": 0.0,
+   "mean_diff_species_ci95": [
+    -0.03776924636457014,
+    0.05778384403434036
+   ],
+   "wins": 28,
+   "losses": 7,
+   "ties": 15,
+   "p_wilcoxon": 0.012210255486935433,
+   "p_sign": 0.0005082604475319386,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 46,
+     "mean_diff": 0.02878353580667467,
+     "p": 0.002033297934603666
+    },
+    "Campylobacter_coli": {
+     "n": 47,
+     "mean_diff": 0.0185844997125577,
+     "p": 0.012210255486935433
+    },
+    "Campylobacter_jejuni": {
+     "n": 48,
+     "mean_diff": 0.018197322635212752,
+     "p": 0.012210255486935433
+    },
+    "Escherichia_coli": {
+     "n": 30,
+     "mean_diff": 0.006448458265978743,
+     "p": 0.1589900610113243
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 36,
+     "mean_diff": 0.015620592076003673,
+     "p": 0.0792146188362769
+    },
+    "Salmonella_enterica": {
+     "n": 45,
+     "mean_diff": 0.019410477477560268,
+     "p": 0.012210255486935433
+    },
+    "Staphylococcus_aureus": {
+     "n": 48,
+     "mean_diff": 0.011262015617668894,
+     "p": 0.026111816620290225
+    }
+   },
+   "loso_p_max": 0.1589900610113243,
+   "loso_mean_diff_range": [
+    0.006448458265978743,
+    0.02878353580667467
+   ],
+   "p_holm": 0.0366307664608063
+  },
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "external_temporal",
+   "edition": "CLSI 2026",
+   "metric": "vme_std",
+   "prop": "binary_harmonised_hier",
+   "comparator": "amrfinder_rule",
+   "n_tasks": 50,
+   "n_species": 7,
+   "mean_prop": 0.12212190870470119,
+   "mean_comp": 0.08894616997337604,
+   "median_prop": 0.0465367965367965,
+   "median_comp": 0.03869047619047615,
+   "mean_diff": 0.033175738731325136,
+   "median_diff": 0.0,
+   "median_diff_ci95": [
+    0.0,
+    0.014357522670084945
+   ],
+   "median_diff_lower_975": 0.0,
+   "mean_diff_species_ci95": [
+    -0.03230242575474431,
+    0.12248482528627626
+   ],
+   "wins": 24,
+   "losses": 7,
+   "ties": 19,
+   "p_wilcoxon": 0.025482669410315743,
+   "p_sign": 0.003326892852783203,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 46,
+     "mean_diff": 0.04597990985063361,
+     "p": 0.0036337564975753973
+    },
+    "Campylobacter_coli": {
+     "n": 47,
+     "mean_diff": 0.03529333907587781,
+     "p": 0.025482669410315743
+    },
+    "Campylobacter_jejuni": {
+     "n": 48,
+     "mean_diff": 0.03455806117846369,
+     "p": 0.025482669410315743
+    },
+    "Escherichia_coli": {
+     "n": 30,
+     "mean_diff": 0.027415978132902842,
+     "p": 0.24613691576742636
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 36,
+     "mean_diff": 0.03828511916809362,
+     "p": 0.12209548134133213
+    },
+    "Salmonella_enterica": {
+     "n": 45,
+     "mean_diff": 0.036861931923694594,
+     "p": 0.025482669410315743
+    },
+    "Staphylococcus_aureus": {
+     "n": 48,
+     "mean_diff": 0.01376127755273269,
+     "p": 0.061427334379329415
+    }
+   },
+   "loso_p_max": 0.24613691576742636,
+   "loso_mean_diff_range": [
+    0.01376127755273269,
+    0.04597990985063361
+   ],
+   "p_holm": 0.04986944187599906
+  },
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "external_temporal",
+   "edition": "CLSI 2026",
+   "metric": "vme_std",
+   "prop": "logistic_hier",
+   "comparator": "amrfinder_rule",
+   "n_tasks": 50,
+   "n_species": 7,
+   "mean_prop": 0.1225777121790612,
+   "mean_comp": 0.08894616997337604,
+   "median_prop": 0.04454228145327615,
+   "median_comp": 0.03869047619047615,
+   "mean_diff": 0.03363154220568512,
+   "median_diff": 0.0,
+   "median_diff_ci95": [
+    0.0,
+    0.019233686254285103
+   ],
+   "median_diff_lower_975": 0.0,
+   "mean_diff_species_ci95": [
+    -0.02827118803377251,
+    0.12118438919440715
+   ],
+   "wins": 24,
+   "losses": 9,
+   "ties": 17,
+   "p_wilcoxon": 0.02493472093799953,
+   "p_sign": 0.013530986849218607,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 46,
+     "mean_diff": 0.04569960741162498,
+     "p": 0.005319684023981225
+    },
+    "Campylobacter_coli": {
+     "n": 47,
+     "mean_diff": 0.03577823638902674,
+     "p": 0.02493472093799953
+    },
+    "Campylobacter_jejuni": {
+     "n": 48,
+     "mean_diff": 0.03494747395059414,
+     "p": 0.027350766036667994
+    },
+    "Escherichia_coli": {
+     "n": 30,
+     "mean_diff": 0.027424339587516933,
+     "p": 0.3811632511856291
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 36,
+     "mean_diff": 0.04055234200869768,
+     "p": 0.04244778617766624
+    },
+    "Salmonella_enterica": {
+     "n": 45,
+     "mean_diff": 0.03736838022853903,
+     "p": 0.02493472093799953
+    },
+    "Staphylococcus_aureus": {
+     "n": 48,
+     "mean_diff": 0.013834026054898618,
+     "p": 0.06264936882467187
+    }
+   },
+   "loso_p_max": 0.3811632511856291,
+   "loso_mean_diff_range": [
+    0.013834026054898618,
+    0.04569960741162498
+   ],
+   "p_holm": 0.04986944187599906
+  },
+  {
+   "label": null,
+   "taskset": "main",
+   "eval_set": "external_temporal",
+   "edition": "CLSI 2026",
+   "metric": "vme_std",
+   "prop": "aft_xgb",
+   "comparator": "amrfinder_rule",
+   "n_tasks": 50,
+   "n_species": 7,
+   "mean_prop": 0.1412965438379161,
+   "mean_comp": 0.08894616997337604,
+   "median_prop": 0.05475423045930701,
+   "median_comp": 0.03869047619047615,
+   "mean_diff": 0.052350373864540056,
+   "median_diff": 0.021038899430740006,
+   "median_diff_ci95": [
+    0.004516806722689054,
+    0.03820338663270596
+   ],
+   "median_diff_lower_975": 0.004516806722689054,
+   "mean_diff_species_ci95": [
+    -0.01176246207717412,
+    0.16530308717298273
+   ],
+   "wins": 32,
+   "losses": 8,
+   "ties": 10,
+   "p_wilcoxon": 0.0047625203447329385,
+   "p_sign": 0.0001821658297558315,
+   "loso": {
+    "Acinetobacter_baumannii": {
+     "n": 46,
+     "mean_diff": 0.06601785453087018,
+     "p": 0.0006040525666137902
+    },
+    "Campylobacter_coli": {
+     "n": 47,
+     "mean_diff": 0.05569188708993622,
+     "p": 0.0047625203447329385
+    },
+    "Campylobacter_jejuni": {
+     "n": 48,
+     "mean_diff": 0.05453163944222922,
+     "p": 0.0047625203447329385
+    },
+    "Escherichia_coli": {
+     "n": 30,
+     "mean_diff": 0.06687089291590528,
+     "p": 0.027621013367531002
+    },
+    "Klebsiella_pneumoniae": {
+     "n": 36,
+     "mean_diff": 0.05634702220357633,
+     "p": 0.06556979415629481
+    },
+    "Salmonella_enterica": {
+     "n": 45,
+     "mean_diff": 0.03446337836800746,
+     "p": 0.010923099861455678
+    },
+    "Staphylococcus_aureus": {
+     "n": 48,
+     "mean_diff": 0.038495455231702905,
+     "p": 0.011864641634534113
+    }
+   },
+   "loso_p_max": 0.06556979415629481,
+   "loso_mean_diff_range": [
+    0.03446337836800746,
+    0.06687089291590528
+   ],
+   "p_holm": 0.019050081378931754
+  }
+ ]
+}

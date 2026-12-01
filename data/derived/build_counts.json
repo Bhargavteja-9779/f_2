@@ -1,0 +1,2 @@
+{"_source": "Counts printed by scripts/get_antibiograms.py and the dataset build on 2026-11-29 (recorded in data/DATASETS.md, written by scripts/write_datasets_md.py); the raw downloads are not redistributed, so these are the only counts not recomputed from a committed file.",
+ "n_biosamples_raw": 43544, "n_antibiogram_rows_raw": 554881, "n_dropped_conflicting_duplicates": 1380}
