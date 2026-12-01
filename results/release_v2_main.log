@@ -11,3 +11,4 @@ Escherichia_coli__gentamicin abl_aft_exactified 63s
 Escherichia_coli__gentamicin binary_eucast2026 SKIPPED (labels unavailable for this edition)
 Escherichia_coli__gentamicin binary_clsi2020 73s
 Escherichia_coli__gentamicin abl_aft_genes_only 77s
+Escherichia_coli__gentamicin abl_aft_hier 134s
