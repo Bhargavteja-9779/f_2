@@ -1,18 +1,16 @@
 # HANDOFF
 ## Done
-- Phase 0: journal = Frontiers in Microbiology (section Antimicrobials, Resistance and Chemotherapy).
-- Topic frozen: censoring-aware genome→MIC prediction (AFT boosting) on NCBI public data, portability across labs and breakpoint editions. Literature matrix (53), novelty map, benchmark gate v1 PASS (planned study).
-- Data frozen (data/frozen/mic_long_v1.parquet), splits + 53 tasks, leakage audit, PREREGISTRATION.md (tag prereg-v1 local; see STATE/TAGS.md).
+- Phases 0-6 done (journal Frontiers in Microbiology; data frozen; prereg-v1; v1 release + A1 runs; manuscript v1; DOCX).
+- Session 2: review rounds R00-R13 done by independent subagents (REVIEW/review_R*.md); 174 issues in REVIEW/issues.csv (12 FATAL).
+- Amendment A2 (experiments/PREREGISTRATION.md) written BEFORE any v2 evaluation: data QC (data/QC_V2.md, mic_long_v2.parquet), comparator '>x'->2x fix, EUCAST I/site fixes, intrinsic genes excluded from rule, deterministic tuning seed, abl_aft_hier without rule column, new controls linear_interval_hier and logistic_hier. tests/test_a2_fixes.py.
 ## Running
-- 2026-11-30 08:40 UTC: release run resumed after a worker restart (1,709/~6,890 seed-units done). If the session dies, rerun exactly: `python3 run_all.py --mode full --release --reason "prereg-v1 release run (resumed)" --workers 4` (resumable; DONE markers skip). Throughput ≈ 60 seed-units/min on 4 CPUs.
-- Peer-review pattern collection (REVIEW/real_reviewer_patterns.md) delegated to a subagent; if missing, redo J.2b.
-- Full release run (see state.json next_action). Results land in results/runs/<task>__<method>/<hash>/seed_k/ with DONE markers; rerun the same command to resume.
+- A2 corrected release run -> results/runs_v2 (resumable). If the session dies rerun exactly:
+  `python3 run_all.py --mode full --release --reason "A2 corrected re-analysis" --workers 4 --methods <A2 list>` then the same with `--taskset fresh`.
 ## Next three actions
-1. Finish full release run; `python scripts/summarise_runs.py results/runs results/raw_results.csv`.
-2. Statistics script (Wilcoxon over tasks, Holm, bootstrap) → results/statistics.json; RQ1 audit tables.
-3. Additional pre-specified analyses (learning curve, error analysis, SHAP), figures/tables; tag experiments-v1; fresh-agent benchmark re-score.
+1. Finish runs_v2 (main + fresh); summarise to results/raw_results_v2.csv.
+2. scripts/statistics_v2.py (prereg Holm families, mean+median, sign test, species bootstrap, LOSO, exact EA, standard VME/ME, human subgroup).
+3. Rewrite manuscript to v2 results (honest claims; title/abstract), fix desk items (R00), rebuild DOCX; responses; verifier closes issues.
 ## Known problems
-- Tag pushes blocked (403) → STATE/TAGS.md. Live NCBI data change daily → frozen dataset is authoritative.
-- CLSI Enterobacterales breakpoints in AMR package only from 2019/2020 (CLSI 2020 edition used for portability).
+- git push 403: GitHub account not linked for this session; commits are local on claude/continue-reviews (bundle sent to user).
 ## HUMAN BLOCKERS
-- none
+- Push access (link GitHub to Claude) to sync commits.

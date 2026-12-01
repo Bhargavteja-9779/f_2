@@ -1,7 +1,7 @@
 """Experiment runner: per task (species × drug) and method, tune on inner submitter-grouped CV of TRAIN, refit with seeds,
 evaluate on (dev) out-of-fold train predictions or (release) locked_test / external_temporal sets."""
 from __future__ import annotations
-import hashlib, json, math, os, random, time, platform, datetime, subprocess
+import hashlib, json, math, os, random, time, platform, datetime, subprocess, zlib
 import numpy as np, pandas as pd, yaml
 from sklearn.model_selection import GroupKFold
 from .dataset import feature_matrix
@@ -42,8 +42,12 @@ METHODS = {
  "aft_hier": (M.AFTBoost, {}, SPACE_AFT, None),   # proposed v2 (= AFT + catalogue-hierarchical features)
  "binary_harmonised_hier": (M.BinaryXGB, {"label_source": PRIMARY_EDITION}, SPACE, PRIMARY_EDITION),
  "reg_exact_hier": (M.RegExact, {}, SPACE, None),
+ # amendment A2 controls (reviewer R07): every learner family given the hierarchical features
+ "linear_interval_hier": (M.LinearInterval, {}, SPACE_LIN, None),
+ "logistic_hier": (M.LogisticL2, {"label_source": PRIMARY_EDITION}, SPACE_LIN, PRIMARY_EDITION),
 }
-HIER = {"aft_hier", "aft_hier_mono", "abl_aft_hier", "binary_harmonised_hier", "reg_exact_hier"}
+HIER = {"aft_hier", "aft_hier_mono", "abl_aft_hier", "binary_harmonised_hier", "reg_exact_hier", "linear_interval_hier", "logistic_hier"}
+NO_RULE_COL = {"abl_aft_hier"}
 MONO = {"aft_hier_mono"}
 
 def chash(d):
@@ -53,7 +57,11 @@ def truth_ns(rows, species, drug, edition):
     bp = lookup(species, drug, edition)
     if bp is None: return np.full(len(rows), np.nan), None
     std = edition.split()[0]
-    c = np.array([categorise(l, h, bp["S"], bp["R"], std) for l, h in zip(rows.lo, rows.hi)])
+    if std.upper().startswith("EUCAST"):
+        # A2: EUCAST 'I' = susceptible, increased exposure -> negative class; positive class = R (MIC > R breakpoint)
+        c = np.array([categorise(l, h, bp["R"], bp["R"], std) for l, h in zip(rows.lo, rows.hi)])
+    else:
+        c = np.array([categorise(l, h, bp["S"], bp["R"], std) for l, h in zip(rows.lo, rows.hi)])
     y = np.where(c == "S", 0.0, np.where(np.isin(c, ["I", "R"]), 1.0, np.nan))
     return y, bp
 
@@ -70,8 +78,9 @@ def labels_for(method, rows, species, drug):
 def exactify(rows):
     r = rows.copy(); a = r.lo.values.copy(); b = r.hi.values.copy()
     left = a <= 0; right = ~np.isfinite(b)
-    a = np.where(left, b, a); b = np.where(right, a * 2, b)       # <=x -> x ; >x -> 2x (as in reg_exact)
-    a = np.where(right, b, a); r["lo"] = a; r["hi"] = b; return r
+    # A2 fix: <=x -> x ; >x -> 2x (lo already holds 2x for ">x", x for ">=x"), as in reg_exact
+    a = np.where(left, b, a); b = np.where(right, a, b)
+    r["lo"] = a; r["hi"] = b; return r
 
 def make_model(method, params, seed, drug):
     cls, fixed, _, _ = METHODS[method]
@@ -85,7 +94,7 @@ def fit_predict(method, params, seed, Xtr, rtr, Xte, rte, species, drug):
         params = dict(params, monotone=monotone_vector(_LAST_VOCAB[0], drug))
     m = make_model(method, params, seed, drug)
     if isinstance(m, ClassRule): return m.predict_rows(rte)
-    if isinstance(m, M.BinaryXGB):
+    if isinstance(m, (M.BinaryXGB, M.LogisticL2)):
         m.fit(Xtr, rtr, y=labels_for(method, rtr, species, drug)); return m.predict(Xte)
     if kind == "exactify": rtr = exactify(rtr)
     m.fit(Xtr, rtr); return m.predict(Xte)
@@ -98,6 +107,10 @@ def evaluate(pb, rte, species, drug, editions=EVAL_EDITIONS):
         p = pb.p_ns(bp["S"], bp["R"], ed.split()[0]); keep = ~np.isnan(y)
         if keep.sum() < 10 or len(np.unique(y[keep])) < 2: continue
         bm = binary_metrics(y[keep], np.asarray(p)[keep]); bm["ece"] = ece(y[keep], np.asarray(p)[keep]); bm["n_indeterminate"] = int((~keep).sum())
+        # A2: standard error rates (CLSI M52 / ISO 20776-2 style) on the three-category truth: VME = R called S, ME = S called R
+        c3 = np.array([categorise(l, h, bp["S"], bp["R"], ed.split()[0]) for l, h in zip(rte.lo, rte.hi)]); pp = np.asarray(p, float) >= 0.5
+        nR, nS = int((c3 == "R").sum()), int((c3 == "S").sum())
+        bm.update(vme_std=float((~pp[c3 == "R"]).mean()) if nR else float("nan"), me_std=float(pp[c3 == "S"].mean()) if nS else float("nan"), n_R=nR, n_S=nS, n_I=int((c3 == "I").sum()))
         out[ed] = bm
     if pb.step is not None and not np.all(np.isnan(np.asarray(pb.step, float))):
         from .mic import step_interval
@@ -111,7 +124,10 @@ def features(rtr, rte, method):
     if method in HIER:
         from .hierfeat import hier_matrix
         drug = rtr.drug.iloc[0]
-        Xtr, vocab = hier_matrix(rtr, drug); Xte, _ = hier_matrix(rte, drug, vocab=vocab); _LAST_VOCAB[0] = vocab; return Xtr, Xte, len(vocab)
+        Xtr, vocab = hier_matrix(rtr, drug); Xte, _ = hier_matrix(rte, drug, vocab=vocab)
+        if method in NO_RULE_COL and "R:rule_hit" in vocab:   # A2: ablation without the rule-hit column
+            keep = [i for i, k in enumerate(vocab) if k != "R:rule_hit"]; Xtr, Xte, vocab = Xtr[:, keep], Xte[:, keep], [vocab[i] for i in keep]
+        _LAST_VOCAB[0] = vocab; return Xtr, Xte, len(vocab)
     if METHODS[method][3] == "genes_only":
         strip = lambda df: df.assign(AMR_genotypes=df.AMR_genotypes.fillna("").map(lambda s: ",".join(t for t in str(s).strip('"').split(",") if "=POINT" not in t)))
         rtr, rte = strip(rtr), strip(rte)
@@ -130,7 +146,8 @@ def sample_configs(space, k, seed):
 
 def tune(method, rtr, species, drug, n_configs, n_folds, seed=0):
     space = METHODS[method][2]
-    cfgs = sample_configs(space, n_configs if space else 0, seed=hash((method, species, drug)) % 2**31)
+    # A2 fix: deterministic seed (Python hash() is salted per process)
+    cfgs = sample_configs(space, n_configs if space else 0, seed=zlib.crc32(f"{method}|{species}|{drug}".encode()) % 2**31)
     if len(cfgs) == 1 and not cfgs[0]: return {}, []
     folds = inner_folds(rtr, n_folds); hist = []
     for c in cfgs:

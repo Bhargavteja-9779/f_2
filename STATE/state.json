@@ -1,6 +1,6 @@
 {
   "phase": "P7_review",
-  "step": "J.3_author_fixes_R00-R13",
+  "step": "J.3_A2_rerun",
   "status": "in_progress",
   "completed_steps": [
     "C.1",
@@ -21,7 +21,7 @@
     "H",
     "J.R00-R13"
   ],
-  "next_action": "Author mode for R00-R13: write amendment A2 (error corrections), fix code (comparator coding, data QC, EUCAST I/rows, hash seed, rule intrinsic genes), rerun to results/runs_v2, redo statistics with preregistered Holm families, rewrite manuscript claims",
+  "next_action": "Run A2 corrected release: python3 run_all.py --mode full --release --reason 'A2 corrected re-analysis' --workers 4 (main, then --taskset fresh); then scripts/statistics_v2.py",
   "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
   "topic": "Censoring-aware genome-to-MIC prediction from heterogeneous public NCBI data, portable across laboratory panels and breakpoint editions (interval-censored AFT boosting on AMRFinderPlus determinants)",
   "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -42,5 +42,5 @@
   "session_seq": 2,
   "working_branch": "claude/continue-reviews",
   "last_commit": null,
-  "updated_utc": "2026-12-01T15:47:04Z"
+  "updated_utc": "2026-12-01T16:17:56Z"
 }

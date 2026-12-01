@@ -11,7 +11,8 @@ sys.path.insert(0, "src")
 import numpy as np, pandas as pd, yaml
 from bpdrift import experiment as E
 
-DATA = "data/frozen/mic_long_v1.parquet"; SPLITS = "data/splits/isolate_splits.csv"; TASKS = "data/splits/task_selection.csv"
+DATA = "data/frozen/mic_long_v2.parquet"  # amendment A2 (v1 kept for the v1/A1 record)
+SPLITS = "data/splits/isolate_splits.csv"; TASKS = "data/splits/task_selection.csv"
 
 def git_commit():
     try: return subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
@@ -99,6 +100,7 @@ def main():
     ap.add_argument("--release", action="store_true"); ap.add_argument("--reason", default="")
     ap.add_argument("--resume", action="store_true", default=True)
     ap.add_argument("--workers", type=int, default=max(1, (os.cpu_count() or 2) - 0))
+    ap.add_argument("--out", default="results/runs_v2")
     ap.add_argument("--methods", default=""); ap.add_argument("--tasks", default=""); ap.add_argument("--taskset", default="main", choices=["main", "fresh"])
     a = ap.parse_args()
     if a.release and not a.reason.strip():
@@ -110,7 +112,7 @@ def main():
         t = t[(t.species == "Klebsiella pneumoniae") & t.drug.isin(["amikacin", "ciprofloxacin"])]
         if a.release: sys.exit("quick mode never touches the locked test")
     else:
-        cfg = dict(mode="full", n_configs=12, n_folds=5, seeds=list(range(10)), out="results/runs", release=a.release, reason=a.reason)
+        cfg = dict(mode="full", n_configs=12, n_folds=5, seeds=list(range(10)), out=a.out, release=a.release, reason=a.reason)
     if a.methods: methods = a.methods.split(",")
     if a.tasks: t = t[t.apply(lambda r: f"{r.species}|{r.drug}" in a.tasks.split(","), axis=1)]
     units = [(r.species, r.drug, m, cfg) for r in t.itertuples() for m in methods]

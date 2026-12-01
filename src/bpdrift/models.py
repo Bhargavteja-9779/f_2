@@ -21,10 +21,13 @@ class PredBundle:
     def __init__(self, step=None, p_ns_fixed=None, dist=None):
         self.step = step; self.p_ns_fixed = p_ns_fixed; self.dist = dist  # dist: (mu_ln, sigma, family)
     def p_ns(self, bS, bR=None, standard="CLSI"):
+        """Probability of the positive (non-susceptible) category. CLSI: MIC > S breakpoint (I and R).
+        EUCAST (amendment A2): 'I' means susceptible, increased exposure, so the positive class is R only (MIC > R breakpoint)."""
         if self.dist is not None:
             mu, s, fam = self.dist
             F = norm.cdf if fam == "normal" else logistic.cdf
-            return 1.0 - F((math.log(bS) - mu) / s)
+            thr = bR if (str(standard).upper().startswith("EUCAST") and bR is not None) else bS
+            return 1.0 - F((math.log(thr) - mu) / s)
         return self.p_ns_fixed
     def step_probs(self):
         mu, s, fam = self.dist; F = norm.cdf if fam == "normal" else logistic.cdf
@@ -70,7 +73,8 @@ class RegExact:
         self.p = locals(); self.p.pop("self")
     def fit(self, X, rows):
         a, b = _steps(rows)
-        y = np.where(np.isfinite(a) & np.isfinite(b), a, np.where(np.isfinite(b), b, a + 1))  # <=x -> x ; >x -> x+1 step
+        # censored-as-exact (A2 fix): <=x -> x ; >x -> 2x (parse_mic already stores >x as lower bound 2x) ; >=x -> x
+        y = np.where(np.isfinite(a), a, b)
         self.m = xgb.XGBRegressor(objective="reg:squarederror", tree_method="hist", nthread=1, verbosity=0, random_state=self.p["seed"],
                                   **{k: self.p[k] for k in ["max_depth", "n_estimators", "min_child_weight", "reg_lambda", "subsample"]},
                                   learning_rate=self.p["eta"], colsample_bytree=self.p["colsample"])
@@ -146,6 +150,21 @@ class BinaryXGB:
                                    **{k: self.p[k] for k in ["max_depth", "n_estimators", "min_child_weight", "reg_lambda", "subsample"]},
                                    learning_rate=self.p["eta"], colsample_bytree=self.p["colsample"])
         self.m.fit(X, y); return self
+    def predict(self, X):
+        p = np.full(len(X), self.const) if self.const is not None else self.m.predict_proba(X)[:, 1]
+        return PredBundle(step=np.full(len(X), np.nan), p_ns_fixed=p)
+
+class LogisticL2:
+    """L2-penalised logistic regression for non-susceptible vs S (amendment A2 control with hierarchical features)."""
+    name = "logistic"
+    def __init__(self, seed=0, label_source="CLSI 2026", l2=1.0):
+        self.p = locals(); self.p.pop("self")
+    def fit(self, X, rows, y=None):
+        from sklearn.linear_model import LogisticRegression
+        keep = ~np.isnan(y); X, y = X[keep], y[keep]
+        if len(np.unique(y)) < 2: self.const = float(y.mean()); return self
+        self.const = None
+        self.m = LogisticRegression(C=1.0 / self.p["l2"], max_iter=2000, random_state=self.p["seed"]).fit(X, y); return self
     def predict(self, X):
         p = np.full(len(X), self.const) if self.const is not None else self.m.predict_proba(X)[:, 1]
         return PredBundle(step=np.full(len(X), np.nan), p_ns_fixed=p)

@@ -73,9 +73,17 @@ def lookup(organism: str, drug: str, guideline: str, site=None) -> dict | None:
         return None
     sub = cb[(cb.guideline == guideline) & (cb.ab == code) & (cb.method == "MIC") & (cb.type == "human") & (cb.mo.isin(codes))]
     if site is None:
-        sub = sub[sub.site.isna() & (~sub.uti.astype(bool))]
+        # A2 fix: systemic breakpoints are also stored with site 'Non-meningitis' / 'Intravenous' (EUCAST); keep those,
+        # preferring rows without a site, then non-meningitis, then intravenous; never meningitis/UTI/oral/screen rows.
+        pref = {None: 0, "Non-meningitis": 1, "Non-meningitis, Non-endocarditis": 1, "Non-endocarditis": 1, "Non-pneumonia": 1,
+                "Intravenous": 2, "Intravenous, Non-meningitis": 2}
+        site_key = sub.site.fillna("")
+        pref[""] = pref.pop(None)
+        sub = sub[site_key.isin(list(pref)) & (~sub.uti.astype(bool))].copy()
+        sub["_pref"] = sub.site.fillna("").map(pref)
+        sub = sub.sort_values(["_pref", "rank_index"])
     sub = sub.dropna(subset=["breakpoint_S", "breakpoint_R"])
     if sub.empty:
         return None
-    r = sub.sort_values("rank_index").iloc[0]
+    r = sub.iloc[0] if "_pref" in sub else sub.sort_values("rank_index").iloc[0]
     return dict(guideline=guideline, ab=code, mo=r.mo, rank_index=r.rank_index, S=float(r.breakpoint_S), R=float(r.breakpoint_R), is_SDD=bool(r.is_SDD))

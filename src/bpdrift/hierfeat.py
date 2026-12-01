@@ -6,7 +6,7 @@ from __future__ import annotations
 import functools
 import numpy as np, pandas as pd
 from .dataset import genotype_tokens
-from .rules import DRUG_KEYS
+from .rules import DRUG_KEYS, token_subclass
 
 @functools.lru_cache(maxsize=1)
 def catalogue():
@@ -37,7 +37,9 @@ def hier_matrix(df: pd.DataFrame, drug: str, vocab=None, min_count=5):
             lv, sc = token_levels(t)
             for f in lv: feats[f] = feats.get(f, 0) + 1
             if sc and keys & set(sc.split("/")):
-                rel = 1; relevant_levels.update(lv)
+                relevant_levels.update(lv)
+            rsc = token_subclass(t)           # A2: rule-hit column uses the same (intrinsic-excluding) logic as the rule baseline
+            if rsc and keys & set(rsc.split("/")): rel = 1
         feats["R:rule_hit"] = rel; feats["N:n_tokens"] = len(genotype_tokens(s)); rows.append(feats)
     if vocab is None:
         cnt = pd.Series([k for r in rows for k in r]).value_counts()

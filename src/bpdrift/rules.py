@@ -22,7 +22,14 @@ DRUG_KEYS = {
  "chloramphenicol": {"CHLORAMPHENICOL", "PHENICOL"},
  "erythromycin": {"ERYTHROMYCIN", "MACROLIDE", "AZITHROMYCIN"}, "azithromycin": {"AZITHROMYCIN", "MACROLIDE"},
  "clindamycin": {"CLINDAMYCIN", "LINCOSAMIDE"},
+ # amendment A2: drugs of the fresh confirmation tasks that had no key (rule could never fire)
+ "kanamycin": {"KANAMYCIN", "AMINOGLYCOSIDE"}, "oxacillin": {"METHICILLIN"}, "linezolid": {"LINEZOLID", "OXAZOLIDINONE"},
 }
+
+# amendment A2: chromosomal/intrinsic determinants that AMRFinderPlus reports in (nearly) every isolate of a species and that do
+# not by themselves confer clinical resistance to the drug class they are catalogued under (reviewers R01/R04/R06).
+INTRINSIC_FAMILIES = {"blaEC", "blaADC", "blaPDC", "oqxA", "oqxB", "oqxR"}
+INTRINSIC_PRODUCT_PATTERNS = ("OXA-51 family", "OXA-50 family")
 
 @functools.lru_cache(maxsize=1)
 def subclass_lookup():
@@ -32,6 +39,9 @@ def subclass_lookup():
     for col in ["allele", "gene_family"]:
         for k, v in zip(c[col], c.subclass):
             if isinstance(k, str) and k and k not in d: d[k] = str(v)
+    for k, fam, prod in zip(c.allele, c.gene_family, c.product_name.fillna("")):
+        if isinstance(k, str) and (fam in INTRINSIC_FAMILIES or any(x in prod for x in INTRINSIC_PRODUCT_PATTERNS)): d[k] = "INTRINSIC"
+    for fam in INTRINSIC_FAMILIES: d[fam] = "INTRINSIC"
     m = pd.read_csv("data/raw/AMRProt-mutation.tsv", sep="\t")
     for k, v in zip(m.standard_mutation_symbol, m.subclass): d.setdefault(str(k), str(v))
     for k, v in zip(m.reported_mutation_symbol, m.subclass): d.setdefault(str(k), str(v))
@@ -39,7 +49,9 @@ def subclass_lookup():
 
 def token_subclass(tok: str):
     base = tok.split("=")[0]
-    return subclass_lookup().get(base)
+    sc = subclass_lookup().get(base)
+    if sc is None and base.startswith("blaEC"): return "INTRINSIC"
+    return sc
 
 class ClassRule:
     name = "amrfinder_rule"
