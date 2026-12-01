@@ -1,0 +1,8 @@
+id,round,severity,summary,needs_experiment,location
+R00-1,R00,FATAL,"Authors, affiliations, Author Contributions, Funding and repository URL/DOI are unfilled template placeholders",no,"Final_Manuscript.docx title page; Data Availability; Author Contributions; Funding"
+R00-2,R00,MAJOR,"Publisher's note and Supplementary Material section missing; cited Supplementary Methods (amendment) not supplied",no,"Back matter; Sections 2.9, 2.13"
+R00-3,R00,MAJOR,"Generative AI statement claims human verification of citations/numbers contradicted by uncited refs, nonexistent Nguyen 2018b, false Campylobacter claim, mislabelled p_holm; no model version; not disclosed in Methods/Acknowledgements",no,"Generative AI Statement; Methods 2.14; References; Tables 2-3"
+R00-4,R00,MAJOR,"Abstract/Discussion call A1-H1 'confirmed' although preregistered test was non-significant (p_holm=0.055, 15 tasks)",no,"Abstract; Section 3.6; Discussion; Conclusion"
+R00-5,R00,MODERATE,"Numerical inconsistencies (0.858 vs 0.887; raw p labelled Holm; 16 vs 15 tasks; EA in 'dilutions'); preregistered exact-only EA not reported",no,"Section 3.2, 3.4, 3.6; Tables 2-3"
+R00-6,R00,MODERATE,"Similarity check limited to 8-gram vs abstracts; self-overlap and overlap with Paidisetty 2026 OSF registration unassessed",no,REVIEW/similarity_report.md
+R00-7,R00,MAJOR,"Domain soundness problems (EUCAST I pooled as NS, EUCAST systemic breakpoints dropped, rule counts intrinsic genes, inflated EA) make work unsound for review",yes,"src/bpdrift/breakpoints.py, interpret.py, rules.py, metrics.py; Sections 2.4, 2.8, 2.10"
