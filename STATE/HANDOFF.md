@@ -13,6 +13,6 @@ RQ2 formally supported only on interval-aware EA (Holm p=0.002); balanced accura
 2. Rewrite title/abstract/results/discussion per results/V2_DECISION.md; fix desk items (R00); check_numbers, style_lint; rebuild DOCX.
 3. Write per-issue responses in REVIEW/issues.csv; run verifier round(s) to close issues.
 ## Known problems
-- Data download needs the f_2 cloud environment (NCBI FTP host); Default environment blocks it.
+- Data download needs the f_2 cloud environment (env_01CjGVictxjoXTa5sazrmBQ2, allows ftp.ncbi.nlm.nih.gov); Default blocks it.
 ## HUMAN BLOCKERS
 - None.
