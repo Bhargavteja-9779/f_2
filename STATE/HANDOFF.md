@@ -11,6 +11,6 @@
 2. scripts/statistics_v2.py (prereg Holm families, mean+median, sign test, species bootstrap, LOSO, exact EA, standard VME/ME, human subgroup).
 3. Rewrite manuscript to v2 results (honest claims; title/abstract), fix desk items (R00), rebuild DOCX; responses; verifier closes issues.
 ## Known problems
-- git push 403: GitHub account not linked for this session; commits are local on claude/continue-reviews (bundle sent to user).
+- Session 3 works on claude/dreamy-dijkstra-im818v (push access appears available).
 ## HUMAN BLOCKERS
 - Push access (link GitHub to Claude) to sync commits.

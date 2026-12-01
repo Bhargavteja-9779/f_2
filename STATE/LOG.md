@@ -23,3 +23,4 @@
 - 2026-12-01T16:11:47Z J R04 (code: reject; FATAL '>x' coded 4x + WRAIR decimal-loss MICs drive censoring gains) and R05 (data: reject) final.
 - 2026-12-01T16:12:58Z J R06 (compute: major) R07 (competitor: major) final; 174 issues merged into REVIEW/issues.csv (12 FATAL, 67 MAJOR, 59 MODERATE, 36 MINOR).
 - 2026-12-01T16:17:56Z A2 amendment registered; code/data fixes + tests (17 pass); quick mode OK. Starting v2 release run.
+- 2026-12-01T21:24:15Z session 3: C.0 resume; fast-forward claude/dreamy-dijkstra-im818v to origin/claude/continue-reviews (session_seq 2, 7150 v2 seed units).
