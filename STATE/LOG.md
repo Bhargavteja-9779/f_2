@@ -24,3 +24,4 @@
 - 2026-12-01T16:12:58Z J R06 (compute: major) R07 (competitor: major) final; 174 issues merged into REVIEW/issues.csv (12 FATAL, 67 MAJOR, 59 MODERATE, 36 MINOR).
 - 2026-12-01T16:17:56Z A2 amendment registered; code/data fixes + tests (17 pass); quick mode OK. Starting v2 release run.
 - 2026-12-01T21:24:15Z session 3: C.0 resume; fast-forward claude/dreamy-dijkstra-im818v to origin/claude/continue-reviews (session_seq 2, 7150 v2 seed units).
+- 2026-12-01T22:04:19Z A2 release run complete (12,870 seed units main+fresh, 24 units skipped by design); raw_results_v2.csv + statistics_v2.json. RQ2 met only on interval-aware EA; bAcc n.s.; RQ3 n.s.; fresh A1 fails. results/V2_DECISION.md.

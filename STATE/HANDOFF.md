@@ -1,17 +1,18 @@
 # HANDOFF
 ## Done
 - Phases 0-6 done (journal Frontiers in Microbiology; data frozen; prereg-v1; v1 release + A1 runs; manuscript v1; DOCX).
-- Session 2: review rounds R00-R13 done by independent subagents (REVIEW/review_R*.md); 174 issues in REVIEW/issues.csv (12 FATAL).
-- Amendment A2 (experiments/PREREGISTRATION.md) written BEFORE any v2 evaluation: data QC (data/QC_V2.md, mic_long_v2.parquet), comparator '>x'->2x fix, EUCAST I/site fixes, intrinsic genes excluded from rule, deterministic tuning seed, abl_aft_hier without rule column, new controls linear_interval_hier and logistic_hier. tests/test_a2_fixes.py.
+- Review rounds R00-R13 (REVIEW/review_R*.md); 174 issues in REVIEW/issues.csv (12 FATAL).
+- Amendment A2 registered before v2 evaluation; A2 corrected release run COMPLETE (results/runs_v2, 1,287 units x 10 seeds, main + fresh).
+- results/raw_results_v2.csv, results/task_level_v2.csv, results/statistics_v2.json; outcome vs decision rules in results/V2_DECISION.md.
+## Key result (v2)
+RQ2 formally supported only on interval-aware EA (Holm p=0.002); balanced accuracy n.s.; exact-only EA worse; RQ3 portability n.s.; non-inferior to retrained binary classifier; A1 fresh confirmation fails. Manuscript must be reframed (STATE/DECISIONS.md).
 ## Running
-- A2 corrected release run -> results/runs_v2 (resumable). If the session dies rerun exactly:
-  `bash scripts/run_a2_release.sh` (main then fresh, 19 methods; resumable).
-- Session 3 estimate (4 CPU): main 715/1007 units done, ~1.7 h left; fresh 304 units ~1.8 h.
+- Nothing.
 ## Next three actions
-1. Finish runs_v2 (main + fresh); summarise to results/raw_results_v2.csv.
-2. scripts/statistics_v2.py (prereg Holm families, mean+median, sign test, species bootstrap, LOSO, exact EA, standard VME/ME, human subgroup).
-3. Rewrite manuscript to v2 results (honest claims; title/abstract), fix desk items (R00), rebuild DOCX; responses; verifier closes issues.
+1. Point figure/table/values scripts (make_figures.py, make_tables.py, collect_values.py, mechanism_censoring.py, extra_analyses.py) at v2 outputs; regenerate figures/tables/manuscript_values.
+2. Rewrite title/abstract/results/discussion per results/V2_DECISION.md; fix desk items (R00); check_numbers, style_lint; rebuild DOCX.
+3. Write per-issue responses in REVIEW/issues.csv; run verifier round(s) to close issues.
 ## Known problems
-- Session 3 works on claude/dreamy-dijkstra-im818v (push access appears available).
+- Data download needs the f_2 cloud environment (NCBI FTP host); Default environment blocks it.
 ## HUMAN BLOCKERS
-- Push access (link GitHub to Claude) to sync commits.
+- None.

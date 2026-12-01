@@ -10,3 +10,10 @@
 ## 2026-11-30 — v1 release: censored likelihood not superior on the primary locked test
 - AFT vs censored-as-exact regression: median Δ balanced accuracy +0.000 (Holm p = 0.0625, 26/21 tasks); gains concentrated in right-censored K. pneumoniae / levofloxacin tasks. Supported on the external temporal set only. RQ3 portability supported for EUCAST→CLSI only. Reported unchanged.
 ## 2026-11-30 — monotone constraints (iteration 1) add no gain on inner CV (−0.0019, p = 0.55); dropped from the method, kept as ablation.
+
+## 2026-12-01T22:04:19Z — A2 corrected re-analysis (v2)
+- After the A2 corrections, censoring-aware AFT does not beat censored-as-exact regression on balanced accuracy (Holm p = 0.19 / 0.26); v1 advantage was largely driven by the '>x'->4x coding error and WRAIR decimal-loss MICs.
+- RQ3 portability gains vs stale-edition binary classifiers are not significant (Holm p >= 0.10).
+- AFT exact-only EA is much worse than censored-as-exact regression (-0.15).
+- Hierarchical features (A1) do not beat the hierarchical comparators; fresh-task confirmation fails (aft_hier -0.032 vs binary_harmonised_hier).
+- Corrected AMRFinderPlus rule baseline is numerically better than aft_xgb (-0.015, n.s.).

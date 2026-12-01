@@ -1,6 +1,6 @@
 {
   "phase": "P7_review",
-  "step": "J.3_A2_rerun",
+  "step": "J.4_manuscript_v2",
   "status": "in_progress",
   "completed_steps": [
     "C.1",
@@ -19,9 +19,10 @@
     "G.impl",
     "G.exp",
     "H",
-    "J.R00-R13"
+    "J.R00-R13",
+    "J.3_A2_rerun"
   ],
-  "next_action": "Run A2 corrected release: python3 run_all.py --mode full --release --reason 'A2 corrected re-analysis' --workers 4 (main, then --taskset fresh); then scripts/statistics_v2.py",
+  "next_action": "Rewrite manuscript to v2 results per results/V2_DECISION.md (reframe: corrected benchmark, honest negative bAcc/portability result), regenerate figures/tables from runs_v2, fix desk items (R00), rebuild DOCX, write responses to issues; verifier rounds close issues.",
   "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
   "topic": "Censoring-aware genome-to-MIC prediction from heterogeneous public NCBI data, portable across laboratory panels and breakpoint editions (interval-censored AFT boosting on AMRFinderPlus determinants)",
   "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -42,5 +43,5 @@
   "session_seq": 3,
   "working_branch": "claude/dreamy-dijkstra-im818v",
   "last_commit": null,
-  "updated_utc": "2026-12-01T21:24:15Z"
+  "updated_utc": "2026-12-01T22:04:19Z"
 }
