@@ -1,0 +1,18 @@
+commit: f8c2a0c91b8e82723587c51c1301794f4844fc3f
+config_hash: 950f0995b6
+data: data/frozen/mic_long_v2.parquet
+drug: piperacillin-tazobactam
+method: binary_clsi2020
+mode: full
+params:
+  colsample: 1.0
+  eta: 0.3
+  max_depth: 6
+  min_child_weight: 1
+  n_estimators: 300
+  reg_lambda: 0.1
+  subsample: 0.9
+release: true
+seed: 5
+species: Pseudomonas aeruginosa
+splits: data/splits/isolate_splits.csv

@@ -1,0 +1,12 @@
+commit: f8c2a0c91b8e82723587c51c1301794f4844fc3f
+config_hash: d155dc15e7
+data: data/frozen/mic_long_v2.parquet
+drug: ampicillin-sulbactam
+method: linear_interval_hier
+mode: full
+params:
+  l2: 10
+release: true
+seed: 1
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

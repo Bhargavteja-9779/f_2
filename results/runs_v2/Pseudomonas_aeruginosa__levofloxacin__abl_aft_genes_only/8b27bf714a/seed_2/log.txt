@@ -1,0 +1,1 @@
+Pseudomonas_aeruginosa__levofloxacin abl_aft_genes_only seed=2 seconds=0.2 tuning_seconds=2.6

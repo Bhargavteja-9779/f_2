@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__ampicillin-sulbactam binary_harmonised seed=0 seconds=0.2 tuning_seconds=4.3

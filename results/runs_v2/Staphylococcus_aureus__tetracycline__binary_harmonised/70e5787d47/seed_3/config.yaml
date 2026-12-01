@@ -1,0 +1,18 @@
+commit: f8c2a0c91b8e82723587c51c1301794f4844fc3f
+config_hash: 70e5787d47
+data: data/frozen/mic_long_v2.parquet
+drug: tetracycline
+method: binary_harmonised
+mode: full
+params:
+  colsample: 0.8
+  eta: 0.03
+  max_depth: 3
+  min_child_weight: 1
+  n_estimators: 600
+  reg_lambda: 1
+  subsample: 0.9
+release: true
+seed: 3
+species: Staphylococcus aureus
+splits: data/splits/isolate_splits.csv

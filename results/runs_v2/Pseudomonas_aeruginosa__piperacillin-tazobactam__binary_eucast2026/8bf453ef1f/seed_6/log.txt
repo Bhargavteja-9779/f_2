@@ -1,0 +1,1 @@
+Pseudomonas_aeruginosa__piperacillin-tazobactam binary_eucast2026 seed=6 seconds=0.2 tuning_seconds=2.9

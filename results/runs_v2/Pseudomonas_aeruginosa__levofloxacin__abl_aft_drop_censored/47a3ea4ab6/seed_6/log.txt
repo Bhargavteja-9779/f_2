@@ -1,0 +1,1 @@
+Pseudomonas_aeruginosa__levofloxacin abl_aft_drop_censored seed=6 seconds=0.1 tuning_seconds=2.1

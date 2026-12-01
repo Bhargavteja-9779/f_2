@@ -1,0 +1,1 @@
+Pseudomonas_aeruginosa__ciprofloxacin abl_aft_genes_only seed=1 seconds=0.2 tuning_seconds=4.1

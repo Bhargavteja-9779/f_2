@@ -1,0 +1,1 @@
+Pseudomonas_aeruginosa__meropenem reg_exact_hier seed=5 seconds=0.3 tuning_seconds=5.1

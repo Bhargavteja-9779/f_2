@@ -1,0 +1,1 @@
+Pseudomonas_aeruginosa__levofloxacin binary_harmonised seed=8 seconds=0.1 tuning_seconds=3.0

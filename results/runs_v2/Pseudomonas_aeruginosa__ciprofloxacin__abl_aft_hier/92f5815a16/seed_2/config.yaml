@@ -1,0 +1,20 @@
+commit: f8c2a0c91b8e82723587c51c1301794f4844fc3f
+config_hash: 92f5815a16
+data: data/frozen/mic_long_v2.parquet
+drug: ciprofloxacin
+method: abl_aft_hier
+mode: full
+params:
+  colsample: 0.8
+  dist: normal
+  eta: 0.03
+  max_depth: 6
+  min_child_weight: 10
+  n_estimators: 300
+  reg_lambda: 10
+  scale: 1.0
+  subsample: 0.7
+release: true
+seed: 2
+species: Pseudomonas aeruginosa
+splits: data/splits/isolate_splits.csv

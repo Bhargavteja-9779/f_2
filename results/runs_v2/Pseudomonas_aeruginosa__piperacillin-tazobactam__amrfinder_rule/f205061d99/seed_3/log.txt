@@ -1,0 +1,1 @@
+Pseudomonas_aeruginosa__piperacillin-tazobactam amrfinder_rule seed=3 seconds=0.2 tuning_seconds=0.0
