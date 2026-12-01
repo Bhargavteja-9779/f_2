@@ -109,7 +109,7 @@
   - Fig 3B's long y-labels ("AFT boosting, determinant features (v1)", "Regression (censored as exact), hierarchical") run into panel A. Fig 3A's win/loss labels overlap data points at Δ ≈ 0.3.
   - In Fig 1, "CLSI 2020 · CLSI 2026 · EUCAST 2026" overflows its box, and the box says "8 taxgroups" while the tasks span 7 species.
   - Fig 6A's annotation "dashed line: susceptible breakpoint" sits on top of the data line.
-  - The Fig 3 caption calls points "per-task differences" but does not say that values beyond ±0.3 are clipped. Several points sit exactly at 0.3, which suggests clipping.
+  - The Fig 3 caption calls points "per-task differences" but does not say that values beyond ±0.3 are clipped. `make_figures.py:72` clips values at ±0.3, so several points sit exactly at 0.3.
 - **Fix:** Re-lay out the figures, state the clipping, and harmonise the species and taxgroup counts.
 - **New experiment:** No.
 
