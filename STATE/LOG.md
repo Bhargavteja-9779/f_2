@@ -19,3 +19,4 @@
 - 2026-12-01T15:57:52Z J R10 (AE: major/reject boundary) and R11 (rejector: reject; FATAL prereg failure clause / Holm family split) received.
 - 2026-12-01T15:58:53Z J R12 (integrity: reject, 6 FATAL) and R13 (busy reader: major) final.
 - 2026-12-01T15:59:11Z J R02 (novelty: major; possible prior art Zenodo 23279195) and R03 (stats: reject; K. pneumoniae drives gain, Holm families) final.
+- 2026-12-01T16:08:54Z J R08 (repro: major; hash() seeding, EUCAST non-meningitis rows) and R09 (writing: major) final.
