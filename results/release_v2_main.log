@@ -1,3 +1,13 @@
 1007 units, workers=4
 Escherichia_coli__gentamicin aft_xgb 56s
 Escherichia_coli__gentamicin reg_exact_xgb 59s
+Escherichia_coli__gentamicin binary_deposited 53s
+Escherichia_coli__gentamicin binary_harmonised 50s
+Escherichia_coli__gentamicin amrfinder_rule 4s
+Escherichia_coli__gentamicin majority 4s
+Escherichia_coli__gentamicin linear_interval 159s
+Escherichia_coli__gentamicin abl_aft_drop_censored 46s
+Escherichia_coli__gentamicin abl_aft_exactified 63s
+Escherichia_coli__gentamicin binary_eucast2026 SKIPPED (labels unavailable for this edition)
+Escherichia_coli__gentamicin binary_clsi2020 73s
+Escherichia_coli__gentamicin abl_aft_genes_only 77s

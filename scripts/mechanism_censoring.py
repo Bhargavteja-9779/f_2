@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Exploratory (post hoc) mechanism analysis: does the AFT gain over censored-as-exact regression scale with the share of
+"""Exploratory (post hoc, not pre-registered; amendment A2 reports both censoring metrics) mechanism analysis: does the AFT gain over censored-as-exact regression scale with the share of
 training MIC records whose censoring makes the CLSI 2026 category ambiguous when censored values are treated as exact?
 'Ambiguity-inducing censoring' = censored records whose limit lies within one dilution of the susceptible breakpoint."""
 import sys, json; sys.path.insert(0, "src")
@@ -7,8 +7,8 @@ import numpy as np, pandas as pd
 from scipy.stats import spearmanr
 from bpdrift.breakpoints import lookup
 from bpdrift.mic import step_interval
-d = pd.read_parquet("data/frozen/mic_long_v1.parquet"); s = pd.read_csv("data/splits/isolate_splits.csv"); d = d.merge(s[["biosample", "split"]], on="biosample")
-T = pd.read_csv("results/raw_results.csv"); T = T[(T.edition == "CLSI 2026")].groupby(["task", "method", "eval_set"]).bacc.mean().reset_index()
+d = pd.read_parquet("data/frozen/mic_long_v2.parquet"); s = pd.read_csv("data/splits/isolate_splits.csv"); d = d.merge(s[["biosample", "split"]], on="biosample")
+T = pd.read_csv("results/raw_results_v2.csv"); T = T[(T.edition == "CLSI 2026")].groupby(["task", "method", "eval_set"]).bacc.mean().reset_index()
 rows = []
 for f, tag in [("data/splits/task_selection.csv", "main53"), ("data/splits/task_selection_fresh.csv", "fresh16")]:
     for r in pd.read_csv(f).query("selected").itertuples():
@@ -21,9 +21,9 @@ for f, tag in [("data/splits/task_selection.csv", "main53"), ("data/splits/task_
         for prop, comp in [("aft_xgb", "reg_exact_xgb"), ("aft_hier", "reg_exact_hier")]:
             if prop in x and comp in x:
                 rows.append(dict(task=tn, task_set=tag, pair=f"{prop}-{comp}", right_censored=float(right.mean()), ambiguous_censoring=float(amb.mean()), gain=float(x[prop] - x[comp])))
-R = pd.DataFrame(rows); R.to_csv("results/mechanism_censoring.csv", index=False); out = {}
+R = pd.DataFrame(rows); R.to_csv("results/mechanism_censoring_v2.csv", index=False); out = {}
 for (ts, pair), g in R.groupby(["task_set", "pair"]):
     rho, p = spearmanr(g.ambiguous_censoring, g.gain); rho2, p2 = spearmanr(g.right_censored, g.gain)
     out[f"{ts}|{pair}"] = dict(n=len(g), rho_ambiguous=float(rho), p_ambiguous=float(p), rho_right=float(rho2), p_right=float(p2),
                                gain_high_amb=float(g[g.ambiguous_censoring >= 0.10].gain.mean()), n_high=int((g.ambiguous_censoring >= 0.10).sum()), gain_low_amb=float(g[g.ambiguous_censoring < 0.10].gain.mean()))
-json.dump(out, open("results/mechanism_censoring.json", "w"), indent=1); print(json.dumps(out, indent=1))
+json.dump(out, open("results/mechanism_censoring_v2.json", "w"), indent=1); print(json.dumps(out, indent=1))

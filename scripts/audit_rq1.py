@@ -10,7 +10,7 @@ def boot_ci(x, B=2000):
     x = np.asarray(x, float); x = x[~np.isnan(x)]
     if len(x) == 0: return [np.nan, np.nan]
     m = [x[rng.integers(0, len(x), len(x))].mean() for _ in range(B)]; return [float(np.percentile(m, 2.5)), float(np.percentile(m, 97.5))]
-d = pd.read_parquet("data/frozen/mic_long_v1.parquet")
+d = pd.read_parquet("data/frozen/mic_long_v2.parquet")
 d["censored"] = d.measurement_sign.isin(["<=", "<", ">", ">="]).astype(float)
 d["left"] = d.measurement_sign.isin(["<=", "<"]); d["right"] = d.measurement_sign.isin([">", ">="])
 rows = []
@@ -44,7 +44,8 @@ for (sp, drug), g in d.groupby(["species", "drug"]):
         if gg.empty: continue
         cat = np.array([categorise(l, h, bp["S"], bp["R"], std) for l, h in zip(gg.lo, gg.hi)]); m = np.isin(cat, ["S", "I", "R"])
         cmp.append(pd.DataFrame(dict(species=sp, drug=drug, edition=ed, disagree=(cat[m] != gg.deposited.values[m]).astype(float),
-                                     s_flip=((cat[m] == "S") != (gg.deposited.values[m] == "S")).astype(float))))
+                                     s_flip=((cat[m] == "S") != (gg.deposited.values[m] == "S")).astype(float),
+                                     r_flip=((cat[m] == "R") != (gg.deposited.values[m] == "R")).astype(float))))
 c = pd.concat(cmp)
 sel = pd.read_csv("data/splits/task_selection.csv"); sel = sel[sel.selected]
 out = dict(n_records=int(len(d)), n_isolates=int(d.biosample.nunique()), n_species=int(d.species.nunique()), n_species_drug=int(t.shape[0]),
@@ -54,6 +55,8 @@ out = dict(n_records=int(len(d)), n_isolates=int(d.biosample.nunique()), n_speci
            max_left_limits_per_task=int(t.n_left_limits.max()),
            n_compared_calls=int(len(c)), disagree_share=float(c.disagree.mean()), disagree_ci=boot_ci(c.disagree.values),
            s_flip_share=float(c.s_flip.mean()), s_flip_ci=boot_ci(c.s_flip.values),
+           r_flip_share=float(c.r_flip.mean()), r_flip_ci=boot_ci(c.r_flip.values),
+           disagree_by_pair_top=c.groupby(["species", "drug"]).agg(n=("disagree", "size"), disagree=("disagree", "mean"), s_flip=("s_flip", "mean"), r_flip=("r_flip", "mean")).query("n >= 100").sort_values("disagree", ascending=False).head(8).reset_index().to_dict("records"),
            tasks_disagree_ge_10pct=int((c.groupby(["species", "drug"]).disagree.mean() >= 0.10).sum()),
            selected_tasks_median_censored=float(t.merge(sel[["species", "drug"]]).censored.median()),
            selected_tasks_median_indeterminate_clsi2026=float(t.merge(sel[["species", "drug"]])["indeterminate_CLSI_2026"].median()),

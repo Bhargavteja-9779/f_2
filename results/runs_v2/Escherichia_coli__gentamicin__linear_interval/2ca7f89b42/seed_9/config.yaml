@@ -1,0 +1,12 @@
+commit: 91bdfca854da385a55a8c99c6a922f1873beaa9b
+config_hash: 2ca7f89b42
+data: data/frozen/mic_long_v2.parquet
+drug: gentamicin
+method: linear_interval
+mode: full
+params:
+  l2: 1
+release: true
+seed: 9
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv

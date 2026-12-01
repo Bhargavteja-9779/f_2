@@ -1,0 +1,1 @@
+Escherichia_coli__gentamicin abl_aft_genes_only seed=0 seconds=4.6 tuning_seconds=38.0
