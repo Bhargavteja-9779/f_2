@@ -1,0 +1,1 @@
+Staphylococcus_aureus__oxacillin linear_interval seed=9 seconds=0.4 tuning_seconds=9.1

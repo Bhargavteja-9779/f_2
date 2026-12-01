@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__cefotaxime binary_clsi2020 seed=5 seconds=0.2 tuning_seconds=3.5

@@ -1,0 +1,1 @@
+Acinetobacter_baumannii__amikacin amrfinder_rule seed=6 seconds=0.1 tuning_seconds=0.0

@@ -1,0 +1,1 @@
+Staphylococcus_aureus__gentamicin binary_clsi2020 seed=8 seconds=0.3 tuning_seconds=3.3

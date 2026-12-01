@@ -1,0 +1,20 @@
+commit: a64e7cf6d85505d3c1275c16139c7fa7fa301723
+config_hash: 8dfa02c03e
+data: data/frozen/mic_long_v2.parquet
+drug: amikacin
+method: abl_aft_drop_censored
+mode: full
+params:
+  colsample: 0.8
+  dist: logistic
+  eta: 0.03
+  max_depth: 2
+  min_child_weight: 1
+  n_estimators: 300
+  reg_lambda: 0.1
+  scale: 1.5
+  subsample: 0.9
+release: true
+seed: 0
+species: Acinetobacter baumannii
+splits: data/splits/isolate_splits.csv

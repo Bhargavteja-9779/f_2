@@ -1,0 +1,12 @@
+commit: a64e7cf6d85505d3c1275c16139c7fa7fa301723
+config_hash: 148fa5589a
+data: data/frozen/mic_long_v2.parquet
+drug: linezolid
+method: logistic_hier
+mode: full
+params:
+  l2: 0.1
+release: true
+seed: 3
+species: Staphylococcus aureus
+splits: data/splits/isolate_splits.csv

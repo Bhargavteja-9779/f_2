@@ -1,0 +1,1 @@
+Staphylococcus_aureus__gentamicin reg_exact_hier seed=5 seconds=0.3 tuning_seconds=6.8

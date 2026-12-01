@@ -1,0 +1,1 @@
+Staphylococcus_aureus__erythromycin aft_hier seed=8 seconds=0.3 tuning_seconds=6.9

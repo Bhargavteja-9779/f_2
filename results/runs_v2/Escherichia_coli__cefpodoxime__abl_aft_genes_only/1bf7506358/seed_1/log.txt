@@ -1,0 +1,1 @@
+Escherichia_coli__cefpodoxime abl_aft_genes_only seed=1 seconds=0.4 tuning_seconds=5.8

@@ -1,0 +1,11 @@
+commit: a64e7cf6d85505d3c1275c16139c7fa7fa301723
+config_hash: c20c74a840
+data: data/frozen/mic_long_v2.parquet
+drug: cefotaxime
+method: majority
+mode: full
+params: {}
+release: true
+seed: 6
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

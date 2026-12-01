@@ -1,0 +1,1 @@
+Staphylococcus_aureus__clindamycin binary_eucast2026 seed=5 seconds=0.2 tuning_seconds=2.9

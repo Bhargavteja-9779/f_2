@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__ertapenem binary_eucast2026 seed=9 seconds=0.2 tuning_seconds=4.2

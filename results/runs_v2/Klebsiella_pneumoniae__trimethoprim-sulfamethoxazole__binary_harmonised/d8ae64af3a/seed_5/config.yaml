@@ -1,0 +1,18 @@
+commit: a64e7cf6d85505d3c1275c16139c7fa7fa301723
+config_hash: d8ae64af3a
+data: data/frozen/mic_long_v2.parquet
+drug: trimethoprim-sulfamethoxazole
+method: binary_harmonised
+mode: full
+params:
+  colsample: 0.8
+  eta: 0.3
+  max_depth: 6
+  min_child_weight: 3
+  n_estimators: 300
+  reg_lambda: 0.1
+  subsample: 0.9
+release: true
+seed: 5
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

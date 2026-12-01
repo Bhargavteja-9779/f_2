@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__ciprofloxacin binary_deposited seed=7 seconds=0.3 tuning_seconds=4.0

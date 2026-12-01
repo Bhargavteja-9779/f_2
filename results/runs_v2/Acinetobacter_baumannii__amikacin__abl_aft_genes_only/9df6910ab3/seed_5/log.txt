@@ -1,0 +1,1 @@
+Acinetobacter_baumannii__amikacin abl_aft_genes_only seed=5 seconds=0.3 tuning_seconds=6.8

@@ -1,0 +1,1 @@
+Staphylococcus_aureus__clindamycin linear_interval_hier seed=8 seconds=0.3 tuning_seconds=9.6

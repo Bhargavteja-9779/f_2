@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__cefoxitin aft_xgb seed=4 seconds=0.3 tuning_seconds=5.4

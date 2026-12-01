@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__cefoxitin linear_interval_hier seed=3 seconds=1.4 tuning_seconds=19.2

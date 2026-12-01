@@ -1,0 +1,1 @@
+Acinetobacter_baumannii__ampicillin-sulbactam amrfinder_rule seed=5 seconds=0.1 tuning_seconds=0.0

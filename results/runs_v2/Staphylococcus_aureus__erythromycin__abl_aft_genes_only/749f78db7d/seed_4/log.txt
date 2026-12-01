@@ -1,0 +1,1 @@
+Staphylococcus_aureus__erythromycin abl_aft_genes_only seed=4 seconds=0.3 tuning_seconds=3.2

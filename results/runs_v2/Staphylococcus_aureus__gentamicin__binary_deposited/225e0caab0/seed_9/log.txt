@@ -1,0 +1,1 @@
+Staphylococcus_aureus__gentamicin binary_deposited seed=9 seconds=0.2 tuning_seconds=2.3

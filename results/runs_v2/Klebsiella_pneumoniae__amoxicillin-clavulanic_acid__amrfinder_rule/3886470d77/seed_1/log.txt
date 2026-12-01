@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid amrfinder_rule seed=1 seconds=0.2 tuning_seconds=0.0

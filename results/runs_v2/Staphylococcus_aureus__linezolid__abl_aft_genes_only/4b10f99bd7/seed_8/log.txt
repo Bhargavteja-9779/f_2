@@ -1,0 +1,1 @@
+Staphylococcus_aureus__linezolid abl_aft_genes_only seed=8 seconds=0.4 tuning_seconds=3.0

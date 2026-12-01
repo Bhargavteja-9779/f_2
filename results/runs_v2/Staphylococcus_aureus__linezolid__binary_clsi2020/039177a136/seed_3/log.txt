@@ -1,0 +1,1 @@
+Staphylococcus_aureus__linezolid binary_clsi2020 seed=3 seconds=0.2 tuning_seconds=2.8

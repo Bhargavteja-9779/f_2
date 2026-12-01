@@ -1,0 +1,1 @@
+Staphylococcus_aureus__erythromycin binary_eucast2026 seed=9 seconds=0.2 tuning_seconds=3.8

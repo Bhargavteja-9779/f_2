@@ -1,0 +1,1 @@
+Staphylococcus_aureus__erythromycin logistic_hier seed=0 seconds=0.3 tuning_seconds=2.8

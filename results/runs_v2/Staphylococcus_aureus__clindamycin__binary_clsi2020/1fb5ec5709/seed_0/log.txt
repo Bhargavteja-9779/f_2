@@ -1,0 +1,1 @@
+Staphylococcus_aureus__clindamycin binary_clsi2020 seed=0 seconds=0.3 tuning_seconds=3.4

@@ -1,0 +1,12 @@
+commit: a64e7cf6d85505d3c1275c16139c7fa7fa301723
+config_hash: 82c0386f0a
+data: data/frozen/mic_long_v2.parquet
+drug: levofloxacin
+method: logistic_hier
+mode: full
+params:
+  l2: 0.1
+release: true
+seed: 6
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

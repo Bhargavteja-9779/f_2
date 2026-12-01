@@ -1,0 +1,1 @@
+Staphylococcus_aureus__linezolid abl_aft_hier seed=4 seconds=0.6 tuning_seconds=5.2

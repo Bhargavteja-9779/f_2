@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__tobramycin linear_interval_hier seed=4 seconds=0.5 tuning_seconds=18.6

@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__cefotaxime binary_harmonised_hier seed=7 seconds=0.7 tuning_seconds=6.2

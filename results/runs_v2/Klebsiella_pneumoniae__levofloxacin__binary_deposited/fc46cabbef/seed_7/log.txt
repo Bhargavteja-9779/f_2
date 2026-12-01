@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__levofloxacin binary_deposited seed=7 seconds=0.2 tuning_seconds=4.7

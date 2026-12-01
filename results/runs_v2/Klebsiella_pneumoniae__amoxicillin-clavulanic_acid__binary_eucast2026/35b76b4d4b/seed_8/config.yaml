@@ -1,0 +1,18 @@
+commit: a64e7cf6d85505d3c1275c16139c7fa7fa301723
+config_hash: 35b76b4d4b
+data: data/frozen/mic_long_v2.parquet
+drug: amoxicillin-clavulanic acid
+method: binary_eucast2026
+mode: full
+params:
+  colsample: 0.5
+  eta: 0.3
+  max_depth: 3
+  min_child_weight: 10
+  n_estimators: 100
+  reg_lambda: 0.1
+  subsample: 0.7
+release: true
+seed: 8
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

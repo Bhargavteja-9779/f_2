@@ -1,0 +1,18 @@
+commit: a64e7cf6d85505d3c1275c16139c7fa7fa301723
+config_hash: 763c8bb876
+data: data/frozen/mic_long_v2.parquet
+drug: erythromycin
+method: reg_exact_xgb
+mode: full
+params:
+  colsample: 1.0
+  eta: 0.3
+  max_depth: 6
+  min_child_weight: 10
+  n_estimators: 300
+  reg_lambda: 1
+  subsample: 0.7
+release: true
+seed: 1
+species: Staphylococcus aureus
+splits: data/splits/isolate_splits.csv

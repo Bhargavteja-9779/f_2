@@ -1,0 +1,20 @@
+commit: a64e7cf6d85505d3c1275c16139c7fa7fa301723
+config_hash: 1ac3a7f99a
+data: data/frozen/mic_long_v2.parquet
+drug: ampicillin-sulbactam
+method: aft_xgb
+mode: full
+params:
+  colsample: 0.8
+  dist: normal
+  eta: 0.03
+  max_depth: 4
+  min_child_weight: 1
+  n_estimators: 100
+  reg_lambda: 1
+  scale: 0.5
+  subsample: 0.7
+release: true
+seed: 4
+species: Acinetobacter baumannii
+splits: data/splits/isolate_splits.csv

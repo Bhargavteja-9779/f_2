@@ -1,0 +1,1 @@
+Staphylococcus_aureus__clindamycin reg_exact_hier seed=0 seconds=0.5 tuning_seconds=5.8

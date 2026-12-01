@@ -1,0 +1,1 @@
+Staphylococcus_aureus__erythromycin linear_interval_hier seed=4 seconds=0.4 tuning_seconds=7.8

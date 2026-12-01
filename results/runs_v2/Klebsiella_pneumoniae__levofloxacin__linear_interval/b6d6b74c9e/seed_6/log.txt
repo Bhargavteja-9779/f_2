@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__levofloxacin linear_interval seed=6 seconds=0.5 tuning_seconds=8.7

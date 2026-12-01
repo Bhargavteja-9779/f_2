@@ -1,0 +1,86 @@
+{
+ "locked_test": {
+  "CLSI 2026": {
+   "bacc": 0.5,
+   "sens": 1.0,
+   "spec": 0.0,
+   "vme": 0.0,
+   "me": 1.0,
+   "accuracy": 0.3333333333333333,
+   "brier": 0.27949992611436353,
+   "n": 135,
+   "ece": 0.23932760787702984,
+   "n_indeterminate": 0,
+   "vme_std": 0.0,
+   "me_std": 1.0,
+   "n_R": 39,
+   "n_S": 90,
+   "n_I": 6
+  },
+  "CLSI 2020": {
+   "bacc": 0.5,
+   "sens": 1.0,
+   "spec": 0.0,
+   "vme": 0.0,
+   "me": 1.0,
+   "accuracy": 0.3333333333333333,
+   "brier": 0.27949992611436353,
+   "n": 135,
+   "ece": 0.23932760787702984,
+   "n_indeterminate": 0,
+   "vme_std": 0.0,
+   "me_std": 1.0,
+   "n_R": 39,
+   "n_S": 90,
+   "n_I": 6
+  },
+  "EA": {
+   "ea_interval": 0.5481481481481482,
+   "n": 135,
+   "ea_exact": 1.0,
+   "n_exact": 14
+  }
+ },
+ "locked_test_cluster_disjoint": {
+  "CLSI 2026": {
+   "bacc": 0.5,
+   "sens": 1.0,
+   "spec": 0.0,
+   "vme": 0.0,
+   "me": 1.0,
+   "accuracy": 0.3125,
+   "brier": 0.28252746533146195,
+   "n": 128,
+   "ece": 0.26016094121036315,
+   "n_indeterminate": 0,
+   "vme_std": 0.0,
+   "me_std": 1.0,
+   "n_R": 35,
+   "n_S": 88,
+   "n_I": 5
+  },
+  "CLSI 2020": {
+   "bacc": 0.5,
+   "sens": 1.0,
+   "spec": 0.0,
+   "vme": 0.0,
+   "me": 1.0,
+   "accuracy": 0.3125,
+   "brier": 0.28252746533146195,
+   "n": 128,
+   "ece": 0.26016094121036315,
+   "n_indeterminate": 0,
+   "vme_std": 0.0,
+   "me_std": 1.0,
+   "n_R": 35,
+   "n_S": 88,
+   "n_I": 5
+  },
+  "EA": {
+   "ea_interval": 0.5546875,
+   "n": 128,
+   "ea_exact": 1.0,
+   "n_exact": 12
+  }
+ }
+}

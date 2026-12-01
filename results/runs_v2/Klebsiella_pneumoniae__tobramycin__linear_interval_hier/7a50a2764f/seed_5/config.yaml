@@ -1,0 +1,12 @@
+commit: a64e7cf6d85505d3c1275c16139c7fa7fa301723
+config_hash: 7a50a2764f
+data: data/frozen/mic_long_v2.parquet
+drug: tobramycin
+method: linear_interval_hier
+mode: full
+params:
+  l2: 10
+release: true
+seed: 5
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

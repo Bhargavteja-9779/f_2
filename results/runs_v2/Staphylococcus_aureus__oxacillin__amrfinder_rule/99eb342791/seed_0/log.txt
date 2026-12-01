@@ -1,0 +1,1 @@
+Staphylococcus_aureus__oxacillin amrfinder_rule seed=0 seconds=0.2 tuning_seconds=0.0

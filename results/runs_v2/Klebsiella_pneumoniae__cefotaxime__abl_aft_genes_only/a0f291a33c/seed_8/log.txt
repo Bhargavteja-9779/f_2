@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__cefotaxime abl_aft_genes_only seed=8 seconds=0.2 tuning_seconds=3.9
