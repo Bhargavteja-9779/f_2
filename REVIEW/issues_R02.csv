@@ -1,0 +1,13 @@
+id,round,severity,summary,needs_experiment,location
+R02-1,R02,MAJOR,"Probable direct prior art (Zenodo 23279195, Oct 2026: interval-censored likelihood + gradient-boosted AFT for genomic MIC prediction, BV-BRC K. pneumoniae, leave-one-study-out) not cited; central novelty claim contradicted",no,"Introduction para 3; Discussion para 4"
+R02-2,R02,MAJOR,"Censored/AFT modelling of MICs presented as new; established in MIC statistics (AFT, censored mixture models, interval regression; adeIJK interval-censored audit 2026)",no,"Introduction para 3; Section 2.7"
+R02-3,R02,MAJOR,"Breakpoint portability is a trivial property of any MIC predictor and stale binary classifiers were not significantly worse (2/3 scenarios ns; third not significant under preregistered Holm family); 'which a fixed binary classifier cannot do' unsupported; no adaptive binary baselines",yes,"Abstract; Section 3.4; Discussion para 2; Conclusion"
+R02-4,R02,MAJOR,"Batisti Biffignandi 2024 mischaracterised as single-lab constant-limit (abstract: censored within varying ranges, guidelines change over time); Nguyen 2019 temporal stability analysis ignored",no,"Introduction paras 2-3"
+R02-5,R02,MODERATE,"Comparator attribution to Nguyen 2018a (regression) vs 2018b (multiclass) unverified; JCM paper is 2019 in reference list but 2018b in text",no,"Section 2.8 (iv),(v); References"
+R02-6,R02,MODERATE,"Catalogue-hierarchical features claimed without prior art on ontology/class-level AMR features",no,"Sections 2.13, 3.6; Abstract"
+R02-7,R02,MODERATE,"Aselstyne et al. 2026 undersold: already tested relabelling, CV vs external and phylogeny-aware splits on NCBI AST data",no,"Introduction para 3; Discussion"
+R02-8,R02,MODERATE,"CRyPTIC 2024, Elseifi 2026, McDermott 2016, Kahlmeter 2023 in reference list but uncited; quantitative genome-MIC prior work not discussed",no,"Reference list vs text"
+R02-9,R02,MINOR,"Lipworth 2025 did test predictive performance and adjusted for population structure; 'not to train predictive models' inaccurate",no,"Introduction para 3"
+R02-10,R02,MINOR,"Hu et al. 2024 paraphrase ('evaluation choices dominate') overstated",no,"Discussion para 4"
+R02-11,R02,MINOR,"Novelty claim of re-interpretation under 32 editions vs 3 actually evaluated",no,"literature/novelty_map.md; Section 3.4"
+R02-12,R02,MINOR,"Paidisetty OSF registration labelled [Preprint]",no,"References"
