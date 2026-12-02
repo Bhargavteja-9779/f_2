@@ -1,4 +1,7 @@
 # HANDOFF (session 6 STOPPED at user request: usage limit; continue in a new account)
+
+## Session 7 (current)
+- Resumed on claude/keen-mendel-lc6eiu; env rebuilt; running scripts/a3_rescore.py then a3_statistics.py (resumable; if killed, rerun both).
 ## Status at stop
 - DONE: A3 E1, E2, E5, E9 (results/a3/*, statistics in results/a3/statistics_a3.json for these), E6 release run (44 units, logged).
 - NOT DONE: re-scoring E3/E4/E7 incl. E6 methods was killed mid-run -> rerun `python3 scripts/a3_rescore.py && python3 scripts/a3_statistics.py` (~45 min on 4 CPUs).

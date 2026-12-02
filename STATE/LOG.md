@@ -40,3 +40,4 @@
 - 2026-12-02T07:43:47Z session 6: C.0 resume; fast-forward claude/hopeful-meitner-t5j25s to origin/claude/jolly-faraday-5ra159 (all branches ancestors).
 - 2026-12-02T07:52:32Z issues R14-R21 merged (307); fresh verifiers A/B set R00-R13 statuses (96 closed, 2 limitation, 76 open). Amendment A3 registered (2559ffafd); A3 scripts committed; E1/E2/E5 running; re-scoring run; E6 release queued.
 - 2026-12-02T08:15:34Z session 6 stopped at user request (usage limit). A3 E1/E2/E5/E9/E6 done; re-scoring to be rerun.
+- 2026-12-02T08:33:09Z session 7: C.0 resume; fast-forward claude/keen-mendel-lc6eiu to origin/claude/hopeful-meitner-t5j25s (all branches ancestors); new personal env f_2 (env_01MYwSJedBQqisS7QcfRk3t6); get_data OK, 17 tests pass, verify_state OK. Rerunning a3_rescore + a3_statistics.
