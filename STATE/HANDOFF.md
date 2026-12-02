@@ -1,6 +1,11 @@
 # HANDOFF (session 6 STOPPED at user request: usage limit; continue in a new account)
 
-## Session 7 (current)
+## Session 8 (current)
+- Resumed on claude/sweet-allen-i0qk80 (fast-forwarded to keen-mendel); env switched to personal env f_2; get_data OK, 17 tests, verify_state OK.
+- Session-7 background agents had produced nothing. RELAUNCHED (background, session 8): reviewers R22 desk, R23 novelty, R24 stats, R25 data, R26 competitor, R27 AE, R28 rejector, R29 integrity -> REVIEW/review_R2x.md + issues_R2x.csv; responses R14-R17 -> response_R1x.md + author_claims_C_part1.csv; R18-R21 -> author_claims_C_part2.csv. Gate v4 is DONE (FAIL 37). If the session dies: relaunch only missing outputs.
+- NEXT: commit outputs as they land; merge issues R22-R29 into REVIEW/issues.csv; concatenate author_claims_C parts; fresh verifier on R14-R21; then E.6.5 iteration 3 (interpretability, clarity, novelty) + author mode for cycle-2 issues.
+
+## Session 7
 - Resumed on claude/keen-mendel-lc6eiu; env f_2 (env_01MYwSJedBQqisS7QcfRk3t6) rebuilt.
 - DONE: a3_rescore + a3_statistics (results/a3/statistics_a3.json), results/A3_DECISION.md, Deviation D11 (E4 rule-ME-matched VME not run; 3 re-scoring access rows).
 - DONE: manuscript v3 (manuscript/source/manuscript_v2.md kept; v3 = manuscript.md): new title, A3-centred results (3.2 size control, 3.3 re-censoring trade-off + E5 + constant baseline, 3.4 determinant shifts, 3.5 operating points, 3.6 edition tuning, 3.7 failed A1 confirmation incl. untouched v1 numbers, 3.8 twins/multi-submitter + n_tokens disclosure); Figure 3 = A3 figure, Table 4 = A3 table, figures/tables renumbered in citation order; species-cluster CI primary; AI-simulated review wording; access counts from log; learning-curve disclosure; platforms; locked share 21-40%; new verified refs. make paper passes (check_numbers 0, style_lint OK; similarity flags only the CLSI org name). DOCX now embeds figures.
