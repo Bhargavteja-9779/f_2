@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid binary_eucast2026_ed seed=7 seconds=0.6 tuning_seconds=6.5

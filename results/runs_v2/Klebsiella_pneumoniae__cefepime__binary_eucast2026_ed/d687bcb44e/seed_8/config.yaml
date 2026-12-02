@@ -1,0 +1,18 @@
+commit: 7d9031d59e024cd0572a3f7e6916c81ac704d845
+config_hash: d687bcb44e
+data: data/frozen/mic_long_v2.parquet
+drug: cefepime
+method: binary_eucast2026_ed
+mode: full
+params:
+  colsample: 1.0
+  eta: 0.1
+  max_depth: 3
+  min_child_weight: 10
+  n_estimators: 600
+  reg_lambda: 1
+  subsample: 0.7
+release: true
+seed: 8
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

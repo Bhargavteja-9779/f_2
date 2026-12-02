@@ -1,0 +1,1 @@
+Salmonella_enterica__ampicillin binary_eucast2026_ed seed=7 seconds=0.8 tuning_seconds=20.3

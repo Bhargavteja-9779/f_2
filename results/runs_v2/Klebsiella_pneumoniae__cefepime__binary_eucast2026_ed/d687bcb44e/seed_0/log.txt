@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__cefepime binary_eucast2026_ed seed=0 seconds=0.7 tuning_seconds=8.0

@@ -1,0 +1,1 @@
+Salmonella_enterica__ceftriaxone binary_eucast2026_ed seed=8 seconds=1.0 tuning_seconds=13.2
