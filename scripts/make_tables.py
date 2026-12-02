@@ -143,6 +143,37 @@ def s8_posthoc():
                                                wins_losses_ties=f"{r['wins']}/{r['losses']}/{r['ties']}", p_holm=fp(r["p_holm"])))
     out(pd.DataFrame(rows), "TableS8_posthoc")
 
+def t7_a3():
+    """Amendment A3 summary: key contrasts with species-cluster bootstrap 95% CI and registered verdict."""
+    A = json.load(open("results/a3/statistics_a3.json")); C = pd.DataFrame(A["E1"]["contrasts"]); rows = []
+    def row(exp, data, contrast, metric, r):
+        if r is None or "mean" not in r: return
+        rows.append(dict(experiment=exp, data=data, contrast=contrast, metric=metric, tasks=f"{r['n_tasks']} ({r['n_species']} sp.)", mean_diff=r["mean"],
+                         species_cluster_ci95=ci(r["ci95"]), wins_losses=f"{r['wins']}/{r['losses']}", verdict=r["verdict"].split(" (")[0]))
+    for sd in ["right", "left", "both"]:
+        for met in ["bacc", "ea_exact"]:
+            r = C[(C.side == sd) & (C.frac == 0.25) & (C.contrast == "interval - collapse") & (C.metric == met)].iloc[0].to_dict()
+            row("E1 re-censoring", f"train CV, {sd} 25%", "interval likelihood − collapse to exact", met, r)
+        r = C[(C.side == sd) & (C.frac == 0.25) & (C.contrast == "size_matched - drop") & (C.metric == "bacc")].iloc[0].to_dict()
+        row("E1 re-censoring", f"train CV, {sd} 25%", "size-matched subsample − drop censored", "bacc", r)
+    E2 = A["E2"]["bacc"]
+    for k in ["all - exact_only", "all - size_matched", "size_class_matched - exact_only"]: row("E2 discard control", "train CV, real censoring", k.replace(" - ", " − ").replace("_", " "), "bacc", E2[k])
+    for m in ["bacc", "ea_exact"]: row("E5 AFT scale", "train CV", "NLL-selected − bAcc-tuned scale", m, A["E5"][f"nll_selected - bacc_tuned [{m}]"])
+    for ev, lab in [("locked_test", "locked test"), ("external_temporal", "external")]:
+        R = A["rescore"][ev]
+        for m in ["aft_xgb", "abl_aft_exactified", "reg_exact_xgb"]: row("E3 constant baseline", lab, f"{m} − majority", "ea_exact", R["E3_ea_exact"][m])
+        row("E4 operating point", lab, "binary_harmonised_hier − rule (train-prevalence threshold)", "bacc", R["E4_bacc_tprev"]["binary_harmonised_hier - amrfinder_rule"])
+        row("E4 operating point", lab, "aft_hier − binary_harmonised_hier (train-prevalence threshold)", "bacc", R["E4_bacc_tprev"]["aft_hier - binary_harmonised_hier"])
+        row("E6 edition-tuned RQ3", lab, "AFT re-read − CLSI 2020 classifier (edition-tuned), under CLSI 2026", "bacc", R["E6_RQ3_t05"]["CLSI 2020 -> CLSI 2026"])
+        row("E6 edition-tuned RQ3", lab, "AFT re-read − EUCAST 2026 classifier (edition-tuned), under CLSI 2026", "bacc", R["E6_RQ3_t05"]["EUCAST 2026 -> CLSI 2026"])
+    R = A["rescore"]["locked_test"]
+    for sub, lab in [("no_twins", "locked test without genotype–antibiogram twins"), ("multi_submitter", "locked test, multi-submitter species")]:
+        for b in ["abl_aft_drop_censored", "reg_exact_xgb", "amrfinder_rule"]: row("E7 leakage sensitivity", lab, f"aft_xgb − {b}", "bacc", R[f"E7_{sub}_bacc"][f"aft_xgb - {b}"])
+    for a, lab in [("att_collapse", "collapse − interval"), ("att_exact", "exact only − interval")]:
+        for k, l2 in [("overall", "all"), ("rc>=0.5", "≥50% carriers right-censored"), ("rc<0.25", "<25% carriers right-censored")]:
+            row("E9 determinant shift", f"train, {l2}", lab, "shift (log2 dilutions)", A["E9"][a][k])
+    out(pd.DataFrame(rows), "Table7_amendment_A3")
+
 if __name__ == "__main__":
-    for f in (sys.argv[1:] or ["t1_data", "t2_methods", "t3_censoring", "t4_comparators", "t5_portability", "t6_hier", "s1_space", "s2_pertask", "s3_changes", "s4_species", "s5_submitter", "s6_cost", "s7_mechanism", "s8_posthoc"]):
+    for f in (sys.argv[1:] or ["t1_data", "t2_methods", "t3_censoring", "t4_comparators", "t5_portability", "t6_hier", "s1_space", "s2_pertask", "s3_changes", "s4_species", "s5_submitter", "s6_cost", "s7_mechanism", "s8_posthoc", "t7_a3"]):
         globals()[f]()

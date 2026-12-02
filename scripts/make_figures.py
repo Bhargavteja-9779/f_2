@@ -132,6 +132,37 @@ def figS1_mechanism():
     axs[0].set_ylabel("Δ balanced accuracy, AFT minus\ncensored-as-exact regression")
     save(fig, "FigureS1_mechanism_exploratory")
 
+def fig7_a3():
+    """Amendment A3 (TRAIN-only cross-validation): (A) controlled re-censoring, interval likelihood minus collapse-to-exact; (B) size-matched discard control;
+    (C) determinant MIC shifts: attenuation under collapse vs share of carriers right-censored. Species-cluster bootstrap 95% CIs."""
+    A3 = json.load(open("results/a3/statistics_a3.json")); C = pd.DataFrame(A3["E1"]["contrasts"])
+    fig = plt.figure(figsize=(180 * MM, 128 * MM)); gs = fig.add_gridspec(2, 2, height_ratios=[1.0, 1.0], width_ratios=[1.25, 1.0], hspace=0.62, wspace=0.42)
+    ax = fig.add_subplot(gs[0, :]); sides = ["right", "left", "both"]; fr = [0.1, 0.25, 0.4]; off = dict(bacc=-0.12, ea_exact=0.12)
+    lab = dict(bacc="balanced accuracy (CLSI 2026)", ea_exact="essential agreement on exact MICs")
+    for met, c, mk in [("bacc", PAL[0], "o"), ("ea_exact", PAL[1], "s")]:
+        for i, (sd, f) in enumerate([(a, b) for a in sides for b in fr]):
+            r = C[(C.side == sd) & (C.frac == f) & (C.contrast == "interval - collapse") & (C.metric == met)].iloc[0]
+            ax.plot([i + off[met]] * 2, r.ci95, color=c, lw=1.3); ax.plot(i + off[met], r["mean"], mk, color=c, ms=3.8, label=lab[met] if i == 0 else None)
+    ax.axhline(0, color=GREY, lw=0.6, ls="--"); ax.set_xticks(range(9), [f"{a}\n{int(b * 100)}%" for a in sides for b in fr])
+    for x in (2.5, 5.5): ax.axvline(x, color="#dddddd", lw=0.6)
+    ax.set_xlabel("Synthetic censoring: side and fraction of training MICs censored"); ax.set_ylabel("Interval likelihood minus\ncollapse-to-exact")
+    ax.legend(loc="lower left", ncol=2); ax.set_title(f"A  Controlled re-censoring ({A3['E1']['n_tasks']} tasks, {A3['E1']['n_species']} species, training-set CV)", loc="left", fontsize=7, fontweight="bold")
+    ax = fig.add_subplot(gs[1, 0]); E2 = A3["E2"]["bacc"]
+    items = [("all records − exact only", E2["all - exact_only"]), ("size-matched subsample − exact only", E2["size_matched - exact_only"]),
+             ("size- and class-matched − exact only", E2["size_class_matched - exact_only"]), ("all records − size-matched subsample", E2["all - size_matched"])]
+    for i, (l, r) in enumerate(items):
+        ax.barh(i, r["mean"], color=[PAL[0], PAL[2], PAL[2], PAL[1]][i], height=0.6); ax.plot(r["ci95"], [i, i], color=INK, lw=0.9)
+    ax.set_yticks(range(4), [l for l, _ in items]); ax.invert_yaxis(); ax.set_xlabel("Δ balanced accuracy (AFT, real censoring)")
+    sh = E2["share_of_penalty_explained_by_size"]
+    ax.set_title(f"B  Discarding censored MICs: size explains {sh['estimate']:.0%}\n    (95% CI {sh['ci95'][0]:.0%}–{sh['ci95'][1]:.0%}) of the penalty", loc="left", fontsize=7, fontweight="bold")
+    ax = fig.add_subplot(gs[1, 1]); W = pd.read_csv("results/a3/e9_family_level.csv")
+    ax.scatter(W.rc, W.att_collapse, s=7, color=PAL[1], alpha=0.65, linewidths=0, label="collapse to exact")
+    ax.scatter(W.rc, W.att_exact, s=7, color=PAL[6], alpha=0.5, linewidths=0, marker="^", label="exact records only")
+    ax.axhline(0, color=GREY, lw=0.6, ls="--"); ax.set_xlabel("Share of determinant carriers right-censored"); ax.xaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0, decimals=0))
+    ax.set_ylabel("Shift minus interval-likelihood shift\n(log2 dilutions)"); ax.legend(loc="lower left")
+    e9 = A3["E9"]; ax.set_title(f"C  Determinant MIC shifts ({e9['n_families']} families, {e9['n_tasks']} tasks)\n    ρ = {e9['att_collapse']['spearman_vs_right_censored']['rho']:.2f} (collapse)".replace("= -", "= −") + f"", loc="left", fontsize=7, fontweight="bold")
+    save(fig, "Figure7_censoring_mechanism")
+
 if __name__ == "__main__":
-    names = dict(fig1="fig1_overview", fig2="fig2_audit", fig3="fig3_censoring", fig4="fig4_features", fig5="fig5_portability", fig6="fig6_errors", figS1="figS1_mechanism")
+    names = dict(fig1="fig1_overview", fig2="fig2_audit", fig3="fig3_censoring", fig4="fig4_features", fig5="fig5_portability", fig6="fig6_errors", figS1="figS1_mechanism", fig7="fig7_a3")
     for w in (sys.argv[1:] or list(names)): globals()[names.get(w, w)]()

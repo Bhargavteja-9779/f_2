@@ -61,6 +61,35 @@ V["access"]["n_v1"] = int(log.reason.str.startswith("prereg-v1").sum())
 T = pd.read_csv("results/task_level_v2.csv"); x = T[(T.taskset == "main") & (T.edition == "CLSI 2026") & (T.eval_set == "locked_test")].pivot(index="task", columns="method", values="bacc")
 V["hdr"] = dict(aft_q1=float(x.aft_xgb.quantile(.25)), aft_q3=float(x.aft_xgb.quantile(.75)), hier_q1=float(x.aft_hier.quantile(.25)), hier_q3=float(x.aft_hier.quantile(.75)),
                 n_aft_below_075=int((x.aft_xgb < 0.75).sum()), n_hier_below_075=int((x.aft_hier < 0.75).sum()))
+# ---- amendment A3 (results/a3/statistics_a3.json); keys contain no '.' so that placeholders can address them ----
+A3 = json.load(open("results/a3/statistics_a3.json"))
+def cslug(x): return x.replace(" - ", "_vs_").replace(" ", "_").replace("->", "to").replace("[", "").replace("]", "").replace("(", "").replace(")", "").replace(".", "").replace(",", "")
+def cres(r):
+    if not r or "mean" not in r: return None
+    return dict(mean=r["mean"], median=r["median"], lo=r["ci95"][0], hi=r["ci95"][1], lo90=r["ci90"][0], hi90=r["ci90"][1], wins=r["wins"], losses=r["losses"],
+                n=r["n_tasks"], nsp=r["n_species"], verdict=r["verdict"].split(" ")[0], p=r["wilcoxon_p"])
+a3 = {"E1": {}, "E2": {}, "E5": {}, "E9": {}, "R": {}}
+for r in A3["E1"]["contrasts"]:
+    a3["E1"].setdefault(f"{r['side']}{int(round(100 * r['frac']))}", {}).setdefault(cslug(r["contrast"]), {})[r["metric"]] = cres(r)
+a3["E1"]["n_tasks"] = A3["E1"]["n_tasks"]; a3["E1"]["n_species"] = A3["E1"]["n_species"]
+a3["E1"]["dose"] = {k: dict(rho=v["spearman_rho"], p=v["p"]) for k, v in A3["E1"]["dose_response"].items()}
+for met in ["bacc", "ea_interval"]:
+    a3["E2"][met] = {cslug(k): (cres(v) if "mean" in v else dict(est=v["estimate"], lo=v["ci95"][0], hi=v["ci95"][1])) for k, v in A3["E2"][met].items()}
+a3["E2"]["median_exact_share"] = A3["E2"]["median_exact_share"]; a3["E2"]["n_tasks"] = A3["E2"]["n_tasks"]
+a3["E5"]["by_scale"] = {str(r["scale"]).replace(".", "p"): {k: v for k, v in r.items() if k != "scale"} for r in A3["E5"]["by_scale"]}
+a3["E5"]["nllsel"] = {k.split("[")[1].rstrip("]"): cres(v) for k, v in A3["E5"].items() if k.startswith("nll_selected - ")}
+a3["E5"]["tuned_counts"] = {k.replace(".", "p"): v for k, v in A3["E5"]["tuned_scale_counts"].items()}
+a3["E5"]["nll_counts"] = {k.replace(".", "p"): v for k, v in A3["E5"]["nll_selected_scale_counts"].items()}
+E9 = A3["E9"]; a3["E9"] = dict(n_families=E9["n_families"], n_tasks=E9["n_tasks"], ci_excl0=E9["interval_ci_excludes_0_share"],
+    cl_rho=E9["interval_vs_one_per_cluster"]["spearman"], cl_mad=E9["interval_vs_one_per_cluster"]["mean_abs_diff"], cl_n=E9["interval_vs_one_per_cluster"]["n"])
+for a in ["att_collapse", "att_exact"]:
+    a3["E9"][a] = dict(overall=cres(E9[a]["overall"]), rho=E9[a]["spearman_vs_right_censored"]["rho"], p=E9[a]["spearman_vs_right_censored"]["p"],
+                      low=cres(E9[a]["rc<0.25"]), mid=cres(E9[a]["0.25<=rc<0.5"]), high=cres(E9[a]["rc>=0.5"]))
+for ev, e in A3["rescore"].items():
+    a3["R"][ev] = {k: {cslug(kk): cres(vv) for kk, vv in v.items()} for k, v in e.items()}
+a3["R"]["subsets"] = dict(n_twins=A3["rescore_subsets"]["n_twins_locked"], n_locked=A3["rescore_subsets"]["n_locked"],
+                          share_twins=A3["rescore_subsets"]["n_twins_locked"] / A3["rescore_subsets"]["n_locked"], n_multi_species=len(A3["rescore_subsets"]["multi_submitter_species"]))
+V["A3"] = a3
 V["const"] = dict(py="3.13", xgb="3.4.1", skl="1.9.1", scipy="1.18.1", statsmodels="0.15.0", db="2026-10-29.1", amr_commit="bcd1d06",
                   n_boot=10000, n_boot_task=2000, seed=20261130, n_configs=12, n_folds=5, n_seeds=10, min_count=5, cores=4, margin="0.02", qc_tol="0.15", min_train=500, min_test=100, min_minority="5%", fresh_train=200, fresh_test=50, vme_limit="1.5%", me_limit="3%")
 json.dump(V, open("results/manuscript_values.json", "w"), indent=1, default=lambda o: float(o) if isinstance(o, (np.floating, np.integer)) else str(o))
