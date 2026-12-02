@@ -2635,3 +2635,7 @@ timestamp_utc,commit,task,method,sets,reason
 2026-12-02T08:11:28+00:00,139faf91075f5f875ead124280caf3f3f61d0db0,Klebsiella_pneumoniae__piperacillin-tazobactam,binary_clsi2020_ed,locked_test+external_temporal,"A3 edition-specific tuning"
 2026-12-02T08:11:29+00:00,139faf91075f5f875ead124280caf3f3f61d0db0,Escherichia_coli__gentamicin,binary_clsi2020_ed,locked_test+external_temporal,"A3 edition-specific tuning"
 2026-12-02T08:11:32+00:00,139faf91075f5f875ead124280caf3f3f61d0db0,Klebsiella_pneumoniae__gentamicin,binary_clsi2020_ed,locked_test+external_temporal,"A3 edition-specific tuning"
+2026-12-02T08:11:37+00:00,d1f415de27b5dea3348e638b15227994df4e59d3,Klebsiella_pneumoniae__amikacin,binary_clsi2020_ed,locked_test+external_temporal,"A3 edition-specific tuning"
+2026-12-02T08:11:41+00:00,d1f415de27b5dea3348e638b15227994df4e59d3,Acinetobacter_baumannii__gentamicin,binary_clsi2020_ed,locked_test+external_temporal,"A3 edition-specific tuning"
+2026-12-02T08:11:43+00:00,d1f415de27b5dea3348e638b15227994df4e59d3,Acinetobacter_baumannii__amikacin,binary_clsi2020_ed,locked_test+external_temporal,"A3 edition-specific tuning"
+2026-12-02T08:11:46+00:00,d1f415de27b5dea3348e638b15227994df4e59d3,Klebsiella_pneumoniae__tobramycin,binary_clsi2020_ed,locked_test+external_temporal,"A3 edition-specific tuning"
