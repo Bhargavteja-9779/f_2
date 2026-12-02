@@ -37,7 +37,7 @@
     "J.6_manuscript_v3",
     "E.6.6_gate_v4"
   ],
-  "next_action": "(1) Write REVIEW/response_R14..R21.md (point-by-point, citing v3 sections and A3 results) and author_claims_C.csv; fresh verifier sets statuses of R14-R21 issues (+ re-check R00-R13 open ones fixed by v3). (2) Benchmark gate v4: fresh scorer on manuscript v3 (benchmark/our_scores.csv, scripts/benchmark_compare.py -> benchmark_report_v4.md); novelty_iteration -> 2; tag novelty-v2. (3) Review cycle 2 (R22-R29: desk, novelty, stats, data, competitor, AE, rejector, integrity) on v3 via review kit (scripts/make_review_kit.py).",
+  "next_action": "Cycle-2 reviews: R22, R23, R24 complete; R25 and R26 PARTIAL (files exist, may be incomplete; R26 has no issues CSV); R27 (AE), R28 (rejector), R29 (integrity) NOT done. Responses R14-R21 (REVIEW/response_R14..R21.md, author_claims_C_part1/2.csv) NOT done. Rebuild kit (python3 scripts/make_review_kit.py), run missing reviewers/responses as fresh agents and WAIT for them in the same session (background agents die when a session ends). Then merge issues R22-R29, verifier, E.6.5 iteration 3 (gate v4 FAIL: interpretability, novelty).",
   "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
   "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
   "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -58,5 +58,5 @@
   "session_seq": 9,
   "working_branch": "claude/fervent-newton-enqf6y",
   "last_commit": "1ac3cbaee",
-  "updated_utc": "2026-12-02T15:46:33Z"
+  "updated_utc": "2026-12-02T20:52:13Z"
 }

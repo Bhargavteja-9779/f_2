@@ -1,6 +1,12 @@
 # HANDOFF (session 6 STOPPED at user request: usage limit; continue in a new account)
 
-## Session 8 (current)
+## Session 9 (stopped at user request: usage limit; continue in new account)
+- Resumed on claude/fervent-newton-enqf6y (fast-forwarded to sweet-allen, session 8).
+- Cycle-2 reviews received: R22 desk (reject/resubmit; 5 MAJOR), R23 novelty (major; 2 MAJOR), R24 statistics (reject; 1 FATAL, 4 MAJOR). R25 (data) and R26 (competitor) PARTIAL drafts committed. R27, R28, R29 and responses R14-R21 NOT done.
+- IMPORTANT: background agents die when the session ends or hits the usage limit; launch them and keep the session waiting until they finish; commit outputs as they land.
+- NEXT: rerun R25-R29 + responses R14-R21 (prompts: see workflow in session 9 log line / previous HANDOFF roles), merge issues R22-R29 into REVIEW/issues.csv, verifier, E.6.5 iteration 3.
+
+## Session 8
 - Resumed on claude/sweet-allen-i0qk80 (fast-forwarded to keen-mendel); env switched to personal env f_2; get_data OK, 17 tests, verify_state OK.
 - Session-7 background agents had produced nothing. RELAUNCHED (background, session 8): reviewers R22 desk, R23 novelty, R24 stats, R25 data, R26 competitor, R27 AE, R28 rejector, R29 integrity -> REVIEW/review_R2x.md + issues_R2x.csv; responses R14-R17 -> response_R1x.md + author_claims_C_part1.csv; R18-R21 -> author_claims_C_part2.csv. Gate v4 is DONE (FAIL 37). If the session dies: relaunch only missing outputs.
 - NEXT: commit outputs as they land; merge issues R22-R29 into REVIEW/issues.csv; concatenate author_claims_C parts; fresh verifier on R14-R21; then E.6.5 iteration 3 (interpretability, clarity, novelty) + author mode for cycle-2 issues.
