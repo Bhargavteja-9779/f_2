@@ -43,3 +43,4 @@
 - 2026-12-02T08:33:09Z session 7: C.0 resume; fast-forward claude/keen-mendel-lc6eiu to origin/claude/hopeful-meitner-t5j25s (all branches ancestors); new personal env f_2 (env_01MYwSJedBQqisS7QcfRk3t6); get_data OK, 17 tests pass, verify_state OK. Rerunning a3_rescore + a3_statistics.
 - 2026-12-02T09:17:51Z A3 re-scoring + statistics complete; results/A3_DECISION.md (E1 trade-off: interval +bAcc, -exact EA; E2 size explains 74%; E3 no MIC model beats constant on exact MICs, AFT worse externally; E6 CLSI2020 locked-only gain; E7 twins change nothing; E9 attenuation 2.8 dilutions). D11 recorded.
 - 2026-12-02T09:29:52Z manuscript v3 written and built (A3 reframing, renumbered figures/tables, disclosures); check_numbers/style_lint OK; DOCX+PDF+Supplement rebuilt.
+- 2026-12-02T09:32:00Z launched cycle-2 reviewers R22-R29 (desk, novelty, stats, data, competitor, AE, rejector, integrity) on v3 kit, fresh rubric scorer (gate v4), author-response agent R14-R21.
