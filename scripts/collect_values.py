@@ -35,12 +35,12 @@ def err(m):
     return dict(vme_no_det=e["vme_without_known_determinant"], me_with_det=e["me_with_determinant"], within1=e["error_within_1_dilution_of_breakpoint"],
                 err_plus1=bd[1]["error_rate"], err_0=bd[0]["error_rate"], err_minus2=bd[-2]["error_rate"])
 V["err"] = dict(aft=err("aft_xgb"), hier=err("aft_hier"))
-Sh = pd.read_csv("results/shap_top10_aft_hier_v2.csv"); Sh = Sh[Sh.determinant != "N:n_tokens"]
+Sh0 = pd.read_csv("results/shap_top10_aft_hier_v2.csv"); ntok = Sh0[Sh0.determinant == "N:n_tokens"]; Sh = Sh0[Sh0.determinant != "N:n_tokens"]
 share = Sh.groupby("task").apply(lambda g: (g.mean_abs_log2 * g.subclass_covers_drug).sum() / g.mean_abs_log2.sum())
 r1 = Sh[Sh["rank"] == Sh.groupby("task")["rank"].transform("min")]
 V["shap"] = dict(median_relevant_share=float(share.median()), n_tasks_below_half=int((share < 0.5).sum()), n_tasks=int(len(share)),
-                 rank1_relevant=float(r1.subclass_covers_drug.mean()), rank1_rule_hit=float((r1.determinant == "R:rule_hit").mean()))
-C = pd.read_csv("tables/TableS6_cost.csv").set_index("method"); V["cost"] = {m: {k: (None if pd.isna(v) else float(v)) for k, v in r.items()} for m, r in C.iterrows()}
+                 rank1_relevant=float(r1.subclass_covers_drug.mean()), rank1_rule_hit=float((r1.determinant == "R:rule_hit").mean()), ntok_tasks=int(ntok.task.nunique()), ntok_median_rank=float(ntok["rank"].median()))
+C = pd.read_csv("tables/TableS8_cost.csv").set_index("method"); V["cost"] = {m: {k: (None if pd.isna(v) else float(v)) for k, v in r.items()} for m, r in C.iterrows()}
 P = pd.read_csv("results/per_submitter_v2.csv"); g = P[P.method == "aft_xgb"].groupby("task").bacc.agg(["count", "min", "max"]); g = g[g["count"] >= 2]
 V["sub"] = dict(aft_min=float(P[P.method == "aft_xgb"].bacc.min()), aft_max=float(P[P.method == "aft_xgb"].bacc.max()), aft_median_range=float((g["max"] - g["min"]).median()), aft_max_range=float((g["max"] - g["min"]).max()), n_tasks_multi=int(len(g)))
 H = pd.read_csv("results/subgroup_human_v2.csv").groupby(["method", "subgroup"]).bacc.median()
@@ -90,6 +90,17 @@ for ev, e in A3["rescore"].items():
 a3["R"]["subsets"] = dict(n_twins=A3["rescore_subsets"]["n_twins_locked"], n_locked=A3["rescore_subsets"]["n_locked"],
                           share_twins=A3["rescore_subsets"]["n_twins_locked"] / A3["rescore_subsets"]["n_locked"], n_multi_species=len(A3["rescore_subsets"]["multi_submitter_species"]))
 V["A3"] = a3
+# ---- disclosures requested in review cycle 1 (platforms, per-species locked share, first A1 confirmation) ----
+pl = d.laboratory_typing_platform.fillna("unknown").str.lower()
+fam = np.select([pl.str.contains("sensitit"), pl.str.contains("vitek"), pl.str.contains("phoenix"), pl.isin(["unknown", "na", "missing"])], ["sensititre", "vitek", "phoenix", "unknown"], "other")
+sh = pd.Series(fam).value_counts(normalize=True)
+ne = s[s.split != "external_temporal"]; ls = ne.groupby("species").split.apply(lambda x: float((x == "locked_test").mean()))
+A1v = json.load(open("results/statistics_A1.json"))
+V["disc"] = dict(plat_sensititre=float(sh.get("sensititre", 0)), plat_vitek=float(sh.get("vitek", 0)), plat_phoenix=float(sh.get("phoenix", 0)), plat_unknown=float(sh.get("unknown", 0)),
+                 locked_share_min=float(ls.min()), locked_share_max=float(ls.max()), locked_share_salmonella=float(ls["Salmonella enterica"]),
+                 a1v1_h1_diff=A1v["A1H1_fresh_locked_test"]["results"][0]["mean_diff"], a1v1_h1_p=A1v["A1H1_fresh_locked_test"]["results"][0]["p_holm"],
+                 a1v1_h2reg_diff=A1v["A1H2_fresh_locked_test"]["results"][0]["mean_diff"], a1v1_h2reg_p=A1v["A1H2_fresh_locked_test"]["results"][0]["p_holm"],
+                 a1v1_h2bin_diff=A1v["A1H2_fresh_locked_test"]["results"][1]["mean_diff"], a1v1_h2bin_p=A1v["A1H2_fresh_locked_test"]["results"][1]["p_holm"])
 V["const"] = dict(py="3.13", xgb="3.4.1", skl="1.9.1", scipy="1.18.1", statsmodels="0.15.0", db="2026-10-29.1", amr_commit="bcd1d06",
                   n_boot=10000, n_boot_task=2000, seed=20261130, n_configs=12, n_folds=5, n_seeds=10, min_count=5, cores=4, margin="0.02", qc_tol="0.15", min_train=500, min_test=100, min_minority="5%", fresh_train=200, fresh_test=50, vme_limit="1.5%", me_limit="3%")
 json.dump(V, open("results/manuscript_values.json", "w"), indent=1, default=lambda o: float(o) if isinstance(o, (np.floating, np.integer)) else str(o))

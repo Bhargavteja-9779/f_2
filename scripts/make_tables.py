@@ -58,7 +58,7 @@ def t4_comparators():
     rows = []
     for evset in ["locked_test", "external_temporal"]:
         rows += comp_rows(f"RQ4_{evset}", dict(question="RQ4", eval_set=evset)) + comp_rows(f"ABL_{evset}", dict(question="ablation", eval_set=evset))
-    out(pd.DataFrame(rows), "Table4_comparators")
+    out(pd.DataFrame(rows), "Table5_comparators")
 
 def t5_portability():
     rows = []
@@ -69,7 +69,7 @@ def t5_portability():
                 rows.append(dict(question=q, eval_set=evset, scenario=r["label"], comparator=LAB[r["comparator"]], tasks=r["n_tasks"], AFT_mean=r["mean_prop"], comparator_mean=r["mean_comp"],
                                  mean_diff=r["mean_diff"], species_cluster_ci95=ci(r["mean_diff_species_ci95"]), median_diff=r["median_diff"],
                                  wins_losses_ties=f"{r['wins']}/{r['losses']}/{r['ties']}", p_holm=fp(r["p_holm"])))
-    out(pd.DataFrame(rows), "Table5_portability")
+    out(pd.DataFrame(rows), "Table6_portability")
 
 def t6_hier():
     rows = []
@@ -79,7 +79,7 @@ def t6_hier():
                 for r in comp_rows(key, dict(task_set={"main": "53 main tasks", "fresh": "15 A1 tasks"}[ts], family=q, eval_set=evset)):
                     if q.startswith("A2") and "binary_harmonised_hier" in r["comparison"] or q.startswith("A2") and "reg_exact_hier" in r["comparison"]: continue   # shown under A1
                     rows.append(r)
-    out(pd.DataFrame(rows), "Table6_hierarchical")
+    out(pd.DataFrame(rows), "Table7_hierarchical")
 
 def s1_space():
     rows = [dict(method=LAB[m], search_space="; ".join(f"{k}: {v}" for k, v in sorted(sp.items())) or "none (no tuning)") for m, (_, _, sp, _) in E.METHODS.items() if m in LAB]
@@ -120,19 +120,19 @@ def s5_submitter():
     P = pd.read_csv("results/per_submitter_v2.csv")
     g = P.groupby(["task", "method"]).bacc.agg(["count", "min", "max"]).reset_index(); g["range"] = g["max"] - g["min"]; g = g[g["count"] >= 2]
     s = g.groupby("method").agg(tasks_with_2plus_test_submitters=("task", "size"), median_within_task_range=("range", "median"), max_within_task_range=("range", "max")).reset_index()
-    s["method"] = s.method.map(LAB); out(s, "TableS5_per_submitter_spread")
+    s["method"] = s.method.map(LAB); out(s, "TableS7_per_submitter_spread")
 
 def s6_cost():
     C = pd.read_csv("results/cost_raw_v2.csv"); per_task = C.groupby(["task", "method"]).agg(tune=("tuning_seconds", "first"), fit=("fit_eval_seconds", "median")).reset_index()
     a = per_task.groupby("method").agg(tuning_s_median_per_task=("tune", "median"), fit_eval_s_median=("fit", "median")).reset_index()
     P = pd.read_csv("results/pred_cost_v2.csv").groupby("method").agg(fit_s_median=("fit_s", "median"), predict_ms_per_isolate=("predict_ms_per_isolate", "median"), model_kb=("model_bytes", lambda v: np.median(v) / 1e3), peak_python_mem_mb=("peak_python_mem_mb", "median")).reset_index()
-    x = a.merge(P, on="method", how="left"); x = x[x.method.isin(LAB)]; x["method"] = x.method.map(LAB); out(x, "TableS6_cost", floatfmt=".2f")
+    x = a.merge(P, on="method", how="left"); x = x[x.method.isin(LAB)]; x["method"] = x.method.map(LAB); out(x, "TableS8_cost", floatfmt=".2f")
 
 def s7_mechanism():
     J = json.load(open("results/mechanism_censoring_v2.json")); rows = []
     for k, v in J.items():
         ts, pair = k.split("|"); rows.append(dict(task_set=ts, pair=pair, tasks=v["n"], rho_ambiguous=v["rho_ambiguous"], p_ambiguous=fp(v["p_ambiguous"]), rho_right=v["rho_right"], p_right=fp(v["p_right"])))
-    out(pd.DataFrame(rows), "TableS7_mechanism_exploratory")
+    out(pd.DataFrame(rows), "TableS5_mechanism_exploratory")
 
 def s8_posthoc():
     P = json.load(open("results/posthoc_v2.json")); rows = []
@@ -141,7 +141,7 @@ def s8_posthoc():
             if "p_holm" in r: rows.append(dict(family=k.split("_")[0], eval_set="external_temporal" if "external" in k else "locked_test", metric="VME (standard)" if k.endswith("vme") else "balanced accuracy",
                                                comparison=f"{LAB[r['prop']]} vs {LAB[r['comparator']]}", tasks=r["n_tasks"], mean_diff=r["mean_diff"], species_cluster_ci95=ci(r["mean_diff_species_ci95"]),
                                                wins_losses_ties=f"{r['wins']}/{r['losses']}/{r['ties']}", p_holm=fp(r["p_holm"])))
-    out(pd.DataFrame(rows), "TableS8_posthoc")
+    out(pd.DataFrame(rows), "TableS6_posthoc")
 
 def t7_a3():
     """Amendment A3 summary: key contrasts with species-cluster bootstrap 95% CI and registered verdict."""
@@ -172,7 +172,7 @@ def t7_a3():
     for a, lab in [("att_collapse", "collapse − interval"), ("att_exact", "exact only − interval")]:
         for k, l2 in [("overall", "all"), ("rc>=0.5", "≥50% carriers right-censored"), ("rc<0.25", "<25% carriers right-censored")]:
             row("E9 determinant shift", f"train, {l2}", lab, "shift (log2 dilutions)", A["E9"][a][k])
-    out(pd.DataFrame(rows), "Table7_amendment_A3")
+    out(pd.DataFrame(rows), "Table4_amendment_A3")
 
 if __name__ == "__main__":
     for f in (sys.argv[1:] or ["t1_data", "t2_methods", "t3_censoring", "t4_comparators", "t5_portability", "t6_hier", "s1_space", "s2_pertask", "s3_changes", "s4_species", "s5_submitter", "s6_cost", "s7_mechanism", "s8_posthoc", "t7_a3"]):

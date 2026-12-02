@@ -79,7 +79,7 @@ def fig3_censoring():
         for comp, nm in [("reg_exact_xgb", "regression, censored as exact"), ("abl_aft_exactified", "AFT, censored collapsed to exact"), ("abl_aft_drop_censored", "AFT, censored records dropped")]:
             it += [(f"bAcc vs {nm}", _find(R, comp), PAL[0]), (f"EA (interval) vs {nm}", _find(E, comp, "ea_interval"), PAL[2]), (f"EA (exact MICs) vs {nm}", _find(E, comp, "ea_exact"), PAL[1])]
         _forest(ax, it, t, "Mean paired difference, AFT minus comparator (species-cluster bootstrap 95% CI)")
-    save(fig, "Figure3_censoring")
+    save(fig, "Figure4_censoring")
 
 def fig4_features():
     fig, axs = plt.subplots(1, 2, figsize=(180 * MM, 62 * MM), gridspec_kw=dict(wspace=1.55))
@@ -91,14 +91,14 @@ def fig4_features():
           ("hier.: vs regression, as exact", _find(A1, "reg_exact_hier"), PAL[1]), ("hier.: vs linear interval", _find(C, "linear_interval_hier"), PAL[1]),
           ("hier.: vs binary CLSI 2026", _find(A1, "binary_harmonised_hier"), PAL[1]), ("hier.: vs logistic regression", _find(C, "logistic_hier"), PAL[1])]
     _forest(axs[1], it, "B  AFT minus other learners,\n    matched features", "Δ balanced accuracy", (-0.06, 0.08)); axs[1].set_xticks([-0.05, 0, 0.05])
-    save(fig, "Figure4_features_vs_learners")
+    save(fig, "Figure5_features_vs_learners")
 
 def fig5_portability():
     fig, ax = plt.subplots(figsize=(120 * MM, 50 * MM)); it = []
     for r in S2["RQ3_locked_test"]["results"]: it.append((f"{r['label'].replace('->', '→')}: vs classifier left on source", r, PAL[1]))
     for r in S2["RQ3ref_locked_test"]["results"]: it.append((f"{r['label'].replace(' retrained', '')}: vs classifier retrained", r, PAL[0]))
     _forest(ax, it, "Re-thresholded AFT MIC predictions vs binary classifiers (locked test)", "Δ balanced accuracy, AFT minus classifier")
-    save(fig, "Figure5_portability")
+    save(fig, "Figure6_portability")
 
 def fig6_errors():
     fig, axs = plt.subplots(1, 3, figsize=(180 * MM, 62 * MM), gridspec_kw=dict(wspace=0.55, width_ratios=[1.1, 1, 0.9]))
@@ -119,7 +119,7 @@ def fig6_errors():
     sh = Sh.groupby("task").apply(lambda g: (g.mean_abs_log2 * g.subclass_covers_drug).sum() / g.mean_abs_log2.sum())
     ax.hist(sh, bins=np.linspace(0, 1, 11), color=PAL[0], edgecolor="white"); ax.axvline(sh.median(), color=PAL[1], lw=1.2)
     ax.set_xlabel("Share of top-10 |SHAP| on\ndrug-relevant determinants (AFT-hier)"); ax.set_ylabel("Tasks (n)"); ax.set_title("C", loc="left", fontweight="bold")
-    save(fig, "Figure6_errors_and_determinants")
+    save(fig, "Figure7_errors_and_determinants")
 
 def figS1_mechanism():
     R = pd.read_csv("results/mechanism_censoring_v2.csv"); J = json.load(open("results/mechanism_censoring_v2.json"))
@@ -161,7 +161,7 @@ def fig7_a3():
     ax.axhline(0, color=GREY, lw=0.6, ls="--"); ax.set_xlabel("Share of determinant carriers right-censored"); ax.xaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0, decimals=0))
     ax.set_ylabel("Shift minus interval-likelihood shift\n(log2 dilutions)"); ax.legend(loc="lower left")
     e9 = A3["E9"]; ax.set_title(f"C  Determinant MIC shifts ({e9['n_families']} families, {e9['n_tasks']} tasks)\n    ρ = {e9['att_collapse']['spearman_vs_right_censored']['rho']:.2f} (collapse)".replace("= -", "= −") + f"", loc="left", fontsize=7, fontweight="bold")
-    save(fig, "Figure7_censoring_mechanism")
+    save(fig, "Figure3_censoring_mechanism")
 
 if __name__ == "__main__":
     names = dict(fig1="fig1_overview", fig2="fig2_audit", fig3="fig3_censoring", fig4="fig4_features", fig5="fig5_portability", fig6="fig6_errors", figS1="figS1_mechanism", fig7="fig7_a3")

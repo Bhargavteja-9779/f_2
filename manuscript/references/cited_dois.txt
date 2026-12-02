@@ -31,3 +31,7 @@
 10.1128/AAC.05777-11 # van de Kassteele 2012 (censored MIC statistics)
 10.1371/journal.pone.0220427 # Zhang 2020 (latent class mixture with censorship)
 10.1128/JCM.01934-17 # Humphries 2018 (AST evaluation criteria)
+10.3389/fmicb.2016.01887 # Pesesky 2016 (rules vs ML, gram-negative WGS)
+10.1093/jac/dkaa257 # Mahfouz 2020 (rule databases, bAcc/VME/ME)
+10.1371/journal.pcbi.1007511 # Kim 2020 VAMPr (NCBI antibiograms, gene-family features)
+10.1016/s0009-9236(03)90441-3 # Hammel 2003 (censored vs standard regression of MIC; meeting abstract)

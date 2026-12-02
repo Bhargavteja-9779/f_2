@@ -38,8 +38,13 @@
    ]
   ],
   [
-   "tables/Table4_comparators.csv",
-   "Table 4. RQ4 comparators and ablations (balanced accuracy, CLSI 2026). Columns as in Table 3.",
+   "tables/Table4_amendment_A3.csv",
+   "Table 4. Amendment A3: controlled re-censoring (E1), size-matched discard control (E2), AFT scale (E5), constant predictor on exact MICs (E3), training-prevalence operating point (E4), edition-specific tuning for portability (E6), leakage sensitivity (E7) and determinant MIC shifts (E9). E1, E2, E5 and E9 use training-set cross-validation only; the others re-score stored test-set predictions (E6: new release evaluation). Mean paired difference over tasks (or determinant families for E9), species-cluster bootstrap 95% CI (10,000 resamples), wins/losses, and the registered verdict: supported = CI excludes 0; equivalent = 90% CI within ±0.02 bAcc / ±0.05 EA / ±0.25 dilutions; otherwise inconclusive.",
+   null
+  ],
+  [
+   "tables/Table5_comparators.csv",
+   "Table 5. RQ4 comparators and ablations (balanced accuracy, CLSI 2026). Columns as in Table 3; species-cluster bootstrap intervals are the primary inference (amendment A3), Holm p secondary.",
    [
     "eval_set",
     "question",
@@ -53,8 +58,8 @@
    ]
   ],
   [
-   "tables/Table5_portability.csv",
-   "Table 5. RQ3 breakpoint portability: AFT re-thresholded under the target edition versus classifiers trained on the source edition (preregistered family) and retrained for the target edition (descriptive).",
+   "tables/Table6_portability.csv",
+   "Table 6. RQ3 breakpoint portability: AFT re-thresholded under the target edition versus classifiers trained on the source edition (preregistered family) and retrained for the target edition (descriptive).",
    [
     "eval_set",
     "question",
@@ -69,8 +74,8 @@
    ]
   ],
   [
-   "tables/Table6_hierarchical.csv",
-   "Table 6. Amendment A1 (hierarchical features) on the 53 main tasks and the 15 A1 tasks, with the A2 learner controls (descriptive). Columns as in Table 3.",
+   "tables/Table7_hierarchical.csv",
+   "Table 7. Amendment A1 (hierarchical features) on the 53 main tasks and the 15 A1 tasks, with the A2 learner controls (descriptive). Columns as in Table 3; species-cluster bootstrap intervals are the primary inference (amendment A3), Holm p secondary.",
    [
     "task_set",
     "eval_set",
@@ -106,23 +111,23 @@
    null
   ],
   [
-   "tables/TableS5_per_submitter_spread.csv",
-   "Supplementary Table S5. Spread of balanced accuracy across held-out submitter groups within tasks.",
+   "tables/TableS5_mechanism_exploratory.csv",
+   "Supplementary Table S5. Exploratory correlation between censoring and the AFT gain over censored-as-exact regression.",
    null
   ],
   [
-   "tables/TableS6_cost.csv",
-   "Supplementary Table S6. Computational cost on a 4-core CPU: tuning and fit-and-evaluate time per task (all tasks), fit time, prediction time per isolate, serialised model size and peak Python memory (5 tasks).",
+   "tables/TableS6_posthoc.csv",
+   "Supplementary Table S6. Post hoc comparisons from stored predictions: hierarchical versus allele-level features within each learner (PH1) and hierarchical learners versus the AMRFinderPlus rule (PH2).",
    null
   ],
   [
-   "tables/TableS7_mechanism_exploratory.csv",
-   "Supplementary Table S7. Exploratory correlation between censoring and the AFT gain over censored-as-exact regression.",
+   "tables/TableS7_per_submitter_spread.csv",
+   "Supplementary Table S7. Spread of balanced accuracy across held-out submitter groups within tasks.",
    null
   ],
   [
-   "tables/TableS8_posthoc.csv",
-   "Supplementary Table S8. Post hoc comparisons from stored predictions: hierarchical versus allele-level features within each learner (PH1) and hierarchical learners versus the AMRFinderPlus rule (PH2).",
+   "tables/TableS8_cost.csv",
+   "Supplementary Table S8. Computational cost on a 4-core CPU: tuning and fit-and-evaluate time per task (all tasks), fit time, prediction time per isolate, serialised model size and peak Python memory (5 tasks).",
    null
   ]
  ]

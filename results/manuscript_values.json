@@ -14615,7 +14615,9 @@
   "n_tasks_below_half": 17,
   "n_tasks": 53,
   "rank1_relevant": 0.7169811320754716,
-  "rank1_rule_hit": 0.32075471698113206
+  "rank1_rule_hit": 0.32075471698113206,
+  "ntok_tasks": 45,
+  "ntok_median_rank": 4.0
  },
  "cost": {
   "AFT, censored records dropped": {
@@ -21318,6 +21320,21 @@
     "n_multi_species": 5
    }
   }
+ },
+ "disc": {
+  "plat_sensititre": 0.4638150731643116,
+  "plat_vitek": 0.11537826487514806,
+  "plat_phoenix": 0.10844111559123704,
+  "plat_unknown": 0.3058016965984278,
+  "locked_share_min": 0.21148325358851675,
+  "locked_share_max": 0.39828022255943346,
+  "locked_share_salmonella": 0.39828022255943346,
+  "a1v1_h1_diff": 0.031170615597513152,
+  "a1v1_h1_p": 0.05535888671875,
+  "a1v1_h2reg_diff": 0.05121547510214516,
+  "a1v1_h2reg_p": 0.0052490234375,
+  "a1v1_h2bin_diff": -0.003949303582759237,
+  "a1v1_h2bin_p": 0.22089889066779878
  },
  "const": {
   "py": "3.13",

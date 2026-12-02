@@ -22,6 +22,8 @@ Feldgarden, M., Brover, V., Gonzalez-Escalona, N., Frye, J.G., Haendiges, J., Ha
 
 Gerada, A., Zhong, Y., Harper, N., Velluva, A., Reza, N., Dubey, V., et al. (2026). Prediction of antimicrobial minimum inhibitory concentration from bacterial genomes using a scalable and interpretable machine learning approach. npj Antimicrobials and Resistance 4, 51. doi: 10.1038/s44259-026-00217-4
 
+Hammel, J., Bhavnani, S., Ambrose, P., Forrest, A., Jones, R., and Piedmonte, M. (2003). Comparison of censored regression (CR) vs standard regression (SR) analyses for modeling relationships between minimum inhibitory concentrations (MIC) and patient‐ and institution‐specific variables. Clinical Pharmacology &amp; Therapeutics 73. doi: 10.1016/s0009-9236(03)90441-3
+
 Hicks, A.L., Wheeler, N., Sánchez-Busó, L., Rakeman, J.L., Harris, S.R., and Grad, Y.H. (2019). Evaluation of parameters affecting performance and reliability of machine learning-based antibiotic susceptibility testing from whole genome sequencing data. PLOS Computational Biology 15, e1007349. doi: 10.1371/journal.pcbi.1007349
 
 Holt, K.E., Berends, M.S., Chindelevitch, L., Couto, N., Duncan, D.B., Dyson, Z.A., et al. (2026). A call for sharing phenotypic antimicrobial susceptibility data alongside bacterial genome sequence data in public archives. npj Antimicrobials and Resistance. doi: 10.1038/s44259-026-00278-5
@@ -32,9 +34,13 @@ Humphries, R.M., Ambler, J., Mitchell, S.L., Castanheira, M., Dingle, T., Hindle
 
 Kahlmeter, G., and Turnidge, J. (2023). Wild-type distributions of minimum inhibitory concentrations and epidemiological cut-off values—laboratory and clinical utility. Clinical Microbiology Reviews 36, e00100-22. doi: 10.1128/cmr.00100-22
 
+Kim, J., Greenberg, D.E., Pifer, R., Jiang, S., Xiao, G., Shelburne, S.A., et al. (2020). VAMPr: VAriant Mapping and Prediction of antibiotic resistance via explainable features and machine learning. PLOS Computational Biology 16, e1007511. doi: 10.1371/journal.pcbi.1007511
+
 Kim, J.I., Maguire, F., Tsang, K.K., Gouliouris, T., Peacock, S.J., McAllister, T.A., et al. (2022). Machine Learning for Antimicrobial Resistance Prediction: Current Practice, Limitations, and Clinical Perspective. Clinical Microbiology Reviews 35, e00179-21. doi: 10.1128/cmr.00179-21
 
 Lipworth, S., Chau, K., Oakley, S., Barrett, L., Crook, D., Peto, T., et al. (2025). Estimating the association of antimicrobial resistance genes with minimum inhibitory concentration in Escherichia coli: an observational study. The Lancet Microbe 6, 101183. doi: 10.1016/j.lanmic.2025.101183
+
+Mahfouz, N., Ferreira, I., Beisken, S., von Haeseler, A., and Posch, A.E. (2020). Large-scale assessment of antimicrobial resistance marker databases for genetic phenotype prediction: a systematic review. Journal of Antimicrobial Chemotherapy 75, 3099-3108. doi: 10.1093/jac/dkaa257
 
 McDermott, P.F., Tyson, G.H., Kabera, C., Chen, Y., Li, C., Folster, J.P., et al. (2016). Whole-Genome Sequencing for Detecting Antimicrobial Resistance in Nontyphoidal Salmonella. Antimicrobial Agents and Chemotherapy 60, 5515-5520. doi: 10.1128/AAC.01030-16
 
@@ -43,6 +49,8 @@ Michael, A., Kelman, T., and Pitesky, M. (2020). Overview of Quantitative Method
 Nguyen, M., Brettin, T., Long, S.W., Musser, J.M., Olsen, R.J., Olson, R., et al. (2018). Developing an in silico minimum inhibitory concentration panel test for Klebsiella pneumoniae. Scientific Reports 8, 421. doi: 10.1038/s41598-017-18972-w
 
 Nguyen, M., Long, S.W., McDermott, P.F., Olsen, R.J., Olson, R., Stevens, R.L., et al. (2019). Using Machine Learning To Predict Antimicrobial MICs and Associated Genomic Features for Nontyphoidal Salmonella. Journal of Clinical Microbiology 57, e01260-18. doi: 10.1128/JCM.01260-18
+
+Pesesky, M.W., Hussain, T., Wallace, M., Patel, S., Andleeb, S., Burnham, C.A.D., et al. (2016). Evaluation of Machine Learning and Rules-Based Approaches for Predicting Antimicrobial Resistance Profiles in Gram-negative Bacilli from Whole Genome Sequence Data. Frontiers in Microbiology 7. doi: 10.3389/fmicb.2016.01887
 
 Sallam, M. (2025). Breakpoint drift: a hidden confounder in antimicrobial resistance surveillance?. Frontiers in Microbiology 16, 1674968. doi: 10.3389/fmicb.2025.1674968
 
