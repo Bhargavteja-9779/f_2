@@ -2673,3 +2673,4 @@ timestamp_utc,commit,task,method,sets,reason
 2026-12-02T08:14:57+00:00,7d9031d59e024cd0572a3f7e6916c81ac704d845,Klebsiella_pneumoniae__levofloxacin,binary_eucast2026_ed,locked_test+external_temporal,"A3 edition-specific tuning"
 2026-12-02T08:15:03+00:00,7d9031d59e024cd0572a3f7e6916c81ac704d845,Staphylococcus_aureus__clindamycin,binary_eucast2026_ed,locked_test+external_temporal,"A3 edition-specific tuning"
 2026-12-02T08:15:24+00:00,767dee486af8238a45fd8e490bcde346ea4d6011,all_main_tasks,all_v2_methods,locked_test+external_temporal,"A3 re-scoring (stored predictions, no refit)"
+2026-12-02T08:33:29+00:00,98fcebf724dcb256bd6a04e97c6271af9014057a,all_main_tasks,all_v2_methods,locked_test+external_temporal,"A3 re-scoring (stored predictions, no refit)"
