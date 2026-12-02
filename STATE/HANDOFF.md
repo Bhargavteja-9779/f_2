@@ -1,9 +1,12 @@
-# HANDOFF (end of session 5, stopped at user request: usage limit)
-## Done this session
-- C.0 resume; new personal env f_2 (hosts: ftp.ncbi.nlm.nih.gov, eutils.ncbi.nlm.nih.gov, api.crossref.org, doi.org, api.openalex.org, zenodo.org). In a NEW ACCOUNT this environment will not exist: recreate it with those hosts before get_data.py (NCBI FTP is blocked otherwise).
-- R07-R13 responses verified complete (author_claims_B.csv, 94 rows); issues.csv round labels normalised.
-- Review cycle 1 on manuscript v2: R14, R15 (session 4), R16, R17, R19, R20, R21 received (REVIEW/review_R*.md + issues_R*.csv). R18 (competitor) COMPLETE: major revision, 5 MAJOR 5 MODERATE 5 MINOR; its training-CV control scripts in REVIEW/r18_controls/. Key: binary classifiers scored at untuned 0.5 threshold; train-derived threshold flips AFT-vs-CLSI2026 non-inferiority and hierarchical classifier beats rule by +0.028; AFT sigma fixed (drives exact-EA penalty); tuning-draw noise ~ effect sizes.
-- DECISIONS D6 draft: iteration-2 upgrade candidates with prior-art check (CRyPTIC 2023 Nat Commun 10.1038/s41467-023-44325-5 must be cited).
+# HANDOFF (session 6, in progress)
+## Session 6 so far
+- C.0: fast-forwarded claude/hopeful-meitner-t5j25s to jolly-faraday (all branches ancestors). New personal env "f_2" created in this account (NCBI FTP, eutils, crossref, doi, openalex, zenodo). get_data OK, 17 tests, quick mode, verify_state OK.
+- R14-R21 issues merged (307 total). Fresh verifiers set R00-R13 statuses (REVIEW/verifier_A.csv, verifier_B.csv): open FATAL 4, MAJOR 66, MODERATE 81.
+- Amendment A3 registered (commit 2559ffafd) BEFORE any A3 run. Scripts: scripts/a3_traincv.py (E1/E2/E5, train CV only), a3_determinants.py (E9), a3_rescore.py (E3/E4/E7 re-scoring, 1 logged access), a3_statistics.py (species-cluster primary inference + TOST). E6 = binary_clsi2020_ed / binary_eucast2026_ed in experiment.py, release run on RQ3 tasks (log results/release_A3_e6.log).
+- Running at time of writing: E1/E2/E5 -> E9 -> E6 (chained), re-scoring. All resumable (one CSV per task in results/a3/<part>/; run_all DONE markers). If killed: rerun the same commands (see Makefile-style lines in LOG). After E6: rerun scripts/a3_rescore.py (it picks up new methods; logs one more access), then scripts/a3_statistics.py.
+- Early E1 (17 tasks): under synthetic censoring the AFT interval likelihood has WORSE exact EA than collapse-to-exact (-0.05 to -0.13, species CI excludes 0) — likely the fixed bAcc-tuned AFT scale (E5 shows exact EA falls steeply with scale). Report honestly; E9 (determinant shifts) shows collapse strongly attenuates shifts of right-censored determinants (E. coli cipro gyrA 6.0 vs 2.1 dilutions).
+## Next actions
+1. Finish A3 runs and statistics; write results/A3_DECISION.md. 2. Deviation D11 if the E4 rule-ME-matched VME contrast is not done (needs training OOF predictions). 3. Manuscript v3 + Supplement (D5-D11, A3), fix verifier-open text items (stale DOCX/PDF, "about a fifth", n_tokens SHAP disclosure, AI-simulated review wording, Figure 1 "8 groups", uncited Fig1/TS2/TS4), responses R14-R21, benchmark gate v4 by fresh scorer, review cycle 2.
 ## Consensus of cycle-1 reviewers (drives A3)
 - Inference must be clustered by species (7 species, 53 dependent tasks); species-cluster CIs include zero for most effects (R16-1, R17-4, R19, R20).
 - Drop-censored effect partly a sample-size artefact: add size-matched random-subsample control (R17-1); outcome-selected training set (R19).
