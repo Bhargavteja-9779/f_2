@@ -1,4 +1,6 @@
-# HANDOFF (end of session 4, stopped at user request: usage limit)
+# HANDOFF (session 5, in progress)
+## Running
+- Reviewers R16-R21 launched as fresh background agents (outputs REVIEW/review_R16..R21.md + issues_R16..R21.csv). If the session died, check which files exist and relaunch the missing ones.
 ## Done
 - Phases 0-6; reviews R00-R13 on v1 (174 issues, all status 'open' pending verifier).
 - Amendment A2 corrected re-run complete; v2 secondary + post hoc analyses; v2 tables/figures; manuscript v2 rewritten, rendered, DOCX/PDF + Supplementary; `make analysis`, `make paper`; strict check_numbers 0; style_lint OK; 33/33 refs verified; tests 17 pass.
@@ -7,7 +9,7 @@
 - E.6 gate v3 (fresh scorer on v2): FAIL — interpretability 2 (< ref median 3.5), novelty 3 (< q75 3.25); total 36 vs ref median 31 (benchmark/benchmark_report_v3.md). E.6.5 iteration 2 required.
 - Review cycle 1 on v2 (J.5): R14 (desk) and R15 (novelty) reports + issues CSVs received; R16-R21 NOT done (stopped).
 ## Next actions
-1. Verify/complete R07-R13 responses (author_claims_B.csv one row per issue).
+1. DONE (session 5): R07-R13 responses complete.
 2. Rebuild kit (`python3 scripts/make_review_kit.py`) and run reviewers R16 (statistician), R17 (data/generalisation), R18 (competitor), R19 (AE), R20 (final rejector), R21 (integrity) — each a fresh agent reading REVIEW/kit/README.md rules; outputs REVIEW/review_R<nn>.md + issues_R<nn>.csv.
 3. Merge R14-R21 issues into REVIEW/issues.csv; fresh verifier sets statuses using author_claims_A/B.csv.
 4. E.6.5 iteration 2 upgrades (register as amendment A3 BEFORE running): candidates — independent external cohort (BV-BRC), ResFinder/PointFinder baselines, mechanism-level interpretability (determinant effect sizes vs published MIC shifts; lineage-confounding test of SHAP), CLSI2020/EUCAST classifiers tuned on their own edition, cefoxitin rule keys.
