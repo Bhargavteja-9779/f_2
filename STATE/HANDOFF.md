@@ -1,22 +1,23 @@
-# HANDOFF (session 5, in progress)
-## Running
-- Reviewers R16-R21 launched as fresh background agents (outputs REVIEW/review_R16..R21.md + issues_R16..R21.csv). If the session died, check which files exist and relaunch the missing ones.
-## Done
-- Phases 0-6; reviews R00-R13 on v1 (174 issues, all status 'open' pending verifier).
-- Amendment A2 corrected re-run complete; v2 secondary + post hoc analyses; v2 tables/figures; manuscript v2 rewritten, rendered, DOCX/PDF + Supplementary; `make analysis`, `make paper`; strict check_numbers 0; style_lint OK; 33/33 refs verified; tests 17 pass.
-- Author responses: REVIEW/response_R00..R06.md + author_claims_A.csv (43 fixed, 11 limitation, 26 open) — complete.
-- Author responses R07..R13 + author_claims_B.csv: written by an agent that was STOPPED at session end — check completeness before use.
-- E.6 gate v3 (fresh scorer on v2): FAIL — interpretability 2 (< ref median 3.5), novelty 3 (< q75 3.25); total 36 vs ref median 31 (benchmark/benchmark_report_v3.md). E.6.5 iteration 2 required.
-- Review cycle 1 on v2 (J.5): R14 (desk) and R15 (novelty) reports + issues CSVs received; R16-R21 NOT done (stopped).
+# HANDOFF (end of session 5, stopped at user request: usage limit)
+## Done this session
+- C.0 resume; new personal env f_2 (hosts: ftp.ncbi.nlm.nih.gov, eutils.ncbi.nlm.nih.gov, api.crossref.org, doi.org, api.openalex.org, zenodo.org). In a NEW ACCOUNT this environment will not exist: recreate it with those hosts before get_data.py (NCBI FTP is blocked otherwise).
+- R07-R13 responses verified complete (author_claims_B.csv, 94 rows); issues.csv round labels normalised.
+- Review cycle 1 on manuscript v2: R14, R15 (session 4), R16, R17, R19, R20, R21 received (REVIEW/review_R*.md + issues_R*.csv). R18 (competitor) partial/possibly incomplete — relaunch if needed.
+- DECISIONS D6 draft: iteration-2 upgrade candidates with prior-art check (CRyPTIC 2023 Nat Commun 10.1038/s41467-023-44325-5 must be cited).
+## Consensus of cycle-1 reviewers (drives A3)
+- Inference must be clustered by species (7 species, 53 dependent tasks); species-cluster CIs include zero for most effects (R16-1, R17-4, R19, R20).
+- Drop-censored effect partly a sample-size artefact: add size-matched random-subsample control (R17-1); outcome-selected training set (R19).
+- Interval-likelihood models worse than constant training-mode predictor on exact MICs: add constant baseline and report (R19, R20).
+- Leakage: 13% locked-test isolates are genotype+antibiogram twins of training isolates across submitters (R17-2); single-submitter test sides for 5/7 species (R17-3); Salmonella locked test 40% not "a fifth" (R19, R20).
+- RQ3 confounded: classifiers tuned on CLSI 2026 only (R20) -> edition-specific tuning.
+- Hierarchical features test-informed; registered A1 confirmation failed and untouched A1 run unreported (R16-5, R20, R21-1, R21-2) -> report honestly, label exploratory.
+- Rule baseline is own drug-key mapping, fires on marR_S3N (R19); 22% MICs from Vitek/Phoenix undisclosed (R19); multiclass ignores EUCAST R breakpoint (R20).
+- Methods wording "independent review rounds" must say AI-simulated; deviations D5-D10 missing from Supplementary PDF; back-matter placeholders contradictory (R14-1, R21-3/5/7).
+- Re-censoring / simulation study of EA requested (R19) = upgrade U2.
 ## Next actions
-1. DONE (session 5): R07-R13 responses complete.
-2. Rebuild kit (`python3 scripts/make_review_kit.py`) and run reviewers R16 (statistician), R17 (data/generalisation), R18 (competitor), R19 (AE), R20 (final rejector), R21 (integrity) — each a fresh agent reading REVIEW/kit/README.md rules; outputs REVIEW/review_R<nn>.md + issues_R<nn>.csv.
-3. Merge R14-R21 issues into REVIEW/issues.csv; fresh verifier sets statuses using author_claims_A/B.csv.
-4. E.6.5 iteration 2 upgrades (register as amendment A3 BEFORE running): candidates — independent external cohort (BV-BRC), ResFinder/PointFinder baselines, mechanism-level interpretability (determinant effect sizes vs published MIC shifts; lineage-confounding test of SHAP), CLSI2020/EUCAST classifiers tuned on their own edition, cefoxitin rule keys.
+1. R18: check/relaunch. 2. Merge R14-R21 issues into REVIEW/issues.csv; fresh verifier sets statuses (R00-R13 via author_claims_A/B.csv). 3. Register amendment A3 in experiments/PREREGISTRATION.md BEFORE running: U2 re-censoring experiment, U1 determinant MIC-shift under censoring treatments with SNP-cluster adjustment, species-cluster primary inference, size-matched control, constant baseline, twin-aware leakage sensitivity, edition-specific tuning; all on training/validation unless a release run is registered. 4. Implement, run, manuscript v3, responses R14-R21, rerun gate (benchmark_report_v4), next review cycle.
 ## Known problems
-- Needs cloud environment f_2 (env_01VDp8qLLv4wkA9f2n427CgW (session 5): ftp.ncbi.nlm.nih.gov, eutils, api.crossref.org, doi.org, api.openalex.org, zenodo.org). In a new account this environment will not exist: recreate it with those hosts.
-- One subagent (benchmark scorer) was stopped by an API safeguard flag ("biology-adjacent"); scores it delivered are recorded as v3.
 - api.datacite.org unreachable (OSF DOIs unverifiable).
-- Open issues from responses: classifiers all tuned on CLSI 2026 bAcc; cefoxitin rule counts ESBLs; no power analysis; no ECOFF analysis; Salmonella gentamicin/cefoxitin/amox-clav tasks undiscussed; data/interim not shipped (make_splits.py).
+- A benchmark-scorer subagent was once stopped by an API safeguard flag; keep agent prompts strictly computational.
 ## HUMAN BLOCKERS
 - None blocking the loop. Human placeholders (authors, affiliations, CRediT, funding, repo URL/Zenodo DOI, exact AI model version + verification sentence) — manuscript/AUTHOR_VERIFICATION_CHECKLIST.md.

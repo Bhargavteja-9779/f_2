@@ -24,7 +24,7 @@
     "J.4_manuscript_v2",
     "J.3_responses_R00-R13"
   ],
-  "next_action": "(1) Collect R16-R21 reviews (launched session 5 as fresh agents; if missing, relaunch with REVIEW/kit rules). (2) Merge R14-R21 issues into REVIEW/issues.csv; fresh verifier sets statuses of R00-R13 issues from author_claims_A/B.csv. (3) E.6.5 novelty iteration 2: register amendment A3 before running (gate v3 FAIL: interpretability 2<3.5, novelty 3<3.25).",
+  "next_action": "(1) R18 files present but may be partial (agent stopped at session end): check completeness; if incomplete relaunch R18 (competitor) with REVIEW/kit rules. (2) Merge issues_R14..R21.csv into REVIEW/issues.csv; fresh verifier sets statuses of R00-R13 issues from author_claims_A/B.csv. (3) E.6.5 iteration 2 / amendment A3 (see DECISIONS D6 + HANDOFF): species-cluster primary inference, re-censoring experiment, size-matched drop-censored control, cross-split genotype-twin leakage fix, edition-specific tuning, constant-predictor baseline, then manuscript v3.",
   "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
   "topic": "Censored MICs in public genome-phenotype data: retaining vs modelling censored MICs (interval-censored AFT vs collapse-to-exact vs dropping), features vs learners, corrected rule baseline, breakpoint portability; multi-laboratory benchmark on NCBI data",
   "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -45,5 +45,5 @@
   "session_seq": 5,
   "working_branch": "claude/jolly-faraday-5ra159",
   "last_commit": "1ac3cbaee",
-  "updated_utc": "2026-12-02T04:56:38Z"
+  "updated_utc": "2026-12-02T05:12:14Z"
 }
