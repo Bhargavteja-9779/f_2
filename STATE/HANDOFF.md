@@ -1,4 +1,10 @@
-# HANDOFF (session 6, in progress)
+# HANDOFF (session 6 STOPPED at user request: usage limit; continue in a new account)
+## Status at stop
+- DONE: A3 E1, E2, E5, E9 (results/a3/*, statistics in results/a3/statistics_a3.json for these), E6 release run (44 units, logged).
+- NOT DONE: re-scoring E3/E4/E7 incl. E6 methods was killed mid-run -> rerun `python3 scripts/a3_rescore.py && python3 scripts/a3_statistics.py` (~45 min on 4 CPUs).
+- NEW ACCOUNT: create a personal cloud env allowing ftp.ncbi.nlm.nih.gov, eutils.ncbi.nlm.nih.gov, api.crossref.org, doi.org, api.openalex.org, zenodo.org before scripts/get_data.py.
+- Key A3 results: E1 interval likelihood vs collapse under right/both censoring: bAcc +0.06..+0.11 (species CI excl. 0) but exact EA -0.04..-0.13; E2 74% (64-86%) of discard penalty explained by size, residual +0.055 bAcc; E5 exact EA falls with AFT scale, NLL-selected scale worse on all metrics; E9 collapse attenuates determinant shifts by 2.8 dilutions (3.6 when >=50% carriers right-censored; rho -0.42).
+
 ## Session 6 so far
 - C.0: fast-forwarded claude/hopeful-meitner-t5j25s to jolly-faraday (all branches ancestors). New personal env "f_2" created in this account (NCBI FTP, eutils, crossref, doi, openalex, zenodo). get_data OK, 17 tests, quick mode, verify_state OK.
 - R14-R21 issues merged (307 total). Fresh verifiers set R00-R13 statuses (REVIEW/verifier_A.csv, verifier_B.csv): open FATAL 4, MAJOR 66, MODERATE 81.
