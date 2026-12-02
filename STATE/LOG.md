@@ -44,3 +44,4 @@
 - 2026-12-02T09:17:51Z A3 re-scoring + statistics complete; results/A3_DECISION.md (E1 trade-off: interval +bAcc, -exact EA; E2 size explains 74%; E3 no MIC model beats constant on exact MICs, AFT worse externally; E6 CLSI2020 locked-only gain; E7 twins change nothing; E9 attenuation 2.8 dilutions). D11 recorded.
 - 2026-12-02T09:29:52Z manuscript v3 written and built (A3 reframing, renumbered figures/tables, disclosures); check_numbers/style_lint OK; DOCX+PDF+Supplement rebuilt.
 - 2026-12-02T09:32:00Z launched cycle-2 reviewers R22-R29 (desk, novelty, stats, data, competitor, AE, rejector, integrity) on v3 kit, fresh rubric scorer (gate v4), author-response agent R14-R21.
+- 2026-12-02T09:33:05Z gate v4 (fresh scorer on v3): FAIL, total 37 (v3 36); interpretability 3 < median 3.5, novelty 3 < q75. Diagnosis appended to benchmark_report_v4.md.

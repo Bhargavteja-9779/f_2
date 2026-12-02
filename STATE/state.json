@@ -34,7 +34,8 @@
     "A3.rescore_E3_E4_E6_E7",
     "A3.statistics",
     "A3.decision",
-    "J.6_manuscript_v3"
+    "J.6_manuscript_v3",
+    "E.6.6_gate_v4"
   ],
   "next_action": "(1) Write REVIEW/response_R14..R21.md (point-by-point, citing v3 sections and A3 results) and author_claims_C.csv; fresh verifier sets statuses of R14-R21 issues (+ re-check R00-R13 open ones fixed by v3). (2) Benchmark gate v4: fresh scorer on manuscript v3 (benchmark/our_scores.csv, scripts/benchmark_compare.py -> benchmark_report_v4.md); novelty_iteration -> 2; tag novelty-v2. (3) Review cycle 2 (R22-R29: desk, novelty, stats, data, competitor, AE, rejector, integrity) on v3 via review kit (scripts/make_review_kit.py).",
   "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
@@ -49,13 +50,13 @@
   "open_fatal": 4,
   "open_major": 66,
   "open_moderate": 81,
-  "novelty_iteration": 1,
-  "benchmark_score": 36,
+  "novelty_iteration": 2,
+  "benchmark_score": 37,
   "benchmark_gate_passed": false,
   "consecutive_minor_only_rounds": 0,
   "stall_counter": 0,
   "session_seq": 7,
   "working_branch": "claude/keen-mendel-lc6eiu",
   "last_commit": "1ac3cbaee",
-  "updated_utc": "2026-12-02T09:29:52Z"
+  "updated_utc": "2026-12-02T09:33:05Z"
 }
