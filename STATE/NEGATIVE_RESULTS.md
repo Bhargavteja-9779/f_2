@@ -17,3 +17,5 @@
 - AFT exact-only EA is much worse than censored-as-exact regression (-0.15).
 - Hierarchical features (A1) do not beat the hierarchical comparators; fresh-task confirmation fails (aft_hier -0.032 vs binary_harmonised_hier).
 - Corrected AMRFinderPlus rule baseline is numerically better than aft_xgb (-0.015, n.s.).
+- 2026-12-02 (A3/E1, E3, E5): The interval likelihood does NOT improve exact-MIC point prediction. Under controlled re-censoring it is worse than collapse-to-exact on exact EA in 8/9 scenarios; on real exact MICs no MIC model reliably beats a training-mode constant, and AFT/linear-interval models are worse than it on the external temporal set (-0.16 exact EA). Partly due to the AFT scale (E5). See results/A3_DECISION.md.
+- 2026-12-02 (A3/E6): Edition-specific tuning does not establish general breakpoint portability: CLSI 2020 -> 2026 gain only on the locked test (11 tasks, 4 species), not confirmed externally; EUCAST scenarios inconclusive.
