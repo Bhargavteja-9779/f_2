@@ -1,0 +1,1 @@
+Salmonella_enterica__gentamicin binary_clsi2020_ed seed=4 seconds=1.2 tuning_seconds=28.8

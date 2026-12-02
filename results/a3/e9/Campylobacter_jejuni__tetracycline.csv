@@ -1,0 +1,4 @@
+task,species,drug,family,treatment,shift,ci_lo,ci_hi,n_boot,shift_one_per_cluster,estimable,n_carriers,n_carriers_used,share_carriers_right_censored,share_carriers_left_censored,share_noncarriers_right_censored,n_records,n_submitters
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,tet(O),interval,8.650013442106076,8.571176699129929,8.694662636241782,200,8.508280380695236,True,873,873,0.4284077892325315,0.0,0.0018099547511312218,1978,6
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,tet(O),collapse,8.524962673960195,8.417816061697167,8.573686549299069,199,8.339676066563085,True,873,873,0.4284077892325315,0.0,0.0018099547511312218,1978,6
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,tet(O),exact_only,7.879052988043314,7.725552599779867,7.9290124324874816,199,7.643892205866498,True,873,499,0.4284077892325315,0.0,0.0018099547511312218,1481,5

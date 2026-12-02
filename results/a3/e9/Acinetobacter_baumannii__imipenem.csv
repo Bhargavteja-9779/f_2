@@ -1,0 +1,4 @@
+task,species,drug,family,treatment,shift,ci_lo,ci_hi,n_boot,shift_one_per_cluster,estimable,n_carriers,n_carriers_used,share_carriers_right_censored,share_carriers_left_censored,share_noncarriers_right_censored,n_records,n_submitters
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,blaOXA,interval,4.366014426805317,2.443924308070081,4.5764511144105375,191,5.107965658620158,True,182,182,0.7197802197802198,0.027472527472527472,0.034358047016274866,735,4
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,blaOXA,collapse,2.740363375550374,2.052378190388762,2.802471712616695,183,2.091078339060359,True,182,182,0.7197802197802198,0.027472527472527472,0.034358047016274866,735,4
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,blaOXA,exact_only,1.4143974828419974,1.147563603674186,1.8155012348181925,169,,True,182,46,0.7197802197802198,0.027472527472527472,0.034358047016274866,248,3

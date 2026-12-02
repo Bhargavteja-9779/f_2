@@ -1,0 +1,3 @@
+task,species,drug,family,treatment,shift,ci_lo,ci_hi,n_boot,shift_one_per_cluster,estimable,n_carriers,n_carriers_used,share_carriers_right_censored,share_carriers_left_censored,share_noncarriers_right_censored,n_records,n_submitters
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,aac(6')-Ie/aph(2'')-Ia,interval,13.39663664826401,6.11725350755378,24.287538266387422,194,9.43800509532126,True,42,42,0.5238095238095238,0.16666666666666666,0.02850877192982456,498,9
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,aac(6')-Ie/aph(2'')-Ia,collapse,3.1030387211220805,2.0678561544437306,3.6246568047959475,199,3.7892313136214715,True,42,42,0.5238095238095238,0.16666666666666666,0.02850877192982456,498,9

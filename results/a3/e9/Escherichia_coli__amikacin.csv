@@ -1,0 +1,4 @@
+task,species,drug,family,treatment,shift,ci_lo,ci_hi,n_boot,shift_one_per_cluster,estimable,n_carriers,n_carriers_used,share_carriers_right_censored,share_carriers_left_censored,share_noncarriers_right_censored,n_records,n_submitters
+Escherichia_coli__amikacin,Escherichia coli,amikacin,aac(6')-Ib-cr,interval,3.2489790992482868,2.5334433721055407,3.5198639650168055,200,4.059642704651597,True,206,206,0.043689320388349516,0.3786407766990291,0.0005546311702717693,3812,17
+Escherichia_coli__amikacin,Escherichia coli,amikacin,aac(6')-Ib-cr,collapse,0.9288179044094134,0.27957821665381377,1.4676220210389166,200,0.8612829955671677,True,206,206,0.043689320388349516,0.3786407766990291,0.0005546311702717693,3812,17
+Escherichia_coli__amikacin,Escherichia coli,amikacin,aac(6')-Ib-cr,exact_only,0.44382091386287204,-0.8827721288627929,0.5949177098724838,186,0.7032619944196304,True,206,119,0.043689320388349516,0.3786407766990291,0.0005546311702717693,171,13

@@ -1,0 +1,4 @@
+task,species,drug,family,treatment,shift,ci_lo,ci_hi,n_boot,shift_one_per_cluster,estimable,n_carriers,n_carriers_used,share_carriers_right_censored,share_carriers_left_censored,share_noncarriers_right_censored,n_records,n_submitters
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,tet(O),interval,9.047197102025617,8.226691429837881,9.443849633701962,191,9.031339165854593,True,503,503,0.8389662027833003,0.0,0.009671179883945842,1020,4
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,tet(O),collapse,8.057555834997997,7.118138522165228,8.342384578615702,183,8.106498115372084,True,503,503,0.8389662027833003,0.0,0.009671179883945842,1020,4
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,tet(O),exact_only,5.972256687140665,5.40707201611009,7.167246052577797,192,6.368476907291177,True,503,81,0.8389662027833003,0.0,0.009671179883945842,587,4

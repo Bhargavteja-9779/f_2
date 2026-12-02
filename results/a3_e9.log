@@ -1,0 +1,61 @@
+Escherichia_coli__tetracycline 6 families
+Escherichia_coli__gentamicin 5 families
+Escherichia_coli__trimethoprim-sulfamethoxazole 9 families
+Escherichia_coli__ampicillin 9 families
+/usr/local/lib/python3.13/site-packages/scipy/stats/_continuous_distns.py:363: RuntimeWarning: overflow encountered in square
+  return np.exp(-x**2/2.0) / _norm_pdf_C
+Escherichia_coli__amoxicillin-clavulanic_acid 5 families
+/usr/local/lib/python3.13/site-packages/scipy/stats/_continuous_distns.py:363: RuntimeWarning: overflow encountered in square
+  return np.exp(-x**2/2.0) / _norm_pdf_C
+Escherichia_coli__ceftriaxone 5 families
+Escherichia_coli__ciprofloxacin 7 families
+Salmonella_enterica__ampicillin 5 families
+Salmonella_enterica__gentamicin 6 families
+Salmonella_enterica__amoxicillin-clavulanic_acid 2 families
+Salmonella_enterica__ceftriaxone 2 families
+Salmonella_enterica__tetracycline 4 families
+Escherichia_coli__chloramphenicol 4 families
+Salmonella_enterica__cefoxitin 2 families
+Escherichia_coli__amikacin 1 families
+Escherichia_coli__cefoxitin 5 families
+Escherichia_coli__piperacillin-tazobactam 4 families
+Escherichia_coli__cefazolin 4 families
+Escherichia_coli__tobramycin 1 families
+Escherichia_coli__ceftazidime 5 families
+Escherichia_coli__cefepime 5 families
+Campylobacter_jejuni__ciprofloxacin 1 families
+Escherichia_coli__aztreonam 4 families
+/usr/local/lib/python3.13/site-packages/scipy/stats/_continuous_distns.py:363: RuntimeWarning: overflow encountered in square
+  return np.exp(-x**2/2.0) / _norm_pdf_C
+Campylobacter_jejuni__tetracycline 1 families
+Escherichia_coli__levofloxacin 7 families
+Campylobacter_coli__ciprofloxacin 1 families
+Campylobacter_coli__erythromycin 2 families
+Klebsiella_pneumoniae__ceftazidime 8 families
+Klebsiella_pneumoniae__ceftriaxone 8 families
+Campylobacter_coli__tetracycline 1 families
+/usr/local/lib/python3.13/site-packages/scipy/stats/_continuous_distns.py:363: RuntimeWarning: overflow encountered in square
+  return np.exp(-x**2/2.0) / _norm_pdf_C
+Acinetobacter_baumannii__ciprofloxacin 2 families
+Klebsiella_pneumoniae__piperacillin-tazobactam 8 families
+Escherichia_coli__doxycycline 3 families
+Klebsiella_pneumoniae__meropenem 4 families
+Acinetobacter_baumannii__imipenem 1 families
+Klebsiella_pneumoniae__amikacin 4 families
+Klebsiella_pneumoniae__gentamicin 8 families
+Acinetobacter_baumannii__gentamicin 5 families
+Acinetobacter_baumannii__ampicillin-sulbactam 2 families
+Escherichia_coli__cefpodoxime 3 families
+Acinetobacter_baumannii__amikacin 2 families
+Klebsiella_pneumoniae__ciprofloxacin 5 families
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole 4 families
+Klebsiella_pneumoniae__ertapenem 4 families
+Klebsiella_pneumoniae__tobramycin 4 families
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid 7 families
+Klebsiella_pneumoniae__tetracycline 2 families
+Klebsiella_pneumoniae__levofloxacin 5 families
+Klebsiella_pneumoniae__imipenem 4 families
+Klebsiella_pneumoniae__cefepime 7 families
+Escherichia_coli__cefotaxime 4 families
+Staphylococcus_aureus__gentamicin 1 families
+Staphylococcus_aureus__clindamycin 3 families

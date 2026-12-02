@@ -1,0 +1,4 @@
+task,species,drug,family,treatment,shift,ci_lo,ci_hi,n_boot,shift_one_per_cluster,estimable,n_carriers,n_carriers_used,share_carriers_right_censored,share_carriers_left_censored,share_noncarriers_right_censored,n_records,n_submitters
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,gyrA,interval,6.84023224135204,6.560753530927612,7.041161197278814,200,6.95063420232195,True,414,414,0.0,0.0,0.0,1979,6
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,gyrA,collapse,6.84048266214863,6.559885857170755,7.042990431079299,199,6.949547433625174,True,414,414,0.0,0.0,0.0,1979,6
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,gyrA,exact_only,6.837427863392328,6.5407449256898795,7.060033020839726,199,6.944342729567177,True,414,414,0.0,0.0,0.0,1977,6

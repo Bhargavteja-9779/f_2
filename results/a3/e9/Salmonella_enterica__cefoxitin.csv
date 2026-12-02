@@ -1,0 +1,7 @@
+task,species,drug,family,treatment,shift,ci_lo,ci_hi,n_boot,shift_one_per_cluster,estimable,n_carriers,n_carriers_used,share_carriers_right_censored,share_carriers_left_censored,share_noncarriers_right_censored,n_records,n_submitters
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,blaCMY,interval,4.067261577220162,3.8608020138317114,4.261390489323918,200,3.8451827057702137,True,744,744,0.543010752688172,0.0,0.0011813349084465446,5823,14
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,blaCTX-M,interval,0.6271336856290143,0.45073876172492244,0.7873462131887973,200,1.028400255831602,True,54,54,0.0,0.0,0.07106950944704454,5823,14
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,blaCMY,collapse,3.973203728621411,3.6176062928638113,4.128157563669324,200,3.719111348668511,True,744,744,0.543010752688172,0.0,0.0011813349084465446,5823,14
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,blaCTX-M,collapse,0.6262290461852532,0.4399956293985276,0.8285412593558531,200,1.0232977376518395,True,54,54,0.0,0.0,0.07106950944704454,5823,14
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,blaCMY,exact_only,3.331922109473437,3.2605826021209467,3.4219891022150364,200,3.080424756765497,True,744,340,0.543010752688172,0.0,0.0011813349084465446,5407,13
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,blaCTX-M,exact_only,0.6361708664065244,0.4618417180322174,0.8155143781151819,200,1.0207414558379633,True,54,54,0.0,0.0,0.07106950944704454,5407,13

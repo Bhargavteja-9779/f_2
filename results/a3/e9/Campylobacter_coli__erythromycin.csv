@@ -1,0 +1,7 @@
+task,species,drug,family,treatment,shift,ci_lo,ci_hi,n_boot,shift_one_per_cluster,estimable,n_carriers,n_carriers_used,share_carriers_right_censored,share_carriers_left_censored,share_noncarriers_right_censored,n_records,n_submitters
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,23S,interval,7.7116728876117255,7.324140943646915,8.048748042945196,191,7.78461046703036,True,52,52,0.8846153846153846,0.0,0.0,1020,4
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,rplV,interval,-0.10071731381393804,-0.2889392008712893,-0.08778880388074063,191,0.0630659561460075,True,89,89,0.15730337078651685,0.0,0.034371643394199784,1020,4
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,23S,collapse,7.086918408457733,6.826169309257237,7.3847024612718455,183,7.244569620055894,True,52,52,0.8846153846153846,0.0,0.0,1020,4
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,rplV,collapse,-0.09482871853469668,-0.27716056156473484,-0.08949522227801184,183,0.05744693882875275,True,89,89,0.15730337078651685,0.0,0.034371643394199784,1020,4
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,23S,exact_only,5.198734385968624,4.587847744633498,5.50499509215504,192,4.9124237197635745,True,52,6,0.8846153846153846,0.0,0.0,974,4
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,rplV,exact_only,-0.18549573269239122,-0.43626858180381595,-0.15024074904565954,192,0.0384369307458567,True,89,75,0.15730337078651685,0.0,0.034371643394199784,974,4
