@@ -1,6 +1,6 @@
 {
   "phase": "P7_review",
-  "step": "J.6_manuscript_v3",
+  "step": "J.7_responses_R14-R21_and_gate_v4",
   "status": "in_progress",
   "completed_steps": [
     "C.1",
@@ -33,11 +33,12 @@
     "A3.E6_release",
     "A3.rescore_E3_E4_E6_E7",
     "A3.statistics",
-    "A3.decision"
+    "A3.decision",
+    "J.6_manuscript_v3"
   ],
-  "next_action": "Manuscript v3 from results/A3_DECISION.md: (a) add A3 values to scripts/collect_values.py + A3 table/figure (E1 trade-off, E2 size share, E3 constant baseline, E9 attenuation) in make_tables/make_figures; (b) rewrite title/abstract/results/discussion per A3_DECISION 'Consequence'; primary inference = species-cluster CI; (c) fix verifier-open text items (R12-2 test-access count from log, R12-4 learning curve disclosure, stale DOCX/PDF, 'about a fifth', n_tokens SHAP, AI-simulated review wording, Figure 1 '8 groups', uncited Fig1/TS2/TS4); Supplement D5-D11 + A3; make paper; then responses R14-R21, benchmark gate v4 (fresh scorer), review cycle 2.",
+  "next_action": "(1) Write REVIEW/response_R14..R21.md (point-by-point, citing v3 sections and A3 results) and author_claims_C.csv; fresh verifier sets statuses of R14-R21 issues (+ re-check R00-R13 open ones fixed by v3). (2) Benchmark gate v4: fresh scorer on manuscript v3 (benchmark/our_scores.csv, scripts/benchmark_compare.py -> benchmark_report_v4.md); novelty_iteration -> 2; tag novelty-v2. (3) Review cycle 2 (R22-R29: desk, novelty, stats, data, competitor, AE, rejector, integrity) on v3 via review kit (scripts/make_review_kit.py).",
   "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
-  "topic": "Censored MICs in public genome-phenotype data: retaining vs modelling censored MICs (interval-censored AFT vs collapse-to-exact vs dropping), features vs learners, corrected rule baseline, breakpoint portability; multi-laboratory benchmark on NCBI data",
+  "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
   "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
   "datasets": [
     "NCBI BioSample antibiograms (antibiogram[filter], 43,544 records)",
@@ -56,5 +57,5 @@
   "session_seq": 7,
   "working_branch": "claude/keen-mendel-lc6eiu",
   "last_commit": "1ac3cbaee",
-  "updated_utc": "2026-12-02T09:17:51Z"
+  "updated_utc": "2026-12-02T09:29:52Z"
 }

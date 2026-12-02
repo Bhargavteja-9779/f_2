@@ -21360,6 +21360,20 @@
   "fresh_train": 200,
   "fresh_test": 50,
   "vme_limit": "1.5%",
-  "me_limit": "3%"
+  "me_limit": "3%",
+  "thr": "0.5",
+  "ci90": "90%",
+  "margin_ea": "0.05",
+  "e1_min_exact": 200,
+  "e1_fracs": "0.1, 0.25 or 0.4",
+  "f10": "10%",
+  "f25": "25%",
+  "f40": "40%",
+  "sigmas": "{0.25, 0.5, 1, 1.5, 2}",
+  "sig_lo": "0.5",
+  "sig_hi": "2",
+  "e9_min_carriers": 20,
+  "e9_boot": 200,
+  "multisub_share": "10%"
  }
 }

@@ -1,5 +1,5 @@
 const fs=require('fs'); const d=require('docx');
-const {Document,Packer,Paragraph,TextRun,HeadingLevel,Table,TableRow,TableCell,WidthType,AlignmentType,BorderStyle,ShadingType}=d;
+const {Document,Packer,Paragraph,TextRun,HeadingLevel,Table,TableRow,TableCell,WidthType,AlignmentType,BorderStyle,ShadingType,ImageRun}=d;
 const R="/home/user/f_2/";
 const matter=JSON.parse(fs.readFileSync(R+"manuscript/build/matter.json"));
 const md=fs.readFileSync(R+"manuscript/rendered/manuscript.md","utf8");
@@ -69,6 +69,11 @@ TABLES.main.forEach(([p,t,c])=>csvTable(p,t,c).forEach(x=>tabs.push(x)));
 // figure legends
 children.push(new Paragraph({heading:HeadingLevel.HEADING_1,pageBreakBefore:true,children:[new TextRun("Figure Legends")]}));
 for(const [k,v] of Object.entries(matter.captions)) if(!k.startsWith("Figure S")) children.push(new Paragraph({spacing:{after:120},alignment:AlignmentType.JUSTIFIED,children:[new TextRun(v)]}));
+// figures embedded for review (one per page, 6.5 in wide); originals are supplied as separate TIFF files
+const figfiles=fs.readdirSync(R+"figures").filter(f=>/^Figure\d_.*\.png$/.test(f)).sort();
+for(const f of figfiles){ const buf=fs.readFileSync(R+"figures/"+f); const w=buf.readUInt32BE(16), h=buf.readUInt32BE(20); let W=624, H=Math.round(W*h/w); if(H>820){W=Math.round(W*820/H);H=820;}
+  children.push(new Paragraph({pageBreakBefore:true,children:[new TextRun({text:f.replace(/_.*$/,"").replace("Figure","Figure "),bold:true})]}));
+  children.push(new Paragraph({children:[new ImageRun({type:"png",data:buf,transformation:{width:W,height:H}})]})); }
 
 const doc=new Document({creator:"autonomous research agent",title:TITLE,
   styles:{default:{

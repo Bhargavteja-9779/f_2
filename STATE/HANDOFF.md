@@ -3,7 +3,8 @@
 ## Session 7 (current)
 - Resumed on claude/keen-mendel-lc6eiu; env f_2 (env_01MYwSJedBQqisS7QcfRk3t6) rebuilt.
 - DONE: a3_rescore + a3_statistics (results/a3/statistics_a3.json), results/A3_DECISION.md, Deviation D11 (E4 rule-ME-matched VME not run; 3 re-scoring access rows).
-- NEXT: manuscript v3 (see state.json next_action), then responses R14-R21, gate v4, review cycle 2.
+- DONE: manuscript v3 (manuscript/source/manuscript_v2.md kept; v3 = manuscript.md): new title, A3-centred results (3.2 size control, 3.3 re-censoring trade-off + E5 + constant baseline, 3.4 determinant shifts, 3.5 operating points, 3.6 edition tuning, 3.7 failed A1 confirmation incl. untouched v1 numbers, 3.8 twins/multi-submitter + n_tokens disclosure); Figure 3 = A3 figure, Table 4 = A3 table, figures/tables renumbered in citation order; species-cluster CI primary; AI-simulated review wording; access counts from log; learning-curve disclosure; platforms; locked share 21-40%; new verified refs. make paper passes (check_numbers 0, style_lint OK; similarity flags only the CLSI org name). DOCX now embeds figures.
+- NEXT: responses R14-R21 + verifier, gate v4 (fresh scorer), review cycle 2 (see state.json).
 ## Status at stop
 - DONE: A3 E1, E2, E5, E9 (results/a3/*, statistics in results/a3/statistics_a3.json for these), E6 release run (44 units, logged).
 - NOT DONE: re-scoring E3/E4/E7 incl. E6 methods was killed mid-run -> rerun `python3 scripts/a3_rescore.py && python3 scripts/a3_statistics.py` (~45 min on 4 CPUs).

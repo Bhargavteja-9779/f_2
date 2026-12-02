@@ -24,7 +24,7 @@
   ],
   [
    "tables/Table3_censoring.csv",
-   "Table 3. RQ2: AFT model with interval-censored likelihood versus alternative handling of censored MICs. Mean and median paired differences over tasks (AFT minus comparator), species-cluster bootstrap 95% CI of the mean, wins/losses/ties, Holm-adjusted Wilcoxon p within the preregistered family.",
+   "Table 3. RQ2: AFT model with interval-censored likelihood versus alternative handling of censored MICs. Mean and median paired differences over tasks (AFT minus comparator), species-cluster bootstrap 95% CI of the mean, wins/losses/ties, Holm-adjusted Wilcoxon p within the registered family.",
    [
     "eval_set",
     "metric",
@@ -59,7 +59,7 @@
   ],
   [
    "tables/Table6_portability.csv",
-   "Table 6. RQ3 breakpoint portability: AFT re-thresholded under the target edition versus classifiers trained on the source edition (preregistered family) and retrained for the target edition (descriptive).",
+   "Table 6. RQ3 breakpoint portability: AFT re-thresholded under the target edition versus classifiers trained on the source edition (registered family) and retrained for the target edition (descriptive).",
    [
     "eval_set",
     "question",

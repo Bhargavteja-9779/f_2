@@ -102,6 +102,8 @@ V["disc"] = dict(plat_sensititre=float(sh.get("sensititre", 0)), plat_vitek=floa
                  a1v1_h2reg_diff=A1v["A1H2_fresh_locked_test"]["results"][0]["mean_diff"], a1v1_h2reg_p=A1v["A1H2_fresh_locked_test"]["results"][0]["p_holm"],
                  a1v1_h2bin_diff=A1v["A1H2_fresh_locked_test"]["results"][1]["mean_diff"], a1v1_h2bin_p=A1v["A1H2_fresh_locked_test"]["results"][1]["p_holm"])
 V["const"] = dict(py="3.13", xgb="3.4.1", skl="1.9.1", scipy="1.18.1", statsmodels="0.15.0", db="2026-10-29.1", amr_commit="bcd1d06",
-                  n_boot=10000, n_boot_task=2000, seed=20261130, n_configs=12, n_folds=5, n_seeds=10, min_count=5, cores=4, margin="0.02", qc_tol="0.15", min_train=500, min_test=100, min_minority="5%", fresh_train=200, fresh_test=50, vme_limit="1.5%", me_limit="3%")
+                  n_boot=10000, n_boot_task=2000, seed=20261130, n_configs=12, n_folds=5, n_seeds=10, min_count=5, cores=4, margin="0.02", qc_tol="0.15", min_train=500, min_test=100, min_minority="5%", fresh_train=200, fresh_test=50, vme_limit="1.5%", me_limit="3%",
+                  thr="0.5", ci90="90%", margin_ea="0.05", e1_min_exact=200, e1_fracs="0.1, 0.25 or 0.4", f10="10%", f25="25%", f40="40%", sigmas="{0.25, 0.5, 1, 1.5, 2}", sig_lo="0.5", sig_hi="2",
+                  e9_min_carriers=20, e9_boot=200, multisub_share="10%")  # A3 protocol constants (experiments/PREREGISTRATION.md, amendment A3)
 json.dump(V, open("results/manuscript_values.json", "w"), indent=1, default=lambda o: float(o) if isinstance(o, (np.floating, np.integer)) else str(o))
 print("keys:", list(V))
