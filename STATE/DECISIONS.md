@@ -58,3 +58,14 @@ Decision: keep the project (section 10 failure clause not triggered: RQ2 met on 
   24. Accelerated-failure-time models for censored MICs: a multi-species evaluation on public data (acronym-free but method-led)
   25. Genome-based MIC prediction under panel censoring and breakpoint revisions (descriptive)
 - Running title: "Censored MICs in genome-based susceptibility prediction".
+
+## 2026-12-02 (session 5) — D6 draft: E.6.5 novelty iteration 2 candidates (gate v3 FAIL: interpretability 2 < median 3.5; novelty 3 < q75 3.25)
+Diagnosis: reference papers that beat us on interpretability report mechanism-level effects (which determinants shift MIC, by how much); ours reports SHAP rankings only. Novelty is "benchmark with negative method result".
+Candidates (all on training/validation data only, no test access unless a release run is registered):
+- U1 Determinant MIC-shift estimation under three censoring treatments (drop / collapse-to-exact / interval likelihood), linear interval regression per species–drug with submitter and SNP-cluster adjustment; compare shifts to published expected effects. Prior art: CRyPTIC 2023 (Nat Commun, 10.1038/s41467-023-44325-5) does interval regression with cluster random effects for M. tuberculosis mutations, but does not compare censoring treatments or multi-panel limits. Kept (must cite CRyPTIC).
+- U2 Controlled re-censoring experiment: take exactly-measured training MICs, impose synthetic panel limits at varying positions/fractions, retrain each learner; explains when interval likelihood should and should not help (mechanism for the null bAcc result). Prior art search: no hits for controlled re-censoring of genome-MIC data. Kept.
+- U3 Lineage-confounding test of feature attributions (SHAP/effects with vs without SNP-cluster adjustment). Kept as part of U1.
+- U4 Independent external cohort (BV-BRC). Needs network host bvbrc.org and overlap de-duplication with NCBI; feasibility to check.
+- U5 Edition-specific tuning of classifiers (CLSI 2020/EUCAST) — fairness fix demanded by reviewers; not a novelty upgrade but required.
+- U6 ResFinder/PointFinder rule baseline — needs assemblies or name mapping; low priority.
+Final choice deferred until R16-R21 reviews are in; register as PREREGISTRATION amendment A3 before running.
