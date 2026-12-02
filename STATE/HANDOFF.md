@@ -12,7 +12,7 @@
 3. Merge R14-R21 issues into REVIEW/issues.csv; fresh verifier sets statuses using author_claims_A/B.csv.
 4. E.6.5 iteration 2 upgrades (register as amendment A3 BEFORE running): candidates — independent external cohort (BV-BRC), ResFinder/PointFinder baselines, mechanism-level interpretability (determinant effect sizes vs published MIC shifts; lineage-confounding test of SHAP), CLSI2020/EUCAST classifiers tuned on their own edition, cefoxitin rule keys.
 ## Known problems
-- Needs cloud environment f_2 (env_01CjGVictxjoXTa5sazrmBQ2: ftp.ncbi.nlm.nih.gov, eutils, api.crossref.org, doi.org, api.openalex.org, zenodo.org). In a new account this environment will not exist: recreate it with those hosts.
+- Needs cloud environment f_2 (env_01VDp8qLLv4wkA9f2n427CgW (session 5): ftp.ncbi.nlm.nih.gov, eutils, api.crossref.org, doi.org, api.openalex.org, zenodo.org). In a new account this environment will not exist: recreate it with those hosts.
 - One subagent (benchmark scorer) was stopped by an API safeguard flag ("biology-adjacent"); scores it delivered are recorded as v3.
 - api.datacite.org unreachable (OSF DOIs unverifiable).
 - Open issues from responses: classifiers all tuned on CLSI 2026 bAcc; cefoxitin rule counts ESBLs; no power analysis; no ECOFF analysis; Salmonella gentamicin/cefoxitin/amox-clav tasks undiscussed; data/interim not shipped (make_splits.py).
