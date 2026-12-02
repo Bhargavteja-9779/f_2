@@ -1,20 +1,20 @@
-# HANDOFF
+# HANDOFF (end of session 4, stopped at user request: usage limit)
 ## Done
-- Phases 0-6 done (journal Frontiers in Microbiology, section Antimicrobials, Resistance and Chemotherapy; data frozen; prereg-v1; v1 + A1 runs).
-- Review rounds R00-R13 on manuscript v1; 174 issues in REVIEW/issues.csv (all still 'open' until verifier pass).
-- Amendment A2 corrected re-run COMPLETE (results/runs_v2; statistics_v2.json; posthoc_v2.json labelled post hoc).
-- Manuscript v2 written and rendered (manuscript/source/manuscript.md -> rendered; Final_Manuscript.docx/.pdf; Supplementary_Material.docx/.pdf). Reframed: retaining censored MICs matters; interval likelihood no bAcc gain; EA definition reverses ranking; features > learners; corrected rule hard to beat; RQ3 n.s.
-- One-command regeneration: `make analysis` (from committed per-seed results) and `make paper`.
-- check_numbers (strict, marked render) 0 unmatched; style_lint OK; similarity OK; 33/33 refs verified; tests 17 pass; verify_state OK.
-## Running
-- Author-response subagents writing REVIEW/response_R00..R13.md and REVIEW/author_claims_A.csv / _B.csv (if absent after a restart: redo this step).
-## Next three actions
-1. Fresh verifier subagent: check each author claim against files; set status closed/open in REVIEW/issues.csv (author may not close own issues).
-2. Re-run E.6 benchmark gate on v2 with a fresh scorer (benchmark/our_scores.csv, scripts/benchmark_compare.py -> benchmark_report_v3.md).
-3. New full review cycle on v2 (R0, R2, R3, R5, R7, R10, R11, R12; "previous reviewers were too lenient"), fix, loop (J.5).
+- Phases 0-6; reviews R00-R13 on v1 (174 issues, all status 'open' pending verifier).
+- Amendment A2 corrected re-run complete; v2 secondary + post hoc analyses; v2 tables/figures; manuscript v2 rewritten, rendered, DOCX/PDF + Supplementary; `make analysis`, `make paper`; strict check_numbers 0; style_lint OK; 33/33 refs verified; tests 17 pass.
+- Author responses: REVIEW/response_R00..R06.md + author_claims_A.csv (43 fixed, 11 limitation, 26 open) — complete.
+- Author responses R07..R13 + author_claims_B.csv: written by an agent that was STOPPED at session end — check completeness before use.
+- E.6 gate v3 (fresh scorer on v2): FAIL — interpretability 2 (< ref median 3.5), novelty 3 (< q75 3.25); total 36 vs ref median 31 (benchmark/benchmark_report_v3.md). E.6.5 iteration 2 required.
+- Review cycle 1 on v2 (J.5): R14 (desk) and R15 (novelty) reports + issues CSVs received; R16-R21 NOT done (stopped).
+## Next actions
+1. Verify/complete R07-R13 responses (author_claims_B.csv one row per issue).
+2. Rebuild kit (`python3 scripts/make_review_kit.py`) and run reviewers R16 (statistician), R17 (data/generalisation), R18 (competitor), R19 (AE), R20 (final rejector), R21 (integrity) — each a fresh agent reading REVIEW/kit/README.md rules; outputs REVIEW/review_R<nn>.md + issues_R<nn>.csv.
+3. Merge R14-R21 issues into REVIEW/issues.csv; fresh verifier sets statuses using author_claims_A/B.csv.
+4. E.6.5 iteration 2 upgrades (register as amendment A3 BEFORE running): candidates — independent external cohort (BV-BRC), ResFinder/PointFinder baselines, mechanism-level interpretability (determinant effect sizes vs published MIC shifts; lineage-confounding test of SHAP), CLSI2020/EUCAST classifiers tuned on their own edition, cefoxitin rule keys.
 ## Known problems
-- Session needs cloud environment f_2 (env_01CjGVictxjoXTa5sazrmBQ2; allows ftp.ncbi.nlm.nih.gov, eutils, api.crossref.org, doi.org, api.openalex.org, zenodo.org). Default environment blocks NCBI FTP.
-- api.datacite.org not reachable: OSF DOIs cannot be verified (Paidisetty 2026 citation dropped for this reason).
-- Figure captions in matter.json contain a few hand-typed structural counts (task numbers, acceptance limits); check against tables before submission.
+- Needs cloud environment f_2 (env_01CjGVictxjoXTa5sazrmBQ2: ftp.ncbi.nlm.nih.gov, eutils, api.crossref.org, doi.org, api.openalex.org, zenodo.org). In a new account this environment will not exist: recreate it with those hosts.
+- One subagent (benchmark scorer) was stopped by an API safeguard flag ("biology-adjacent"); scores it delivered are recorded as v3.
+- api.datacite.org unreachable (OSF DOIs unverifiable).
+- Open issues from responses: classifiers all tuned on CLSI 2026 bAcc; cefoxitin rule counts ESBLs; no power analysis; no ECOFF analysis; Salmonella gentamicin/cefoxitin/amox-clav tasks undiscussed; data/interim not shipped (make_splits.py).
 ## HUMAN BLOCKERS
-- None blocking the loop. Human-only placeholders (authors, affiliations, CRediT, funding, repository URL/Zenodo DOI, exact AI model version and author verification sentence in the Generative AI statement) must be filled by the human authors before submission (manuscript/AUTHOR_VERIFICATION_CHECKLIST.md).
+- None blocking the loop. Human placeholders (authors, affiliations, CRediT, funding, repo URL/Zenodo DOI, exact AI model version + verification sentence) — manuscript/AUTHOR_VERIFICATION_CHECKLIST.md.

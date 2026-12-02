@@ -23,7 +23,7 @@
     "J.3_A2_rerun",
     "J.4_manuscript_v2"
   ],
-  "next_action": "Collect review cycle 1 (R14-R21) and author responses; verifier pass on issues; then E.6.5 novelty iteration 2 targeting interpretability (2 vs ref median 3.5) and novelty (3 vs q75 3.25): candidate upgrades = mechanism-level interpretability (determinant effect sizes vs published MIC shifts, SHAP lineage confounding test), independent external cohort (e.g. BV-BRC), published pipeline baselines (ResFinder/PointFinder).",
+  "next_action": "(1) Check REVIEW/response_R07..R13.md + author_claims_B.csv (written by an agent stopped at session end; verify completeness, regenerate missing rows). (2) Rerun review cycle 1 reviewers R16-R21 (R14 desk, R15 novelty done; prompts in the workflow description below / STATE/HANDOFF.md) using REVIEW/kit (rebuild with scripts/make_review_kit.py first). (3) Fresh verifier sets issue status in REVIEW/issues.csv. (4) E.6.5 novelty iteration 2 (gate v3 FAIL: interpretability 2<3.5, novelty 3<3.25).",
   "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
   "topic": "Censored MICs in public genome-phenotype data: retaining vs modelling censored MICs (interval-censored AFT vs collapse-to-exact vs dropping), features vs learners, corrected rule baseline, breakpoint portability; multi-laboratory benchmark on NCBI data",
   "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -44,5 +44,5 @@
   "session_seq": 4,
   "working_branch": "claude/fervent-newton-enqf6y",
   "last_commit": "1ac3cbaee",
-  "updated_utc": "2026-12-02T03:51:42Z"
+  "updated_utc": "2026-12-02T03:58:31Z"
 }
