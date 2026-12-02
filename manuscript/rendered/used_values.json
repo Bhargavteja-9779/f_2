@@ -70,6 +70,8 @@
 "{{audit::top::Klebsiella pneumoniae@polymyxin b::disagree|pct0}}": "42%",
 "{{audit::top::Klebsiella pneumoniae@amikacin::disagree|pct0}}": "27%",
 "{{audit::top::Campylobacter jejuni@ciprofloxacin::disagree|pct0}}": "48%",
+"{{audit_bytask::Campylobacter jejuni@ciprofloxacin::disagree_EUCAST_2026|pct0}}": "79%",
+"{{audit_bytask::Campylobacter jejuni@ciprofloxacin::disagree_CLSI_2026|pct1}}": "0.5%",
 "{{S::RQ2_locked_test::abl_aft_drop_censored::mean_diff_species_ci95::0|.3f}}": "0.113",
 "{{S::RQ2_locked_test::abl_aft_drop_censored::mean_diff_species_ci95::1|.3f}}": "0.245",
 "{{S::RQ2_locked_test::abl_aft_drop_censored::wins}}": "46",

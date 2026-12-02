@@ -13,7 +13,7 @@
 | PLoS Biol 2025 (10.1371/journal.pbio.3003539) | population structure confounds AMR ML | binary labels; label heterogeneity not addressed |
 | Hu et al. Brief Bioinf 2024 (10.1093/bib/bbae206) | benchmark of 6 AMR predictors, 78 datasets | binary; MIC/censoring not modelled |
 | Barnwal et al. 2022 JCGS (10.1080/10618600.2022.2067548) | AFT objective for interval-censored survival in XGBoost | never applied to MIC data |
-| **Proposed** | **interval-censored AFT boosting of log2 MIC from AMRFinderPlus determinants trained on pooled multi-laboratory public data, evaluated leave-submitter-out and temporally, with predictions re-interpreted under 32 breakpoint editions** | — |
+| **Proposed** | **interval-censored AFT boosting of log2 MIC from AMRFinderPlus determinants trained on pooled multi-laboratory public data, evaluated leave-submitter-out and temporally, with predictions re-interpreted under three breakpoint editions evaluated (CLSI 2020, CLSI 2026, EUCAST 2026)** | — |
 
 Evidence for "no prior censored-likelihood genome→MIC model": OpenAlex/PubMed/arXiv queries on 2026-11-30 ("censored minimum inhibitory concentration prediction genome machine learning", "interval censored MIC regression whole genome sequencing", "accelerated failure time XGBoost interval censored MIC", "MIC censoring left-censored right-censored machine learning antimicrobial", "censored MIC genome prediction") — `literature/search_log.csv`. The closest is the linear interval regression of Lancet Microbe 2025 (single site), which this study includes as a baseline.
 

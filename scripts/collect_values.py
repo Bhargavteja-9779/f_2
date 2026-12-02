@@ -6,6 +6,8 @@ import numpy as np, pandas as pd
 V = {}
 A = json.load(open("results/audit_rq1.json")); V["audit"] = {k: v for k, v in A.items() if k not in ("by_species", "disagree_by_pair_top")}
 V["audit"]["top"] = {f"{r['species']}@{r['drug']}": r for r in A["disagree_by_pair_top"]}
+AT = pd.read_csv("results/audit_rq1_by_task.csv")
+V["audit_bytask"] = {f"{r.species}@{r.drug}": {k: (None if pd.isna(v) else float(v)) for k, v in r._asdict().items() if k not in ("Index", "species", "drug")} for r in AT.itertuples()}
 B = json.load(open("data/derived/build_counts.json")); V["build"] = {k: v for k, v in B.items() if not k.startswith("_")}
 V["build"]["n_linked_isolates_pd"] = int(pd.read_csv("data/derived/pd_genotypes.csv.gz", usecols=["biosample_acc"]).biosample_acc.nunique())
 d1 = pd.read_parquet("data/frozen/mic_long_v1.parquet", columns=["biosample"]); d = pd.read_parquet("data/frozen/mic_long_v2.parquet"); s = pd.read_csv("data/splits/isolate_splits.csv")
