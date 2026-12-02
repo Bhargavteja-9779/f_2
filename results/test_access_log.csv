@@ -2627,3 +2627,4 @@ timestamp_utc,commit,task,method,sets,reason
 2026-12-01T22:01:29+00:00,f8c2a0c91b8e82723587c51c1301794f4844fc3f,Pseudomonas_aeruginosa__meropenem,reg_exact_xgb,locked_test+external_temporal,"A2 corrected re-analysis"
 2026-12-01T22:01:31+00:00,f8c2a0c91b8e82723587c51c1301794f4844fc3f,Pseudomonas_aeruginosa__meropenem,reg_exact_hier,locked_test+external_temporal,"A2 corrected re-analysis"
 2026-12-01T22:01:43+00:00,f8c2a0c91b8e82723587c51c1301794f4844fc3f,Pseudomonas_aeruginosa__meropenem,multiclass_xgb,locked_test+external_temporal,"A2 corrected re-analysis"
+2026-12-02T07:51:43+00:00,ec02ab0f5f09a7a31d77a025444c7a6458daf3a5,all_main_tasks,all_v2_methods,locked_test+external_temporal,"A3 re-scoring (stored predictions, no refit)"

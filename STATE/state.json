@@ -1,6 +1,6 @@
 {
   "phase": "P7_review",
-  "step": "J.5_cycle1_reviews_R16-R21",
+  "step": "J.6_amendment_A3_runs",
   "status": "in_progress",
   "completed_steps": [
     "C.1",
@@ -22,9 +22,12 @@
     "J.R00-R13",
     "J.3_A2_rerun",
     "J.4_manuscript_v2",
-    "J.3_responses_R00-R13"
+    "J.3_responses_R00-R13",
+    "J.5_cycle1_reviews_R14-R21",
+    "J.3b_verifier_R00-R13",
+    "E.6.5_A3_registered"
   ],
-  "next_action": "(1) Merge issues_R14..R21.csv into REVIEW/issues.csv; fresh verifier sets statuses of R00-R13 issues from author_claims_A/B.csv. (2) E.6.5 iteration 2 / amendment A3 (see DECISIONS D6 + HANDOFF): species-cluster primary inference, re-censoring experiment, size-matched drop-censored control, cross-split genotype-twin leakage fix, edition-specific tuning, constant-predictor baseline, then manuscript v3. Also: tuned decision thresholds for binary classifiers and AFT sigma sensitivity (R18).",
+  "next_action": "A3 runs in progress (E1/E2/E5 train-CV -> E9 determinants -> E6 release; E3/E4/E7 re-scoring done or running). Then: scripts/a3_statistics.py (species-cluster primary inference, TOST), fill deviation D11 if E4 rule-ME-matched contrast is not done, manuscript v3 (reframe around re-censoring mechanism + determinant shifts; fix verifier-open items incl. stale DOCX, D5-D10 in Supplement, n_tokens disclosure, locked-test share, AI-simulated reviews wording), responses R14-R21, benchmark gate v4, review cycle 2.",
   "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
   "topic": "Censored MICs in public genome-phenotype data: retaining vs modelling censored MICs (interval-censored AFT vs collapse-to-exact vs dropping), features vs learners, corrected rule baseline, breakpoint portability; multi-laboratory benchmark on NCBI data",
   "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -33,10 +36,10 @@
     "NCBI Pathogen Detection metadata (AMR_genotypes, SNP clusters)",
     "AMR R package clinical_breakpoints (CLSI/EUCAST 2011-2026)"
   ],
-  "review_round": 13,
-  "open_fatal": 12,
-  "open_major": 67,
-  "open_moderate": 59,
+  "review_round": 21,
+  "open_fatal": 4,
+  "open_major": 66,
+  "open_moderate": 81,
   "novelty_iteration": 1,
   "benchmark_score": 36,
   "benchmark_gate_passed": false,
@@ -45,5 +48,5 @@
   "session_seq": 6,
   "working_branch": "claude/hopeful-meitner-t5j25s",
   "last_commit": "1ac3cbaee",
-  "updated_utc": "2026-12-02T07:43:47Z"
+  "updated_utc": "2026-12-02T07:52:32Z"
 }

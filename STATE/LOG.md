@@ -38,3 +38,4 @@
 - 2026-12-02T05:12:14Z cycle-1 reviews received: R16 major (5M/8Mod), R17 major (4M/5Mod), R19 reject (9M/5Mod), R20 reject (6M/9Mod), R21 major (5M/7Mod, no fabrication). R18 partial. Session 5 stopped at user request (usage limit).
 - 2026-12-02T05:12:52Z R18 (competitor) received: major revision (5M/5Mod/5Min); cycle-1 reviews R14-R21 complete.
 - 2026-12-02T07:43:47Z session 6: C.0 resume; fast-forward claude/hopeful-meitner-t5j25s to origin/claude/jolly-faraday-5ra159 (all branches ancestors).
+- 2026-12-02T07:52:32Z issues R14-R21 merged (307); fresh verifiers A/B set R00-R13 statuses (96 closed, 2 limitation, 76 open). Amendment A3 registered (2559ffafd); A3 scripts committed; E1/E2/E5 running; re-scoring run; E6 release queued.
