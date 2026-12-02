@@ -45,7 +45,11 @@ METHODS = {
  # amendment A2 controls (reviewer R07): every learner family given the hierarchical features
  "linear_interval_hier": (M.LinearInterval, {}, SPACE_LIN, None),
  "logistic_hier": (M.LogisticL2, {"label_source": PRIMARY_EDITION}, SPACE_LIN, PRIMARY_EDITION),
+ # amendment A3 E6: stale-edition classifiers tuned on their own training edition (not on CLSI 2026)
+ "binary_clsi2020_ed": (M.BinaryXGB, {"label_source": "CLSI 2020"}, SPACE, "CLSI 2020"),
+ "binary_eucast2026_ed": (M.BinaryXGB, {"label_source": "EUCAST 2026"}, SPACE, "EUCAST 2026"),
 }
+TUNE_EDITION = {"binary_clsi2020_ed": "CLSI 2020", "binary_eucast2026_ed": "EUCAST 2026"}
 HIER = {"aft_hier", "aft_hier_mono", "abl_aft_hier", "binary_harmonised_hier", "reg_exact_hier", "linear_interval_hier", "logistic_hier"}
 NO_RULE_COL = {"abl_aft_hier"}
 MONO = {"aft_hier_mono"}
@@ -149,15 +153,15 @@ def tune(method, rtr, species, drug, n_configs, n_folds, seed=0):
     # A2 fix: deterministic seed (Python hash() is salted per process)
     cfgs = sample_configs(space, n_configs if space else 0, seed=zlib.crc32(f"{method}|{species}|{drug}".encode()) % 2**31)
     if len(cfgs) == 1 and not cfgs[0]: return {}, []
-    folds = inner_folds(rtr, n_folds); hist = []
+    folds = inner_folds(rtr, n_folds); hist = []; ted = TUNE_EDITION.get(method, PRIMARY_EDITION)
     for c in cfgs:
         scores = []
         for tr, va in folds:
             a, b = rtr.iloc[tr], rtr.iloc[va]
             Xa, Xb, _ = features(a, b, method)
             pb = fit_predict(method, c, seed, Xa, a, Xb, b, species, drug)
-            ev = evaluate(pb, b, species, drug, editions=[PRIMARY_EDITION])
-            if PRIMARY_EDITION in ev: scores.append(ev[PRIMARY_EDITION]["bacc"])
+            ev = evaluate(pb, b, species, drug, editions=[ted])
+            if ted in ev: scores.append(ev[ted]["bacc"])
         hist.append(dict(config=c, inner_bacc=float(np.mean(scores)) if scores else float("nan"), n_folds=len(scores)))
     best = max(hist, key=lambda h: -1 if math.isnan(h["inner_bacc"]) else h["inner_bacc"])
     return best["config"], hist
