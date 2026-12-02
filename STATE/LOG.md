@@ -45,3 +45,4 @@
 - 2026-12-02T09:29:52Z manuscript v3 written and built (A3 reframing, renumbered figures/tables, disclosures); check_numbers/style_lint OK; DOCX+PDF+Supplement rebuilt.
 - 2026-12-02T09:32:00Z launched cycle-2 reviewers R22-R29 (desk, novelty, stats, data, competitor, AE, rejector, integrity) on v3 kit, fresh rubric scorer (gate v4), author-response agent R14-R21.
 - 2026-12-02T09:33:05Z gate v4 (fresh scorer on v3): FAIL, total 37 (v3 36); interpretability 3 < median 3.5, novelty 3 < q75. Diagnosis appended to benchmark_report_v4.md.
+- 2026-12-02T15:20:21Z session 8: C.0 resume; fast-forward claude/sweet-allen-i0qk80 to origin/claude/keen-mendel-lc6eiu (all branches ancestors); switched to env f_2; get_data OK, 17 tests pass, verify_state OK. Session-7 background agents (R22-R29, responses R14-R21) left no outputs -> relaunching.
