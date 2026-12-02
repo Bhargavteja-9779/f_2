@@ -1,0 +1,95 @@
+id,verdict,reason
+R07-1,closed,"Title, Abstract, Sec 4 para 1, Sec 5 now credit retaining censored records and features; Table S8/Fig 4A give the learner x feature factorial."
+R07-2,open,"linear_interval_hier and logistic_hier added (experiment.py, Table 6), but no ordinal or multiclass hierarchical model, no logistic v1 arm; summary explicitly named ordinal."
+R07-3,closed,"abl_aft_hier now drops R:rule_hit (experiment.py NO_RULE_COL), reported in Sec 3.5 and Table 4 (+0.001). Rule-only stacking arm not run."
+R07-4,open,"A1 reported as not significant, linezolid explained (Sec 3.5, D8), rule keys fixed; tuning on 1-3 scorable folds and size/unseen-allele stratification still unreported."
+R07-5,closed,"Dichotomy removed; continuous rho for both metrics, main and fresh, labelled exploratory (Sec 3.2 para 3, Table S7, Fig S1, D3); mechanism claim withdrawn."
+R07-6,open,"CRC32 seeding fixed (experiment.py L150, test), but AFT keeps 9-dim space and AFT-only feature development; asymmetry neither matched nor acknowledged in Sec 2.8/2.11."
+R07-7,closed,Learning curve withdrawn; deviation recorded (PREREGISTRATION D5; Sec 2.12 last sentence).
+R07-8,open,"Access count reconciled (2,628 = log rows; Sec 2.11 breakdown); timestamped A1 registration relative to first fresh access still not documented."
+R07-9,open,"Species-cluster bootstrap, LOSO, sign test, mean+median added (Sec 2.10, Tables 3-6); no multiplicity statement across evaluation sets/subsets as asked."
+R07-10,closed,"abl_aft_hier fixed and reported (Table 4); drop-censored now framed only as the 'retain censored records' contrast (Sec 3.2), matching what it measures."
+R08-1,closed,Seed = zlib.crc32(method|species|drug) in experiment.py tune(); tests/test_a2_fixes.py::test_tuning_seed_deterministic; README states it.
+R08-2,closed,breakpoints.py keeps Non-meningitis/Intravenous EUCAST rows; test_eucast_systemic_rows_used; Sec 2.4 and Sec 2.10 (33 CLSI-vs-EUCAST tasks) disclose coverage.
+R08-3,closed,"README regeneration section plus Makefile analysis/paper targets; check_numbers.py run now: 0 non-structural numbers, exit 0."
+R08-4,closed,"DOCX contains 2,628 and v2 title, not 1,186/1,341; REVIEW/kit README labelled v2; cost from v2 (Table S6, Sec 3.8 6.3 s)."
+R08-5,closed,All manuscript numbers from placeholders; strict check_numbers passes; '34 of 50' and unlogged 15-38% removed from manuscript text.
+R08-6,open,"Author claims open. Polymyxin no-S disclosed (Sec 3.1, Fig 2 caption); Campylobacter now explained as EUCAST-driven and no longer cited to Fig 2C, but claim stays open."
+R08-7,open,"Claimed limitation not stated in manuscript: Sec 2.11 omits three invocations, duplicates and absence of external registry with its consequence (only in PREREGISTRATION D1)."
+R08-8,closed,v2 error records named by method (error_records_aft_xgb_v2/aft_hier_v2.csv.gz); v1 files kept as superseded. Minor.
+R08-9,open,"requirements.txt: pypdf unpinned, no lock file; Python version only in setup_env.sh comment and Sec 2.13, not README."
+R08-10,open,matter.json Data Availability still [REPOSITORY URL]/[Zenodo DOI]; raw NCBI snapshot not archived (human placeholder).
+R09-1,closed,"Abstract, Sec 3.5 para 3, Sec 4 report A1 confirmation not significant; cluster-disjoint rescue absent."
+R09-2,closed,"Both metrics reported, exploratory label, no 0.052 vs 0.013 contrast (Sec 3.2 para 3, Sec 2.12, Table S7, D3)."
+R09-3,closed,"Numbers regenerated from v2 via placeholders; mean/median labelled; EA as proportions; 'numerically above', '34 of 50', 'before correction' absent from manuscript.md."
+R09-4,closed,"'calibrated', 'decisive', 'better when moving to CLSI' absent; title no longer credits censoring; Sec 4 states submitter groups are not independent laboratories."
+R09-5,closed,Single-task panel replaced by 53-task SHAP share (Fig 6C); Sec 3.7 para 3 states reliance on co-resistance/lineage markers. n_tokens tracked under R12-4.
+R09-6,open,"Author claims open: 'laboratories' still used for submitter groups (Sec 3.7, Sec 4), Enterobacter listed in Sec 2.1, Table S2 headers are code names (verified)."
+R09-7,open,Author claims open: no flow diagram with record counts per step; per-task counts absent from main text.
+R09-8,open,"Author claims open: Figure 1, Table S2, Table S4 not cited in text; Fig 1 text touches box border; Fig 2B unexplained 0 bin (verified in PNGs)."
+R09-9,closed,All 32+ reference surnames found in text; Nguyen 2018/2019 consistent; Weis/Paidisetty removed (references.md). Kim 2022 placement minor.
+R09-10,open,"Author claims open: placeholders in matter.json (authors, funding, AI model version); no word counts, line numbers or species italics in body."
+R09-11,open,Author claims open: long sentences not reduced (~19 sentences >50 words).
+R09-12,closed,Mean and median both reported and labelled (Table 2 bacc_median/bacc_mean; Tables 3-6 mean_diff/median_diff; Sec 2.10).
+R10-1,closed,"RQ3 in one registered Holm family, not supported (Sec 2.10, 3.6, Table 5); title/abstract no longer claim transfer."
+R10-2,closed,Exact EA and ECE in Table 2; Sec 3.3 reports exact EA 0.613 vs 0.776 and Holm p<0.001; 'calibrated' removed.
+R10-3,open,"Author claims open: Sec 2.5 still says 'about a fifth' though Table 1 gives 7,924/27,318 (29%; Salmonella 40%); single S. aureus test submitter not stated."
+R10-4,closed,"A1 not significant (Abstract, Sec 3.5); 15 vs 16 tasks explained (S. aureus-linezolid, D8)."
+R10-5,open,"Standard VME/ME and acceptance limits added (Sec 2.9, 3.4, Table 2), but categorical agreement and minor errors (core CLSI M52/ISO 20776-2 metrics) still missing."
+R10-6,closed,"'>x' coded 2x (A2 correction 2, test_exactify_codes_gt_as_2x, Sec 2.7); mechanism exploratory with both metrics and fresh tasks (Table S7)."
+R10-7,open,"Retrained comparators added, RQ3 not supported; but EUCAST-edition classifier still tuned on CLSI 2026 bAcc (experiment.py tune) and this is not discussed."
+R10-8,open,"Claimed limitation, but clade/SNP-cluster-held-out split is computationally feasible; only cluster-disjoint subset and 52% overlap reported (Table 3, Sec 4)."
+R10-9,closed,"1,515 off-series records removed (Sec 2.2, make_qc_v2.py, QC_V2.md); human breakpoints/ECOFF stated as limitation (Sec 2.4, Sec 4)."
+R10-10,open,"Wrong DB range removed, but per-isolate AMRFinderPlus version confound in locked test neither discussed nor quantified (computable from pd_genotypes); Sec 4 mentions only external set."
+R10-11,closed,"Deterministic CRC32 seeding (experiment.py, test); per-method draws disclosed in Sec 2.8 with equal budget. External registry tracked under R08-7."
+R10-12,closed,"Registered Holm families (Sec 2.10); 2,628 accesses equals log rows; 53 tasks; EA proportions; strict check_numbers passes."
+R10-13,closed,"Learning curve and 'lab coverage not model size' inference removed (Sec 2.12, D5)."
+R10-14,open,"Author claims open: rule documented in Sec 2.7, but no ResFinder/PointFinder or prior MIC-model benchmark and not stated as limitation."
+R10-15,open,"Author claims open: per-task S/I/R, censored and indeterminate counts not tabulated (Table 1 per species; Table S2 only n_test)."
+R10-16,limitation_accepted,"Sec 4 states external set is submission-date based, mostly earlier-collected, mixes new labs/versions; 1.8% BioProject overlap given. Longer temporal data unavailable."
+R10-17,closed,"Figure 3 rebuilt as forest plot with CIs, wins/losses and Holm p; no clipping or label collisions (figures/Figure3_censoring.png)."
+R10-18,open,Author claims open: no TRIPOD(-AI) checklist; data DOI placeholder in matter.json.
+R11-1,closed,Registered Holm families; RQ2 supported only on interval EA with exact-EA caveat (Sec 3.3); RQ3 not supported; A1 not confirmed; title/abstract reframed.
+R11-2,closed,"Exact EA reported (Table 2, Sec 3.3, Abstract -0.146); 'calibrated' removed."
+R11-3,open,Claimed limitation incomplete: single scorable S. aureus test submitter (per_submitter_v2.csv: queensland health) not stated; 'about a fifth' misstatement remains (Sec 2.5).
+R11-4,closed,"A1 not significant; vs hierarchical binary -0.032 on fresh tasks reported (Sec 3.5, Table 6); 15 tasks explained."
+R11-5,open,Standard VME/ME and acceptance criteria added (Sec 3.4); categorical agreement and minor errors still not reported.
+R11-6,closed,"Mechanism exploratory with both metrics, main+fresh (Table S7, Fig S1); >x coded 2x (Sec 2.7, A2 correction 2)."
+R11-7,open,"Retrained comparators added and text matches Table 5, but EUCAST classifier still tuned on CLSI 2026 bAcc and this is not discussed (Sec 2.8/3.6)."
+R11-8,closed,Deterministic seeding; Sec 2.11 states A2 run's six commits changed no model/run code; per-method draws disclosed (Sec 2.8).
+R11-9,open,Same as R10-10: DB-version confound in locked test not discussed or quantified; computationally checkable.
+R11-10,closed,"Off-series records removed (Sec 2.2, 1,515); ECOFF/animal breakpoints stated as limitation (Sec 4)."
+R11-11,open,"No clade/ST-held-out evaluation, which is computationally feasible; only cluster-disjoint subset (Table 3) and overlap statement (Sec 4)."
+R11-12,closed,"Inconsistencies corrected (Holm families, mean/median labels, EA units, 2,628 accesses, 53 tasks); strict number check passes."
+R11-13,closed,"Learning curve removed (Sec 2.12, D5)."
+R11-14,open,Author claims open: no ResFinder/PointFinder or prior MIC-model benchmark.
+R11-15,open,Author claims open: per-task class/censoring counts not added.
+R11-16,limitation_accepted,"Sec 4 states external set nature (submission-date, earlier collection, mixed labs/versions) and its 1.8% BioProject overlap; cannot be extended computationally."
+R11-17,open,"Figure 3 rebuilt, but old Fig 4 (now Supplementary Figure S1) outlying points still unlabelled, per author note."
+R11-18,open,Author claims open: no TRIPOD(-AI); data DOI placeholder; registry limitation not stated in manuscript.
+R11-19,closed,Abstract says registered confirmation on 15 tasks 'was not significant'; 'consistent improvement' absent.
+R12-1,closed,"A1-H1 and A1-H2 reported not significant in Abstract, Sec 3.5 para 3, Sec 4 para 3; no 'confirmed'/'consistent' claims."
+R12-2,open,"2,628 accesses with breakdown matching log (Sec 2.11), but duplicates/three invocations only in PREREGISTRATION D1 and accesses without stored results not itemised."
+R12-3,closed,"Single RQ3 Holm family (Sec 2.10, statistics_v2.py, D2); RQ3 not supported (Sec 3.6); 'numerically above' removed; title no equivalence claim."
+R12-4,open,"Learning curve removed, but collect_values.py L38 drops N:n_tokens from SHAP share (59%) without statement in Sec 3.7 or Fig 6C caption."
+R12-5,closed,"Deviations D1-D10 filled; mechanism exploratory, absent from abstract; unrun analyses reported (Tables S2, S5, S6) or declared not done (Sec 2.12)."
+R12-6,open,Author claims open: AI statement contains author-instruction placeholder and [model version]; contributions placeholder (matter.json).
+R12-7,closed,Sec 2.11 states fresh set not independent of first locked test and both sets previously evaluated; 'never used for any decision' absent.
+R12-8,closed,"Mean/median from named placeholders; EA as proportions; check_numbers.py strict (only placeholder spans allowed), passes."
+R12-9,open,Author claims open: statistics_v2.py committed after first A2 test access; reads of stored test predictions unlogged and not stated in manuscript.
+R12-10,closed,All references cited; Nguyen years consistent; Paidisetty/Weis removed; verification.csv checks Crossref metadata. Claim-support check tracked under R12-6.
+R12-11,open,Claimed limitation only for external set (Sec 4); locked-test/training DB-version confound not acknowledged or quantified though computable.
+R12-12,open,"Author claims open: similarity_report.md still abstracts-only (386 abstracts), no full-text check."
+R12-13,open,Author claims open: no LICENSE file at repo root; CLSI/EUCAST/NCBI terms unaddressed.
+R12-14,closed,Abstract says 15 further tasks; Sec 3.5 and D8 explain S. aureus-linezolid exclusion.
+R13-1,open,"Title/abstract no longer credit censoring for transfer, but portability still not compared with re-thresholded regression/linear interval models (Sec 3.6, Table 5)."
+R13-2,closed,"A1 not confirmed (Abstract, Sec 3.5); Figures 3-5 show wins/losses and Holm p (Figure4_features_vs_learners.png verified)."
+R13-3,closed,Figure 5 shows paired differences with species-cluster CIs and Holm p; 'numerically above' removed (Sec 3.6).
+R13-4,closed,"Contributions reframed (Sec 1 last para, Sec 4 para 1, Sec 5): audit, retained censoring, EA definition, features; AFT not presented as the advance."
+R13-5,open,"Single-task panel replaced and non-drug markers stated (Sec 3.7, Fig 6C), but n_tokens still silently excluded (collect_values.py L38), part of this issue."
+R13-6,closed,"VME in abstract ('higher pooled very-major-error rates than the rule'), Sec 3.4 and Figure 6B."
+R13-7,closed,'Gains on later submissions' absent; external-set results in Figure 3B with EA as proportions.
+R13-8,closed,"Mechanism figure moved to Supplementary Figure S1 labelled exploratory; learning curve and 'not a larger model' inference removed (Sec 2.12, D3, D5)."
+R13-9,open,Author claims open: unseen-allele failure mode only qualitative (Sec 4 para 3); no figure/table quantifies it.
+R13-10,open,Author claims open: Figure 1 still reads '8 taxonomic groups' and edition line touches box border (verified in Figure1_overview.png).
+R13-11,closed,"Abstract: eight species for data, 15 further tasks; Sec 2.5: 53 tasks in 7 species."
