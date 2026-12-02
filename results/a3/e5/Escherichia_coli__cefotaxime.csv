@@ -1,0 +1,26 @@
+task,species,drug,fold,scale,tuned_scale,dist,val_nll,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,0,0.25,1.5,logistic,12.201481980056244,0.44174174174174174,0.5019033062273305,0.16272189349112426,0.32142857142857145,168,338
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,0,0.5,1.5,logistic,6.793598621886241,0.5996996996996997,0.5464724813085032,0.13313609467455623,0.2619047619047619,168,338
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,0,1.0,1.5,logistic,3.824034090305876,0.46516516516516515,0.5385621500191459,0.13313609467455623,0.26785714285714285,168,338
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,0,1.5,1.5,logistic,2.6133335035709417,0.7498498498498498,0.40934611177499114,0.14497041420118342,0.2916666666666667,168,338
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,0,2.0,1.5,logistic,2.155382251348192,0.5,0.33477386627817024,0.22189349112426035,0.44642857142857145,168,338
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,1,0.25,1.5,logistic,6.670890515098193,0.484375,0.2736018653412547,0.45977011494252873,0.5,60,87
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,1,0.5,1.5,logistic,3.74474565334736,0.5,0.2581954229059644,0.41379310344827586,0.5166666666666667,60,87
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,1,1.0,1.5,logistic,2.711620757860445,0.4921875,0.27319861425794995,0.3563218390804598,0.43333333333333335,60,87
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,1,1.5,1.5,logistic,2.3031051958414674,0.5,0.16463017590507528,0.4482758620689655,0.3,60,87
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,1,2.0,1.5,logistic,2.318919465835427,0.5,0.12137832973060099,0.3793103448275862,0.18333333333333332,60,87
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,2,0.25,1.5,logistic,2.003873574460344,,,0.75,0.75,4,4
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,2,0.5,1.5,logistic,2.2155834962784633,,,0.5,0.5,4,4
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,2,1.0,1.5,logistic,2.446363110373064,,,0.5,0.5,4,4
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,2,1.5,1.5,logistic,2.377059287060595,,,0.5,0.5,4,4
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,2,2.0,1.5,logistic,2.557036906516472,,,0.5,0.5,4,4
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,3,0.25,1.5,logistic,3.4238619584148635,,,0.5,,0,4
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,3,0.5,1.5,logistic,2.506874787548591,,,0.25,,0,4
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,3,1.0,1.5,logistic,1.1052237200581831,,,0.75,,0,4
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,3,1.5,1.5,logistic,0.9965467263535377,,,0.75,,0,4
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,3,2.0,1.5,logistic,1.0095867775837712,,,0.5,,0,4
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,4,0.25,1.5,logistic,3.783639056567479,,,0.6666666666666666,,0,3
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,4,0.5,1.5,logistic,1.9223870272638874,,,0.6666666666666666,,0,3
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,4,1.0,1.5,logistic,1.1750913632251088,,,0.6666666666666666,,0,3
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,4,1.5,1.5,logistic,0.9204068152192967,,,0.6666666666666666,,0,3
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,4,2.0,1.5,logistic,0.7676044479706171,,,0.6666666666666666,,0,3

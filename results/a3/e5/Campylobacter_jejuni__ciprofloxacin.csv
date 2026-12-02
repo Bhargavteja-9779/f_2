@@ -1,0 +1,26 @@
+task,species,drug,fold,scale,tuned_scale,dist,val_nll,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,0,0.25,1.5,logistic,0.9799874839287444,0.9976872583400773,0.0013786975264310007,0.973561430793157,0.9743190661478599,1285,1286
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,0,0.5,1.5,logistic,1.2588365521037308,0.9976872583400773,0.006518340476126638,0.9813374805598756,0.982101167315175,1285,1286
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,0,1.0,1.5,logistic,1.8066402861143582,0.9976872583400773,0.07550979353252998,0.9852255054432348,0.9859922178988327,1285,1286
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,0,1.5,1.5,logistic,2.1843484735200316,0.9976872583400773,0.1591462607914357,0.9821150855365475,0.9828793774319066,1285,1286
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,0,2.0,1.5,logistic,2.595460224256207,0.5891484578724935,0.14636203720073654,0.6220839813374806,0.622568093385214,1285,1286
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,1,0.25,1.5,logistic,0.9204571629224502,1.0,0.00011883708100460808,0.981029810298103,0.981029810298103,369,369
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,1,0.5,1.5,logistic,1.2293535775969207,1.0,0.007810248425767871,0.989159891598916,0.989159891598916,369,369
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,1,1.0,1.5,logistic,1.7999490569613201,1.0,0.07852165140706131,0.983739837398374,0.983739837398374,369,369
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,1,1.5,1.5,logistic,2.1802105250579165,1.0,0.16026692386221875,0.986449864498645,0.986449864498645,369,369
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,1,2.0,1.5,logistic,2.4583843129512513,1.0,0.22311116545627796,0.983739837398374,0.983739837398374,369,369
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,2,0.25,1.5,logistic,0.9856340971020617,1.0,0.0011367552306653034,0.9601593625498008,0.964,250,251
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,2,0.5,1.5,logistic,1.2544365103275492,1.0,0.007776127305438455,0.9601593625498008,0.964,250,251
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,2,1.0,1.5,logistic,1.8043903619371016,1.0,0.07727336904912763,0.9601593625498008,0.964,250,251
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,2,1.5,1.5,logistic,2.17877220980589,1.0,0.15904497344499177,0.9601593625498008,0.964,250,251
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,2,2.0,1.5,logistic,2.4547867398549124,1.0,0.22222403727167983,0.9641434262948207,0.968,250,251
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,3,0.25,1.5,logistic,1.027781520532432,1.0,0.00024183131645264097,0.9710144927536232,0.9710144927536232,69,69
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,3,0.5,1.5,logistic,1.256620229158845,1.0,0.007372835608009927,0.9855072463768116,0.9855072463768116,69,69
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,3,1.0,1.5,logistic,1.8078801728718525,1.0,0.07703217610366013,0.9855072463768116,0.9855072463768116,69,69
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,3,1.5,1.5,logistic,2.1829633139628695,1.0,0.15851024595807436,0.9855072463768116,0.9855072463768116,69,69
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,3,2.0,1.5,logistic,2.4595164565258503,1.0,0.2219481413575533,0.9855072463768116,0.9855072463768116,69,69
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,4,0.25,1.5,logistic,0.7858992034237204,,,1.0,1.0,4,4
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,4,0.5,1.5,logistic,1.188244194643941,,,1.0,1.0,4,4
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,4,1.0,1.5,logistic,1.7870355698055136,,,1.0,1.0,4,4
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,4,1.5,1.5,logistic,2.1740442697117532,,,1.0,1.0,4,4
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,4,2.0,1.5,logistic,2.4544463561280083,,,1.0,1.0,4,4

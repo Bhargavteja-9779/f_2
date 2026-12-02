@@ -1,0 +1,21 @@
+task,species,drug,fold,scale,tuned_scale,dist,val_nll,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,0,0.25,1.5,logistic,1.851006467894199,0.936241610738255,0.025459364071479817,0.8779472954230236,0.8828451882845189,717,721
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,0,0.5,1.5,logistic,1.4269786103916229,0.9899328859060403,0.010026555090191205,0.9320388349514563,0.9372384937238494,717,721
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,0,1.0,1.5,logistic,1.857749811465287,0.9899328859060403,0.0969280630933834,0.9195561719833565,0.9246861924686193,717,721
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,0,1.5,1.5,logistic,2.198619037189452,0.9899328859060403,0.18289418437297025,0.9431345353675451,0.9483960948396095,717,721
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,0,2.0,1.5,logistic,2.464353209964381,0.9899328859060403,0.2438416777169935,0.9597780859916782,0.9651324965132496,717,721
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,1,0.25,1.5,logistic,2.209860619282016,0.9550602747406784,0.03740043820304263,0.8321917808219178,0.8321917808219178,292,292
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,1,0.5,1.5,logistic,1.4741764264373103,1.0,0.011881933651517212,0.8938356164383562,0.8938356164383562,292,292
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,1,1.0,1.5,logistic,1.8624239455385914,1.0,0.09081952700460241,0.9143835616438356,0.9143835616438356,292,292
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,1,1.5,1.5,logistic,2.2120486011024734,1.0,0.17539139481556568,0.9143835616438356,0.9143835616438356,292,292
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,1,2.0,1.5,logistic,2.475971222226312,1.0,0.2358500405497494,0.9246575342465754,0.9246575342465754,292,292
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,2,0.25,1.5,logistic,1.2616861491882208,,,1.0,1.0,5,5
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,2,0.5,1.5,logistic,1.3557500805567522,,,1.0,1.0,5,5
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,2,1.0,1.5,logistic,1.82907875194514,,,1.0,1.0,5,5
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,2,1.5,1.5,logistic,2.1893644185189496,,,1.0,1.0,5,5
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,2,2.0,1.5,logistic,2.4616992262580917,,,1.0,1.0,5,5
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,3,0.25,1.5,logistic,2.1254506012301535,,,0.5,0.5,2,2
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,3,0.5,1.5,logistic,1.648032363781443,,,0.5,0.5,2,2
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,3,1.0,1.5,logistic,1.8536012865177984,,,1.0,1.0,2,2
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,3,1.5,1.5,logistic,2.203153257931338,,,1.0,1.0,2,2
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,3,2.0,1.5,logistic,2.4693036099696313,,,1.0,1.0,2,2

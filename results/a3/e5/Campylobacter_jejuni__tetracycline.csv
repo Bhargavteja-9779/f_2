@@ -1,0 +1,26 @@
+task,species,drug,fold,scale,tuned_scale,dist,val_nll,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,0,0.25,1.0,logistic,1.240069565921235,0.9933713248422806,0.006175942029185423,0.9284603421461898,0.921025641025641,975,1286
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,0,0.5,1.0,logistic,1.2633809337673516,0.9933713248422806,0.0027287740241124007,0.9237947122861586,0.9138461538461539,975,1286
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,0,1.0,1.0,logistic,1.583792568713793,0.9942938340673729,0.0379096097779822,0.9144634525660964,0.8964102564102564,975,1286
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,0,1.5,1.0,logistic,1.8410486177736187,0.9942938340673729,0.09566297459806222,0.8615863141524106,0.8256410256410256,975,1286
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,0,2.0,1.0,logistic,2.037614079809599,0.9942938340673729,0.14622005589546394,0.7045101088646968,0.6215384615384615,975,1286
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,1,0.25,1.0,logistic,1.173331308138144,0.9948453608247423,0.005422277274050421,0.9375,0.924187725631769,277,368
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,1,0.5,1.0,logistic,1.2350809646507264,0.9948453608247423,0.004326667109915525,0.9157608695652174,0.8953068592057761,277,368
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,1,1.0,1.0,logistic,1.566477129634525,0.9948453608247423,0.035510789835597606,0.8641304347826086,0.8267148014440433,277,368
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,1,1.5,1.0,logistic,1.8182555367041042,0.9948453608247423,0.09029044013034618,0.8532608695652174,0.8050541516245487,277,368
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,1,2.0,1.0,logistic,2.010402537183507,0.9948453608247423,0.1383194813192001,0.7038043478260869,0.6064981949458483,277,368
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,2,0.25,1.0,logistic,1.303781257967275,0.9963768115942029,0.003951170829802777,0.9442231075697212,0.9265536723163842,177,251
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,2,0.5,1.0,logistic,1.1844587093585408,0.9963768115942029,0.002947963724140144,0.9362549800796812,0.9096045197740112,177,251
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,2,1.0,1.0,logistic,1.502730457752963,0.9963768115942029,0.043809193183257794,0.9123505976095617,0.8757062146892656,177,251
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,2,1.5,1.0,logistic,1.7481793425548813,0.9963768115942029,0.09347603318165801,0.8605577689243028,0.8022598870056498,177,251
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,2,2.0,1.0,logistic,1.9346221871572853,0.9963768115942029,0.1431179705938636,0.6772908366533864,0.5423728813559322,177,251
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,3,0.25,1.0,logistic,1.7112284280375478,0.986842105263158,0.014500696929401693,0.8985507246376812,0.8823529411764706,51,69
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,3,0.5,1.0,logistic,1.4560015065019989,0.986842105263158,0.01612149202649704,0.927536231884058,0.9215686274509803,51,69
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,3,1.0,1.0,logistic,1.5938530494800502,1.0,0.046456290742921964,0.8840579710144928,0.8627450980392157,51,69
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,3,1.5,1.0,logistic,1.8295028887564615,1.0,0.104161912411709,0.855072463768116,0.803921568627451,51,69
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,3,2.0,1.0,logistic,2.01236124718741,1.0,0.1529511837169153,0.6521739130434783,0.5294117647058824,51,69
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,4,0.25,1.0,logistic,0.5599656850963695,,,1.0,1.0,1,4
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,4,0.5,1.0,logistic,0.7816852228520528,,,1.0,1.0,1,4
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,4,1.0,1.0,logistic,0.9329522873745145,,,1.0,1.0,1,4
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,4,1.5,1.0,logistic,1.0282658259449655,,,1.0,1.0,1,4
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,4,2.0,1.0,logistic,1.0974671009832264,,,0.75,0.0,1,4

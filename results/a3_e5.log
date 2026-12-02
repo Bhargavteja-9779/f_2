@@ -1,0 +1,65 @@
+results/a3/e5/Escherichia_coli__gentamicin.csv 25 rows
+/home/user/f_2/src/bpdrift/models.py:63: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:63: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+results/a3/e5/Escherichia_coli__ampicillin.csv 25 rows
+results/a3/e5/Escherichia_coli__tetracycline.csv 25 rows
+results/a3/e5/Escherichia_coli__amoxicillin-clavulanic_acid.csv 25 rows
+results/a3/e5/Salmonella_enterica__ampicillin.csv 25 rows
+results/a3/e5/Escherichia_coli__trimethoprim-sulfamethoxazole.csv 25 rows
+results/a3/e5/Salmonella_enterica__gentamicin.csv 25 rows
+/home/user/f_2/src/bpdrift/models.py:63: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:63: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:63: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+/home/user/f_2/src/bpdrift/models.py:63: RuntimeWarning: divide by zero encountered in log
+  mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+results/a3/e5/Salmonella_enterica__amoxicillin-clavulanic_acid.csv 25 rows
+results/a3/e5/Escherichia_coli__ciprofloxacin.csv 25 rows
+results/a3/e5/Salmonella_enterica__ceftriaxone.csv 25 rows
+results/a3/e5/Escherichia_coli__ceftriaxone.csv 25 rows
+results/a3/e5/Escherichia_coli__chloramphenicol.csv 25 rows
+results/a3/e5/Salmonella_enterica__tetracycline.csv 25 rows
+results/a3/e5/Salmonella_enterica__cefoxitin.csv 25 rows
+results/a3/e5/Escherichia_coli__ceftazidime.csv 25 rows
+results/a3/e5/Escherichia_coli__piperacillin-tazobactam.csv 25 rows
+results/a3/e5/Escherichia_coli__amikacin.csv 25 rows
+results/a3/e5/Escherichia_coli__cefoxitin.csv 25 rows
+results/a3/e5/Escherichia_coli__cefazolin.csv 25 rows
+results/a3/e5/Escherichia_coli__cefepime.csv 25 rows
+results/a3/e5/Escherichia_coli__levofloxacin.csv 25 rows
+results/a3/e5/Campylobacter_jejuni__ciprofloxacin.csv 25 rows
+results/a3/e5/Campylobacter_jejuni__tetracycline.csv 25 rows
+results/a3/e5/Escherichia_coli__tobramycin.csv 25 rows
+results/a3/e5/Escherichia_coli__aztreonam.csv 25 rows
+results/a3/e5/Klebsiella_pneumoniae__ceftriaxone.csv 25 rows
+results/a3/e5/Klebsiella_pneumoniae__ceftazidime.csv 25 rows
+results/a3/e5/Campylobacter_coli__ciprofloxacin.csv 20 rows
+results/a3/e5/Campylobacter_coli__tetracycline.csv 20 rows
+results/a3/e5/Klebsiella_pneumoniae__meropenem.csv 25 rows
+results/a3/e5/Campylobacter_coli__erythromycin.csv 20 rows
+results/a3/e5/Klebsiella_pneumoniae__piperacillin-tazobactam.csv 25 rows
+results/a3/e5/Acinetobacter_baumannii__ciprofloxacin.csv 25 rows
+results/a3/e5/Klebsiella_pneumoniae__gentamicin.csv 25 rows
+results/a3/e5/Acinetobacter_baumannii__imipenem.csv 20 rows
+results/a3/e5/Escherichia_coli__doxycycline.csv 25 rows
+results/a3/e5/Acinetobacter_baumannii__gentamicin.csv 25 rows
+results/a3/e5/Klebsiella_pneumoniae__amikacin.csv 25 rows
+results/a3/e5/Escherichia_coli__cefpodoxime.csv 25 rows
+results/a3/e5/Acinetobacter_baumannii__ampicillin-sulbactam.csv 15 rows
+results/a3/e5/Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole.csv 25 rows
+results/a3/e5/Klebsiella_pneumoniae__ciprofloxacin.csv 25 rows
+results/a3/e5/Acinetobacter_baumannii__amikacin.csv 25 rows
+results/a3/e5/Klebsiella_pneumoniae__ertapenem.csv 25 rows
+results/a3/e5/Klebsiella_pneumoniae__tobramycin.csv 25 rows
+results/a3/e5/Klebsiella_pneumoniae__cefepime.csv 25 rows
+results/a3/e5/Klebsiella_pneumoniae__amoxicillin-clavulanic_acid.csv 25 rows
+results/a3/e5/Klebsiella_pneumoniae__levofloxacin.csv 25 rows
+results/a3/e5/Escherichia_coli__cefotaxime.csv 25 rows
+results/a3/e5/Klebsiella_pneumoniae__tetracycline.csv 25 rows
+results/a3/e5/Klebsiella_pneumoniae__imipenem.csv 25 rows
+results/a3/e5/Staphylococcus_aureus__gentamicin.csv 25 rows
+results/a3/e5/Staphylococcus_aureus__clindamycin.csv 25 rows

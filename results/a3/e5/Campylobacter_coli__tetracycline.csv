@@ -1,0 +1,21 @@
+task,species,drug,fold,scale,tuned_scale,dist,val_nll,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,0,0.25,0.5,normal,12.423618030556202,0.9869618843001512,0.021559582380859452,0.5381414701803051,0.8641425389755011,449,721
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,0,0.5,0.5,normal,1.9581783510008144,0.9869618843001512,0.01108880038620224,0.8155339805825242,0.8819599109131403,449,721
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,0,1.0,0.5,normal,1.4438391050229005,0.9869618843001512,0.003607003516921041,0.8307905686546463,0.8864142538975501,449,721
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,0,1.5,0.5,normal,1.4341515252058206,0.9869618843001512,0.04470853128637703,0.9098474341192788,0.8797327394209354,449,721
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,0,2.0,0.5,normal,1.5161943848513622,0.9869618843001512,0.09512991529029251,0.883495145631068,0.8374164810690423,449,721
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,1,0.25,0.5,normal,18.217784738880884,0.9882352941176471,0.020583743159222154,0.3184931506849315,0.6992481203007519,133,292
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,1,0.5,0.5,normal,1.5098687768648105,0.9882352941176471,0.0068517733487182125,0.8493150684931506,0.6691729323308271,133,292
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,1,1.0,0.5,normal,1.1482354011481086,0.9882352941176471,0.008990287139275287,0.8527397260273972,0.6766917293233082,133,292
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,1,1.5,0.5,normal,1.161569453312804,0.9882352941176471,0.018496285553667082,0.7363013698630136,0.42105263157894735,133,292
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,1,2.0,0.5,normal,1.2166233078197628,0.9882352941176471,0.035802490319561515,0.7328767123287672,0.41353383458646614,133,292
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,2,0.25,0.5,normal,7.1705518159294055,,,0.8,1.0,4,5
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,2,0.5,0.5,normal,1.339514848415563,,,0.8,0.75,4,5
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,2,1.0,0.5,normal,1.3468329978263014,,,0.8,0.75,4,5
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,2,1.5,0.5,normal,1.5223687498705676,,,0.8,0.75,4,5
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,2,2.0,0.5,normal,1.7018051687868279,,,0.8,0.75,4,5
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,3,0.25,0.5,normal,13.909215639882461,,,0.5,1.0,1,2
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,3,0.5,0.5,normal,14.185528282095666,,,0.5,1.0,1,2
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,3,1.0,0.5,normal,8.090581695727384,,,0.5,1.0,1,2
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,3,1.5,0.5,normal,4.710766737078316,,,0.5,1.0,1,2
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,3,2.0,0.5,normal,3.538985326073326,,,0.5,1.0,1,2

@@ -1,0 +1,26 @@
+task,species,drug,fold,scale,tuned_scale,dist,val_nll,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,0,0.25,1.5,normal,4.6454111387027615,0.8258856466027781,0.052868690160456366,0.7586206896551724,0.6666666666666666,60,290
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,0,0.5,1.5,normal,2.3609042015354174,0.8509206417572952,0.05023640495874451,0.7482758620689656,0.5166666666666667,60,290
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,0,1.0,1.5,normal,1.2447240680485039,0.8564660277807689,0.0392431593754792,0.7551724137931034,0.31666666666666665,60,290
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,0,1.5,1.5,normal,1.0121960651379651,0.8604500915257888,0.0408260609279498,0.7517241379310344,0.2833333333333333,60,290
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,0,2.0,1.5,normal,1.0056115852666605,0.8349843867772155,0.06151723217352123,0.7241379310344828,0.18333333333333332,60,290
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,1,0.25,1.5,normal,2.3274157813836904,0.9017134376686455,0.072360854599751,0.8870056497175142,0.7391304347826086,23,177
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,1,0.5,1.5,normal,1.1140545440692735,0.9237722611980572,0.05788153190882082,0.9152542372881356,0.7391304347826086,23,177
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,1,1.0,1.5,normal,0.7379485952608744,0.9090663788451161,0.038236716547489794,0.8813559322033898,0.6086956521739131,23,177
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,1,1.5,1.5,normal,0.7140856344601905,0.8998920669185105,0.07226365934144294,0.864406779661017,0.5217391304347826,23,177
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,1,2.0,1.5,normal,0.7523627849499263,0.8787776578521317,0.08984339274446872,0.807909604519774,0.4782608695652174,23,177
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,2,0.25,1.5,normal,2.1292018349154525,0.9328582145536384,0.06357530038819235,0.9047619047619048,0.9375,16,105
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,2,0.5,1.5,normal,0.9511049622732002,0.9247936984246061,0.06545006354162682,0.8857142857142857,0.8125,16,105
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,2,1.0,1.5,normal,0.6727651343669006,0.9167291822955739,0.07225322378017413,0.8285714285714286,0.625,16,105
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,2,1.5,1.5,normal,0.6733536325535697,0.8925356339084771,0.10912232065949933,0.8476190476190476,0.6875,16,105
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,2,2.0,1.5,normal,0.7089187653944109,0.8844711177794449,0.12806479120624226,0.819047619047619,0.5,16,105
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,3,0.25,1.5,normal,5.557838873217297,0.8108552631578947,0.21084827178606017,0.8,0.6,5,35
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,3,0.5,1.5,normal,2.524468329418633,0.8108552631578947,0.1780945625078323,0.7714285714285715,0.6,5,35
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,3,1.0,1.5,normal,1.2398522672709429,0.8108552631578947,0.16102802720087991,0.7714285714285715,0.6,5,35
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,3,1.5,1.5,normal,0.8855734170996576,0.8108552631578947,0.14531357448284943,0.7428571428571429,0.4,5,35
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,3,2.0,1.5,normal,0.8285429338924027,0.7796052631578947,0.1460659478003324,0.7428571428571429,0.4,5,35
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,4,0.25,1.5,normal,3.097683885942114,,,0.8,0.5,2,5
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,4,0.5,1.5,normal,1.5175465058290718,,,0.6,0.5,2,5
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,4,1.0,1.5,normal,1.0680862410434933,,,0.8,0.5,2,5
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,4,1.5,1.5,normal,0.967330176902291,,,0.8,0.5,2,5
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,4,2.0,1.5,normal,1.0243604579009893,,,0.8,0.5,2,5

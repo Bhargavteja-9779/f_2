@@ -1,0 +1,26 @@
+task,species,drug,fold,scale,tuned_scale,dist,val_nll,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,0,0.25,0.5,normal,0.3009860084397276,0.9642334552710343,0.015751479570165625,0.9804741980474198,0.6363636363636364,22,717
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,0,0.5,0.5,normal,0.2063602799700127,0.9900066511473229,0.01131557889939606,0.9818688981868898,0.5909090909090909,22,717
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,0,1.0,0.5,normal,0.15479684111329772,0.9031842367808447,0.030282310739445824,0.9637377963737797,0.3181818181818182,22,717
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,0,1.5,0.5,normal,0.35625552346665973,0.8139424675756568,0.06776813451331754,0.9400278940027894,0.22727272727272727,22,717
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,0,2.0,0.5,normal,0.4805443070985183,0.5,0.03838357691487722,0.8619246861924686,0.045454545454545456,22,717
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,1,0.25,0.5,normal,2.247654302016005,1.0,8.313560608449086e-09,0.9833333333333333,1.0,1,60
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,1,0.5,0.5,normal,0.15900530133209292,1.0,6.592580092921555e-06,1.0,1.0,1,60
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,1,1.0,0.5,normal,0.09542487022310282,1.0,6.63206069237754e-05,0.9833333333333333,0.0,1,60
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,1,1.5,0.5,normal,0.10312801510028889,1.0,0.0008532570101108361,0.9833333333333333,0.0,1,60
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,1,2.0,0.5,normal,0.08152023543261923,1.0,0.0013052752663914129,0.9833333333333333,0.0,1,60
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,2,0.25,0.5,normal,2.106449436027025e-08,,,1.0,,0,13
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,2,0.5,0.5,normal,1.12500524204489e-05,,,1.0,,0,13
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,2,1.0,0.5,normal,5.261229140611758e-05,,,1.0,,0,13
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,2,1.5,0.5,normal,0.00021237163875950828,,,1.0,,0,13
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,2,2.0,0.5,normal,0.0010437464551606391,,,1.0,,0,13
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,3,0.25,0.5,normal,4.7430333488429914e-07,,,1.0,,0,5
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,3,0.5,0.5,normal,6.595589593946415e-06,,,1.0,,0,5
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,3,1.0,0.5,normal,7.770852121682046e-05,,,1.0,,0,5
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,3,1.5,0.5,normal,0.007754844848104167,,,1.0,,0,5
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,3,2.0,0.5,normal,0.01136368321331669,,,1.0,,0,5
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,4,0.25,0.5,normal,0.1278017400128545,,,1.0,,0,5
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,4,0.5,0.5,normal,0.12088792629126335,,,1.0,,0,5
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,4,1.0,0.5,normal,0.006850917235477506,,,1.0,,0,5
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,4,1.5,0.5,normal,0.02180817562381593,,,1.0,,0,5
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,4,2.0,0.5,normal,0.024865048184172324,,,1.0,,0,5

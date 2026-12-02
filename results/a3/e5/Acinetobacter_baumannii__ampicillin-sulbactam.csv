@@ -1,0 +1,16 @@
+task,species,drug,fold,scale,tuned_scale,dist,val_nll,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,0,0.25,0.5,normal,3.146768383413248,0.8765426079419254,0.14132112292875693,0.9292763157894737,0.9095022624434389,221,608
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,0,0.5,0.5,normal,1.493296095700622,0.6575545804214746,0.22048544628624292,0.7532894736842105,0.4343891402714932,221,608
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,0,1.0,0.5,normal,1.251465021708368,0.638187334091771,0.26605062044911026,0.6726973684210527,0.3891402714932127,221,608
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,0,1.5,0.5,normal,1.1917838990985337,0.6042147461942684,0.2894435950302454,0.5921052631578947,0.17647058823529413,221,608
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,0,2.0,0.5,normal,1.2005588726262995,0.5,0.2821723435015888,0.5838815789473685,0.1583710407239819,221,608
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,1,0.25,0.5,normal,12.542244088229342,0.7,0.3968393381593847,0.31666666666666665,0.375,24,60
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,1,0.5,0.5,normal,2.3201425141790764,0.7090909090909091,0.18130567384765753,0.7333333333333333,0.75,24,60
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,1,1.0,0.5,normal,1.3307274179829667,0.7090909090909091,0.1746848068822053,0.75,0.7083333333333334,24,60
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,1,1.5,0.5,normal,1.17354007462249,0.7454545454545454,0.16131441219445852,0.8,0.7083333333333334,24,60
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,1,2.0,0.5,normal,1.2038026092655472,0.7454545454545454,0.1747367982316656,0.7833333333333333,0.6666666666666666,24,60
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,2,0.25,0.5,normal,18.532088310854274,,,0.0,0.0,1,2
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,2,0.5,0.5,normal,4.939896376392938,,,0.0,0.0,1,2
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,2,1.0,0.5,normal,2.715038351676135,,,0.0,0.0,1,2
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,2,1.5,0.5,normal,2.3913164938802804,,,0.0,0.0,1,2
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,2,2.0,0.5,normal,2.3682828304097026,,,0.0,0.0,1,2

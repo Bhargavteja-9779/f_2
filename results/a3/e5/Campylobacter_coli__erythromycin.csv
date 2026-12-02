@@ -1,0 +1,21 @@
+task,species,drug,fold,scale,tuned_scale,dist,val_nll,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,0,0.25,1.5,logistic,2.1376624782775524,0.997134670487106,0.005431825385051192,0.7337031900138696,0.7253218884120172,699,721
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,0,0.5,1.5,logistic,1.6664524017479208,0.9978510028653296,0.014941323034848613,0.7517337031900139,0.7439198855507868,699,721
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,0,1.0,1.5,logistic,1.8839201903072058,0.9992836676217765,0.08327092598635338,0.7572815533980582,0.7496423462088698,699,721
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,0,1.5,1.5,logistic,2.1795098323361892,0.9992836676217765,0.15965171884124002,0.7447988904299584,0.7367668097281831,699,721
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,0,2.0,1.5,logistic,2.4273308115324634,0.9992836676217765,0.22570165013292068,0.7503467406380028,0.7424892703862661,699,721
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,1,0.25,1.5,logistic,1.6837660066506928,1.0,8.159271446861345e-05,0.815068493150685,0.7985074626865671,268,292
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,1,0.5,1.5,logistic,1.491931759544056,1.0,0.005387896934826811,0.815068493150685,0.7985074626865671,268,292
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,1,1.0,1.5,logistic,1.7768553580464357,1.0,0.05947898596887644,0.8184931506849316,0.8022388059701493,268,292
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,1,1.5,1.5,logistic,2.071075517018777,1.0,0.13381470101427012,0.815068493150685,0.7985074626865671,268,292
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,1,2.0,1.5,logistic,2.333190960031165,1.0,0.2125808383716732,0.773972602739726,0.753731343283582,268,292
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,2,0.25,1.5,logistic,0.6844085951534511,,,1.0,1.0,5,5
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,2,0.5,1.5,logistic,1.1551049440278058,,,1.0,1.0,5,5
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,2,1.0,1.5,logistic,1.7755406181092384,,,1.0,1.0,5,5
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,2,1.5,1.5,logistic,2.16806825391589,,,1.0,1.0,5,5
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,2,2.0,1.5,logistic,2.4513725106856414,,,1.0,1.0,5,5
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,3,0.25,1.5,logistic,0.915280559781182,,,1.0,1.0,2,2
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,3,0.5,1.5,logistic,1.287127034645109,,,1.0,1.0,2,2
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,3,1.0,1.5,logistic,1.7993320707576772,,,1.0,1.0,2,2
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,3,1.5,1.5,logistic,2.1738537958978688,,,1.0,1.0,2,2
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,3,2.0,1.5,logistic,2.45261422837642,,,1.0,1.0,2,2

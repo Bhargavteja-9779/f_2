@@ -1,0 +1,26 @@
+task,species,drug,fold,scale,tuned_scale,dist,val_nll,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,0,0.25,0.5,normal,1.6193503558149922,0.9583052965490724,0.015670492875434632,0.8739054290718039,0.391304347826087,23,571
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,0,0.5,0.5,normal,0.8426574550175774,0.9426928129706175,0.07453184446419617,0.8756567425569177,0.6521739130434783,23,571
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,0,1.0,0.5,normal,0.5209250977737292,0.9541157999295076,0.09742089388817514,0.9071803852889667,0.6086956521739131,23,571
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,0,1.5,0.5,normal,0.765078560775643,0.8630122721009965,0.14280544043841395,0.7898423817863398,0.6521739130434783,23,571
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,0,2.0,0.5,normal,1.0190227074125653,0.6329504309654267,0.24510578465079969,0.6252189141856392,0.2608695652173913,23,571
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,1,0.25,0.5,normal,8.125758021177393,0.7698863636363636,0.11228422846743408,0.5666666666666667,0.4,30,60
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,1,0.5,0.5,normal,3.978061415254367,0.8948863636363636,0.10588718358105245,0.5666666666666667,0.36666666666666664,30,60
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,1,1.0,0.5,normal,3.018255517472688,0.8806818181818181,0.10040390583954957,0.5,0.23333333333333334,30,60
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,1,1.5,0.5,normal,2.8102062364179905,0.8693181818181819,0.10758982209902317,0.48333333333333334,0.2,30,60
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,1,2.0,0.5,normal,2.2709614395601014,0.8181818181818181,0.16764732198186405,0.4666666666666667,0.16666666666666666,30,60
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,2,0.25,0.5,normal,1.9676730580675505e-07,,,1.0,,0,4
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,2,0.5,0.5,normal,3.547250486789945e-05,,,1.0,,0,4
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,2,1.0,0.5,normal,0.0014811752203066084,,,1.0,,0,4
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,2,1.5,0.5,normal,0.00044819439923926866,,,1.0,,0,4
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,2,2.0,0.5,normal,0.001957653934652577,,,1.0,,0,4
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,3,0.25,0.5,normal,0.5807303875129679,,,1.0,,0,2
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,3,0.5,0.5,normal,0.0792366486397517,,,1.0,,0,2
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,3,1.0,0.5,normal,0.8321575584653775,,,0.5,,0,2
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,3,1.5,0.5,normal,0.3988827356101731,,,1.0,,0,2
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,3,2.0,0.5,normal,0.2941935855188142,,,1.0,,0,2
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,4,0.25,0.5,normal,1.12459227709065,,,1.0,1.0,1,1
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,4,0.5,0.5,normal,3.362027563277141,,,0.0,0.0,1,1
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,4,1.0,0.5,normal,3.252569048808273,,,0.0,0.0,1,1
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,4,1.5,0.5,normal,2.861823380095139,,,0.0,0.0,1,1
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,4,2.0,0.5,normal,2.916304504935142,,,0.0,0.0,1,1

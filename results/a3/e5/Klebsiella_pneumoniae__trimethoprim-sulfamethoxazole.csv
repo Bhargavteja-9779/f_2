@@ -1,0 +1,26 @@
+task,species,drug,fold,scale,tuned_scale,dist,val_nll,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,0,0.25,0.5,logistic,3.7963696043593522,0.7690631808278867,0.1725966862780326,0.791095890410959,0.3,20,292
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,0,0.5,0.5,logistic,1.7655628331167907,0.8111577964519141,0.1398705422302749,0.7636986301369864,0.1,20,292
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,0,1.0,0.5,logistic,0.7929528832597952,0.856131341425459,0.08102099603062492,0.8458904109589042,0.05,20,292
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,0,1.5,0.5,logistic,0.6538830526317224,0.9116868969810146,0.054613455437206415,0.8698630136986302,0.15,20,292
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,0,2.0,0.5,logistic,0.6088063503454378,0.9045284780578897,0.050233101921801804,0.8664383561643836,0.05,20,292
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,1,0.25,0.5,logistic,4.8402896345013176,0.761214953271028,0.21031724657378023,0.7651006711409396,0.1,10,149
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,1,0.5,0.5,logistic,1.6879430502964243,0.8282710280373832,0.14163867831578772,0.8187919463087249,0.3,10,149
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,1,1.0,0.5,logistic,0.9952830682765289,0.8501168224299065,0.10724315337575988,0.8322147651006712,0.1,10,149
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,1,1.5,0.5,logistic,0.7662338005332633,0.8626168224299066,0.08474816963358943,0.8389261744966443,0.1,10,149
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,1,2.0,0.5,logistic,0.6488654262866932,0.8422897196261683,0.09250077862578646,0.8389261744966443,0.0,10,149
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,2,0.25,0.5,logistic,3.9919554674002815,0.8179487179487179,0.15617921896037212,0.7980769230769231,0.0,5,104
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,2,0.5,0.5,logistic,0.8809510137513392,0.8897435897435897,0.09959926006857014,0.8653846153846154,0.2,5,104
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,2,1.0,0.5,logistic,0.8256814184700146,0.8435897435897436,0.1227201072512114,0.8461538461538461,0.4,5,104
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,2,1.5,0.5,logistic,0.6546999573669373,0.8769230769230769,0.12026608740463154,0.8846153846153846,0.4,5,104
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,2,2.0,0.5,logistic,0.5830986494289784,0.8512820512820514,0.12784795557173506,0.8557692307692307,0.0,5,104
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,3,0.25,0.5,logistic,2.9293027453524374,0.7936507936507937,0.18289171687965605,0.8125,,0,32
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,3,0.5,0.5,logistic,2.2898193354417247,0.7896825396825397,0.20239185414327854,0.78125,,0,32
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,3,1.0,0.5,logistic,1.1085609896432287,0.7896825396825397,0.17931252098159178,0.78125,,0,32
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,3,1.5,0.5,logistic,0.832778717656775,0.8174603174603174,0.16402248074335324,0.8125,,0,32
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,3,2.0,0.5,logistic,0.6503497671678644,0.8174603174603174,0.1510049529096598,0.8125,,0,32
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,4,0.25,0.5,logistic,13.433605479213888,0.39610389610389607,0.6068577254283429,0.2222222222222222,0.0,6,18
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,4,0.5,0.5,logistic,4.558046100224432,0.7402597402597402,0.2704347834682287,0.5555555555555556,0.16666666666666666,6,18
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,4,1.0,0.5,logistic,3.7401080231459125,0.45454545454545453,0.4021269530121557,0.5555555555555556,0.0,6,18
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,4,1.5,0.5,logistic,2.7296707284572017,0.5714285714285714,0.37809031216776334,0.5555555555555556,0.0,6,18
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,4,2.0,0.5,logistic,1.894437159720974,0.45454545454545453,0.2821228223428635,0.5,0.0,6,18

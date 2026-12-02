@@ -1,0 +1,26 @@
+task,species,drug,fold,scale,tuned_scale,dist,val_nll,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,0,0.25,1.5,logistic,2.3505315348689058,0.5969230769230769,0.10730904140143709,0.794425087108014,0.4,35,287
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,0,0.5,1.5,logistic,0.9618009518073243,0.6103846153846153,0.0618043551124724,0.8222996515679443,0.34285714285714286,35,287
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,0,1.0,1.5,logistic,0.571011820274604,0.6684615384615384,0.02799023520602856,0.8571428571428571,0.42857142857142855,35,287
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,0,1.5,1.5,logistic,0.5509992701103262,0.7426923076923078,0.020570194617292013,0.8397212543554007,0.3142857142857143,35,287
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,0,2.0,1.5,logistic,0.537298874703146,0.7769230769230769,0.027610154975677287,0.8466898954703833,0.2857142857142857,35,287
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,1,0.25,1.5,logistic,6.60184585565044,0.6003565970453388,0.3436693441897266,0.4858757062146893,0.25882352941176473,85,177
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,1,0.5,1.5,logistic,3.359111827329388,0.6043046357615893,0.28492316915510923,0.5310734463276836,0.3176470588235294,85,177
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,1,1.0,1.5,logistic,1.899600149225202,0.6560112073357106,0.2101254337260855,0.5254237288135594,0.3176470588235294,85,177
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,1,1.5,1.5,logistic,1.7709603582942572,0.6673458991339786,0.24845091497555305,0.519774011299435,0.25882352941176473,85,177
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,1,2.0,1.5,logistic,1.728981814775345,0.6971472236372899,0.2353900061792929,0.5310734463276836,0.2823529411764706,85,177
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,2,0.25,1.5,logistic,3.392767824972706,,,0.6666666666666666,0.4594594594594595,37,72
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,2,0.5,1.5,logistic,2.166970187072649,,,0.6388888888888888,0.43243243243243246,37,72
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,2,1.0,1.5,logistic,1.3167248865654824,,,0.7222222222222222,0.4864864864864865,37,72
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,2,1.5,1.5,logistic,1.4659198874218349,,,0.6388888888888888,0.3783783783783784,37,72
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,2,2.0,1.5,logistic,1.5530761130242174,,,0.625,0.35135135135135137,37,72
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,3,0.25,1.5,logistic,0.976991168518365,,,1.0,1.0,1,2
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,3,0.5,1.5,logistic,1.8618890893927142,,,0.5,0.0,1,2
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,3,1.0,1.5,logistic,0.912543677976595,,,1.0,1.0,1,2
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,3,1.5,1.5,logistic,1.1423939524268267,,,1.0,1.0,1,2
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,3,2.0,1.5,logistic,1.3035318185900886,,,1.0,1.0,1,2
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,4,0.25,1.5,logistic,-0.0,,,1.0,,0,2
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,4,0.5,1.5,logistic,0.30686594943208784,,,1.0,,0,2
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,4,1.0,1.5,logistic,0.00029694011289025984,,,1.0,,0,2
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,4,1.5,1.5,logistic,0.0030537983165697118,,,1.0,,0,2
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,4,2.0,1.5,logistic,0.005645309603664785,,,1.0,,0,2

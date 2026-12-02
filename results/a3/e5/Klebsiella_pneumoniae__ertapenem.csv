@@ -1,0 +1,26 @@
+task,species,drug,fold,scale,tuned_scale,dist,val_nll,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,0,0.25,1.0,normal,7.928840257845629,0.8322638146167558,0.0736251098940693,0.6145833333333334,0.4,30,288
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,0,0.5,1.0,normal,4.205960976553752,0.8204991087344029,0.09383297524165651,0.6701388888888888,0.43333333333333335,30,288
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,0,1.0,1.0,normal,2.2475411718437814,0.8219251336898395,0.09888086147107536,0.6840277777777778,0.23333333333333334,30,288
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,0,1.5,1.0,normal,1.5259178249693044,0.8278074866310161,0.10469713053529979,0.7083333333333334,0.23333333333333334,30,288
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,0,2.0,1.0,normal,1.4159753076667299,0.8155080213903743,0.13614145931699387,0.6875,0.16666666666666666,30,288
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,1,0.25,1.0,normal,3.2482855749721176,0.8837209302325582,0.2122665466145401,0.8686131386861314,1.0,2,137
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,1,0.5,1.0,normal,1.8399409886556424,0.8992248062015504,0.20366487902213737,0.8321167883211679,1.0,2,137
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,1,1.0,1.0,normal,0.9842304146067169,0.9108527131782946,0.1719614148859206,0.8394160583941606,0.5,2,137
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,1,1.5,1.0,normal,0.7828818766718513,0.9069767441860466,0.1896231077815552,0.8248175182481752,0.0,2,137
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,1,2.0,1.0,normal,0.625527592056627,0.8992248062015504,0.20705290238303858,0.8102189781021898,0.0,2,137
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,2,0.25,1.0,normal,6.8711168470800095,0.8078817733990147,0.20627736690036574,0.7288135593220338,0.0,5,59
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,2,0.5,1.0,normal,4.259398301373796,0.8078817733990147,0.1765923725495209,0.7288135593220338,0.2,5,59
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,2,1.0,1.0,normal,2.7000740585710648,0.8316912972085386,0.17578244371332685,0.711864406779661,0.0,5,59
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,2,1.5,1.0,normal,1.7733695360809443,0.8251231527093597,0.17316754489791764,0.7288135593220338,0.0,5,59
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,2,2.0,1.0,normal,1.4282240835555433,0.8251231527093597,0.13785896883886478,0.7627118644067796,0.0,5,59
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,3,0.25,1.0,normal,2.8402408139033963,,,0.8666666666666667,0.5,2,30
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,3,0.5,1.0,normal,1.7502265399478583,,,0.8333333333333334,0.0,2,30
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,3,1.0,1.0,normal,1.052367781945961,,,0.7666666666666667,0.0,2,30
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,3,1.5,1.0,normal,0.7286687508790017,,,0.8333333333333334,0.0,2,30
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,3,2.0,1.0,normal,0.6386935445248859,,,0.8,0.0,2,30
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,4,0.25,1.0,normal,3.2842516522352727,0.975,0.059093458763541704,0.8076923076923077,0.0,2,26
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,4,0.5,1.0,normal,1.3617521591113309,0.95,0.06543111092666484,0.8846153846153846,0.0,2,26
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,4,1.0,1.0,normal,0.757297788285,0.95,0.06919636862448397,0.8846153846153846,0.0,2,26
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,4,1.5,1.0,normal,0.6319672262677045,0.8666666666666667,0.07562657403458513,0.8461538461538461,0.0,2,26
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,4,2.0,1.0,normal,0.6137450833106842,0.8916666666666666,0.08393235902659768,0.8461538461538461,0.0,2,26
