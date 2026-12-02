@@ -1,0 +1,11 @@
+{
+ "n_twins_locked": 1031,
+ "n_locked": 7926,
+ "multi_submitter_species": [
+  "Campylobacter coli",
+  "Campylobacter jejuni",
+  "Escherichia coli",
+  "Klebsiella pneumoniae",
+  "Salmonella enterica"
+ ]
+}
