@@ -26882,6 +26882,11 @@
    "ext_lag_median": 4.0,
    "ext_cyear_missing": 0.0022392834293026233
   },
+  "independent_by_set": {
+   "locked_test": 1044,
+   "external_temporal": 2290,
+   "total": 3334
+  },
   "tprev_below": {
    "locked_test_amrfinder_rule": 7,
    "locked_test_binary_harmonised": 6,

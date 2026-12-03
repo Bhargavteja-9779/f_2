@@ -140,6 +140,12 @@ OUT["splits"] = dict(locked_top_share_median=float(lt.top_share.median()), locke
                      ext_share_within_train_p90=float((e_.cyear <= e_.species.map(tr90))[e_.cyear.notna()].mean()),
                      ext_share_collected_ge_2025=float((e_.cyear >= 2025)[e_.cyear.notna()].mean()),
                      ext_lag_median=float((e_.sub_year - e_.cyear).median()), ext_cyear_missing=float(e_.cyear.isna().mean()))
+# ---- independent subset per test set (R35-19, R37-15) ----
+from a4_rescore import subsets as _subsets
+_d = pd.read_parquet("data/frozen/mic_long_v2.parquet"); _sp = pd.read_csv("data/splits/isolate_splits.csv")
+_ind = _subsets(_d, _sp)["independent"]; _spl = _sp.set_index("biosample").split
+OUT["independent_by_set"] = {k: int(sum(_spl.get(b) == k for b in _ind)) for k in ("locked_test", "external_temporal")}
+OUT["independent_by_set"]["total"] = len(_ind)
 json.dump(OUT, open("results/cycle3_extras.json", "w"), indent=1, default=float)
 
 

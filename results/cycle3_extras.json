@@ -2317,5 +2317,10 @@
   "ext_share_collected_ge_2025": 0.01122154536710484,
   "ext_lag_median": 4.0,
   "ext_cyear_missing": 0.0022392834293026233
+ },
+ "independent_by_set": {
+  "locked_test": 1044,
+  "external_temporal": 2290,
+  "total": 3334
  }
 }
