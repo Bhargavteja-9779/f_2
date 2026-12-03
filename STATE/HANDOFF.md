@@ -95,3 +95,10 @@
 - Interrupted: verifier D (fresh agent) was stopped before finishing; rerun it from scratch (discard any partial REVIEW/verifier_D.csv).
 - Prospective NCBI data: none exists since freeze (0 records); BV-BRC blocked by network policy — recorded in DECISIONS.
 - Next: see state.json next_action. No HUMAN BLOCKER beyond checklist items (authors, AI statement, LICENSE, repo URL/DOI).
+
+## Session 13 end (user ran out of usage; continue in new account)
+- Verifier E done: REVIEW/verifier_E.csv (18 closed, 10 limitation, 15 partial, 61 open); statuses applied to REVIEW/issues.csv; counts in state.json.
+- Since v7: Table 8 (A7 F1-F8, genus-level) added; Table 4 verdicts and Fig 3-6 legends marked superseded; nested tuning complete (53 tasks) and reported in 3.3;
+  E. coli cefotaxime bAcc 0.5 explained (results/a7/ecoli_cefotaxime_diag.json, Section 3.8); README/limitations wording fixed.
+- Next: see state.json next_action (PARTIAL list from verifier_E.csv; S2 recompute under v7; then cycle 4 R38-R45).
+- No background jobs running. HUMAN BLOCKERS unchanged: authors, affiliations, CRediT, funding, repo URL/Zenodo DOI, AI model version, human verification sentence.

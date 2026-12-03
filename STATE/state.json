@@ -70,9 +70,10 @@
   "E.6.6_gate_v7",
   "A7.W2_nested_complete",
   "A7.cefotaxime_diag",
-  "J.12_table8_A7"
+  "J.12_table8_A7",
+  "J.3b_verifier_E"
  ],
- "next_action": "Verifier E running on REVIEW/author_claims_E.csv -> REVIEW/verifier_E.csv; apply statuses to issues.csv; cite Table 8 in text, explain E. coli cefotaxime (results/a7/ecoli_cefotaxime_diag.json); rebuild kit; review cycle 4 (R38-R45)",
+ "next_action": "Fix verifier_E PARTIAL items (R32-2,R32-9,R33-3,R33-4,R33-5,R34-3,R34-6,R34-8,R35-4,R35-6,R35-14,R36-3,R37-9,R33-8,R37-6): recompute A4/S2 under v7 truth at genus level, remove sign-flip-at-floor support, drop species-cluster 'beat/fell short' wording, Abstract caveats, label external set, D11 duplicate label; then rebuild kit and run review cycle 4 (R38-R45)",
  "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
  "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
  "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -83,8 +84,8 @@
  ],
  "review_round": 22,
  "open_fatal": 11,
- "open_major": 119,
- "open_moderate": 163,
+ "open_major": 103,
+ "open_moderate": 153,
  "novelty_iteration": 5,
  "benchmark_score": 45,
  "benchmark_gate_passed": false,
