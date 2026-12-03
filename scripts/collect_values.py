@@ -111,6 +111,19 @@ if os.path.exists("results/a5/statistics_a5.json"):
     _ts = pd.read_csv("results/a4/task_indeterminate_share.csv", index_col=0).iloc[:, 0]
     if os.path.exists("results/a6/statistics_a6.json"): V["A6"] = conv4(json.load(open("results/a6/statistics_a6.json")))
     V["A5"]["clsi2026_task_share"] = dict(mean=float(_ts.mean()), median=float(_ts.median()), max=float(_ts.max()), n_ge5=int((_ts >= 0.05).sum()), n=int(len(_ts)))
+
+# ---- amendment A7 (genus-level inference, Holm over family F) ----
+def conv7(o):
+    if isinstance(o, dict) and "mean_of_genus_means" in o:
+        r = dict(g=o["mean_of_genus_means"], med=o.get("median_over_tasks"), n=o.get("n_tasks"), k=o.get("n_genera"),
+                 lo=(o.get("t_ci95") or [None, None])[0], hi=(o.get("t_ci95") or [None, None])[1], p=o.get("t_p"), sf=o.get("signflip_p"),
+                 sfmin=o.get("signflip_min_attainable_p"), wcb=o.get("wcb_p"), holm=o.get("holm_p"), verdict=o.get("text_verdict", ""))
+        return r
+    if isinstance(o, dict) and "point" in o and "ci95" in o: return dict(pt=o["point"], lo=o["ci95"][0], hi=o["ci95"][1])
+    if isinstance(o, dict): return {slug4(k): conv7(v) for k, v in o.items()}
+    return o
+if os.path.exists("results/a7/statistics_a7.json"): V["A7"] = conv7(json.load(open("results/a7/statistics_a7.json")))
+if os.path.exists("results/a7/a5/statistics_a5.json"): V["A7a5"] = conv4(json.load(open("results/a7/a5/statistics_a5.json")))
 # ---- disclosures requested in review cycle 1 (platforms, per-species locked share, first A1 confirmation) ----
 pl = d.laboratory_typing_platform.fillna("unknown").str.lower()
 fam = np.select([pl.str.contains("sensitit"), pl.str.contains("vitek"), pl.str.contains("phoenix"), pl.isin(["unknown", "na", "missing"])], ["sensititre", "vitek", "phoenix", "unknown"], "other")

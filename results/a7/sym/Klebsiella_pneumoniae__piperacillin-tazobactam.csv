@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,0,interval,721,0.7962962962962963,0.03652942806277754,0.7881944444444444,0.4666666666666667,15,288
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,0,collapse,721,0.7962962962962963,0.13771751417775854,0.18055555555555555,0.6666666666666666,15,288
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,0,exact_only,285,0.6203703703703703,0.23054299370041983,0.04513888888888889,0.6,15,288
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,1,interval,794,0.7484710816005591,0.16298807414294908,0.5720930232558139,0.48360655737704916,122,215
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,1,collapse,794,0.7563777738948104,0.11298995844176063,0.5581395348837209,0.5901639344262295,122,215
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,1,exact_only,178,0.5079066922942512,0.2884690350989932,0.24186046511627907,0.4180327868852459,122,215
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,2,interval,805,0.5756396827771959,0.17601912674960862,0.6764705882352942,0.40476190476190477,42,204
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,2,collapse,805,0.5727218315127937,0.16129326709750358,0.7450980392156863,0.5714285714285714,42,204
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,2,exact_only,258,0.5301511297321562,0.1603421168795735,0.7941176470588235,0.7142857142857143,42,204
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,3,interval,833,0.7234848484848484,0.0985166236264726,0.6477272727272727,0.6666666666666666,84,176
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,3,collapse,833,0.7348484848484849,0.11955259873371304,0.6931818181818182,0.7619047619047619,84,176
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,3,exact_only,216,0.7007575757575757,0.16297039210242928,0.5056818181818182,0.8333333333333334,84,176
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,4,interval,883,0.8629629629629629,0.06888171864393328,0.7698412698412699,0.5135135135135135,37,126
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,4,collapse,883,0.845679012345679,0.08483193384264268,0.7619047619047619,0.6216216216216216,37,126
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,4,exact_only,263,0.7481481481481482,0.09012959738652186,0.4444444444444444,0.8108108108108109,37,126

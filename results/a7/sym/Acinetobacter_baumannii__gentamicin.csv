@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,0,interval,84,0.9545204474601137,0.14480515614405334,0.6531881804043546,0.6190476190476191,21,643
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,0,collapse,84,0.5122868145974693,0.03234400754273809,0.9237947122861586,0.9523809523809523,21,643
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,0,exact_only,21,0.768796992481203,0.3335386049323871,0.5536547433903577,0.6190476190476191,21,643
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,1,interval,667,0.625,0.0485909310399352,0.7833333333333333,0.13333333333333333,15,60
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,1,collapse,667,0.625,0.055347605639715816,0.8,0.7333333333333333,15,60
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,1,exact_only,27,0.5,0.22200929363850047,0.18333333333333332,0.7333333333333333,15,60
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,2,interval,714,0.5,0.49132717708805995,0.38461538461538464,0.5,4,13
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,2,collapse,714,0.5,0.5355509118235986,0.46153846153846156,0.75,4,13
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,2,exact_only,38,0.5,0.5061134809378749,0.3076923076923077,0.75,4,13
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,3,interval,721,,,0.6666666666666666,0.5,2,6
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,3,collapse,721,,,0.5,0.5,2,6
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,3,exact_only,40,,,0.5,0.5,2,6
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,4,interval,722,,,1.0,,0,5
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,4,collapse,722,,,1.0,,0,5
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,4,exact_only,42,,,0.8,,0,5

@@ -1,0 +1,1 @@
+Escherichia_coli__amikacin binary_harmonised seed=2 seconds=2.3 tuning_seconds=20.5

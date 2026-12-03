@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__amikacin,Klebsiella pneumoniae,amikacin,0,interval,477,0.7881065546590029,0.13453741132349778,0.613013698630137,0.8225806451612904,124,292
+Klebsiella_pneumoniae__amikacin,Klebsiella pneumoniae,amikacin,0,collapse,477,0.7545595224936443,0.1125917117158632,0.5753424657534246,0.8467741935483871,124,292
+Klebsiella_pneumoniae__amikacin,Klebsiella pneumoniae,amikacin,0,exact_only,137,0.5663479606499392,0.18122280481651543,0.4075342465753425,0.782258064516129,124,292
+Klebsiella_pneumoniae__amikacin,Klebsiella pneumoniae,amikacin,1,interval,591,0.7147887323943662,0.12164586803835722,0.8258426966292135,0.5909090909090909,44,178
+Klebsiella_pneumoniae__amikacin,Klebsiella pneumoniae,amikacin,1,collapse,591,0.7320031298904539,0.11257801867564922,0.8370786516853933,0.7045454545454546,44,178
+Klebsiella_pneumoniae__amikacin,Klebsiella pneumoniae,amikacin,1,exact_only,217,0.6506259780907668,0.24477575563068577,0.7078651685393258,0.8409090909090909,44,178
+Klebsiella_pneumoniae__amikacin,Klebsiella pneumoniae,amikacin,2,interval,664,0.8400681596884128,0.07827657768764935,0.8761904761904762,0.625,16,105
+Klebsiella_pneumoniae__amikacin,Klebsiella pneumoniae,amikacin,2,collapse,664,0.8914313534566699,0.13437847981948967,0.8857142857142857,0.75,16,105
+Klebsiella_pneumoniae__amikacin,Klebsiella pneumoniae,amikacin,2,exact_only,245,0.6005355404089581,0.4081588735262045,0.4,0.875,16,105
+Klebsiella_pneumoniae__amikacin,Klebsiella pneumoniae,amikacin,3,interval,672,0.7903846153846155,0.16029571514016205,0.7319587628865979,0.703125,64,97
+Klebsiella_pneumoniae__amikacin,Klebsiella pneumoniae,amikacin,3,collapse,672,0.7903846153846155,0.06286216955914725,0.7525773195876289,0.78125,64,97
+Klebsiella_pneumoniae__amikacin,Klebsiella pneumoniae,amikacin,3,exact_only,197,0.6492788461538461,0.15221181972240286,0.4536082474226804,0.6875,64,97
+Klebsiella_pneumoniae__amikacin,Klebsiella pneumoniae,amikacin,4,interval,672,0.7833333333333333,0.15234439995207505,0.7525773195876289,0.6153846153846154,13,97
+Klebsiella_pneumoniae__amikacin,Klebsiella pneumoniae,amikacin,4,collapse,672,0.7976190476190477,0.12150909775809923,0.7731958762886598,0.6153846153846154,13,97
+Klebsiella_pneumoniae__amikacin,Klebsiella pneumoniae,amikacin,4,exact_only,248,0.5154761904761904,0.38021763708640044,0.32989690721649484,0.9230769230769231,13,97

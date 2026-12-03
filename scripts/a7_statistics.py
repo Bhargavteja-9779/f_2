@@ -176,6 +176,17 @@ if fs:
         o[lab] = oo
     S["W3"] = o; F["F7_determinant_abs_collapse_minus_abs_interval_rc>=0.5"] = o["rc>=0.5"]["abs_collapse_minus_abs_interval"]
 
+
+# ---------- descriptive disclosures (R33-6, R33-9) ----------
+iso = d.drop_duplicates("biosample").merge(sp[["biosample", "split"]], on="biosample")
+iso = iso[iso.biosample.isin(set(sp.biosample))]
+ctry = iso.geo_loc_name.fillna("missing").str.split(":").str[0].str.strip()
+S["desc"] = dict(usa_share=float((ctry == "USA").mean()), usa_share_by_split={k: float((ctry[iso.split == k] == "USA").mean()) for k in iso.split.unique()},
+                 missing_country_share=float(ctry.isin(["missing", "not applicable", "not collected", "missing: not provided"]).mean()),
+                 n_countries=int(ctry.nunique()), n_db_versions=int(iso.refgene_db_version.nunique()),
+                 db_versions_by_split={k: int(iso[iso.split == k].refgene_db_version.nunique()) for k in iso.split.unique()},
+                 modal_db_share_by_split={k: float(iso[iso.split == k].refgene_db_version.value_counts(normalize=True).iloc[0]) for k in iso.split.unique()})
+
 # ---------- W0 family with Holm ----------
 ps = {k: v.get("t_p") for k, v in F.items()}; adj = holm(ps)
 for k, v in F.items():

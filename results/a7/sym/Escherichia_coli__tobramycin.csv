@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,0,interval,621,0.9307760895055697,0.031364496501605756,0.9841040462427746,0.8053097345132744,113,2076
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,0,collapse,621,0.9373778581199922,0.1528181320376771,0.98747591522158,0.8761061946902655,113,2076
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,0,exact_only,81,0.8645202266953294,0.32269183750240493,0.8848747591522158,0.9380530973451328,113,2076
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,1,interval,2239,0.9542677605166696,0.033260725567165174,0.9323144104803494,0.6458333333333334,48,458
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,1,collapse,2239,0.952784080991447,0.14955728744664565,0.9497816593886463,0.8541666666666666,48,458
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,1,exact_only,146,0.5014836795252225,0.6823497605650732,0.26200873362445415,0.9375,48,458
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,2,interval,2603,0.943416181914331,0.049325205259054324,0.9468085106382979,0.8888888888888888,18,94
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,2,collapse,2603,0.943416181914331,0.09785228666713836,0.9468085106382979,0.8888888888888888,18,94
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,2,exact_only,176,0.6396086726599683,0.41847808413632076,0.5425531914893617,1.0,18,94
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,3,interval,2636,0.9285714285714286,0.046315390393312415,0.8688524590163934,0.46153846153846156,13,61
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,3,collapse,2636,0.9523809523809523,0.21066837574827701,1.0,1.0,13,61
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,3,exact_only,181,0.5375,0.5715580004631037,0.4426229508196721,0.6153846153846154,13,61
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,4,interval,2689,,,0.875,0.5,2,8
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,4,collapse,2689,,,0.875,0.5,2,8
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,4,exact_only,192,,,0.375,0.5,2,8

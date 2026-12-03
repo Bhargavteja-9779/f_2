@@ -1,0 +1,13 @@
+task,species,drug,fold,arm,n_fit,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,0,interval,299,0.9899328859060403,0.18289418437297025,0.9431345353675451,0.9483960948396095,717,721
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,0,collapse,299,0.9899328859060403,0.0939406151988946,0.9542302357836339,0.9595536959553695,717,721
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,0,exact_only,299,0.9899328859060403,0.18476683777979022,0.941747572815534,0.9470013947001394,717,721
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,1,interval,728,1.0,0.17539139481556568,0.9143835616438356,0.9143835616438356,292,292
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,1,collapse,728,1.0,0.0834042149902599,0.976027397260274,0.976027397260274,292,292
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,1,exact_only,724,1.0,0.1747882018082701,0.9212328767123288,0.9212328767123288,292,292
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,2,interval,1015,,,1.0,1.0,5,5
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,2,collapse,1015,,,1.0,1.0,5,5
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,2,exact_only,1011,,,1.0,1.0,5,5
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,3,interval,1018,,,1.0,1.0,2,2
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,3,collapse,1018,,,1.0,1.0,2,2
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,3,exact_only,1014,,,0.5,0.5,2,2
