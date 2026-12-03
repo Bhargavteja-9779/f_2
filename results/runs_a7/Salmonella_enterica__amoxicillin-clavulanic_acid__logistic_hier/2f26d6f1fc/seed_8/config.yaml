@@ -1,0 +1,12 @@
+commit: 572d464d5369971f72a738873ea2f18eacfe312c
+config_hash: 2f26d6f1fc
+data: data/frozen/mic_long_v2.parquet
+drug: amoxicillin-clavulanic acid
+method: logistic_hier
+mode: full
+params:
+  l2: 1
+release: true
+seed: 8
+species: Salmonella enterica
+splits: data/splits/isolate_splits.csv

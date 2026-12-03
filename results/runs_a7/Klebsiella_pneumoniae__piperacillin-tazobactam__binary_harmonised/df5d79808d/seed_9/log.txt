@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__piperacillin-tazobactam binary_harmonised seed=9 seconds=0.3 tuning_seconds=7.3
