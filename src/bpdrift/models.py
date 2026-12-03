@@ -60,7 +60,7 @@ class AFTBoost:
             prm["monotone_constraints"] = "(" + ",".join(str(int(v)) for v in self.p["monotone"]) + ")"
         self.m = xgb.train(prm, d, num_boost_round=self.p["n_estimators"]); return self
     def predict(self, X):
-        mu = np.log(self.m.predict(xgb.DMatrix(X)))   # predicted median T  -> ln scale location
+        mu = np.log(np.maximum(self.m.predict(xgb.DMatrix(X)), 1e-12))   # predicted median T -> ln scale location (A4: clipped)
         # XGBoost AFT: ln T = f(x) + scale*Z; location = ln(median) for symmetric dists
         b = PredBundle(dist=(mu, self.p["scale"], self.p["dist"]))
         b.step = GRID[np.argmax(b.step_probs(), 1)]; return b
@@ -105,7 +105,9 @@ class MultiClass:
         step = np.where(np.isfinite(iv[:, 0]) & np.isfinite(iv[:, 1]), iv[:, 0], np.where(np.isfinite(iv[:, 1]), iv[:, 1], iv[:, 0]))
         b = PredBundle(step=step); ivals = self.ivals
         def p_ns(bS, bR=None, standard="CLSI", P=P, ivals=ivals):
-            kS = round(math.log2(bS))
+            # A4/S8: under EUCAST the positive class is R (MIC > R breakpoint), as for every other MIC model
+            thr = bR if (str(standard).upper().startswith("EUCAST") and bR is not None) else bS
+            kS = round(math.log2(thr))
             ns = (ivals[:, 0] > kS)                           # whole class interval above S breakpoint
             amb = ~ns & (ivals[:, 1] > kS)                    # straddles: count half
             return P @ (ns.astype(float) + 0.5 * amb.astype(float))

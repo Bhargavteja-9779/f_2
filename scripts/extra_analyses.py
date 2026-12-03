@@ -68,7 +68,8 @@ def part_errors(method="aft_xgb"):
         by_species=X.groupby("species").apply(lambda g: pd.Series(dict(n=len(g), vme_rate=float(((g.error == "VME").sum()) / max(1, (g.y == 1).sum())), me_rate=float(((g.error == "ME").sum()) / max(1, (g.y == 0).sum()))))).reset_index().to_dict("records"),
         vme_without_known_determinant=float(((X.error == "VME") & (X.rule_hit == 0)).sum() / max(1, (X.error == "VME").sum())),
         me_with_determinant=float(((X.error == "ME") & (X.rule_hit == 1)).sum() / max(1, (X.error == "ME").sum())),
-        error_within_1_dilution_of_breakpoint=float(((X.error != "correct") & X.dist.between(0, 1)).sum() / max(1, ((X.error != "correct") & X.dist.notna()).sum())))
+        error_at_breakpoint_or_one_above=float(((X.error != "correct") & X.dist.between(0, 1)).sum() / max(1, ((X.error != "correct") & X.dist.notna()).sum())),
+        error_within_1_dilution_of_breakpoint=float(((X.error != "correct") & X.dist.between(-1, 1)).sum() / max(1, ((X.error != "correct") & X.dist.notna()).sum())))
     json.dump(summ, open(f"results/error_analysis_{method}{SFX}.json", "w"), indent=1, default=float); print(f"error analysis written for {method}")
 
 def part_shap(method="aft_xgb"):

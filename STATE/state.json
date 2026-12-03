@@ -1,6 +1,6 @@
 {
   "phase": "P7_review",
-  "step": "J.7_cycle2_author_mode",
+  "step": "J.7_A4_registered",
   "status": "in_progress",
   "completed_steps": [
     "C.1",
@@ -35,9 +35,13 @@
     "A3.statistics",
     "A3.decision",
     "J.6_manuscript_v3",
-    "E.6.6_gate_v4"
+    "E.6.6_gate_v4",
+    "J.7_cycle2_reviews_R22-R29",
+    "J.7_verifier_C",
+    "D12_E2_fix",
+    "E.6.5_A4_registered"
   ],
-  "next_action": "Collect R25/R29 + verifier_C; merge issues; register amendment A4 (E9 known-truth simulation, E1 limit-vs-breakpoint, E2 submitter-stratified control, paired configs, species-level inference, code fixes) before runs; then manuscript v4. See HANDOFF session 11.",
+  "next_action": "Run A4 train-only parts: a4_e9_sim.py, a4_traincv.py --part e2s/pair, S1b, S2, S5, S6 analyses; then S7 re-scoring (log once), S8 multiclass release; then manuscript v4.",
   "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
   "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
   "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -48,8 +52,8 @@
   ],
   "review_round": 21,
   "open_fatal": 10,
-  "open_major": 93,
-  "open_moderate": 122,
+  "open_major": 96,
+  "open_moderate": 127,
   "novelty_iteration": 2,
   "benchmark_score": 37,
   "benchmark_gate_passed": false,
@@ -58,5 +62,5 @@
   "session_seq": 11,
   "working_branch": "claude/gifted-turing-zoq6eh",
   "last_commit": "1ac3cbaee",
-  "updated_utc": "2026-12-03T05:38:40Z"
+  "updated_utc": "2026-12-03T05:41:19Z"
 }
