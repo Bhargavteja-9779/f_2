@@ -1,5 +1,11 @@
 # HANDOFF
 
+## Session 19 (claude/eloquent-edison-s7km9p) STOPPED at user request
+- C.0: fast-forwarded to fervent-newton (session 18). claude/dreamy-albattani-k2pkrs NOT merged (divergent cycle-3 fork with its own A7; see DECISIONS); author instruction carried over: Funding = none, COI = none, verification sentence stays bracketed for authors (agent must not write the attestation).
+- DONE: safety metrics under v7 (scripts/a7_safety_v7.py, results/a7/safety_v7.json, 1 logged access): pooled VME AFT 0.109 vs rule 0.082; acceptance 4 vs 7; Table 2/Fig 7 v7; D17 updated.
+- Env f_2 now also allows ftp.ebi.ac.uk, www.ebi.ac.uk (EBI AMR Portal releases 2025-11, 2025-12, 2026-07 listed). New account: create env with NCBI hosts + crossref/doi/openalex/zenodo + EBI hosts.
+- NEXT: see state.json next_action.
+
 ## Session 15 (claude/eloquent-edison-s7km9p)
 - C.0: fast-forwarded to fervent-newton (session 14; all branches ancestors). Env f_2, data present.
 - Cycle 4: R38-R41 complete; R42-R44 were stubs, R45 missing -> relaunched as fresh agents -> ALL DONE and merged (R38-R45: R38/R41/R42 major, R39 major?, R40/R43/R44/R45 reject).

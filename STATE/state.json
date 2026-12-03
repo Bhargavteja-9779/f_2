@@ -79,7 +79,7 @@
     "E.6.5_clarity_restructure_v9",
     "J.15_review_cycle5_R46-R53"
   ],
-  "next_action": "Cycle-5 author mode. RUNNING (session 19): safety metrics re-scored under v7 (scripts/a7_safety_v7.py -> results/a7/safety_v7.json; R46-8, R51-6, R52-6, R53-5) \u2014 if session died, check whether results/a7/safety_v7.json exists and whether a 'A7 safety-metric re-scoring' row is in results/test_access_log.csv before rerunning. REMAINING: competitor controls R50-2..R50-7; prior art Shuaibu/Lipworth (R47-2/3); responses R46-R53 (author_claims_G); verifier G; gate v9. HUMAN: authorship/AI verification/data DOI FATALs. NOTE stall_counter 1 and benchmark 45->41; consider deeper change per E.6 stall rule.",
+  "next_action": "Cycle-5 author mode: DONE safety-metric v7 re-score (R46-8,R51-6,R52-6,R53-5). NEXT (E.6.5, major novelty concerns R47-2/3 + 5 reject cycles): independent confirmation on EBI AMR Portal (ftp.ebi.ac.uk/pub/databases/amr_portal/releases/2026-07/; hosts ftp.ebi.ac.uk, www.ebi.ac.uk now allowed in env f_2) \u2014 register amendment A8 BEFORE downloading/analysing: exclude NCBI-overlapping BioSamples, frozen methods, pre-specified contrasts (rule vs AFT, discard, interval vs collapse). Also: R50-2..R50-7 competitor controls, prior art Shuaibu 2026/Lipworth 2025 (R47-2/3), responses R46-R53 (author_claims_G), verifier G, gate v9. HUMAN: authorship/AI verification sentence/data DOI.",
   "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
   "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
   "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -100,6 +100,6 @@
   "session_seq": 19,
   "working_branch": "claude/eloquent-edison-s7km9p",
   "last_commit": "1ac3cbaee",
-  "updated_utc": "2026-12-03T18:54:37Z",
+  "updated_utc": "2026-12-03T19:18:38Z",
   "current_step": "E.6.5_clarity_restructure_done"
 }
