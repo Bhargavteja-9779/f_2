@@ -91,3 +91,4 @@
 - 2026-12-03T08:14:03Z gate v7 (fresh scorer on v7): 45 (v6 42) -> stall_counter reset 0; all items >= median; FAIL on novelty q75 only (3 < 3.25). Scorer flags fixed: Sec 3.8 mixed A4/A7 numbers (now A7 genus-level for independent/BMD, A4 labelled pre-correction), 0.170 vs 0.187 explained.
 - 2026-12-03T08:23:39Z session13: nested tuning W2 complete (53 tasks) and reported in 3.3; Table 8 (A7 F1-F8); legends 3-6 superseded note; cefotaxime diag. Verifier E running.
 - 2026-12-03T08:25:38Z session13 end: verifier E applied; handoff written.
+- 2026-12-03T08:32:43Z session 14: C.0 resume; fast-forward claude/fervent-newton-enqf6y to origin/claude/brave-planck-bqxtkw (session 13, 69 steps; all branches ancestors).
