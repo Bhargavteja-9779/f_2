@@ -47,9 +47,9 @@
     "AMR R package clinical_breakpoints (CLSI/EUCAST 2011-2026)"
   ],
   "review_round": 21,
-  "open_fatal": 4,
-  "open_major": 66,
-  "open_moderate": 81,
+  "open_fatal": 10,
+  "open_major": 93,
+  "open_moderate": 122,
   "novelty_iteration": 2,
   "benchmark_score": 37,
   "benchmark_gate_passed": false,
@@ -58,5 +58,5 @@
   "session_seq": 11,
   "working_branch": "claude/gifted-turing-zoq6eh",
   "last_commit": "1ac3cbaee",
-  "updated_utc": "2026-12-03T05:35:41Z"
+  "updated_utc": "2026-12-03T05:38:40Z"
 }

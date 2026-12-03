@@ -59,3 +59,4 @@
 - 2026-12-03T05:28:55Z session 11: C.0 resume; fast-forward claude/gifted-turing-zoq6eh to origin/claude/eloquent-edison-s7km9p (session 10, 33 steps; all branches ancestors); switched to env f_2.
 - 2026-12-03T05:34:52Z D12: E2 size share inverted in a3_statistics.py fixed (size explains 26% [14-36%], not 74%); statistics_a3.json, A3_DECISION, PREREGISTRATION D12, manuscript (Abstract, 2.12, 3.2, Discussion, Conclusion), Fig 3B rebuilt; check_numbers 0, style_lint OK.
 - 2026-12-03T05:37:57Z R29 (integrity) received: reject (1 FATAL no accountable human/AI statement, 2 MAJOR undisclosed A3 motivation + selective E4/A1 reporting, 6 MODERATE). A4 scripts drafted (a4_e9_sim.py, a4_traincv.py; not yet run).
+- 2026-12-03T05:38:40Z verifier C (fresh) on R14-R21 claims: 11 closed, 122 open, 0 limitation; statuses applied; R29 issues merged (414 total; open FATAL 10, MAJOR 93, MODERATE 122).
