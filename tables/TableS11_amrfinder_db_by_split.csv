@@ -1,0 +1,25 @@
+Species,Split,Share of isolates with the modal version,Modal reference-gene database version (year-month),Versions present
+Acinetobacter baumannii,external,0.936842105263158,2026-08,2
+Acinetobacter baumannii,locked test,0.8868778280542986,2025-12,4
+Acinetobacter baumannii,training,0.8871359223300971,2026-08,5
+Campylobacter coli,external,1.0,2026-08,1
+Campylobacter coli,locked test,0.986842105263158,2026-08,3
+Campylobacter coli,training,0.984313725490196,2026-08,2
+Campylobacter jejuni,external,1.0,2026-08,1
+Campylobacter jejuni,locked test,1.0,2026-08,1
+Campylobacter jejuni,training,0.9954522486104092,2026-08,2
+Escherichia coli,external,0.7139903514817367,2026-03,4
+Escherichia coli,locked test,0.970468431771894,2026-03,3
+Escherichia coli,training,0.9980734828677584,2026-03,3
+Klebsiella pneumoniae,external,0.6240963855421687,2026-08,4
+Klebsiella pneumoniae,locked test,0.7821782178217822,2026-01,3
+Klebsiella pneumoniae,training,0.7934347477982386,2026-01,4
+Pseudomonas aeruginosa,external,0.5263157894736842,2026-01,3
+Pseudomonas aeruginosa,locked test,0.9928571428571428,2026-01,2
+Pseudomonas aeruginosa,training,0.7605985037406484,2026-01,2
+Salmonella enterica,external,0.7837837837837838,2025-12,2
+Salmonella enterica,locked test,0.9555499110998222,2025-12,4
+Salmonella enterica,training,0.9382985877605918,2025-12,4
+Staphylococcus aureus,external,0.879746835443038,2026-08,3
+Staphylococcus aureus,locked test,1.0,2026-08,1
+Staphylococcus aureus,training,0.7932011331444759,2026-08,5

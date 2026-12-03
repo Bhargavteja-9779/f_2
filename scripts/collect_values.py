@@ -108,7 +108,14 @@ def conv4(o):
 if os.path.exists("results/a4/statistics_a4.json"): V["A4"] = conv4(json.load(open("results/a4/statistics_a4.json")))
 if os.path.exists("results/a4/s8_multiclass.json"): V["A4"]["S8"] = conv4(json.load(open("results/a4/s8_multiclass.json")))
 if os.path.exists("results/a7_summary.json"): V["A7"] = json.load(open("results/a7_summary.json"))
-if os.path.exists("results/cycle3_extras.json"): V["C3"] = conv4(json.load(open("results/cycle3_extras.json")))
+if os.path.exists("results/cycle3_extras.json"):
+    _c3 = json.load(open("results/cycle3_extras.json")); V["C3"] = conv4(_c3)
+    V["C3"]["tprev_below"] = {slug4(k): v["n_species_below"] for k, v in _c3["tprev"].items()}
+if os.path.exists("results/cycle3_unified_inference.csv"):
+    _u = pd.read_csv("results/cycle3_unified_inference.csv"); V["U"] = {}
+    for r in _u.itertuples():
+        k = ("L" if r.eval_set == "locked_test" else "X") + "_" + r.metric + ("_tp" if "prevalence" in r.edition_or_threshold else "") + "_" + r.contrast.replace(" - ", "__")
+        V["U"][k] = dict(mean=r.mean, lo=r.ci95_lo, hi=r.ci95_hi, p=r.signflip_p, nsp=int(r.n_species), n=int(r.n_tasks), verdict=r.verdict)
 if os.path.exists("results/a5/statistics_a5.json"):
     V["A5"] = conv4(json.load(open("results/a5/statistics_a5.json")))
     _ts = pd.read_csv("results/a4/task_indeterminate_share.csv", index_col=0).iloc[:, 0]
@@ -128,6 +135,6 @@ V["disc"] = dict(plat_sensititre=float(sh.get("sensititre", 0)), plat_vitek=floa
 V["const"] = dict(a6_min_exact=200, a6_f25="25%", a6_f40="40%", py="3.13", xgb="3.4.1", skl="1.9.1", scipy="1.18.1", statsmodels="0.15.0", db="2026-10-29.1", amr_commit="bcd1d06",
                   n_boot=10000, n_boot_task=2000, seed=20261130, n_configs=12, n_folds=5, n_seeds=10, min_count=5, cores=4, margin="0.02", qc_tol="0.15", min_train=500, min_test=100, min_minority="5%", fresh_train=200, fresh_test=50, vme_limit="1.5%", me_limit="3%",
                   thr="0.5", ci90="90%", margin_ea="0.05", e1_min_exact=200, e1_fracs="0.1, 0.25 or 0.4", f10="10%", f25="25%", f40="40%", sigmas="{0.25, 0.5, 1, 1.5, 2}", sig_lo="0.5", sig_hi="2",
-                  e9_min_carriers=20, e9_boot=200, multisub_share="10%")  # A3 protocol constants (experiments/PREREGISTRATION.md, amendment A3)
+                  e9_min_carriers=20, e9_boot=200, multisub_share="10%", alpha="0.05", sf7=f"{2 / 2 ** 7:.3f}", sf6=f"{2 / 2 ** 6:.3f}", sf5=f"{2 / 2 ** 5:.4f}", sf4=f"{2 / 2 ** 4:.3f}", le052="0.52", top80="80%")  # A3 protocol constants (experiments/PREREGISTRATION.md, amendment A3)
 json.dump(V, open("results/manuscript_values.json", "w"), indent=1, default=lambda o: float(o) if isinstance(o, (np.floating, np.integer)) else str(o))
 print("keys:", list(V))

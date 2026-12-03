@@ -120,6 +120,26 @@ for ev in ("locked_test", "external_temporal"):
         add(ev, "bacc", "CLSI 2026 (t=training prevalence)", a_, b_, X)
 pd.DataFrame(rows).to_csv("results/cycle3_unified_inference.csv", index=False)
 OUT["uni"] = uni
+# ---- splits: submitter concentration of the test sets and collection timing of the external set (R33-3, R33-4) ----
+dd = pd.read_parquet("data/frozen/mic_long_v2.parquet", columns=["biosample", "species", "submitter", "sub_year"]).drop_duplicates("biosample")
+iso = dd.merge(pd.read_csv("data/splits/isolate_splits.csv")[["biosample", "split"]], on="biosample")
+conc = []
+for (s_, sl), g in iso.groupby(["species", "split"]):
+    vc = g.submitter.value_counts(normalize=True); conc.append(dict(species=s_, split=sl, top_share=float(vc.iloc[0]), eff_n=float(1 / (vc ** 2).sum())))
+conc = pd.DataFrame(conc); lt = conc[conc.split == "locked_test"]; ex = conc[conc.split == "external_temporal"]
+g_ = pd.read_csv("data/derived/pd_genotypes.csv.gz", usecols=["biosample_acc", "collection_date"]).drop_duplicates("biosample_acc")
+iso = iso.merge(g_, left_on="biosample", right_on="biosample_acc", how="left")
+iso["cyear"] = pd.to_numeric(iso.collection_date.astype(str).str[:4], errors="coerce")
+tr90 = iso[iso.split == "train"].groupby("species").cyear.quantile(0.9)
+e_ = iso[iso.split == "external_temporal"]
+OUT["splits"] = dict(locked_top_share_median=float(lt.top_share.median()), locked_top_share_min=float(lt.top_share.min()), locked_top_share_max=float(lt.top_share.max()),
+                     locked_eff_n_median=float(lt.eff_n.median()), locked_n_species_top_ge_80=int((lt.top_share >= 0.8).sum()), n_species=int(len(lt)),
+                     external_eff_n_median=float(ex.eff_n.median()),
+                     ext_cyear_median=float(e_.cyear.median()), locked_cyear_median=float(iso[iso.split == "locked_test"].cyear.median()),
+                     train_cyear_median=float(iso[iso.split == "train"].cyear.median()),
+                     ext_share_within_train_p90=float((e_.cyear <= e_.species.map(tr90))[e_.cyear.notna()].mean()),
+                     ext_share_collected_ge_2025=float((e_.cyear >= 2025)[e_.cyear.notna()].mean()),
+                     ext_lag_median=float((e_.sub_year - e_.cyear).median()), ext_cyear_missing=float(e_.cyear.isna().mean()))
 json.dump(OUT, open("results/cycle3_extras.json", "w"), indent=1, default=float)
 
 
@@ -133,3 +153,31 @@ print("strata", short(s2["strata_difference"]))
 for k, v in tp.items(): print("tprev", k, short(v), v["n_species_below"])
 for k, v in sa.items(): print("salm", k, short(v))
 print(OUT["dbver"]); print(OUT["salm_excluded_present"])
+
+# ---- Supplementary Tables S10 (unified inference) and S11 (AMRFinderPlus database version by split) ----
+NAMES = {"aft_xgb": "AFT", "reg_exact_xgb": "censored-as-exact regression", "abl_aft_exactified": "AFT on collapsed values",
+         "abl_aft_drop_censored": "AFT without censored records", "linear_interval": "linear interval regression", "multiclass_xgb": "multiclass MIC model",
+         "binary_deposited": "classifier on deposited labels", "binary_harmonised": "CLSI 2026 classifier", "amrfinder_rule": "AMRFinderPlus rule",
+         "majority": "constant (training mode)", "aft_hier": "hierarchical AFT", "binary_harmonised_hier": "hierarchical CLSI 2026 classifier"}
+U = pd.DataFrame(rows)
+U["Contrast"] = U.contrast.map(lambda c: " minus ".join(NAMES.get(x.strip(), x.strip()) for x in c.split(" - ")))
+U["Test set"] = U.eval_set.map({"locked_test": "locked", "external_temporal": "external"})
+U["Metric"] = U.metric.map({"bacc": "bAcc", "vme_std": "VME", "ea_interval": "interval EA", "ea_exact": "exact EA"}) + ", " + U.edition_or_threshold.str.replace("CLSI 2026 ", "").str.replace("EA", "").str.strip("(), ")
+U["Metric"] = U.Metric.str.rstrip(", ")
+S10 = U[["Test set", "Metric", "Contrast", "n_tasks", "n_species", "mean", "ci95_lo", "ci95_hi", "signflip_p", "signflip_floor", "verdict"]].rename(columns={
+    "n_tasks": "Tasks", "n_species": "Species", "mean": "Mean difference", "ci95_lo": "Species-cluster 95% CI, lower", "ci95_hi": "Species-cluster 95% CI, upper",
+    "signflip_p": "Species-level sign-flip p", "signflip_floor": "Smallest attainable p", "verdict": "Verdict"})
+S10.to_csv("tables/TableS10_unified_inference.csv", index=False)
+fmt = lambda v: f"{v:+.3f}" if isinstance(v, float) else str(v)
+with open("tables/TableS10_unified_inference.md", "w") as fh:
+    fh.write("| " + " | ".join(S10.columns) + " |\n|" + "---|" * len(S10.columns) + "\n")
+    for r_ in S10.itertuples(index=False):
+        v = list(r_); v[8] = f"{v[8]:.3f}"; v[9] = f"{v[9]:.3f}"
+        fh.write("| " + " | ".join(fmt(x) if i not in (8, 9) else x for i, x in enumerate(v)) + " |\n")
+S11 = pd.read_csv("results/cycle3_dbversion_by_split.csv").rename(columns={"species": "Species", "split": "Split", "modal_share": "Share of isolates with the modal version",
+                                                                          "modal_version": "Modal reference-gene database version (year-month)", "n_versions": "Versions present"})
+S11["Split"] = S11.Split.map({"train": "training", "locked_test": "locked test", "external_temporal": "external"})
+S11.to_csv("tables/TableS11_amrfinder_db_by_split.csv", index=False)
+with open("tables/TableS11_amrfinder_db_by_split.md", "w") as fh:
+    fh.write("| " + " | ".join(S11.columns) + " |\n|" + "---|" * len(S11.columns) + "\n")
+    for r_ in S11.itertuples(index=False): fh.write(f"| {r_[0]} | {r_[1]} | {r_[2]:.2f} | {r_[3]} | {r_[4]} |\n")

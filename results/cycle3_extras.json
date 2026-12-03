@@ -2301,5 +2301,21 @@
    },
    "text_verdict": "inconclusive"
   }
+ },
+ "splits": {
+  "locked_top_share_median": 0.7219259341116084,
+  "locked_top_share_min": 0.2301980198019802,
+  "locked_top_share_max": 1.0,
+  "locked_eff_n_median": 1.7162227246772805,
+  "locked_n_species_top_ge_80": 3,
+  "n_species": 8,
+  "external_eff_n_median": 1.6678595340315105,
+  "ext_cyear_median": 2021.0,
+  "locked_cyear_median": 2019.0,
+  "train_cyear_median": 2017.0,
+  "ext_share_within_train_p90": 0.6344982366142995,
+  "ext_share_collected_ge_2025": 0.01122154536710484,
+  "ext_lag_median": 4.0,
+  "ext_cyear_missing": 0.0022392834293026233
  }
 }

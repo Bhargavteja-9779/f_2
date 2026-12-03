@@ -134,6 +134,16 @@
    "tables/TableS9_a7_label_correction.csv",
    "Supplementary Table S9. Amendment A7: balanced-accuracy differences (AFT minus comparator, CLSI 2026, mean over tasks) before and after correcting the binary CLSI label for censored readings spanning the intermediate and resistant categories. Holm p within the registered family.",
    null
+  ],
+  [
+   "tables/TableS10_unified_inference.csv",
+   "Supplementary Table S10. One reporting rule applied to every headline contrast (mean over tasks of the paired per-task difference). A difference is called supported when the species-cluster 95% CI excludes zero and the exact species-level sign-flip p is below 0.05, supported at task level only when only the CI excludes zero, and equivalent when the 90% CI lies within the equivalence margin. With k species the smallest attainable two-sided sign-flip p is 2/2^k. bAcc and VME under CLSI 2026; t, probability threshold.",
+   null
+  ],
+  [
+   "tables/TableS11_amrfinder_db_by_split.csv",
+   "Supplementary Table S11. AMRFinderPlus reference-gene database version (year-month) of the deposited genotypes by species and split.",
+   null
   ]
  ]
 }
