@@ -2729,3 +2729,8 @@ timestamp_utc,commit,task,method,sets,reason
 2026-12-03T06:00:17+00:00,9e1c984997e565b66501f6e05d958ac3e7ba8297,Escherichia_coli__cefotaxime,multiclass_xgb,locked_test+external_temporal,"A4 multiclass EUCAST fix"
 2026-12-03T06:00:20+00:00,9e1c984997e565b66501f6e05d958ac3e7ba8297,Staphylococcus_aureus__clindamycin,multiclass_xgb,locked_test+external_temporal,"A4 multiclass EUCAST fix"
 2026-12-03T06:00:21+00:00,9e1c984997e565b66501f6e05d958ac3e7ba8297,Staphylococcus_aureus__gentamicin,multiclass_xgb,locked_test+external_temporal,"A4 multiclass EUCAST fix"
+2026-12-03T07:46:09+00:00,8da24d0904af260e5dbe802a1e6a587d8fc3dee9,Escherichia_coli__ampicillin,binary_harmonised,locked_test+external_temporal,"A7 binary truth fix"
+2026-12-03T07:46:14+00:00,8da24d0904af260e5dbe802a1e6a587d8fc3dee9,Escherichia_coli__gentamicin,binary_harmonised,locked_test+external_temporal,"A7 binary truth fix"
+2026-12-03T07:46:31+00:00,9ca11659074bdc3744e395246de2b0c6bbe73787,all_main_tasks,aft_xgb+abl_aft_drop_censored+abl_aft_exactified+amrfinder_rule+binary_harmonised+binary_deposited+reg_exact_xgb+multiclass_xgb+linear_interval+majority+aft_hier+binary_harmonised_hier,locked_test+external_temporal,"A7 truth fix re-scoring (stored predictions, no refit)"
+2026-12-03T07:46:37+00:00,9ca11659074bdc3744e395246de2b0c6bbe73787,Escherichia_coli__gentamicin,binary_harmonised_hier,locked_test+external_temporal,"A7 binary truth fix"
+2026-12-03T07:47:22+00:00,9ca11659074bdc3744e395246de2b0c6bbe73787,Escherichia_coli__tetracycline,binary_harmonised,locked_test+external_temporal,"A7 binary truth fix"
