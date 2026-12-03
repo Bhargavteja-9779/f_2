@@ -125,3 +125,4 @@
 - 2026-12-03T14:30:04Z session 18: C.0 fast-forward to brave-planck (session 17); duplicate cycle-4 reviews from session 14 discarded (canonical R38-R45 already on branch).
 - 2026-12-03T14:32:51Z WCB fix (R48-2) step 0 done: reran a7_w4_s2, a7_main_tables, a7_r45_descriptives, r45_unreported; text now: no contrast survives Holm under restricted-residual WCB (min adj p 0.060). make paper OK.
 - 2026-12-03T14:35:07Z session 18: cycle-5 MAJOR disclosures added (Supplementary S4.9 + Limitations pointer); make paper OK.
+- 2026-12-03T18:54:37Z session 19: C.0 resume; fast-forward claude/eloquent-edison-s7km9p to origin/claude/fervent-newton-enqf6y (session 18, 75 steps). claude/dreamy-albattani-k2pkrs (divergent fork from cycle 3, own A7) NOT merged (DECISIONS); author back-matter instruction carried over (Funding = none).
