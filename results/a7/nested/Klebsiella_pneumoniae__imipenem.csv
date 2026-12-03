@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,chosen,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__imipenem,Klebsiella pneumoniae,imipenem,0,interval,194,1,0.7304106827916352,0.08524031781171942,0.5102739726027398,0.4065040650406504,123,292
+Klebsiella_pneumoniae__imipenem,Klebsiella pneumoniae,imipenem,0,collapse,194,1,0.6672125640379609,0.050268438049679336,0.5136986301369864,0.6747967479674797,123,292
+Klebsiella_pneumoniae__imipenem,Klebsiella pneumoniae,imipenem,0,exact_only,94,0,0.524355421180818,0.14524359361535125,0.2979452054794521,0.4959349593495935,123,292
+Klebsiella_pneumoniae__imipenem,Klebsiella pneumoniae,imipenem,1,interval,390,0,0.6384142173615858,0.0985792578505074,0.4166666666666667,0.4393939393939394,66,96
+Klebsiella_pneumoniae__imipenem,Klebsiella pneumoniae,imipenem,1,collapse,390,0,0.5396445659603555,0.06389143099596999,0.4166666666666667,0.5151515151515151,66,96
+Klebsiella_pneumoniae__imipenem,Klebsiella pneumoniae,imipenem,1,exact_only,151,1,0.5,0.10292186749795136,0.4583333333333333,0.5303030303030303,66,96
+Klebsiella_pneumoniae__imipenem,Klebsiella pneumoniae,imipenem,2,interval,426,2,0.8686868686868687,0.15863108088360564,0.7333333333333333,0.3333333333333333,15,60
+Klebsiella_pneumoniae__imipenem,Klebsiella pneumoniae,imipenem,2,collapse,426,3,0.8535353535353536,0.1922959494228994,0.75,0.7333333333333333,15,60
+Klebsiella_pneumoniae__imipenem,Klebsiella pneumoniae,imipenem,2,exact_only,202,0,0.6666666666666666,0.288052060419077,0.7333333333333333,0.7333333333333333,15,60
+Klebsiella_pneumoniae__imipenem,Klebsiella pneumoniae,imipenem,3,interval,453,1,0.9107142857142857,0.18093410595111728,0.5757575757575758,0.3,10,33
+Klebsiella_pneumoniae__imipenem,Klebsiella pneumoniae,imipenem,3,collapse,453,2,0.9,0.16255688243768474,0.8181818181818182,0.9,10,33
+Klebsiella_pneumoniae__imipenem,Klebsiella pneumoniae,imipenem,3,exact_only,207,2,0.48214285714285715,0.19486162469254034,0.6060606060606061,0.4,10,33
+Klebsiella_pneumoniae__imipenem,Klebsiella pneumoniae,imipenem,4,interval,481,2,,,0.8,0.6666666666666666,3,5
+Klebsiella_pneumoniae__imipenem,Klebsiella pneumoniae,imipenem,4,collapse,481,3,,,1.0,1.0,3,5
+Klebsiella_pneumoniae__imipenem,Klebsiella pneumoniae,imipenem,4,exact_only,214,1,,,0.8,0.6666666666666666,3,5

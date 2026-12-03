@@ -44,3 +44,9 @@ results/a7/nested/Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole.csv 15 ro
 results/a7/nested/Klebsiella_pneumoniae__ertapenem.csv 14 rows
 results/a7/nested/Klebsiella_pneumoniae__tobramycin.csv 15 rows
 results/a7/nested/Klebsiella_pneumoniae__amoxicillin-clavulanic_acid.csv 15 rows
+results/a7/nested/Klebsiella_pneumoniae__cefepime.csv 15 rows
+results/a7/nested/Klebsiella_pneumoniae__tetracycline.csv 15 rows
+results/a7/nested/Klebsiella_pneumoniae__levofloxacin.csv 15 rows
+results/a7/nested/Klebsiella_pneumoniae__imipenem.csv 15 rows
+results/a7/nested/Escherichia_coli__cefotaxime.csv 15 rows
+results/a7/nested/Staphylococcus_aureus__clindamycin.csv 15 rows

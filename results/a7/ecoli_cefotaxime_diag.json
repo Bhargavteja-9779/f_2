@@ -1,0 +1,20 @@
+{
+ "n_train": 436,
+ "n_train_submitters": 9,
+ "train_share_ns": 0.926605504587156,
+ "train_share_right_censored": 0.45642201834862384,
+ "external_temporal": {
+  "n": 159,
+  "p_min": 0.6174737215042114,
+  "p_median": 0.9257376790046692,
+  "share_called_ns_t05": 1.0,
+  "share_ns_v7": 0.1509433962264151
+ },
+ "locked_test": {
+  "n": 330,
+  "p_min": 0.546454131603241,
+  "p_median": 0.9415295422077179,
+  "share_called_ns_t05": 1.0,
+  "share_ns_v7": 0.7424242424242424
+ }
+}
