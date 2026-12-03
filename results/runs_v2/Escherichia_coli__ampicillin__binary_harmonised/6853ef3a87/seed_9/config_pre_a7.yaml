@@ -1,0 +1,18 @@
+commit: 16089992207d18c6b5ecddf93d9a0a239ba8fdce
+config_hash: 6853ef3a87
+data: data/frozen/mic_long_v2.parquet
+drug: ampicillin
+method: binary_harmonised
+mode: full
+params:
+  colsample: 0.8
+  eta: 0.03
+  max_depth: 6
+  min_child_weight: 1
+  n_estimators: 600
+  reg_lambda: 0.1
+  subsample: 0.7
+release: true
+seed: 9
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv

@@ -1,1 +1,1 @@
-Klebsiella_pneumoniae__amoxicillin-clavulanic_acid binary_clsi2020 seed=4 seconds=0.2 tuning_seconds=3.9
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid binary_clsi2020 seed=4 seconds=0.3 tuning_seconds=3.9

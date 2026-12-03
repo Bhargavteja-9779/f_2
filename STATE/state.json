@@ -1,6 +1,6 @@
 {
  "phase": "P7_review",
- "step": "J.10_manuscript_v6_done",
+ "step": "J.12_A7_label_correction",
  "status": "in_progress",
  "completed_steps": [
   "C.1",
@@ -55,9 +55,13 @@
   "A6.T1",
   "A6.T2",
   "A6.statistics",
-  "J.10_manuscript_v6"
+  "J.10_manuscript_v6",
+  "J.11_cycle3_reviews_R30-R37",
+  "A7_registered",
+  "A7.refits",
+  "A7.rescore_runs_v2"
  ],
- "next_action": "1) Review cycle 3 (R30 desk, R31 novelty, R32 stats, R33 data, R34 competitor, R35 AE, R36 rejector, R37 integrity) as fresh agents on rebuilt kit (python3 scripts/make_review_kit.py); tell each 'Previous reviewers were too lenient. Find what they missed.'; wait in-session, commit as they land; merge issues into REVIEW/issues.csv. 2) Responses R30-R37 + author_claims_E.csv, fresh verifier E. 3) Remaining verifier-D open items: ECOFF re-scoring, host subgroup split, symmetric EA variant, Results readability (move amendment codes to Methods/Supplement), Fig 3A realised fractions. 4) Novelty still 3 (< q75 3.25): consider a second independent data source if reachable (BV-BRC blocked by network policy) - stall rule: stall_counter 1.",
+ "next_action": "1) If results/a7_chain.log lacks 'CHAIN_EXIT 0': rerun the remaining steps of the chain (A7_ROOT=results/runs_a4 a7_rescore -> a4_s8_summary -> make analysis -> a3_rescore+a3_statistics -> a4_rescore+a4_statistics -> a5_editions (fresh folds) + a5_statistics); a7_rescore is idempotent (keeps metrics_pre_a7.json). 2) Compare pre-A7 (git 572d464) vs A7 headline estimates -> results/A7_DECISION.md + Supplement table; D15 (task selection minority share used the same interpretation; frozen). 3) Author mode for cycle 3 (R30-R37, 106 issues): restructure to registered robust finding (discard penalty) with exploratory mechanism; one inference rule for all claims (species-level t + sign-flip floors stated); R32-1 straddling gain = vs constant collapse model; R36-6 ME definition; R36-9 Salmonella gentamicin/cefoxitin; R37-5 aft_hier_mono 69 accesses disclosure; R31-1 cite Kulkarni 2026; LICENSE (human). Then responses R30-R37 + author_claims_E, verifier E, gate v7, cycle 4.",
  "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
  "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
  "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -66,10 +70,10 @@
   "NCBI Pathogen Detection metadata (AMR_genotypes, SNP clusters)",
   "AMR R package clinical_breakpoints (CLSI/EUCAST 2011-2026)"
  ],
- "review_round": 21,
- "open_fatal": 7,
- "open_major": 89,
- "open_moderate": 123,
+ "review_round": 37,
+ "open_fatal": 12,
+ "open_major": 120,
+ "open_moderate": 161,
  "novelty_iteration": 4,
  "benchmark_score": 42,
  "benchmark_gate_passed": false,
@@ -78,6 +82,6 @@
  "session_seq": 12,
  "working_branch": "claude/dreamy-albattani-k2pkrs",
  "last_commit": "1ac3cbaee",
- "updated_utc": "2026-12-03T06:45:00Z",
- "current_step": "J.11_review_cycle3"
+ "updated_utc": "2026-12-03T12:03:54Z",
+ "current_step": "A7_reanalysis_chain"
 }

@@ -1,0 +1,62 @@
++ cd /home/user/f_2
++ A7_ROOT=results/runs_a4
++ python3 scripts/a7_rescore.py --workers 4
+Acinetobacter_baumannii__ampicillin-sulbactam 10 units
+Acinetobacter_baumannii__amikacin 10 units
+Acinetobacter_baumannii__ciprofloxacin 10 units
+Acinetobacter_baumannii__gentamicin 10 units
+Acinetobacter_baumannii__imipenem 10 units
+Campylobacter_coli__tetracycline 10 units
+Campylobacter_coli__ciprofloxacin 10 units
+Campylobacter_coli__erythromycin 10 units
+Campylobacter_jejuni__tetracycline 10 units
+Campylobacter_jejuni__ciprofloxacin 10 units
+Escherichia_coli__amikacin 10 units
+Escherichia_coli__amoxicillin-clavulanic_acid 10 units
+Escherichia_coli__cefazolin 10 units
+Escherichia_coli__aztreonam 10 units
+Escherichia_coli__ampicillin 10 units
+Escherichia_coli__cefepime 10 units
+Escherichia_coli__cefoxitin 10 units
+Escherichia_coli__cefotaxime 10 units
+Escherichia_coli__cefpodoxime 10 units
+Escherichia_coli__ceftazidime 10 units
+Escherichia_coli__ceftriaxone 10 units
+Escherichia_coli__chloramphenicol 10 units
+Escherichia_coli__ciprofloxacin 10 units
+Escherichia_coli__doxycycline 10 units
+Escherichia_coli__gentamicin 10 units
+Escherichia_coli__levofloxacin 10 units
+Escherichia_coli__tetracycline 10 units
+Escherichia_coli__piperacillin-tazobactam 10 units
+Escherichia_coli__tobramycin 10 units
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid 10 units
+Klebsiella_pneumoniae__amikacin 10 units
+Escherichia_coli__trimethoprim-sulfamethoxazole 10 units
+Klebsiella_pneumoniae__cefepime 10 units
+Klebsiella_pneumoniae__ceftazidime 10 units
+Klebsiella_pneumoniae__ceftriaxone 10 units
+Klebsiella_pneumoniae__ertapenem 10 units
+Klebsiella_pneumoniae__ciprofloxacin 10 units
+Klebsiella_pneumoniae__gentamicin 10 units
+Klebsiella_pneumoniae__imipenem 10 units
+Klebsiella_pneumoniae__levofloxacin 10 units
+Klebsiella_pneumoniae__meropenem 10 units
+Klebsiella_pneumoniae__piperacillin-tazobactam 10 units
+Klebsiella_pneumoniae__tetracycline 10 units
+Klebsiella_pneumoniae__tobramycin 10 units
+Salmonella_enterica__amoxicillin-clavulanic_acid 10 units
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole 10 units
+Salmonella_enterica__ampicillin 10 units
+Salmonella_enterica__cefoxitin 10 units
+Salmonella_enterica__ceftriaxone 10 units
+Salmonella_enterica__gentamicin 10 units
+Salmonella_enterica__tetracycline 10 units
+Staphylococcus_aureus__clindamycin 10 units
+Staphylococcus_aureus__gentamicin 10 units
++ python3 scripts/a4_s8_summary.py
+{"locked_test|CLSI 2026": [53, 0.847, 0.847, 0.0], "locked_test|EUCAST 2026": [33, 0.782, 0.861, 0.5], "external_temporal|CLSI 2026": [50, 0.819, 0.819, 0.0], "external_temporal|EUCAST 2026": [33, 0.767, 0.835, 0.5]}
++ make analysis
+python3 scripts/summarise_runs.py results/runs_v2 results/raw_results_v2.csv
+161080 rows -> results/raw_results_v2.csv
+python3 scripts/statistics_v2.py

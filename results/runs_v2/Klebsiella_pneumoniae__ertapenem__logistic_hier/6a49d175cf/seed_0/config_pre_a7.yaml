@@ -1,0 +1,12 @@
+commit: a64e7cf6d85505d3c1275c16139c7fa7fa301723
+config_hash: 6a49d175cf
+data: data/frozen/mic_long_v2.parquet
+drug: ertapenem
+method: logistic_hier
+mode: full
+params:
+  l2: 1
+release: true
+seed: 0
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

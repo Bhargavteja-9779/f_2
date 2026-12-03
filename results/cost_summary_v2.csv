@@ -7,8 +7,10 @@ aft_hier,0.7,11.9
 aft_xgb,0.45,6.3
 amrfinder_rule,0.2,0.0
 binary_clsi2020,0.3,5.0
+binary_clsi2020_ed,0.5,15.5
 binary_deposited,0.3,4.25
 binary_eucast2026,0.3,4.3
+binary_eucast2026_ed,0.6,9.2
 binary_harmonised,0.4,5.3
 binary_harmonised_hier,0.5,9.4
 linear_interval,0.7,9.1

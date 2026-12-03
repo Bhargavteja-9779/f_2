@@ -1,1 +1,1 @@
-Klebsiella_pneumoniae__ertapenem binary_harmonised seed=3 seconds=0.2 tuning_seconds=4.3
+Klebsiella_pneumoniae__ertapenem binary_harmonised seed=3 seconds=0.4 tuning_seconds=4.3

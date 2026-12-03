@@ -1,19 +1,19 @@
 {
  "locked_test|CLSI 2026": {
   "n_tasks": 53,
-  "multiclass_old_mean": 0.8465853844315295,
-  "multiclass_new_mean": 0.8465853844315295,
+  "multiclass_old_mean": 0.8474872138053886,
+  "multiclass_new_mean": 0.8474872138053886,
   "max_abs_change": 0.0,
   "aft_minus_multiclass_new": {
-   "mean": 0.027444627735315825,
+   "mean": 0.027688359669925125,
    "median": 0.01110003624501632,
    "ci95": [
-    0.0029652298256681994,
-    0.06838777377524649
+    0.00306678380098642,
+    0.0685415163274954
    ],
    "ci90": [
-    0.005531127041015585,
-    0.05744540692129625
+    0.005660362568143332,
+    0.05763960909679771
    ],
    "margin": 0.02,
    "verdict": "supported (CI excludes 0)",
@@ -21,21 +21,21 @@
    "losses": 13,
    "n_tasks": 53,
    "n_species": 7,
-   "wilcoxon_p": 0.002838986679185031,
+   "wilcoxon_p": 0.0026543443862279393,
    "species_level": {
     "n_species": 7,
-    "mean_of_species_means": 0.04351158605215751,
+    "mean_of_species_means": 0.04361675465445434,
     "t_ci95": [
-     -0.03794229232123877,
-     0.12496546442555378
+     -0.03781397309803749,
+     0.12504748240694616
     ],
     "signflip_p": 0.03125,
     "species_means": {
      "Acinetobacter baumannii": 0.002992365407820219,
      "Campylobacter coli": 0.0046666666666666705,
      "Campylobacter jejuni": 0.0,
-     "Escherichia coli": 0.031030406107102095,
-     "Klebsiella pneumoniae": 0.019583111259129326,
+     "Escherichia coli": 0.03140542396572752,
+     "Klebsiella pneumoniae": 0.019944273616581614,
      "Salmonella enterica": 0.0046578865137218055,
      "Staphylococcus aureus": 0.24165066641066252
     }
@@ -43,15 +43,15 @@
    "text_verdict": "supported"
   },
   "aft_minus_multiclass_old": {
-   "mean": 0.027444627735315825,
+   "mean": 0.027688359669925125,
    "median": 0.01110003624501632,
    "ci95": [
-    0.0029652298256681994,
-    0.06838777377524649
+    0.00306678380098642,
+    0.0685415163274954
    ],
    "ci90": [
-    0.005531127041015585,
-    0.05744540692129625
+    0.005660362568143332,
+    0.05763960909679771
    ],
    "margin": 0.02,
    "verdict": "supported (CI excludes 0)",
@@ -59,21 +59,21 @@
    "losses": 13,
    "n_tasks": 53,
    "n_species": 7,
-   "wilcoxon_p": 0.002838986679185031,
+   "wilcoxon_p": 0.0026543443862279393,
    "species_level": {
     "n_species": 7,
-    "mean_of_species_means": 0.04351158605215751,
+    "mean_of_species_means": 0.04361675465445434,
     "t_ci95": [
-     -0.03794229232123877,
-     0.12496546442555378
+     -0.03781397309803749,
+     0.12504748240694616
     ],
     "signflip_p": 0.03125,
     "species_means": {
      "Acinetobacter baumannii": 0.002992365407820219,
      "Campylobacter coli": 0.0046666666666666705,
      "Campylobacter jejuni": 0.0,
-     "Escherichia coli": 0.031030406107102095,
-     "Klebsiella pneumoniae": 0.019583111259129326,
+     "Escherichia coli": 0.03140542396572752,
+     "Klebsiella pneumoniae": 0.019944273616581614,
      "Salmonella enterica": 0.0046578865137218055,
      "Staphylococcus aureus": 0.24165066641066252
     }
@@ -165,19 +165,19 @@
  },
  "external_temporal|CLSI 2026": {
   "n_tasks": 50,
-  "multiclass_old_mean": 0.818952022552607,
-  "multiclass_new_mean": 0.818952022552607,
+  "multiclass_old_mean": 0.8194279648955163,
+  "multiclass_new_mean": 0.8194279648955163,
   "max_abs_change": 0.0,
   "aft_minus_multiclass_new": {
-   "mean": 0.01494232038250959,
+   "mean": 0.015073835876037129,
    "median": 0.0063955957086391235,
    "ci95": [
-    0.0016654299734051436,
-    0.038688533054923514
+    0.0016114551433406147,
+    0.039466653745259594
    ],
    "ci90": [
-    0.003783509370712168,
-    0.03287437298789432
+    0.0037593047298752555,
+    0.033445290139168665
    ],
    "margin": 0.02,
    "verdict": "supported (CI excludes 0)",
@@ -185,37 +185,37 @@
    "losses": 14,
    "n_tasks": 50,
    "n_species": 7,
-   "wilcoxon_p": 0.02625908517089832,
+   "wilcoxon_p": 0.027146818746584006,
    "species_level": {
     "n_species": 7,
-    "mean_of_species_means": 0.023506307262382363,
+    "mean_of_species_means": 0.02399884991297099,
     "t_ci95": [
-     -0.011538047284270783,
-     0.05855066180903551
+     -0.01210887122629976,
+     0.060106571052241736
     ],
     "signflip_p": 0.125,
     "species_means": {
      "Acinetobacter baumannii": 0.05007281144781145,
      "Campylobacter coli": 0.0,
      "Campylobacter jejuni": 0.0,
-     "Escherichia coli": 0.012461882346388958,
-     "Klebsiella pneumoniae": 0.009226716106156932,
+     "Escherichia coli": 0.01244657777520583,
+     "Klebsiella pneumoniae": 0.009223021093609642,
      "Salmonella enterica": -0.005717460317460299,
-     "Staphylococcus aureus": 0.0985002012537795
+     "Staphylococcus aureus": 0.10196699939163029
     }
    },
    "text_verdict": "supported at task level only"
   },
   "aft_minus_multiclass_old": {
-   "mean": 0.01494232038250959,
+   "mean": 0.015073835876037129,
    "median": 0.0063955957086391235,
    "ci95": [
-    0.0016654299734051436,
-    0.038688533054923514
+    0.0016114551433406147,
+    0.039466653745259594
    ],
    "ci90": [
-    0.003783509370712168,
-    0.03287437298789432
+    0.0037593047298752555,
+    0.033445290139168665
    ],
    "margin": 0.02,
    "verdict": "supported (CI excludes 0)",
@@ -223,23 +223,23 @@
    "losses": 14,
    "n_tasks": 50,
    "n_species": 7,
-   "wilcoxon_p": 0.02625908517089832,
+   "wilcoxon_p": 0.027146818746584006,
    "species_level": {
     "n_species": 7,
-    "mean_of_species_means": 0.023506307262382363,
+    "mean_of_species_means": 0.02399884991297099,
     "t_ci95": [
-     -0.011538047284270783,
-     0.05855066180903551
+     -0.01210887122629976,
+     0.060106571052241736
     ],
     "signflip_p": 0.125,
     "species_means": {
      "Acinetobacter baumannii": 0.05007281144781145,
      "Campylobacter coli": 0.0,
      "Campylobacter jejuni": 0.0,
-     "Escherichia coli": 0.012461882346388958,
-     "Klebsiella pneumoniae": 0.009226716106156932,
+     "Escherichia coli": 0.01244657777520583,
+     "Klebsiella pneumoniae": 0.009223021093609642,
      "Salmonella enterica": -0.005717460317460299,
-     "Staphylococcus aureus": 0.0985002012537795
+     "Staphylococcus aureus": 0.10196699939163029
     }
    },
    "text_verdict": "supported at task level only"
