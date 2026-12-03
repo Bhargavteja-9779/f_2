@@ -37,7 +37,7 @@
     "J.6_manuscript_v3",
     "E.6.6_gate_v4"
   ],
-  "next_action": "Cycle-2 reviews: R22, R23, R24 complete; R25 and R26 PARTIAL (files exist, may be incomplete; R26 has no issues CSV); R27 (AE), R28 (rejector), R29 (integrity) NOT done. Responses R14-R21 (REVIEW/response_R14..R21.md, author_claims_C_part1/2.csv) NOT done. Rebuild kit (python3 scripts/make_review_kit.py), run missing reviewers/responses as fresh agents and WAIT for them in the same session (background agents die when a session ends). Then merge issues R22-R29, verifier, E.6.5 iteration 3 (gate v4 FAIL: interpretability, novelty).",
+  "next_action": "Wait for session-10 agents (R25-R29 reviews, responses R14-R21); commit outputs; merge issues R22-R29; verifier on author_claims_C; author mode cycle 2 starting with E2 size-share inversion fix; E.6.5 iteration 3.",
   "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
   "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
   "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -58,5 +58,5 @@
   "session_seq": 10,
   "working_branch": "claude/eloquent-edison-s7km9p",
   "last_commit": "1ac3cbaee",
-  "updated_utc": "2026-12-03T04:09:03Z"
+  "updated_utc": "2026-12-03T04:17:12Z"
 }

@@ -1,5 +1,11 @@
 # HANDOFF (session 6 STOPPED at user request: usage limit; continue in a new account)
 
+## Session 10 (claude/eloquent-edison-s7km9p)
+- C.0: fast-forwarded to fervent-newton (session 9). Switched session to env f_2 (env_01VDp8qLLv4wkA9f2n427CgW); get_data OK, 17 tests, verify_state OK. Kit rebuilt.
+- LAUNCHED (fresh agents, waiting in-session): R25 data, R26 competitor (both restarted from scratch; earlier drafts were 3-5 lines), R27 AE, R28 rejector, R29 integrity; responses R14-R17 (author_claims_C_part1.csv) and R18-R21 (author_claims_C_part2.csv).
+- CONFIRMED by R24, R25 draft, R26 draft independently: E2 size-share inverted (scripts/a3_statistics.py L87). Size explains 26% (0.055/0.209), composition 74%. Must be fixed in code, statistics_a3.json, A3_DECISION, manuscript (Abstract, 2.12, 3.2, Discussion, Conclusion, Table 4, Fig 3B).
+- NEXT: commit outputs as they land; merge issues R22-R29 into REVIEW/issues.csv; verifier on author_claims_C; author mode for cycle 2 (E2 fix first); E.6.5 iteration 3.
+
 ## Session 9 (stopped at user request: usage limit; continue in new account)
 - Resumed on claude/fervent-newton-enqf6y (fast-forwarded to sweet-allen, session 8).
 - Cycle-2 reviews received: R22 desk (reject/resubmit; 5 MAJOR), R23 novelty (major; 2 MAJOR), R24 statistics (reject; 1 FATAL, 4 MAJOR). R25 (data) and R26 (competitor) PARTIAL drafts committed. R27, R28, R29 and responses R14-R21 NOT done.
