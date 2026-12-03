@@ -5,6 +5,9 @@
 - Cycle 4: R38-R41 complete; R42-R44 were stubs, R45 missing -> relaunched as fresh agents -> ALL DONE and merged (R38-R45: R38/R41/R42 major, R39 major?, R40/R43/R44/R45 reject).
 - Key cycle-4 findings: R45-1 FATAL unlogged test re-scoring (a7_cefotaxime_diag.py, a7_statistics.py score_preds) contradicts Methods 2.11; R45-2 A5 novelty-gate trigger undisclosed; F7 (only Holm-surviving contrast) is simulation-design-driven (R42-R45); main tables still on uncorrected truth (R44-2); rule beats all learners on 948 independent locked isolates in all 6 genera (-0.046) and at prevalence threshold, unreported (R43, R44); VME 7.7% vs rule 3.6%.
 - Author mode: R45-1 fixed (8662c396d: 6 retro-logged access rows, D16, scripts/access_log.py), R45-2 fixed (A5 novelty trigger disclosed). R44-2 (v7 truth in all main tables/figures) delegated to an agent; if it died, check git diff of scripts/make_tables.py, make_figures.py, manuscript/source/manuscript.md.
+- Author mode cycle 4 DONE: R45-1 (D16), R45-2, R44-2 (v7 truth in main tables/figures, D17), reframing blocks A-G (F7 as simulation property, hypotheses not recommendations, rule vs learners on 948 independent isolates, test-set overlap, inference/power, decomposition caveats). Abstract 348 words; make paper/check_numbers/style_lint/20 tests/verify_state OK. fix_commit set for 28 issues (status open until verifier F).
+- STOPPED at user request (usage limit): responses R38-R45 agents (partial files may exist) -> relaunch.
+- ENV: needs NCBI/crossref hosts (personal env f_2 in old account; create equivalent in new account).
 - NEXT: see state.json next_action.
 
 ## Session 13 (claude/brave-planck-bqxtkw)
