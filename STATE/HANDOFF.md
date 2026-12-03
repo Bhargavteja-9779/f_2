@@ -4,7 +4,8 @@
 - C.0: fast-forwarded to dreamy-albattani (session 12; all branches ancestors); switched to env f_2; setup/get_data/17 tests/verify_state OK.
 - Issues R30, R31, R34, R35, R36 merged into REVIEW/issues.csv.
 - RUNNING: R32 (stats), R33 (data), R37 (integrity) fresh agents -> REVIEW/review_R3x.md + issues_R3x.csv. If session dies, relaunch only those missing Scores/Recommendation.
-- NEXT: merge R32/R33/R37; responses R30-R37 + author_claims_E.csv; fresh verifier E; author mode cycle 3.
+- Cycle 3 complete (R30-R37 merged; open F11 M119 Mod163). Amendment A7 registered (PREREGISTRATION.md) and V1 done.
+- RUNNING (resumable): V2 binary release (bash scripts/run_a7_release.sh; DONE markers), V3 (python3 scripts/a7_rescore.py labboot; logs 1 access each call), W3 (python3 scripts/a7_e9_sim.py). TODO: W2 sym/nested, W4 A5 rerun (corrected truth), a7_statistics, manuscript v7, responses, verifier E, gate v7.
 
 ## Session 12 (claude/dreamy-albattani-k2pkrs)
 - C.0: fast-forwarded to gifted-turing (session 11, all branches ancestors); env f_2; get_data OK, 17 tests, verify_state OK.

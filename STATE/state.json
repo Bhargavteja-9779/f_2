@@ -1,6 +1,6 @@
 {
  "phase": "P7_review",
- "step": "J.11_author_mode_cycle3",
+ "step": "A7_runs",
  "status": "in_progress",
  "completed_steps": [
   "C.1",
@@ -56,9 +56,11 @@
   "A6.T2",
   "A6.statistics",
   "J.10_manuscript_v6",
-  "J.11_review_cycle3_R30-R37"
+  "J.11_review_cycle3_R30-R37",
+  "E.6.5_A7_registered",
+  "A7.V1"
  ],
- "next_action": "1) Register amendment A7 (before any run) addressing cycle-3 consensus: alias merge (jcvi/J Craig Venter, LSU spellings, FDA centres) + independent subset recount; genus clusters (Campylobacter merged) + small-cluster inference (wild cluster bootstrap/CR2) + Holm/BH across Abstract/Conclusion contrasts; nested tuning for train-CV E1/E2/S4; non-circular determinant simulation (truth not from interval fit, misspecified mean, unclipped); amox-clav fixed-clavulanate records excluded/flagged; certain-NS censored labels kept (R33-5); report E1-H1 reversal, A5-H3, median effects; discard-cost mechanism re-decomposed by lost class (R33-1). 2) Run A7, manuscript v7 reframed as exploratory, cite Kulkarni 2026 (verified Crossref). 3) Responses R30-R37 + author_claims_E.csv, fresh verifier E, gate v7.",
+ "next_action": "A7 running: V2 binary release (scripts/run_a7_release.sh, resumable, log results/release_a7_binary.log), V3 labboot (scripts/a7_rescore.py labboot), W3 (scripts/a7_e9_sim.py). Then W2 sym (scripts/a7_traincv.py --part sym), nested (--part nested, sensitivity), W4 A5 re-run under corrected truth; python3 scripts/a7_statistics.py; manuscript v7 (exploratory framing, genus-level+Holm inference: currently NO F-contrast survives Holm); responses R30-R37 + author_claims_E; verifier E; gate v7.",
  "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
  "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
  "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -79,6 +81,6 @@
  "session_seq": 13,
  "working_branch": "claude/brave-planck-bqxtkw",
  "last_commit": "1ac3cbaee",
- "updated_utc": "2026-12-03T07:42:17Z",
+ "updated_utc": "2026-12-03T07:51:45Z",
  "current_step": "J.11_review_cycle3"
 }
