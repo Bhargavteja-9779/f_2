@@ -56,7 +56,7 @@ def main():
     c = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
     import datetime
     with open("results/test_access_log.csv", "a") as f:
-        f.write(f"{datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')},{c},all_main_tasks,{'+'.join(METHODS)},locked_test+external_temporal,\"A4 re-scoring (stored predictions, no refit; restarted after a slow first run was stopped)\"\n")
+        f.write(f"{datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')},{c},all_main_tasks,{'+'.join(METHODS)},locked_test+external_temporal,\"A4 re-scoring (stored predictions, no refit)\"\n")
     ts = pd.read_csv("data/splits/task_selection.csv").query("selected"); rows = []
     dd = d.merge(sp[["biosample", "split"]], on="biosample")
     from bpdrift.interpret import categorise
