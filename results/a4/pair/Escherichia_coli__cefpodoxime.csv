@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,0,aft_cfg,interval,0.8734213547646383,0.05039442661592563,0.9190751445086706,0.6,5,173
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,0,aft_cfg,collapse,0.8899732108687333,0.08906345720534739,0.9190751445086706,0.8,5,173
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,0,exactified_cfg,interval,0.895331037122082,0.05890453375868365,0.930635838150289,0.6,5,173
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,0,exactified_cfg,collapse,0.902793723689246,0.03566790796247155,0.9421965317919075,0.8,5,173
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,1,aft_cfg,interval,0.9772727272727273,0.012921383838100032,0.9801324503311258,0.75,4,151
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,1,aft_cfg,collapse,0.9240662438336857,0.11401629241103393,0.9602649006622517,1.0,4,151
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,1,exactified_cfg,interval,0.9772727272727273,0.014261910660504199,0.9801324503311258,0.75,4,151
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,1,exactified_cfg,collapse,0.9506694855532065,0.028978086287494962,0.9735099337748344,1.0,4,151
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,2,aft_cfg,interval,0.8861161524500907,0.028968954263818247,0.9185185185185185,0.5,10,135
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,2,aft_cfg,collapse,0.8861161524500907,0.09980334498307188,0.837037037037037,0.9,10,135
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,2,exactified_cfg,interval,0.8947368421052632,0.03263936708872921,0.9111111111111111,0.7,10,135
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,2,exactified_cfg,collapse,0.8861161524500907,0.02459021272575811,0.8518518518518519,0.9,10,135
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,3,aft_cfg,interval,0.9121665582303188,0.04463320436475193,0.9259259259259259,0.6666666666666666,3,135
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,3,aft_cfg,collapse,0.9216005204944697,0.09080881437936997,0.9259259259259259,0.6666666666666666,3,135
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,3,exactified_cfg,interval,0.904359141184125,0.04936695027735117,0.9333333333333333,0.6666666666666666,3,135
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,3,exactified_cfg,collapse,0.9168835393623942,0.03995257058509644,0.9185185185185185,0.6666666666666666,3,135
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,4,aft_cfg,interval,0.8753469010175763,0.07888298890622387,0.9145299145299145,1.0,3,117
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,4,aft_cfg,collapse,0.8806660499537465,0.0958130506865226,0.9230769230769231,1.0,3,117
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,4,exactified_cfg,interval,0.8806660499537465,0.068518432780398,0.9316239316239316,1.0,3,117
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,4,exactified_cfg,collapse,0.8806660499537465,0.05059581236104467,0.9230769230769231,1.0,3,117

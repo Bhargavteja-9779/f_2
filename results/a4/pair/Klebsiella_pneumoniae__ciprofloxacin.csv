@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,0,aft_cfg,interval,0.9519065190651906,0.03851342569698573,0.8923611111111112,0.2857142857142857,21,288
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,0,aft_cfg,collapse,0.7611316113161132,0.1771437814552469,0.1284722222222222,0.47619047619047616,21,288
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,0,exactified_cfg,interval,0.7797047970479705,0.04262435292122152,0.8784722222222222,0.3333333333333333,21,288
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,0,exactified_cfg,collapse,0.7537515375153752,0.020792062603181317,0.13541666666666666,0.47619047619047616,21,288
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,1,aft_cfg,interval,0.6964285714285714,0.09667621842964089,0.576271186440678,0.23076923076923078,52,177
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,1,aft_cfg,collapse,0.5892857142857143,0.06721939263339023,0.768361581920904,0.8461538461538461,52,177
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,1,exactified_cfg,interval,0.6714285714285714,0.12037508713837547,0.655367231638418,0.4423076923076923,52,177
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,1,exactified_cfg,collapse,0.6285714285714286,0.08898114134202106,0.7570621468926554,0.8269230769230769,52,177
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,2,aft_cfg,interval,0.8847117794486214,0.09297945719268223,0.9021739130434783,0.0,2,92
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,2,aft_cfg,collapse,0.7483709273182957,0.21435455810789397,0.9239130434782609,0.5,2,92
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,2,exactified_cfg,interval,0.7736842105263158,0.12715610535057875,0.9130434782608695,0.5,2,92
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,2,exactified_cfg,collapse,0.7736842105263158,0.17041525792321477,0.9021739130434783,0.0,2,92
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,3,aft_cfg,interval,,,0.671875,0.2608695652173913,23,64
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,3,aft_cfg,collapse,,,0.890625,0.782608695652174,23,64
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,3,exactified_cfg,interval,,,0.78125,0.5217391304347826,23,64
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,3,exactified_cfg,collapse,,,0.75,0.6521739130434783,23,64
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,4,aft_cfg,interval,0.7482638888888888,0.23619069702922313,0.5714285714285714,0.43333333333333335,30,42
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,4,aft_cfg,collapse,0.7777777777777778,0.21774586293327608,0.6428571428571429,0.5666666666666667,30,42
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,4,exactified_cfg,interval,0.8177083333333333,0.10012617112490767,0.6190476190476191,0.5333333333333333,30,42
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,4,exactified_cfg,collapse,0.7777777777777778,0.07167412938134114,0.6904761904761905,0.6333333333333333,30,42

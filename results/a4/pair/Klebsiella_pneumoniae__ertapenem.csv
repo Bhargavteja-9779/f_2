@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,0,aft_cfg,interval,0.8219251336898395,0.09888086147107536,0.6840277777777778,0.23333333333333334,30,288
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,0,aft_cfg,collapse,0.7340463458110517,0.06006404429636941,0.3784722222222222,0.6,30,288
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,0,exactified_cfg,interval,0.8336898395721926,0.08822062446451683,0.6493055555555556,0.4,30,288
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,0,exactified_cfg,collapse,0.7775401069518717,0.04495556892067529,0.2708333333333333,0.5666666666666667,30,288
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,1,aft_cfg,interval,0.9108527131782946,0.1719614148859206,0.8394160583941606,0.5,2,137
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,1,aft_cfg,collapse,0.7887596899224807,0.27894448797935617,0.8248175182481752,0.5,2,137
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,1,exactified_cfg,interval,0.7984496124031008,0.33777578286044996,0.8102189781021898,0.5,2,137
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,1,exactified_cfg,collapse,0.7984496124031008,0.4144142485963188,0.8467153284671532,1.0,2,137
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,2,aft_cfg,interval,0.8316912972085386,0.17578244371332685,0.711864406779661,0.0,5,59
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,2,aft_cfg,collapse,0.8037766830870279,0.21968748486905654,0.7457627118644068,0.4,5,59
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,2,exactified_cfg,interval,0.8489326765188834,0.11294651406502132,0.7457627118644068,0.0,5,59
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,2,exactified_cfg,collapse,0.8037766830870279,0.2155484004717327,0.7457627118644068,0.4,5,59
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,3,aft_cfg,interval,,,0.7666666666666667,0.0,2,30
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,3,aft_cfg,collapse,,,0.9333333333333333,1.0,2,30
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,3,exactified_cfg,interval,,,0.8666666666666667,0.0,2,30
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,3,exactified_cfg,collapse,,,0.8666666666666667,0.5,2,30
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,4,aft_cfg,interval,0.95,0.06919636862448397,0.8846153846153846,0.0,2,26
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,4,aft_cfg,collapse,0.925,0.22855515334512816,0.6153846153846154,0.0,2,26
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,4,exactified_cfg,interval,0.9166666666666667,0.04838367460480329,0.8846153846153846,0.0,2,26
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,4,exactified_cfg,collapse,0.95,0.24334538458012644,0.5,0.0,2,26

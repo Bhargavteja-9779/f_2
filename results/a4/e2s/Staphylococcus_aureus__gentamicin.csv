@@ -1,0 +1,21 @@
+task,species,drug,fold,n_all,n_exact,treatment,rep,n_fit,ea_interval,ea_exact,n_val
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,3,489,0,size_submitter_matched,0,24,0.8888888888888888,,9
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,3,489,0,size_submitter_class_matched,0,24,0.5555555555555556,,9
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,3,489,0,size_submitter_matched,1,24,0.8888888888888888,,9
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,3,489,0,size_submitter_class_matched,1,24,0.5555555555555556,,9
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,3,489,0,size_submitter_matched,2,24,0.8888888888888888,,9
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,3,489,0,size_submitter_class_matched,2,24,0.5555555555555556,,9
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,3,489,0,size_submitter_matched,3,24,0.8888888888888888,,9
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,3,489,0,size_submitter_class_matched,3,24,0.5555555555555556,,9
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,3,489,0,size_submitter_matched,4,24,0.8888888888888888,,9
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,3,489,0,size_submitter_class_matched,4,24,0.5555555555555556,,9
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,4,490,0,size_submitter_matched,0,24,1.0,,8
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,4,490,0,size_submitter_class_matched,0,24,0.125,,8
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,4,490,0,size_submitter_matched,1,24,1.0,,8
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,4,490,0,size_submitter_class_matched,1,24,0.125,,8
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,4,490,0,size_submitter_matched,2,24,1.0,,8
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,4,490,0,size_submitter_class_matched,2,24,0.125,,8
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,4,490,0,size_submitter_matched,3,24,1.0,,8
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,4,490,0,size_submitter_class_matched,3,24,0.125,,8
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,4,490,0,size_submitter_matched,4,24,1.0,,8
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,4,490,0,size_submitter_class_matched,4,24,0.125,,8

@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,ea_interval,ea_exact,n_exact,n_val,bacc,ece
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,0,aft_cfg,interval,0.9817131857555341,0.7,10,2078,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,0,aft_cfg,collapse,0.9648700673724735,0.7,10,2078,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,0,exactified_cfg,interval,0.9600577478344562,0.5,10,2078,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,0,exactified_cfg,collapse,0.96390760346487,0.7,10,2078,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,1,aft_cfg,interval,0.8376237623762376,0.46875,96,505,0.8813202247191011,0.10343858270285479
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,1,aft_cfg,collapse,0.7841584158415842,0.84375,96,505,0.5112359550561798,0.08466830689260943
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,1,exactified_cfg,interval,0.7861386138613862,0.20833333333333334,96,505,0.8655953954615554,0.14702622097675197
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,1,exactified_cfg,collapse,0.7524752475247525,0.8645833333333334,96,505,0.526864397444371,0.13117231985616562
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,2,aft_cfg,interval,0.9672131147540983,,0,61,0.8154761904761905,0.06337019997990125
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,2,aft_cfg,collapse,0.9672131147540983,,0,61,0.6666666666666666,0.05175239992079722
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,2,exactified_cfg,interval,0.9508196721311475,,0,61,0.8154761904761905,0.06855489209798993
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,2,exactified_cfg,collapse,0.9508196721311475,,0,61,0.6666666666666666,0.05161586740690704
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,3,aft_cfg,interval,0.6,,0,5,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,3,aft_cfg,collapse,0.2,,0,5,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,3,exactified_cfg,interval,0.6,,0,5,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,3,exactified_cfg,collapse,0.2,,0,5,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,4,aft_cfg,interval,0.75,0.6666666666666666,3,4,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,4,aft_cfg,collapse,0.5,0.3333333333333333,3,4,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,4,exactified_cfg,interval,0.5,0.3333333333333333,3,4,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,4,exactified_cfg,collapse,0.75,0.6666666666666666,3,4,,

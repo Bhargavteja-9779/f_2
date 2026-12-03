@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,0,aft_cfg,interval,0.9545204474601137,0.14480515614405334,0.6531881804043546,0.6190476190476191,21,643
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,0,aft_cfg,collapse,0.5122868145974693,0.12240412059377499,0.687402799377916,0.9047619047619048,21,643
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,0,exactified_cfg,interval,0.8491655969191271,0.02006737255430572,0.9611197511664075,0.7619047619047619,21,643
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,0,exactified_cfg,collapse,0.5122868145974693,0.03234400754273809,0.9237947122861586,0.9523809523809523,21,643
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,1,aft_cfg,interval,0.625,0.0485909310399352,0.7833333333333333,0.13333333333333333,15,60
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,1,aft_cfg,collapse,0.5,0.01599108135290955,0.8666666666666667,0.5333333333333333,15,60
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,1,exactified_cfg,interval,0.625,0.05296304364028744,0.8833333333333333,0.5333333333333333,15,60
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,1,exactified_cfg,collapse,0.625,0.055347605639715816,0.8,0.7333333333333333,15,60
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,2,aft_cfg,interval,0.5,0.49132717708805995,0.38461538461538464,0.5,4,13
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,2,aft_cfg,collapse,0.5,0.45842435803662707,0.38461538461538464,0.5,4,13
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,2,exactified_cfg,interval,0.5,0.5371146796312823,0.38461538461538464,0.5,4,13
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,2,exactified_cfg,collapse,0.5,0.5355509118235986,0.46153846153846156,0.75,4,13
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,3,aft_cfg,interval,,,0.6666666666666666,0.5,2,6
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,3,aft_cfg,collapse,,,0.6666666666666666,0.5,2,6
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,3,exactified_cfg,interval,,,0.5,0.5,2,6
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,3,exactified_cfg,collapse,,,0.5,0.5,2,6
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,4,aft_cfg,interval,,,1.0,,0,5
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,4,aft_cfg,collapse,,,1.0,,0,5
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,4,exactified_cfg,interval,,,1.0,,0,5
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,4,exactified_cfg,collapse,,,1.0,,0,5

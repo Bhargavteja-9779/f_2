@@ -162,4 +162,32 @@ hl["E2|all-size_matched"] = both((e2t["all"] - e2t.size_matched).values, e2t.ind
 W9 = pd.read_csv("results/a3/e9_family_level.csv"); hl["E9|att_collapse"] = both(W9.att_collapse.values, W9.species.values, "mae")
 S["S5"] = hl
 
+# ---------------- S6 rule-coding sensitivity (TRAIN) ----------------
+if os.path.exists(f"{OUT}/rule_sens_train.csv"):
+    RS = pd.read_csv(f"{OUT}/rule_sens_train.csv"); e2 = pd.read_csv("results/a3/e2_task_level.csv"); e2 = e2[e2.treatment == "all"][["task", "bacc"]].rename(columns={"bacc": "aft_cv"})
+    J = RS.merge(e2, on="task"); out = dict(n_tasks=int(len(J)), rule_mean={v: float(J[v].mean()) for v in ["v2", "v1_with_intrinsic", "no_point"]})
+    for v in ["v2", "v1_with_intrinsic", "no_point"]: out[f"aft_cv-rule_{v}"] = both((J.aft_cv - J[v]).values, J.species.values, "bacc")
+    out["n_tasks_coding_changes_gt0.05"] = dict(v1_with_intrinsic=int(((J.v2 - J.v1_with_intrinsic).abs() > 0.05).sum()), no_point=int(((J.v2 - J.no_point).abs() > 0.05).sum()))
+    S["S6"] = out
+
+# ---------------- S7 re-scoring subsets + all E4 contrasts ----------------
+if os.path.exists(f"{OUT}/rescore_task_level.csv"):
+    Q = pd.read_csv(f"{OUT}/rescore_task_level.csv"); out = dict(subset_sizes=json.load(open(f"{OUT}/rescore_subsets.json")))
+    pairs = [("aft_xgb", "abl_aft_drop_censored"), ("aft_xgb", "abl_aft_exactified"), ("aft_xgb", "amrfinder_rule"), ("aft_xgb", "binary_harmonised"),
+             ("binary_harmonised", "amrfinder_rule"), ("aft_hier", "amrfinder_rule"), ("binary_harmonised_hier", "amrfinder_rule")]
+    for (ev, sub), g in Q.groupby(["eval_set", "subset"]):
+        for thr in ["t05", "tprev"]:
+            W = g.pivot_table(index=["task", "species"], columns="method", values=f"bacc_{thr}")
+            for a, b in pairs:
+                if a in W and b in W:
+                    x = W[[a, b]].dropna()
+                    if len(x) >= 3: out[f"{ev}|{sub}|{thr}|{a}-{b}"] = both((x[a] - x[b]).values, x.index.get_level_values("species"), "bacc")
+    R4 = R[(R.subset == "all") & (R.edition == "CLSI 2026")]
+    for ev, g in R4.groupby("eval_set"):
+        W = g.pivot_table(index=["task", "species"], columns="method", values="bacc_tprev")
+        for b in [m for m in W.columns if m not in ("aft_xgb", "majority")]:
+            x = W[["aft_xgb", b]].dropna()
+            if len(x) >= 3: out[f"E4all|{ev}|tprev|aft_xgb-{b}"] = both((x.aft_xgb - x[b]).values, x.index.get_level_values("species"), "bacc")
+    S["S7"] = out
+
 json.dump(S, open(f"{OUT}/statistics_a4.json", "w"), indent=1, default=float); print("wrote", f"{OUT}/statistics_a4.json", list(S))

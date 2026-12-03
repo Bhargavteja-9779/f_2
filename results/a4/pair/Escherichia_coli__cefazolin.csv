@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,0,aft_cfg,interval,0.7630036758798007,0.17866078615063719,0.7678227360308285,0.71005291005291,945,2076
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,0,aft_cfg,collapse,0.7750632733408325,0.24712739388319882,0.8058766859344894,0.8158730158730159,945,2076
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,0,exactified_cfg,interval,0.7470070705447533,0.1895293959129561,0.6647398843930635,0.473015873015873,945,2076
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,0,exactified_cfg,collapse,0.7574722802506829,0.25858028016217144,0.8034682080924855,0.7936507936507936,945,2076
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,1,aft_cfg,interval,0.6577114427860696,0.021804279565179205,0.8933717579250721,0.0,4,347
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,1,aft_cfg,collapse,0.48955223880597015,0.02390478984861475,0.792507204610951,0.0,4,347
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,1,exactified_cfg,interval,0.4955223880597015,0.021109884201019273,0.9135446685878963,0.0,4,347
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,1,exactified_cfg,collapse,0.48656716417910445,0.028959014388934532,0.760806916426513,0.0,4,347
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,2,aft_cfg,interval,0.8237484737484737,0.10588747822026083,0.8966789667896679,0.9447513812154696,181,271
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,2,aft_cfg,collapse,0.8181929181929182,0.12571376583591914,0.8966789667896679,0.9613259668508287,181,271
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,2,exactified_cfg,interval,0.8375152625152625,0.14813775577604651,0.8523985239852399,0.8674033149171271,181,271
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,2,exactified_cfg,collapse,0.8376373626373625,0.14582021677598653,0.8966789667896679,0.9392265193370166,181,271
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,3,aft_cfg,interval,0.8831108639228773,0.09775628609216588,0.9291044776119403,0.91875,160,268
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,3,aft_cfg,collapse,0.8938635520949203,0.09618276398107461,0.9514925373134329,0.95,160,268
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,3,exactified_cfg,interval,0.8806080830552465,0.13435313648237984,0.914179104477612,0.86875,160,268
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,3,exactified_cfg,collapse,0.8909899888765295,0.1551268751287854,0.9216417910447762,0.91875,160,268
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,4,aft_cfg,interval,0.8910641493241793,0.10134176784316129,0.9057971014492754,0.9032258064516129,155,276
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,4,aft_cfg,collapse,0.8836623042265608,0.09926776148606936,0.9021739130434783,0.9161290322580645,155,276
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,4,exactified_cfg,interval,0.8857541300150182,0.11973211242698201,0.9094202898550725,0.8903225806451613,155,276
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,4,exactified_cfg,collapse,0.8762604591289422,0.1277562767915589,0.8876811594202898,0.8838709677419355,155,276

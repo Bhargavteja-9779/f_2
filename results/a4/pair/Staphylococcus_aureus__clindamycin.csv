@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,0,aft_cfg,interval,0.7990783410138249,0.11517492311663913,0.8483412322274881,0.5,2,211
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,0,aft_cfg,collapse,0.7894009216589861,0.13996682983673947,0.8388625592417062,0.5,2,211
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,0,exactified_cfg,interval,0.8266129032258065,0.18711486906599237,0.8483412322274881,0.0,2,211
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,0,exactified_cfg,collapse,0.8940668202764976,0.22110055633744655,0.8436018957345972,0.0,2,211
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,1,aft_cfg,interval,0.5204528158295282,0.49781890594995715,0.2482758620689655,0.45454545454545453,66,145
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,1,aft_cfg,collapse,0.5679223744292237,0.21203759039438438,0.503448275862069,0.9242424242424242,66,145
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,1,exactified_cfg,interval,0.5477549467275494,0.3528476619098548,0.4896551724137931,0.9696969696969697,66,145
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,1,exactified_cfg,collapse,0.6230022831050228,0.2102366986320958,0.4896551724137931,0.9696969696969697,66,145
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,2,aft_cfg,interval,0.7503502381619501,0.2448510567018491,0.6507936507936508,0.23076923076923078,13,126
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,2,aft_cfg,collapse,0.7262538526197815,0.31818421661673435,0.46825396825396826,0.23076923076923078,13,126
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,2,exactified_cfg,interval,0.7551134771644719,0.23645654544108208,0.5793650793650794,0.38461538461538464,13,126
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,2,exactified_cfg,collapse,0.7490893807789296,0.3175443132924211,0.4365079365079365,0.46153846153846156,13,126
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,3,aft_cfg,interval,1.0,0.10905800772324695,0.45454545454545453,1.0,5,11
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,3,aft_cfg,collapse,1.0,0.14563605672258934,0.36363636363636365,0.8,5,11
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,3,exactified_cfg,interval,0.8035714285714286,0.16557853573328948,0.36363636363636365,0.8,5,11
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,3,exactified_cfg,collapse,0.875,0.20032261434389556,0.36363636363636365,0.8,5,11
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,4,aft_cfg,interval,0.75,0.13863582578369477,0.9,0.6666666666666666,3,10
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,4,aft_cfg,collapse,0.75,0.18335875447627706,1.0,1.0,3,10
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,4,exactified_cfg,interval,0.75,0.06118562136008645,0.9,0.6666666666666666,3,10
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,4,exactified_cfg,collapse,0.75,0.19741183548767471,1.0,1.0,3,10

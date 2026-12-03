@@ -1,0 +1,17 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,0,aft_cfg,interval,0.9899328859060403,0.18289418437297025,0.9431345353675451,0.9483960948396095,717,721
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,0,aft_cfg,collapse,0.9899328859060403,0.18289418437297025,0.9431345353675451,0.9483960948396095,717,721
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,0,exactified_cfg,interval,0.9899328859060403,0.0939406151988946,0.9542302357836339,0.9595536959553695,717,721
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,0,exactified_cfg,collapse,0.9899328859060403,0.0939406151988946,0.9542302357836339,0.9595536959553695,717,721
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,1,aft_cfg,interval,1.0,0.17539139481556568,0.9143835616438356,0.9143835616438356,292,292
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,1,aft_cfg,collapse,1.0,0.17538738370499374,0.9143835616438356,0.9143835616438356,292,292
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,1,exactified_cfg,interval,1.0,0.08319547671321814,0.976027397260274,0.976027397260274,292,292
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,1,exactified_cfg,collapse,1.0,0.0834042149902599,0.976027397260274,0.976027397260274,292,292
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,2,aft_cfg,interval,,,1.0,1.0,5,5
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,2,aft_cfg,collapse,,,1.0,1.0,5,5
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,2,exactified_cfg,interval,,,1.0,1.0,5,5
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,2,exactified_cfg,collapse,,,1.0,1.0,5,5
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,3,aft_cfg,interval,,,1.0,1.0,2,2
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,3,aft_cfg,collapse,,,1.0,1.0,2,2
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,3,exactified_cfg,interval,,,1.0,1.0,2,2
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,3,exactified_cfg,collapse,,,1.0,1.0,2,2

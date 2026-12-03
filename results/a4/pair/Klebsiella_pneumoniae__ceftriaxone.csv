@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,0,aft_cfg,interval,0.8411286222674124,0.052139976066518094,0.8368055555555556,0.2,5,288
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,0,aft_cfg,collapse,0.7071682765632944,0.05073879359582169,0.78125,0.8,5,288
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,0,exactified_cfg,interval,0.8464667005592272,0.02052486939489421,0.8229166666666666,0.2,5,288
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,0,exactified_cfg,collapse,0.7821555668530757,0.017661705520031976,0.7777777777777778,0.6,5,288
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,1,aft_cfg,interval,0.8996782496782496,0.06170412784100941,0.7488372093023256,0.2702702702702703,37,215
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,1,aft_cfg,collapse,0.7613256113256113,0.15140683728996132,0.6883720930232559,0.5675675675675675,37,215
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,1,exactified_cfg,interval,0.8425353925353924,0.12250012584886505,0.7302325581395349,0.32432432432432434,37,215
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,1,exactified_cfg,collapse,0.7989060489060489,0.17343843324197347,0.6511627906976745,0.40540540540540543,37,215
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,2,aft_cfg,interval,0.5851254480286738,0.09759898021226424,0.8480392156862745,0.0,4,204
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,2,aft_cfg,collapse,0.6209677419354839,0.3635241924022215,0.7696078431372549,0.25,4,204
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,2,exactified_cfg,interval,0.6137992831541219,0.18307475375261795,0.8088235294117647,0.25,4,204
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,2,exactified_cfg,collapse,0.5913978494623655,0.27686864772054753,0.8088235294117647,0.25,4,204
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,3,aft_cfg,interval,0.7236842105263157,0.07397433509298873,0.751412429378531,0.1111111111111111,36,177
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,3,aft_cfg,collapse,0.577485380116959,0.034302421738819054,0.7966101694915254,0.4722222222222222,36,177
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,3,exactified_cfg,interval,0.6491228070175439,0.04903910874362892,0.751412429378531,0.1111111111111111,36,177
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,3,exactified_cfg,collapse,0.6578947368421052,0.03867162585592794,0.7966101694915254,0.4722222222222222,36,177
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,4,aft_cfg,interval,0.9292929292929293,0.03196497136011337,0.7866666666666666,0.25,32,150
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,4,aft_cfg,collapse,0.7424242424242424,0.06451477324588473,0.7933333333333333,0.53125,32,150
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,4,exactified_cfg,interval,0.9090909090909092,0.035728256921666715,0.7733333333333333,0.25,32,150
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,4,exactified_cfg,collapse,0.7702020202020202,0.03663218926572087,0.7666666666666667,0.5,32,150

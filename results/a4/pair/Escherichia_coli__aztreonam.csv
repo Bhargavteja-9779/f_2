@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,0,aft_cfg,interval,0.7881390593047035,0.06463749054248817,0.9296724470134875,0.3380281690140845,71,2076
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,0,aft_cfg,collapse,0.816002044989775,0.3694421116532158,0.844412331406551,0.7464788732394366,71,2076
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,0,exactified_cfg,interval,0.7691973415132924,0.06019642708481525,0.9450867052023122,0.28169014084507044,71,2076
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,0,exactified_cfg,collapse,0.7771728016359918,0.40318561635865613,0.7957610789980732,0.8028169014084507,71,2076
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,1,aft_cfg,interval,0.6347213717085118,0.27219333529538403,0.48936170212765956,0.3888888888888889,72,94
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,1,aft_cfg,collapse,0.6552357624004899,0.13191313228620102,0.648936170212766,0.6666666666666666,72,94
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,1,exactified_cfg,interval,0.6059399877526026,0.2352490222728544,0.425531914893617,0.3333333333333333,72,94
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,1,exactified_cfg,collapse,0.6769748928352725,0.13502200625977695,0.6276595744680851,0.6527777777777778,72,94
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,2,aft_cfg,interval,0.9330808080808081,0.08186818969671486,0.49056603773584906,0.2903225806451613,31,53
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,2,aft_cfg,collapse,0.821969696969697,0.1012277782355715,0.8679245283018868,0.9354838709677419,31,53
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,2,exactified_cfg,interval,0.9217171717171717,0.07764374409473199,0.5660377358490566,0.3548387096774194,31,53
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,2,exactified_cfg,collapse,0.821969696969697,0.1738616865803992,0.8490566037735849,0.9354838709677419,31,53
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,3,aft_cfg,interval,0.8779761904761905,0.09282406530899927,0.8627450980392157,0.25,4,51
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,3,aft_cfg,collapse,0.8779761904761905,0.18273716813297333,0.9215686274509803,1.0,4,51
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,3,exactified_cfg,interval,0.9404761904761905,0.11053382247338492,0.8235294117647058,0.25,4,51
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,3,exactified_cfg,collapse,0.9404761904761905,0.2452968462226348,0.9215686274509803,1.0,4,51
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,4,aft_cfg,interval,,,0.75,1.0,1,4
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,4,aft_cfg,collapse,,,0.5,1.0,1,4
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,4,exactified_cfg,interval,,,0.75,1.0,1,4
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,4,exactified_cfg,collapse,,,0.5,1.0,1,4

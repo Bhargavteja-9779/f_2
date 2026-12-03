@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,0,aft_cfg,interval,0.9547357404500262,0.27269292387782784,0.953757225433526,0.9536423841059603,151,173
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,0,aft_cfg,collapse,0.977367870225013,0.30860720041697676,0.976878612716763,0.9801324503311258,151,173
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,0,exactified_cfg,interval,0.9739665096807955,0.276492416244741,0.9595375722543352,0.9602649006622517,151,173
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,0,exactified_cfg,collapse,0.977367870225013,0.30681244847278777,0.9826589595375722,0.9867549668874173,151,173
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,1,aft_cfg,interval,0.9242930982061417,0.2470009820242837,0.9156626506024096,0.92,150,166
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,1,aft_cfg,collapse,0.8660687138948009,0.2727461936737919,0.9397590361445783,0.9533333333333334,150,166
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,1,exactified_cfg,interval,0.8878078443295835,0.25418476954366087,0.9457831325301205,0.9533333333333334,150,166
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,1,exactified_cfg,collapse,0.8878078443295835,0.2774060167840121,0.9397590361445783,0.9466666666666667,150,166
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,2,aft_cfg,interval,0.9594017094017093,0.275728996981618,0.9259259259259259,0.9152542372881356,118,135
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,2,aft_cfg,collapse,0.9444444444444444,0.3062364550811299,0.8888888888888888,0.8813559322033898,118,135
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,2,exactified_cfg,interval,0.967948717948718,0.2731895194614449,0.9185185185185185,0.9067796610169492,118,135
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,2,exactified_cfg,collapse,0.9722222222222222,0.31259362866871393,0.9111111111111111,0.8983050847457628,118,135
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,3,aft_cfg,interval,0.9285714285714286,0.23895437607037964,0.8962962962962963,0.8913043478260869,92,135
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,3,aft_cfg,collapse,0.9285714285714286,0.28288866896048265,0.9333333333333333,0.9456521739130435,92,135
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,3,exactified_cfg,interval,0.9285714285714286,0.2480345224250663,0.8962962962962963,0.8913043478260869,92,135
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,3,exactified_cfg,collapse,0.9285714285714286,0.2817508983937004,0.9333333333333333,0.9456521739130435,92,135
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,4,aft_cfg,interval,0.8601190476190477,0.19326749676539662,0.8188405797101449,0.8230088495575221,113,138
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,4,aft_cfg,collapse,0.8482142857142858,0.21924424924328226,0.8623188405797102,0.8761061946902655,113,138
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,4,exactified_cfg,interval,0.8549107142857142,0.1904700060465071,0.8115942028985508,0.8141592920353983,113,138
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,4,exactified_cfg,collapse,0.8482142857142858,0.2172505475189882,0.8623188405797102,0.8761061946902655,113,138

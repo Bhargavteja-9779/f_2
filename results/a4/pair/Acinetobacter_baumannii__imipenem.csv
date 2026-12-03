@@ -1,0 +1,17 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,0,aft_cfg,interval,0.6640081799591002,0.4384555254359688,0.5171898355754858,0.2097560975609756,205,669
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,0,aft_cfg,collapse,0.7025732788002726,0.4122094415535828,0.5560538116591929,0.1902439024390244,205,669
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,0,exactified_cfg,interval,0.666785957736878,0.44535575927254367,0.5082212257100149,0.17073170731707318,205,669
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,0,exactified_cfg,collapse,0.6657634628493524,0.4444125106731332,0.5127055306427504,0.18536585365853658,205,669
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,1,aft_cfg,interval,0.9,0.1843791966596782,0.4,0.5238095238095238,42,60
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,1,aft_cfg,collapse,0.9090909090909092,0.18237383446628422,0.21666666666666667,0.2857142857142857,42,60
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,1,exactified_cfg,interval,0.8909090909090909,0.18492822716369534,0.43333333333333335,0.5714285714285714,42,60
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,1,exactified_cfg,collapse,0.9090909090909092,0.19317669531388465,0.23333333333333334,0.30952380952380953,42,60
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,2,aft_cfg,interval,,,1.0,,0,4
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,2,aft_cfg,collapse,,,1.0,,0,4
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,2,exactified_cfg,interval,,,1.0,,0,4
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,2,exactified_cfg,collapse,,,0.0,,0,4
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,3,aft_cfg,interval,,,0.0,0.0,1,2
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,3,aft_cfg,collapse,,,0.0,0.0,1,2
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,3,exactified_cfg,interval,,,0.0,0.0,1,2
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,3,exactified_cfg,collapse,,,0.0,0.0,1,2

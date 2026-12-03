@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,0,aft_cfg,interval,0.9307760895055697,0.031364496501605756,0.9841040462427746,0.8053097345132744,113,2076
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,0,aft_cfg,collapse,0.934733486417823,0.05190817137931557,0.98747591522158,0.8761061946902655,113,2076
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,0,exactified_cfg,interval,0.924436925933164,0.060039198208383104,0.9816955684007708,0.7610619469026548,113,2076
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,0,exactified_cfg,collapse,0.9373778581199922,0.1528181320376771,0.98747591522158,0.8761061946902655,113,2076
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,1,aft_cfg,interval,0.9542677605166696,0.033260725567165174,0.9323144104803494,0.6458333333333334,48,458
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,1,aft_cfg,collapse,0.9569857616637159,0.08246789495059614,0.9585152838427947,0.9166666666666666,48,458
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,1,exactified_cfg,interval,0.9416627184998628,0.028873513275003607,0.9170305676855895,0.5208333333333334,48,458
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,1,exactified_cfg,collapse,0.952784080991447,0.14955728744664565,0.9497816593886463,0.8541666666666666,48,458
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,2,aft_cfg,interval,0.943416181914331,0.049325205259054324,0.9468085106382979,0.8888888888888888,18,94
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,2,aft_cfg,collapse,0.943416181914331,0.03027237477954342,0.9468085106382979,0.8888888888888888,18,94
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,2,exactified_cfg,interval,0.943416181914331,0.05592530737243834,0.925531914893617,0.7222222222222222,18,94
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,2,exactified_cfg,collapse,0.943416181914331,0.09785228666713836,0.9468085106382979,0.8888888888888888,18,94
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,3,aft_cfg,interval,0.95,0.030421679165464417,0.8688524590163934,0.46153846153846156,13,61
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,3,aft_cfg,collapse,0.95,0.1453979520237715,0.9836065573770492,0.9230769230769231,13,61
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,3,exactified_cfg,interval,0.95,0.03898995490318211,0.819672131147541,0.23076923076923078,13,61
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,3,exactified_cfg,collapse,0.975,0.22543318580758553,1.0,1.0,13,61
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,4,aft_cfg,interval,,,0.875,0.5,2,8
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,4,aft_cfg,collapse,,,0.875,0.5,2,8
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,4,exactified_cfg,interval,,,1.0,1.0,2,8
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,4,exactified_cfg,collapse,,,0.875,0.5,2,8

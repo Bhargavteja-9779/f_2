@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,0,aft_cfg,interval,0.6321678321678321,0.23112685290247875,0.726027397260274,0.7280701754385965,114,292
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,0,aft_cfg,collapse,0.6327172827172827,0.17040553839947115,0.5616438356164384,0.8070175438596491,114,292
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,0,exactified_cfg,interval,0.6165334665334665,0.09173733958092022,0.7465753424657534,0.6929824561403509,114,292
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,0,exactified_cfg,collapse,0.6055444555444556,0.10558632073192863,0.5856164383561644,0.868421052631579,114,292
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,1,aft_cfg,interval,0.7696428571428571,0.16945882155320152,0.7840909090909091,0.6428571428571429,28,176
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,1,aft_cfg,collapse,0.7559523809523809,0.15147418052279168,0.7670454545454546,0.7857142857142857,28,176
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,1,exactified_cfg,interval,0.7976190476190477,0.09760229935494279,0.7670454545454546,0.5357142857142857,28,176
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,1,exactified_cfg,collapse,0.8047619047619048,0.08898630912479696,0.7102272727272727,0.75,28,176
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,2,aft_cfg,interval,0.8859375,0.11005067158982056,0.875,0.7894736842105263,19,104
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,2,aft_cfg,collapse,0.8609375,0.07300689696980595,0.8557692307692307,0.8421052631578947,19,104
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,2,exactified_cfg,interval,0.8953125,0.0692723937089077,0.8653846153846154,0.7368421052631579,19,104
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,2,exactified_cfg,collapse,0.878125,0.1521275608196681,0.8173076923076923,0.7894736842105263,19,104
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,3,aft_cfg,interval,1.0,0.0122145749905179,0.6428571428571429,0.4444444444444444,9,14
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,3,aft_cfg,collapse,1.0,0.030206402410145397,0.42857142857142855,0.6666666666666666,9,14
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,3,exactified_cfg,interval,0.8125,0.16470550533846853,0.6428571428571429,0.4444444444444444,9,14
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,3,exactified_cfg,collapse,1.0,0.2844302388186129,0.6428571428571429,1.0,9,14
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,4,aft_cfg,interval,0.6071428571428572,0.28380967119846556,0.6363636363636364,1.0,3,11
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,4,aft_cfg,collapse,0.5535714285714286,0.30214477662317635,0.7272727272727273,1.0,3,11
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,4,exactified_cfg,interval,0.4642857142857143,0.26879721884918945,0.7272727272727273,1.0,3,11
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,4,exactified_cfg,collapse,0.6607142857142857,0.16623925124609265,0.8181818181818182,1.0,3,11

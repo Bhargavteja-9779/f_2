@@ -1,0 +1,17 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,0,aft_cfg,interval,0.9992836676217765,0.15965171884124002,0.7447988904299584,0.7367668097281831,699,721
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,0,aft_cfg,collapse,0.9992836676217765,0.16178457275402486,0.7947295423023578,0.7882689556509299,699,721
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,0,exactified_cfg,interval,0.9992836676217765,0.010787776501412641,0.7836338418862691,0.776824034334764,699,721
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,0,exactified_cfg,collapse,0.9992836676217765,0.010454484587150993,0.7864077669902912,0.7796852646638054,699,721
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,1,aft_cfg,interval,1.0,0.13381470101427012,0.815068493150685,0.7985074626865671,268,292
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,1,aft_cfg,collapse,1.0,0.14443157263697806,0.8321917808219178,0.8171641791044776,268,292
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,1,exactified_cfg,interval,1.0,0.00451224512689166,0.8082191780821918,0.7910447761194029,268,292
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,1,exactified_cfg,collapse,1.0,0.005187445747492043,0.8356164383561644,0.8208955223880597,268,292
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,2,aft_cfg,interval,,,1.0,1.0,5,5
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,2,aft_cfg,collapse,,,1.0,1.0,5,5
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,2,exactified_cfg,interval,,,1.0,1.0,5,5
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,2,exactified_cfg,collapse,,,1.0,1.0,5,5
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,3,aft_cfg,interval,,,1.0,1.0,2,2
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,3,aft_cfg,collapse,,,1.0,1.0,2,2
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,3,exactified_cfg,interval,,,1.0,1.0,2,2
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,3,exactified_cfg,collapse,,,1.0,1.0,2,2

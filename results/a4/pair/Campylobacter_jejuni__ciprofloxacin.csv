@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,0,aft_cfg,interval,0.9976872583400773,0.1591462607914357,0.9821150855365475,0.9828793774319066,1285,1286
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,0,aft_cfg,collapse,0.9976872583400773,0.15923693042791123,0.9821150855365475,0.9828793774319066,1285,1286
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,0,exactified_cfg,interval,0.9976872583400773,0.007036500851186717,0.973561430793157,0.9743190661478599,1285,1286
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,0,exactified_cfg,collapse,0.9976872583400773,0.00703666386019826,0.973561430793157,0.9743190661478599,1285,1286
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,1,aft_cfg,interval,1.0,0.16026692386221875,0.986449864498645,0.986449864498645,369,369
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,1,aft_cfg,collapse,1.0,0.16031253060927225,0.986449864498645,0.986449864498645,369,369
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,1,exactified_cfg,interval,1.0,0.008048569680064864,0.986449864498645,0.986449864498645,369,369
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,1,exactified_cfg,collapse,1.0,0.008048707504529212,0.986449864498645,0.986449864498645,369,369
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,2,aft_cfg,interval,1.0,0.15904497344499177,0.9601593625498008,0.964,250,251
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,2,aft_cfg,collapse,1.0,0.15906307934905808,0.9601593625498008,0.964,250,251
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,2,exactified_cfg,interval,1.0,0.008098183591864754,0.9840637450199203,0.988,250,251
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,2,exactified_cfg,collapse,1.0,0.008098188339322361,0.9840637450199203,0.988,250,251
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,3,aft_cfg,interval,1.0,0.15851024595807436,0.9855072463768116,0.9855072463768116,69,69
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,3,aft_cfg,collapse,1.0,0.15858121898732713,0.9855072463768116,0.9855072463768116,69,69
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,3,exactified_cfg,interval,1.0,0.007676040267017832,0.9855072463768116,0.9855072463768116,69,69
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,3,exactified_cfg,collapse,1.0,0.0076761741756511594,0.9855072463768116,0.9855072463768116,69,69
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,4,aft_cfg,interval,,,1.0,1.0,4,4
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,4,aft_cfg,collapse,,,1.0,1.0,4,4
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,4,exactified_cfg,interval,,,1.0,1.0,4,4
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,4,exactified_cfg,collapse,,,1.0,1.0,4,4

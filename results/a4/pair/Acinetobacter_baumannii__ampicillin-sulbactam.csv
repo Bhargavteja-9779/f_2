@@ -1,0 +1,13 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,0,aft_cfg,interval,0.6575545804214746,0.22048544628624292,0.7532894736842105,0.4343891402714932,221,608
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,0,aft_cfg,collapse,0.6525543095508965,0.23823912993637705,0.756578947368421,0.43891402714932126,221,608
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,0,exactified_cfg,interval,0.664060891705943,0.28216809366695783,0.6266447368421053,0.26244343891402716,221,608
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,0,exactified_cfg,collapse,0.6674738609892193,0.25633241896399755,0.6348684210526315,0.2850678733031674,221,608
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,1,aft_cfg,interval,0.7090909090909091,0.18130567384765753,0.7333333333333333,0.75,24,60
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,1,aft_cfg,collapse,0.6181818181818182,0.15799010249764148,0.65,0.8333333333333334,24,60
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,1,exactified_cfg,interval,0.7454545454545454,0.14447735236130554,0.8,0.75,24,60
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,1,exactified_cfg,collapse,0.6909090909090909,0.24083043577807173,0.6666666666666666,0.7916666666666666,24,60
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,2,aft_cfg,interval,,,0.0,0.0,1,2
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,2,aft_cfg,collapse,,,0.0,0.0,1,2
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,2,exactified_cfg,interval,,,0.0,0.0,1,2
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,2,exactified_cfg,collapse,,,0.0,0.0,1,2

@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,0,aft_cfg,interval,0.5635869565217391,0.2532675824569287,0.5784313725490197,0.5932203389830508,59,204
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,0,aft_cfg,collapse,0.5467391304347826,0.2345595559052566,0.5882352941176471,0.6440677966101694,59,204
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,0,exactified_cfg,interval,0.5630434782608695,0.2243149414749538,0.7892156862745098,0.847457627118644,59,204
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,0,exactified_cfg,collapse,0.5684782608695652,0.17611297933395134,0.5637254901960784,0.4576271186440678,59,204
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,1,aft_cfg,interval,0.9650000000000001,0.11753003853589392,0.6617647058823529,0.7777777777777778,9,204
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,1,aft_cfg,collapse,0.9575,0.16941719080845138,0.5098039215686274,0.7777777777777778,9,204
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,1,exactified_cfg,interval,0.9724999999999999,0.13900943183776684,0.8676470588235294,0.3333333333333333,9,204
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,1,exactified_cfg,collapse,0.96,0.3295826695607518,0.6715686274509803,0.8888888888888888,9,204
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,2,aft_cfg,interval,0.6821808510638298,0.1526832575635823,0.7102272727272727,0.59375,96,176
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,2,aft_cfg,collapse,0.6676363031914894,0.12488769853166999,0.8295454545454546,0.8229166666666666,96,176
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,2,exactified_cfg,interval,0.7062832446808511,0.09845493637955868,0.5170454545454546,0.2604166666666667,96,176
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,2,exactified_cfg,collapse,0.6704621010638298,0.10616644183087812,0.6875,0.59375,96,176
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,3,aft_cfg,interval,0.7142857142857142,0.2869308342047472,0.7857142857142857,0.8461538461538461,13,14
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,3,aft_cfg,collapse,0.6428571428571428,0.26423868072788986,0.7857142857142857,0.8461538461538461,13,14
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,3,exactified_cfg,interval,0.4285714285714286,0.4391986971392729,0.5,0.5384615384615384,13,14
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,3,exactified_cfg,collapse,0.7857142857142857,0.22968838248420248,0.7857142857142857,0.8461538461538461,13,14
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,4,aft_cfg,interval,,,1.0,1.0,1,7
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,4,aft_cfg,collapse,,,1.0,1.0,1,7
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,4,exactified_cfg,interval,,,1.0,1.0,1,7
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,4,exactified_cfg,collapse,,,1.0,1.0,1,7

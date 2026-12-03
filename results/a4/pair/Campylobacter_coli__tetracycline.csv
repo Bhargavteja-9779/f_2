@@ -1,0 +1,17 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,0,aft_cfg,interval,0.9869618843001512,0.01108880038620224,0.8155339805825242,0.8819599109131403,449,721
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,0,aft_cfg,collapse,0.9869618843001512,0.011127434591259165,0.8058252427184466,0.8819599109131403,449,721
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,0,exactified_cfg,interval,0.9869618843001512,0.03503795182050554,0.9015256588072122,0.8663697104677061,449,721
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,0,exactified_cfg,collapse,0.9869618843001512,0.04320594105210875,0.9098474341192788,0.9042316258351893,449,721
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,1,aft_cfg,interval,0.9882352941176471,0.0068517733487182125,0.8493150684931506,0.6691729323308271,133,292
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,1,aft_cfg,collapse,0.9882352941176471,0.006851065534192771,0.8493150684931506,0.6691729323308271,133,292
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,1,exactified_cfg,interval,0.9882352941176471,0.01826289709154523,0.7363013698630136,0.42105263157894735,133,292
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,1,exactified_cfg,collapse,0.9882352941176471,0.020256793328513968,0.821917808219178,0.6090225563909775,133,292
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,2,aft_cfg,interval,,,0.8,0.75,4,5
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,2,aft_cfg,collapse,,,0.8,0.75,4,5
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,2,exactified_cfg,interval,,,0.6,0.5,4,5
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,2,exactified_cfg,collapse,,,0.8,0.75,4,5
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,3,aft_cfg,interval,,,0.5,1.0,1,2
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,3,aft_cfg,collapse,,,0.5,1.0,1,2
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,3,exactified_cfg,interval,,,0.5,1.0,1,2
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,3,exactified_cfg,collapse,,,0.5,1.0,1,2
