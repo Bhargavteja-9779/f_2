@@ -8,3 +8,6 @@ __pycache__/
 
 
 results/runs_quick/
+data/ebi/*.parquet
+data/ebi/*.gz
+results/a8/predictions/
