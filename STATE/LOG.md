@@ -53,3 +53,4 @@
 - 2026-12-03T04:22:13Z R28 (rejector) received: reject (1 FATAL E2 inversion, 4 MAJOR incl. re-censoring bAcc gain is breakpoint artefact, E9 tail families).
 - 2026-12-03T04:24:06Z R27 (AE) received: reject (2 FATAL: E2 inversion, unfinished mandatory statements; 6 MAJOR incl. E9 no ground truth, story rebuilt post hoc, weak clinical relevance).
 - 2026-12-03T04:24:34Z responses R14-R17 + author_claims_C_part1.csv (55 rows: 4 fixed, 9 limitation, 42 open).
+- 2026-12-03T04:25:00Z responses R18-R21 + author_claims_C_part2.csv (78 rows: 24 fixed, 14 limitation, 40 open).
