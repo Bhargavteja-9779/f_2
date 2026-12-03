@@ -1,0 +1,4 @@
+task,species,drug,scenario,family,ref_shift,est_interval,est_collapse,share_carriers_right_censored,share_carriers_left_censored,n_carriers,realised_right,realised_left
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,right25,gyrA,6.646422693894439,4.363649699686667,1.9530885739373927,1.0,0.0,229,0.23326771653543307,0.0
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,right40,gyrA,6.646422693894439,3.474140861956075,0.9638457484058575,1.0,0.0,229,0.44881889763779526,0.0
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,both25,gyrA,6.646422693894439,4.477041106829417,1.9380030177898364,1.0,0.0,229,0.23326771653543307,0.1328740157480315

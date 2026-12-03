@@ -1,0 +1,7 @@
+task,species,drug,scenario,family,ref_shift,est_interval,est_collapse,share_carriers_right_censored,share_carriers_left_censored,n_carriers,realised_right,realised_left
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,right25,blaCMY,2.1864006836698318,4.411381219005766,2.1864006836698318,0.9921259842519685,0.0,127,0.1140285071267817,0.0
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,right25,blaCTX-M,-1.47530621452044,-1.4721387556934955,-1.47530621452044,0.0,0.0,50,0.1140285071267817,0.0
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,right40,blaCMY,2.1864006836698318,6.012345177954518,1.2084407699209219,1.0,0.0,127,0.3968492123030758,0.0
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,right40,blaCTX-M,-1.47530621452044,-1.5959881667416218,-1.4628743837821205,0.0,0.0,50,0.3968492123030758,0.0
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,both25,blaCMY,2.1864006836698318,4.748865873054922,2.179876506857993,0.9921259842519685,0.0,127,0.1140285071267817,0.23105776444111029
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,both25,blaCTX-M,-1.47530621452044,-2.0416657940994387,-1.4820906146721855,0.0,0.68,50,0.1140285071267817,0.23105776444111029

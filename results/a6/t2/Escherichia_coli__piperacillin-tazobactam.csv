@@ -1,0 +1,13 @@
+task,species,drug,scenario,family,ref_shift,est_interval,est_collapse,share_carriers_right_censored,share_carriers_left_censored,n_carriers,realised_right,realised_left
+Escherichia_coli__piperacillin-tazobactam,Escherichia coli,piperacillin-tazobactam,right25,ampC,-0.22155816646275062,-0.03460605041882206,-0.03133752001075383,0.16326530612244897,0.0,49,0.28216704288939054,0.0
+Escherichia_coli__piperacillin-tazobactam,Escherichia coli,piperacillin-tazobactam,right25,blaCMY,-0.13466515047602184,0.0034401545222213776,0.0031105676961971965,0.4,0.0,50,0.28216704288939054,0.0
+Escherichia_coli__piperacillin-tazobactam,Escherichia coli,piperacillin-tazobactam,right25,blaCTX-M,0.5080281078173161,0.05580463301697855,0.05052252160201893,0.39751552795031053,0.0,161,0.28216704288939054,0.0
+Escherichia_coli__piperacillin-tazobactam,Escherichia coli,piperacillin-tazobactam,right25,blaOXA,-0.4214631797447785,-0.027815075920893426,-0.025179389623003142,0.33076923076923076,0.0,130,0.28216704288939054,0.0
+Escherichia_coli__piperacillin-tazobactam,Escherichia coli,piperacillin-tazobactam,right40,ampC,-0.22155816646275062,-0.03460605041882206,-0.03133752001075383,0.16326530612244897,0.0,49,0.28216704288939054,0.0
+Escherichia_coli__piperacillin-tazobactam,Escherichia coli,piperacillin-tazobactam,right40,blaCMY,-0.13466515047602184,0.0034401545222213776,0.0031105676961971965,0.4,0.0,50,0.28216704288939054,0.0
+Escherichia_coli__piperacillin-tazobactam,Escherichia coli,piperacillin-tazobactam,right40,blaCTX-M,0.5080281078173161,0.05580463301697855,0.05052252160201893,0.39751552795031053,0.0,161,0.28216704288939054,0.0
+Escherichia_coli__piperacillin-tazobactam,Escherichia coli,piperacillin-tazobactam,right40,blaOXA,-0.4214631797447785,-0.027815075920893426,-0.025179389623003142,0.33076923076923076,0.0,130,0.28216704288939054,0.0
+Escherichia_coli__piperacillin-tazobactam,Escherichia coli,piperacillin-tazobactam,both25,ampC,-0.22155816646275062,-0.029320425511180602,-0.03133752001075383,0.16326530612244897,0.8367346938775511,49,0.28216704288939054,0.7178329571106095
+Escherichia_coli__piperacillin-tazobactam,Escherichia coli,piperacillin-tazobactam,both25,blaCMY,-0.13466515047602184,0.002915003053672252,0.0031105676961971965,0.4,0.6,50,0.28216704288939054,0.7178329571106095
+Escherichia_coli__piperacillin-tazobactam,Escherichia coli,piperacillin-tazobactam,both25,blaCTX-M,0.5080281078173161,0.047283039988963084,0.05052252160201893,0.39751552795031053,0.6024844720496895,161,0.28216704288939054,0.7178329571106095
+Escherichia_coli__piperacillin-tazobactam,Escherichia coli,piperacillin-tazobactam,both25,blaOXA,-0.4214631797447785,-0.02357225204116751,-0.025179389623003142,0.33076923076923076,0.6692307692307692,130,0.28216704288939054,0.7178329571106095

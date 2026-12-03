@@ -1,0 +1,7 @@
+task,species,drug,scenario,family,ref_shift,est_interval,est_collapse,share_carriers_right_censored,share_carriers_left_censored,n_carriers,realised_right,realised_left
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,right25,tet(A),1.0051785484495275,1.005164708162873,1.0051803375257862,0.0,0.0,131,0.0037313432835820895,0.0
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,right25,tet(C),-0.46480641907866727,-0.4649232112810351,-0.46477295959040926,0.0,0.0,36,0.0037313432835820895,0.0
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,right40,tet(A),1.0051785484495275,1.4831553984827681,1.0052298182202488,0.9083969465648855,0.0,131,0.5261194029850746,0.0
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,right40,tet(C),-0.46480641907866727,-0.5553403497852261,-0.4647658346984661,0.027777777777777776,0.0,36,0.5261194029850746,0.0
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,both25,tet(A),1.0051785484495275,1.0133249436451468,0.9547505925776565,0.0,0.022900763358778626,131,0.0037313432835820895,0.22761194029850745
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,both25,tet(C),-0.46480641907866727,-0.46151272585313197,-0.4971225184631172,0.0,0.0,36,0.0037313432835820895,0.22761194029850745

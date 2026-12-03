@@ -1,0 +1,7 @@
+task,species,drug,scenario,family,ref_shift,est_interval,est_collapse,share_carriers_right_censored,share_carriers_left_censored,n_carriers,realised_right,realised_left
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,right25,marR,-0.3745756023164583,-0.3452415010253447,-0.3411107020081044,0.09836065573770492,0.0,122,0.14102564102564102,0.0
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,right25,tet(A),1.724479390298643,1.5337455439619563,1.010137934952492,0.9375,0.0,32,0.14102564102564102,0.0
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,right40,marR,-0.3745756023164583,-0.3418148689776666,-0.2555679871182154,0.4016393442622951,0.0,122,0.6025641025641025,0.0
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,right40,tet(A),1.724479390298643,0.8414171292320513,0.31291539244705807,0.96875,0.0,32,0.6025641025641025,0.0
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,both25,marR,-0.3745756023164583,-0.4051221914711442,-0.3196177018305316,0.09836065573770492,0.5983606557377049,122,0.14102564102564102,0.3974358974358974
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,both25,tet(A),1.724479390298643,1.5566087737901975,0.9868691303927812,0.9375,0.03125,32,0.14102564102564102,0.3974358974358974

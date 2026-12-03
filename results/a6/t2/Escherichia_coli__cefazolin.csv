@@ -1,0 +1,4 @@
+task,species,drug,scenario,family,ref_shift,est_interval,est_collapse,share_carriers_right_censored,share_carriers_left_censored,n_carriers,realised_right,realised_left
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,right25,ampC,2.10991562208752,0.3910063066890632,0.3352975757573897,0.9696969696969697,0.0,33,0.2726643598615917,0.0
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,right40,ampC,2.10991562208752,0.3910063066890632,0.3352975757573897,0.9696969696969697,0.0,33,0.2726643598615917,0.0
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,both25,ampC,2.10991562208752,1.954978507359652,0.3352975757573897,0.9696969696969697,0.030303030303030304,33,0.2726643598615917,0.7273356401384083

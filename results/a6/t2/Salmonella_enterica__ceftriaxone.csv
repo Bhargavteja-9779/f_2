@@ -1,0 +1,7 @@
+task,species,drug,scenario,family,ref_shift,est_interval,est_collapse,share_carriers_right_censored,share_carriers_left_censored,n_carriers,realised_right,realised_left
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,right25,blaCMY,2.0490551138648416,2.079085449664232,2.035698413925264,0.253077975376197,0.0,731,0.2746305418719212,0.0
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,right25,blaCTX-M,3.890979509740651,5.9725640993069895,3.0019302026018764,1.0,0.0,35,0.2746305418719212,0.0
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,right40,blaCMY,2.0490551138648416,2.079085449664232,2.035698413925264,0.253077975376197,0.0,731,0.2746305418719212,0.0
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,right40,blaCTX-M,3.890979509740651,5.9725640993069895,3.0019302026018764,1.0,0.0,35,0.2746305418719212,0.0
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,both25,blaCMY,2.0490551138648416,0.7359421964972641,0.5654703657683755,0.253077975376197,0.253077975376197,731,0.2746305418719212,0.2647783251231527
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,both25,blaCTX-M,3.890979509740651,4.173900016533529,1.5600746677722341,1.0,0.0,35,0.2746305418719212,0.2647783251231527

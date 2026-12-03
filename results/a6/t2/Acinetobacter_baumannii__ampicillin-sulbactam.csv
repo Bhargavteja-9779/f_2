@@ -1,0 +1,4 @@
+task,species,drug,scenario,family,ref_shift,est_interval,est_collapse,share_carriers_right_censored,share_carriers_left_censored,n_carriers,realised_right,realised_left
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,right25,blaOXA,1.1432385303137018,1.2344067513376464,1.0502403515541452,0.7872340425531915,0.0,47,0.24796747967479674,0.0
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,right40,blaOXA,1.1432385303137018,0.17888143398990436,0.11467159936951657,0.9148936170212766,0.0,47,0.43089430894308944,0.0
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,both25,blaOXA,1.1432385303137018,2.3507098321121664,1.0502403515541452,0.7872340425531915,0.0851063829787234,47,0.24796747967479674,0.5691056910569106

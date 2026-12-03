@@ -1,0 +1,4 @@
+task,species,drug,scenario,family,ref_shift,est_interval,est_collapse,share_carriers_right_censored,share_carriers_left_censored,n_carriers,realised_right,realised_left
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,right25,rplV,-0.21064272526472116,-0.2008225911338614,-0.1846715329790511,0.02666666666666667,0.0,75,0.1591375770020534,0.0
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,right40,rplV,-0.21064272526472116,-0.17069175713751858,-0.0662980132305786,0.37333333333333335,0.0,75,0.5739219712525667,0.0
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,both25,rplV,-0.21064272526472116,-0.20263472662904422,-0.1970899417168822,0.02666666666666667,0.10666666666666667,75,0.1591375770020534,0.1704312114989733
