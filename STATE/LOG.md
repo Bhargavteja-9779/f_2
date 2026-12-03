@@ -98,3 +98,4 @@
 - 2026-12-03T10:10:22Z R42 (competitor) received: major revision (0F/5M/4Mod/2Min): F7 driven by simulator shift prior; E1/S2 shared AFT config; discard penalty partly degenerate fits.
 - 2026-12-03T10:10:44Z R44 (rejector) received: reject (1F/6M/6Mod/3Min): no real-data finding established, F7 simulation design-driven; tables use uncorrected truth; rule leads on independent test isolates.
 - 2026-12-03T10:11:01Z R43 (AE) received: reject (1F/6M/6Mod/3Min): non-compliant back matter; F7 near-tautological; clinical safety (VME 7.7% vs rule 3.6%; rule beats learners on independent isolates) understated.
+- 2026-12-03T10:12:48Z R45 (integrity) received: reject (2F/1M/4Mod/4Min): unlogged test re-scoring; undisclosed A5 novelty trigger. Cycle 4 complete; issues R42-R45 merged.

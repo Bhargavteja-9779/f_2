@@ -2,7 +2,9 @@
 
 ## Session 15 (claude/eloquent-edison-s7km9p)
 - C.0: fast-forwarded to fervent-newton (session 14; all branches ancestors). Env f_2, data present.
-- Cycle 4: R38-R41 complete; R42-R44 were stubs, R45 missing -> relaunched as fresh agents. If session dies, relaunch only reviews lacking Recommendation / issues CSV.
+- Cycle 4: R38-R41 complete; R42-R44 were stubs, R45 missing -> relaunched as fresh agents -> ALL DONE and merged (R38-R45: R38/R41/R42 major, R39 major?, R40/R43/R44/R45 reject).
+- Key cycle-4 findings: R45-1 FATAL unlogged test re-scoring (a7_cefotaxime_diag.py, a7_statistics.py score_preds) contradicts Methods 2.11; R45-2 A5 novelty-gate trigger undisclosed; F7 (only Holm-surviving contrast) is simulation-design-driven (R42-R45); main tables still on uncorrected truth (R44-2); rule beats all learners on 948 independent locked isolates in all 6 genera (-0.046) and at prevalence threshold, unreported (R43, R44); VME 7.7% vs rule 3.6%.
+- NEXT: see state.json next_action.
 
 ## Session 13 (claude/brave-planck-bqxtkw)
 - C.0: fast-forwarded to dreamy-albattani (session 12; all branches ancestors); switched to env f_2; setup/get_data/17 tests/verify_state OK.
