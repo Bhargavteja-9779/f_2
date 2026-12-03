@@ -7,19 +7,21 @@
   ],
   [
    "tables/Table2_methods.csv",
-   "Table 2. Performance of each method over the 53 main tasks (CLSI 2026; per-task metrics from seed-averaged predictions, summarised over tasks). Balanced accuracy and essential agreement (EA; interval-aware, and on exactly measured MICs) use the corrected categorical truth of amendment A7 (suffix v7; CLSI 2026 classifiers refitted on corrected labels; 'not re-scored' for learners without a corrected-truth re-scoring). VME and ME (standard very-major and major error rates, pooled over isolates), tasks meeting limits (VME ≤ 1.5% and ME ≤ 3%) and ECE (suffix v2) are on the superseded truth (v2); see Deviation D17.",
+   "Table 2. Performance of each method over the 53 main tasks (CLSI 2026; per-task metrics from seed-averaged predictions at the registered threshold of 0.5, summarised over tasks). All columns use the corrected categorical truth of amendment A7, re-scored from stored predictions without refitting (CLSI 2026 classifiers refitted on corrected labels). VME, very-major-error rate (non-susceptible isolates called susceptible); VME R, the same counted over determinably resistant isolates only; ME, major-error rate (susceptible isolates called non-susceptible); all pooled over isolates. Tasks meeting limits: VME ≤ 1.5% and ME ≤ 3%. ECE, expected calibration error; Brier, Brier score (task medians). EA, essential agreement (interval-aware, and on exactly measured MICs); 'not re-scored' marks EA of learners without a corrected-truth EA re-scoring. No column is on the superseded truth.",
    [
     "eval_set",
     "method",
-    "tasks_v7",
-    "bacc_median_v7",
-    "bacc_mean_v7",
-    "EA_interval_median_v7",
-    "EA_exact_median_v7",
-    "VME_pooled_v2",
-    "ME_pooled_v2",
-    "tasks_VME_le_1_5_and_ME_le_3_v2",
-    "ECE_median_v2"
+    "tasks",
+    "bacc_median",
+    "bacc_mean",
+    "EA_interval_median",
+    "EA_exact_median",
+    "VME_pooled",
+    "VME_R_pooled",
+    "ME_pooled",
+    "tasks_VME_le_1_5_and_ME_le_3",
+    "ECE_median",
+    "Brier_median"
    ]
   ],
   [
@@ -62,7 +64,7 @@
   ],
   [
    "tables/Table6_portability.csv",
-   "Table 6. RQ3 breakpoint portability: AFT re-thresholded under the target edition versus classifiers trained on the source edition (registered family) and retrained for the target edition (descriptive). Superseded truth (v2); see Deviation D17: per-edition truth was not re-scored after the A7 correction; only the CLSI 2026 retrained reference uses the corrected truth. Effect = mean over genera of genus-mean paired task differences; genus-level 95% t-interval and exact sign-flip p over genera, not multiplicity-adjusted, outside the registered family F (Table 8); median over tasks and wins/losses/ties alongside.",
+   "Table 6. RQ3 breakpoint portability: AFT re-thresholded under the target edition versus classifiers trained on the source edition (registered family) and retrained for the target edition (descriptive). Rows with a CLSI 2026 target use the corrected categorical truth (amendment A7), re-scored from stored predictions (stale classifiers trained on earlier labels, re-scored only); rows with a EUCAST 2026 target are on the superseded truth (v2), because no EUCAST 2026 probabilities of the MIC models were stored; see Deviation D17. Effect = mean over genera of genus-mean paired task differences; genus-level 95% t-interval and exact sign-flip p over genera, not multiplicity-adjusted, outside the registered family F (Table 8); median over tasks and wins/losses/ties alongside.",
    [
     "eval_set",
     "question",
@@ -81,7 +83,7 @@
   ],
   [
    "tables/Table7_hierarchical.csv",
-   "Table 7. Amendment A1 (hierarchical features) on the 53 main tasks and the 15 A1 tasks, with the A2 learner controls (descriptive). Rows comparing hierarchical AFT with allele-level AFT and with the hierarchical CLSI 2026 classifier (refitted on corrected labels) on the main tasks use the corrected truth (amendment A7); all other rows (A1 tasks, hierarchical regression, linear interval and logistic learners) are on the superseded truth (v2); see Deviation D17. Effect = mean over genera of genus-mean paired task differences; genus-level 95% t-interval and exact sign-flip p over genera, not multiplicity-adjusted, outside the registered family F (Table 8); median over tasks and wins/losses/ties alongside.",
+   "Table 7. Amendment A1 (hierarchical features) on the 53 main tasks and the 15 A1 tasks, with the A2 learner controls (descriptive). All rows use the corrected categorical truth (amendment A7), re-scored from stored predictions; the hierarchical CLSI 2026 classifier was refitted on corrected labels for the main tasks and trained on earlier labels for the A1 tasks (re-scored only). Effect = mean over genera of genus-mean paired task differences; genus-level 95% t-interval and exact sign-flip p over genera, not multiplicity-adjusted, outside the registered family F (Table 8); median over tasks and wins/losses/ties alongside.",
    [
     "task_set",
     "eval_set",
@@ -135,7 +137,7 @@
   ],
   [
    "tables/TableS7_per_submitter_spread.csv",
-   "Supplementary Table S7. Spread of balanced accuracy across held-out submitter groups within tasks.",
+   "Supplementary Table S7. Spread of balanced accuracy across held-out submitter groups within tasks (locked test, CLSI 2026, corrected categorical truth of amendment A7; threshold 0.5).",
    null
   ],
   [

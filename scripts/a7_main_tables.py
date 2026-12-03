@@ -44,6 +44,16 @@ def v7_table(ev, subset, metric, tag="v7"):
     return x
 
 
+SF = pd.read_csv(f"{OUT}/safety_v7_task_level.csv") if __import__("os").path.exists(f"{OUT}/safety_v7_task_level.csv") else None
+SF = SF[SF.primary] if SF is not None else None
+
+
+def sf_table(taskset, ev):
+    """R46-8/R51-6/R52-6: bAcc (threshold 0.5) under the corrected CLSI 2026 truth for every stored method and both task sets, from the
+    logged re-scoring scripts/a7_safety_v7.py (main-task CLSI 2026 classifiers refitted on corrected labels)."""
+    return SF[(SF.taskset == taskset) & (SF.eval_set == ev)].pivot_table(index="task", columns="method", values="bacc")
+
+
 def v2_table(taskset, ev, edition, metric):
     a = T2[(T2.taskset == taskset) & (T2.eval_set == ev) & (T2.edition == edition)]
     return a.pivot(index="task", columns="method", values=metric)
@@ -82,13 +92,17 @@ def add(cid, where, question, ev, prop, comp, metric="bacc", subset="all", truth
         o, td = summarise(v7_table(ev, subset, metric), prop, comp, tasks)
         ref, _ = summarise(v7_table(ev, subset, metric, "v2"), prop, comp, tasks)     # same re-scoring, pre-A7 truth, original classifiers
         src = "rescore_task_level.csv (v7)" + (" + refitted classifier (v2_task_level.csv)" if metric == "bacc" and subset == "all" and {prop, comp} & REFIT else "")
+    elif SF is not None and metric == "bacc" and subset == "all" and edition == "CLSI 2026" and summarise(sf_table(taskset, ev), prop, comp, tasks)[0] is not None:
+        o, td = summarise(sf_table(taskset, ev), prop, comp, tasks); ref, _ = summarise(v2_table(taskset, ev, edition, metric), prop, comp, tasks); truth = "v7"
+        src = "safety_v7_task_level.csv (v7 re-scoring of stored predictions" + ("; fresh-task classifier trained on pre-A7 labels)" if taskset == "fresh" else ")")
     else:
         o, td = summarise(v2_table(taskset, ev, edition, metric), prop, comp, tasks); ref = None
         src = "task_level_v2.csv (superseded v2 truth; Deviation D17)"
     if o is None: return
     o.update(id=cid, where=where, question=question, eval_set=ev, subset=subset, prop=prop, comparator=comp, metric=metric, truth=truth,
              taskset=taskset, edition=edition if metric == "bacc" else "EA", scenario=scenario, source=src, inference=LABEL)
-    if ref is not None: o["v2_rescore_reference"] = {k: ref[k] for k in ("mean_of_genus_means", "t_ci95", "median_over_tasks", "wins", "losses") if k in ref}
+    if ref is not None and "safety_v7" in src: o["v2_reference"] = {k: ref[k] for k in ("mean_of_genus_means", "t_ci95", "wins", "losses") if k in ref}
+    elif ref is not None: o["v2_rescore_reference"] = {k: ref[k] for k in ("mean_of_genus_means", "t_ci95", "median_over_tasks", "wins", "losses") if k in ref}
     if pub: o["published_v2"] = published(*pub)
     C[cid] = o; td.insert(0, "comparison", cid); td["truth"] = truth; TL.append(td)
 

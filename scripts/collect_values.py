@@ -35,6 +35,15 @@ def err(m):
     return dict(vme_no_det=e["vme_without_known_determinant"], me_with_det=e["me_with_determinant"], within1=e["error_within_1_dilution_of_breakpoint"],
                 err_plus1=bd[1]["error_rate"], err_0=bd[0]["error_rate"], err_minus2=bd[-2]["error_rate"])
 V["err"] = dict(aft=err("aft_xgb"), hier=err("aft_hier"))
+V["err_v2"] = V["err"]
+if os.path.exists("results/a7/safety_v7.json"):   # R46-8/R51-6/R52-6/R53-5: safety metrics, error analysis and subgroups under the corrected truth
+    _SF = json.load(open("results/a7/safety_v7.json"))
+    def err7(m):
+        e = _SF["errors"][m]; bd = {int(r["dist"]): r for r in e["by_distance"]}
+        return dict(vme_no_det=e["vme_without_known_determinant"], me_with_det=e["me_with_determinant"], within1=e["error_within_1_dilution_of_breakpoint"],
+                    err_plus1=bd[1]["error_rate"], err_0=bd[0]["error_rate"], err_minus2=bd[-2]["error_rate"], n_vme=e["n_vme"], n_me=e["n_me"])
+    V["err"] = dict(aft=err7("aft_xgb"), hier=err7("aft_hier"))
+    V["SF"] = dict(ms=_SF["method_summary"], ratio=_SF["ratios_locked"])
 Sh0 = pd.read_csv("results/shap_top10_aft_hier_v2.csv"); ntok = Sh0[Sh0.determinant == "N:n_tokens"]; Sh = Sh0[Sh0.determinant != "N:n_tokens"]
 share = Sh.groupby("task").apply(lambda g: (g.mean_abs_log2 * g.subclass_covers_drug).sum() / g.mean_abs_log2.sum())
 r1 = Sh[Sh["rank"] == Sh.groupby("task")["rank"].transform("min")]
@@ -47,6 +56,7 @@ V["sub"] = dict(aft_min=float(P[P.method == "aft_xgb"].bacc.min()), aft_max=floa
 H = pd.read_csv("results/subgroup_human_v2.csv").groupby(["method", "subgroup"]).bacc.median()
 V["human"] = {f"{m}@{g}": float(v) for (m, g), v in H.items()}
 V["human"]["n_tasks_human"] = int(pd.read_csv("results/subgroup_human_v2.csv").query("subgroup == 'human' and method == 'aft_xgb'").shape[0])
+if os.path.exists("results/a7/safety_v7.json"): V["sub_v2"], V["human_v2"], V["sub"], V["human"] = V["sub"], V["human"], _SF["sub"], _SF["human"]
 G = pd.read_csv("data/derived/pd_genotypes.csv.gz", usecols=["biosample_acc", "bioproject_acc", "PDS_acc"]).drop_duplicates("biosample_acc").rename(columns={"biosample_acc": "biosample"})
 Z = s.merge(G, on="biosample", how="left"); ov = {}
 for ev in ["locked_test", "external_temporal"]:

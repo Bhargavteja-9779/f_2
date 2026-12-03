@@ -42,18 +42,20 @@ def comps(pred):
     return [r for r in M7["comparisons"].values() if pred(r)]
 
 def t2_methods():
-    """Per-method summary over the 53 main tasks (CLSI 2026). bAcc and EA under the corrected (v7) truth from the A7 re-scoring (classifiers refitted
-    on corrected labels); error-rate and calibration columns are on the superseded v2 truth (no v7 re-scoring of VME/ME/ECE; Deviation D17)."""
-    rows = []
+    """Per-method summary over the 53 main tasks (CLSI 2026), all columns under the corrected (v7) truth. bAcc and EA from the A7 re-scoring
+    (classifiers refitted on corrected labels; results/a7/main_v7.json); VME/ME, acceptance counts, ECE and Brier from the logged re-scoring of
+    stored predictions in scripts/a7_safety_v7.py (results/a7/safety_v7.json; R46-8/R51-6/R52-6). VME = non-susceptible called susceptible."""
+    rows = []; SF = json.load(open("results/a7/safety_v7.json"))["method_summary"]
     for evset in ["locked_test", "external_temporal"]:
-        M = S["method_summary"][f"main_{evset}"]; M7s = M7["method_summary"][evset]
+        M7s = M7["method_summary"][evset]; F = SF[evset]
         for m in ["aft_xgb", "abl_aft_exactified", "reg_exact_xgb", "linear_interval", "multiclass_xgb", "binary_deposited", "binary_harmonised", "amrfinder_rule", "abl_aft_drop_censored",
                   "aft_hier", "reg_exact_hier", "linear_interval_hier", "binary_harmonised_hier", "logistic_hier", "majority"]:
-            x = M[m]; y = M7s.get(m, {})
-            rows.append(dict(eval_set=evset, method=LAB[m], tasks_v7=y.get("n_tasks"), bacc_median_v7=y.get("bacc_median"), bacc_mean_v7=y.get("bacc_mean"),
-                             EA_interval_median_v7=y.get("ea_interval_median"), EA_exact_median_v7=y.get("ea_exact_median"),
-                             VME_pooled_v2=x["vme_std_pooled"], ME_pooled_v2=x["me_std_pooled"], tasks_VME_le_1_5_and_ME_le_3_v2=x["tasks_meeting_fda"], ECE_median_v2=x["ece_median"]))
-    T = pd.DataFrame(rows); T["tasks_v7"] = T.tasks_v7.map(lambda v: "" if pd.isna(v) else str(int(v))); out(T, "Table2_methods", missingval="not re-scored")
+            x = F.get(m, {}); y = M7s.get(m, {})
+            rows.append(dict(eval_set=evset, method=LAB[m], tasks=x.get("n_tasks"), bacc_median=x.get("bacc_median"), bacc_mean=y.get("bacc_mean"),
+                             EA_interval_median=y.get("ea_interval_median"), EA_exact_median=y.get("ea_exact_median"),
+                             VME_pooled=x.get("vme_pooled"), VME_R_pooled=x.get("vme_r_pooled"), ME_pooled=x.get("me_pooled"),
+                             tasks_VME_le_1_5_and_ME_le_3=x.get("tasks_meeting_limits"), ECE_median=x.get("ece_median"), Brier_median=x.get("brier_median")))
+    T = pd.DataFrame(rows); T["tasks"] = T.tasks.map(lambda v: "" if pd.isna(v) else str(int(v))); out(T, "Table2_methods", missingval="not re-scored")
 
 def t3_censoring():
     rows = [g_row(r, eval_set=r["eval_set"], isolates={"all": "all", "independent": "independent of training (A7)"}[r["subset"]], metric=MET[r["metric"]],
@@ -113,7 +115,7 @@ def s4_species():
     out(n.merge(x, on="species"), "TableS4_per_species")
 
 def s5_submitter():
-    P = pd.read_csv("results/per_submitter_v2.csv")
+    P = pd.read_csv("results/a7/safety_v7_submitter.csv")   # corrected truth (scripts/a7_safety_v7.py); was results/per_submitter_v2.csv
     g = P.groupby(["task", "method"]).bacc.agg(["count", "min", "max"]).reset_index(); g["range"] = g["max"] - g["min"]; g = g[g["count"] >= 2]
     s = g.groupby("method").agg(tasks_with_2plus_test_submitters=("task", "size"), median_within_task_range=("range", "median"), max_within_task_range=("range", "max")).reset_index()
     s["method"] = s.method.map(LAB); out(s, "TableS7_per_submitter_spread")

@@ -110,14 +110,14 @@ def fig6_errors():
     fig, axs = plt.subplots(1, 3, figsize=(180 * MM, 62 * MM), gridspec_kw=dict(wspace=0.55, width_ratios=[1.1, 1, 0.9]))
     ax = axs[0]
     for k, m in enumerate(["aft_xgb", "aft_hier"]):
-        e = pd.DataFrame(json.load(open(f"results/error_analysis_{m}_v2.json"))["by_distance"])
+        e = pd.DataFrame(json.load(open("results/a7/safety_v7.json"))["errors"][m]["by_distance"])   # corrected truth (scripts/a7_safety_v7.py)
         ax.plot(e.dist + (k - 0.5) * 0.12, e.error_rate, marker="os"[k], ms=3.5, lw=1.2, color=PAL[k], label=METHOD_LABEL[m])
     ax.axvline(0.5, color=GREY, lw=0.6, ls="--")
     ax.set_xlabel("Observed MIC minus susceptible breakpoint\n(dilution steps; ±4 includes further)"); ax.set_ylabel("Categorical error rate (locked test)")
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.32), ncol=1); ax.set_title("A", loc="left", fontweight="bold")
-    ax = axs[1]; M = S2["method_summary"]["main_locked_test"]
+    ax = axs[1]; M = json.load(open("results/a7/safety_v7.json"))["method_summary"]["locked_test"]   # corrected truth, VME = NS called S
     for k, m in enumerate(["amrfinder_rule", "aft_xgb", "reg_exact_xgb", "linear_interval", "binary_harmonised", "aft_hier", "binary_harmonised_hier", "logistic_hier"]):
-        x = M[m]; ax.plot(x["me_std_pooled"], x["vme_std_pooled"], "osD^v<>p"[k], color=PAL[k], ms=4.5, label=METHOD_LABEL[m])
+        x = M[m]; ax.plot(x["me_pooled"], x["vme_pooled"], "osD^v<>p"[k], color=PAL[k], ms=4.5, label=METHOD_LABEL[m])
     ax.axhline(0.015, color=GREY, lw=0.6, ls=":"); ax.axvline(0.03, color=GREY, lw=0.6, ls=":")
     ax.set_xlabel("Major-error rate (pooled)"); ax.set_ylabel("Very-major-error rate (pooled)"); ax.set_xlim(0, None); ax.set_ylim(0, None)
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.32), ncol=2, fontsize=5.2); ax.set_title("B", loc="left", fontweight="bold")
@@ -161,12 +161,16 @@ def fig7_a3():
     ax.set_xlabel("Synthetic censoring: side and realised share of training MICs censored"); ax.set_ylabel("Interval likelihood minus\ncollapse-to-exact")
     ax.legend(loc="lower left", ncol=2, fontsize=5.3); ax.set_title(f"A  Re-censoring, train CV ({W4['n_tasks']} tasks; straddling {W4['indeterminate']['bacc']['n_tasks']})", loc="left", fontsize=7, fontweight="bold")
     ax = fig.add_subplot(gs[1, 0]); E2 = A3["E2"]["bacc"]
-    items = [("all records − exact only", E2["all - exact_only"]), ("size-matched subsample − exact only", E2["size_matched - exact_only"]),
-             ("size- and class-matched − exact only", E2["size_class_matched - exact_only"]),
-             ("size- and submitter-matched − exact only", json.load(open("results/a4/statistics_a4.json"))["S3"]["bacc"]["within_submitter_selection"]),
-             ("all records − size-matched subsample", E2["all - size_matched"])]
+    w2 = json.load(open("results/a7/statistics_a7.json"))["W2_sym"]["all_minus_exact_only|bacc"]   # R51-6: own-tuned arms, corrected truth (text value)
+    items = [("all − exact only; own tuning, corrected truth", dict(mean=w2["mean_of_genus_means"], ci95=w2["t_ci95"])),
+             ("all records − exact only [v2]", E2["all - exact_only"]), ("size-matched subsample − exact only [v2]", E2["size_matched - exact_only"]),
+             ("size- and class-matched − exact only [v2]", E2["size_class_matched - exact_only"]),
+             ("size- and submitter-matched − exact only [v2]", json.load(open("results/a4/statistics_a4.json"))["S3"]["bacc"]["within_submitter_selection"]),
+             ("all records − size-matched subsample [v2]", E2["all - size_matched"])]
     for i, (l, r) in enumerate(items):
-        ax.barh(i, r["mean"], color=[PAL[0], PAL[2], PAL[2], PAL[2], PAL[1]][i], height=0.6); ax.plot(r["ci95"], [i, i], color=INK, lw=0.9)
+        ax.barh(i, r["mean"], color=[PAL[3], PAL[0], PAL[2], PAL[2], PAL[2], PAL[1]][i], height=0.6)
+        ax.plot(r["ci95"], [i, i], color=INK, lw=0.9)
+    ax.axhline(0.5, color=GREY, lw=0.6, ls=":")
     ax.set_yticks(range(len(items)), [l for l, _ in items]); ax.invert_yaxis(); ax.set_xlabel("Δ balanced accuracy (AFT, real censoring)")
     sh = E2["share_of_penalty_explained_by_size"]
     ax.set_title("B  Discarding censored MICs", loc="left", fontsize=7, fontweight="bold")   # size share ({sh['estimate']:.0%}) is given in the caption
