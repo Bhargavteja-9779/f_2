@@ -15399,10 +15399,11 @@
   "external_temporal@no_cluster": 0.5121561100447857
  },
  "access": {
-  "n_lines": 2850,
-  "n_reasons": 19,
+  "n_lines": 3350,
+  "n_reasons": 20,
   "A2 corrected re-analysis": 1287,
   "prereg-v1 release run": 657,
+  "A8 EBI external confirmation": 500,
   "amendment A1 confirmation on fresh task set": 260,
   "amendment A1 secondary on v1 tasks": 212,
   "prereg \u00a712 learning curve": 212,
@@ -30461,6 +30462,574 @@
     "verdict": "supported"
    }
   }
+ },
+ "A8": {
+  "n_tasks": 50,
+  "n_units": 500,
+  "family": {
+   "C1_aft_minus_drop_censored_bacc": {
+    "g": 0.15492747304732604,
+    "med": 0.15488844510990185,
+    "tm": 0.1649517241871592,
+    "n": 50,
+    "k": 6,
+    "lo": 0.03589089480991839,
+    "hi": 0.27396405128473367,
+    "p": 0.020425971678907102,
+    "sf": 0.0625,
+    "sfmin": 0.03125,
+    "wcb": 0.0259025902590259,
+    "holm": 0.1036103610361036,
+    "verdict": "not confirmed",
+    "rho": 0.8259742117876276,
+    "rho_n": 50,
+    "ncbi": 0.189258820016481
+   },
+   "C2_aft_minus_collapse_bacc": {
+    "g": 0.014398133550969036,
+    "med": 0.0007591713959079205,
+    "tm": 0.009613869081557102,
+    "n": 50,
+    "k": 6,
+    "lo": -0.0030435988464774053,
+    "hi": 0.03183986594841548,
+    "p": 0.08728268918092005,
+    "sf": 0.125,
+    "sfmin": 0.03125,
+    "wcb": 0.07140714071407141,
+    "holm": 0.21422142214221424,
+    "verdict": "not confirmed",
+    "rho": 0.5823296447890153,
+    "rho_n": 50,
+    "ncbi": 0.022867973796633932
+   },
+   "C3_aft_minus_rule_bacc": {
+    "g": -0.032055620225913926,
+    "med": -0.008612588530032717,
+    "tm": -0.0122308170920211,
+    "n": 50,
+    "k": 6,
+    "lo": -0.11580803807541096,
+    "hi": 0.0516967976235831,
+    "p": 0.3703610407556546,
+    "sf": 0.46875,
+    "sfmin": 0.03125,
+    "wcb": 0.45564556455645566,
+    "holm": 0.45664566456645667,
+    "verdict": "not confirmed",
+    "rho": 0.3501080432172869,
+    "rho_n": 50,
+    "ncbi": -0.012221732836367124
+   },
+   "C4_aft_minus_collapse_exactEA": {
+    "g": -0.12734857234109997,
+    "med": -0.08243814554817946,
+    "tm": -0.14866677642793982,
+    "n": 50,
+    "k": 6,
+    "lo": -0.3684978491017577,
+    "hi": 0.11380070441955775,
+    "p": 0.23267769183237375,
+    "sf": 0.21875,
+    "sfmin": 0.03125,
+    "wcb": 0.22832283228322833,
+    "holm": 0.45664566456645667,
+    "verdict": "not confirmed",
+    "rho": null,
+    "rho_n": null,
+    "ncbi": null
+   }
+  },
+  "secondary": {
+   "eucast_aft_minus_drop": {
+    "g": 0.16718770920395964,
+    "med": 0.10480634458432037,
+    "tm": 0.14619860033152407,
+    "n": 33,
+    "k": 6,
+    "lo": 0.06323708356202797,
+    "hi": 0.27113833484589134,
+    "p": 0.00904648431961173,
+    "sf": 0.0625,
+    "sfmin": 0.03125,
+    "wcb": 0.023002300230023004,
+    "holm": null,
+    "verdict": ""
+   },
+   "eucast_aft_minus_collapse": {
+    "g": 0.060846337596990825,
+    "med": 0.0,
+    "tm": 0.016261007273590422,
+    "n": 33,
+    "k": 6,
+    "lo": -0.08829578098181506,
+    "hi": 0.2099884561757967,
+    "p": 0.3423242302724498,
+    "sf": 0.4375,
+    "sfmin": 0.03125,
+    "wcb": 0.3935393539353935,
+    "holm": null,
+    "verdict": ""
+   },
+   "eucast_aft_minus_rule": {
+    "g": -0.0519700778511627,
+    "med": -0.00927178387329941,
+    "tm": -0.022121389535490327,
+    "n": 33,
+    "k": 6,
+    "lo": -0.14539983818624386,
+    "hi": 0.04145968248391847,
+    "p": 0.21214360446407787,
+    "sf": 0.1875,
+    "sfmin": 0.03125,
+    "wcb": 0.1555155515551555,
+    "holm": null,
+    "verdict": ""
+   },
+   "aft_minus_exactified_bacc": {
+    "g": 0.0016048200304286965,
+    "med": 0.0013696303638899288,
+    "tm": 0.007932136630704942,
+    "n": 50,
+    "k": 6,
+    "lo": -0.04181357124491624,
+    "hi": 0.04502321130577363,
+    "p": 0.9279946500316366,
+    "sf": 0.8125,
+    "sfmin": 0.03125,
+    "wcb": 0.8645864586458646,
+    "holm": null,
+    "verdict": ""
+   },
+   "aft_minus_binary_bacc": {
+    "g": 0.002990197653916605,
+    "med": 0.003886514011598563,
+    "tm": 0.01018957062020599,
+    "n": 50,
+    "k": 6,
+    "lo": -0.010547520873052827,
+    "hi": 0.01652791618088604,
+    "p": 0.5947251611855564,
+    "sf": 0.6875,
+    "sfmin": 0.03125,
+    "wcb": 0.7038703870387039,
+    "holm": null,
+    "verdict": ""
+   },
+   "binary_minus_rule_bacc": {
+    "g": -0.03504581787983053,
+    "med": -0.030487681459412108,
+    "tm": -0.022420387712227086,
+    "n": 50,
+    "k": 6,
+    "lo": -0.11724650470134304,
+    "hi": 0.04715486894168199,
+    "p": 0.32305774687618644,
+    "sf": 0.40625,
+    "sfmin": 0.03125,
+    "wcb": 0.36013601360136016,
+    "holm": null,
+    "verdict": ""
+   },
+   "aft_hier_minus_rule_bacc": {
+    "g": -0.001584394770042646,
+    "med": -2.3786869647990372e-05,
+    "tm": 0.015328436451701703,
+    "n": 50,
+    "k": 6,
+    "lo": -0.05512106769592761,
+    "hi": 0.05195227815584232,
+    "p": 0.9423094040532614,
+    "sf": 0.9375,
+    "sfmin": 0.03125,
+    "wcb": 0.9417941794179417,
+    "holm": null,
+    "verdict": ""
+   },
+   "binary_hier_minus_rule_bacc": {
+    "g": -0.028441847272962267,
+    "med": -0.0034961206154999758,
+    "tm": -0.0007202105237776912,
+    "n": 50,
+    "k": 6,
+    "lo": -0.14349591459914754,
+    "hi": 0.086612220053223,
+    "p": 0.5530702838564239,
+    "sf": 0.78125,
+    "sfmin": 0.03125,
+    "wcb": 0.754975497549755,
+    "holm": null,
+    "verdict": ""
+   },
+   "aft_hier_minus_aft_bacc": {
+    "g": 0.030471225455871272,
+    "med": 0.0049731580297832645,
+    "tm": 0.027559253543722805,
+    "n": 50,
+    "k": 6,
+    "lo": -0.005751808418644009,
+    "hi": 0.06669425933038656,
+    "p": 0.08293489821257605,
+    "sf": 0.03125,
+    "sfmin": 0.03125,
+    "wcb": 0.050605060506050605,
+    "holm": null,
+    "verdict": ""
+   },
+   "linear_interval_minus_collapse_bacc": {
+    "g": 0.007710310254241713,
+    "med": 0.0,
+    "tm": -9.141207640992355e-05,
+    "n": 50,
+    "k": 6,
+    "lo": -0.015566899878317806,
+    "hi": 0.03098752038680123,
+    "p": 0.4333818036983649,
+    "sf": 0.5625,
+    "sfmin": 0.03125,
+    "wcb": 0.5675567556755675,
+    "holm": null,
+    "verdict": ""
+   },
+   "aft_minus_collapse_intervalEA": {
+    "g": 0.05534881166031491,
+    "med": -0.005640591393296812,
+    "tm": 0.018283660552728457,
+    "n": 50,
+    "k": 6,
+    "lo": -0.05136562256730608,
+    "hi": 0.16206324588793591,
+    "p": 0.2399597617514001,
+    "sf": 0.34375,
+    "sfmin": 0.03125,
+    "wcb": 0.3258325832583258,
+    "holm": null,
+    "verdict": ""
+   },
+   "aft_minus_constant_exactEA": {
+    "g": 0.03766031216734988,
+    "med": -0.03917247824584552,
+    "tm": -0.053486441555499684,
+    "n": 50,
+    "k": 6,
+    "lo": -0.24588469454704753,
+    "hi": 0.3212053188817473,
+    "p": 0.7466655412263402,
+    "sf": 0.84375,
+    "sfmin": 0.03125,
+    "wcb": 0.7936793679367937,
+    "holm": null,
+    "verdict": ""
+   },
+   "collapse_minus_constant_exactEA": {
+    "g": 0.1650088845084499,
+    "med": 0.04505050505050509,
+    "tm": 0.09518033487244013,
+    "n": 50,
+    "k": 6,
+    "lo": 0.0334844802067229,
+    "hi": 0.2965332888101769,
+    "p": 0.02333480809166615,
+    "sf": 0.0625,
+    "sfmin": 0.03125,
+    "wcb": 0.0372037203720372,
+    "holm": null,
+    "verdict": ""
+   },
+   "aft_minus_exactified_exactEA": {
+    "g": -0.09880347375136889,
+    "med": -0.07891154510900372,
+    "tm": -0.1338903110779133,
+    "n": 50,
+    "k": 6,
+    "lo": -0.35091043954308015,
+    "hi": 0.15330349204034238,
+    "p": 0.359961174316491,
+    "sf": 0.4375,
+    "sfmin": 0.03125,
+    "wcb": 0.3339333933393339,
+    "holm": null,
+    "verdict": ""
+   }
+  },
+  "method_means_clsi2026_bacc": {
+   "abl_aft_drop_censored": {
+    "mean": 0.6384152050848775,
+    "median": 0.5805952919933071
+   },
+   "abl_aft_exactified": {
+    "mean": 0.7954347926413317,
+    "median": 0.8079361858066736
+   },
+   "aft_hier": {
+    "mean": 0.8309261828157595,
+    "median": 0.8712159137024929
+   },
+   "aft_xgb": {
+    "mean": 0.8033669292720367,
+    "median": 0.8338216554822109
+   },
+   "amrfinder_rule": {
+    "mean": 0.8155977463640578,
+    "median": 0.8373427361441974
+   },
+   "binary_harmonised": {
+    "mean": 0.7931773586518307,
+    "median": 0.8139381352481678
+   },
+   "binary_harmonised_hier": {
+    "mean": 0.8148775358402801,
+    "median": 0.8524978493407669
+   },
+   "linear_interval": {
+    "mean": 0.7936616481140696,
+    "median": 0.8236347101107028
+   },
+   "majority": {
+    "mean": 0.5,
+    "median": 0.5
+   },
+   "reg_exact_xgb": {
+    "mean": 0.7937530601904795,
+    "median": 0.8115131308490525
+   }
+  },
+  "method_means_exactEA": {
+   "abl_aft_drop_censored": {
+    "mean": 0.6389861330127388,
+    "median": 0.6550338701443712
+   },
+   "abl_aft_exactified": {
+    "mean": 0.6577241007931253,
+    "median": 0.6724227332990848
+   },
+   "aft_hier": {
+    "mean": 0.5048690041677087,
+    "median": 0.42696765899209965
+   },
+   "aft_xgb": {
+    "mean": 0.523833789715212,
+    "median": 0.45833105335157315
+   },
+   "linear_interval": {
+    "mean": 0.4922411904359678,
+    "median": 0.4589768703382807
+   },
+   "majority": {
+    "mean": 0.5773202312707116,
+    "median": 0.5474842494966334
+   },
+   "reg_exact_xgb": {
+    "mean": 0.6725005661431518,
+    "median": 0.6513819740865305
+   }
+  },
+  "non_narms": {
+   "C1": {
+    "g": 0.15704859467749016,
+    "med": 0.17166581710121032,
+    "tm": 0.1656939062693513,
+    "n": 49,
+    "k": 6,
+    "lo": 0.042764239515854396,
+    "hi": 0.2713329498391259,
+    "p": 0.016695766275971663,
+    "sf": 0.0625,
+    "sfmin": 0.03125,
+    "wcb": 0.026602660266026604,
+    "holm": null,
+    "verdict": ""
+   },
+   "C2": {
+    "g": 0.023497479272256695,
+    "med": 0.0028993198883515703,
+    "tm": 0.013075195482387832,
+    "n": 49,
+    "k": 6,
+    "lo": -0.00787125474257504,
+    "hi": 0.05486621328708843,
+    "p": 0.11212742403895644,
+    "sf": 0.0625,
+    "sfmin": 0.03125,
+    "wcb": 0.054105410541054104,
+    "holm": null,
+    "verdict": ""
+   },
+   "C3": {
+    "g": -0.024033050943454804,
+    "med": 0.0,
+    "tm": -0.0037607054871772842,
+    "n": 49,
+    "k": 6,
+    "lo": -0.09644677799737797,
+    "hi": 0.04838067611046837,
+    "p": 0.4325416505654631,
+    "sf": 0.53125,
+    "sfmin": 0.03125,
+    "wcb": 0.5096509650965096,
+    "holm": null,
+    "verdict": ""
+   },
+   "binary_minus_rule": {
+    "g": -0.022986473582614537,
+    "med": -0.029171818333203148,
+    "tm": -0.014289110407245172,
+    "n": 49,
+    "k": 6,
+    "lo": -0.08142192706174348,
+    "hi": 0.03544897989651441,
+    "p": 0.3583339692108737,
+    "sf": 0.4375,
+    "sfmin": 0.03125,
+    "wcb": 0.3872387238723872,
+    "holm": null,
+    "verdict": ""
+   }
+  },
+  "build": {
+   "n_rows_raw": 1714486,
+   "n_rows_task_pairs_mic": 402848,
+   "excluded_in_frozen_ncbi": 192063,
+   "excluded_sourced_from_ncbi": 1681,
+   "removed_off_series": 688,
+   "dropped_conflicting_duplicates": 247,
+   "isolates_without_genotype": 4510,
+   "n_records": 203407,
+   "n_isolates": 31072,
+   "per_task": {
+    "Acinetobacter_baumannii__amikacin": 109,
+    "Acinetobacter_baumannii__ampicillin-sulbactam": 84,
+    "Acinetobacter_baumannii__ciprofloxacin": 161,
+    "Acinetobacter_baumannii__gentamicin": 98,
+    "Acinetobacter_baumannii__imipenem": 258,
+    "Campylobacter_coli__ciprofloxacin": 238,
+    "Campylobacter_coli__erythromycin": 238,
+    "Campylobacter_coli__tetracycline": 238,
+    "Campylobacter_jejuni__ciprofloxacin": 2364,
+    "Campylobacter_jejuni__tetracycline": 2364,
+    "Escherichia_coli__amikacin": 4308,
+    "Escherichia_coli__amoxicillin-clavulanic_acid": 3179,
+    "Escherichia_coli__ampicillin": 2872,
+    "Escherichia_coli__aztreonam": 2665,
+    "Escherichia_coli__cefazolin": 193,
+    "Escherichia_coli__cefepime": 2885,
+    "Escherichia_coli__cefotaxime": 4088,
+    "Escherichia_coli__cefoxitin": 1215,
+    "Escherichia_coli__cefpodoxime": 2857,
+    "Escherichia_coli__ceftazidime": 4575,
+    "Escherichia_coli__ceftriaxone": 3681,
+    "Escherichia_coli__chloramphenicol": 3590,
+    "Escherichia_coli__ciprofloxacin": 5543,
+    "Escherichia_coli__doxycycline": 23,
+    "Escherichia_coli__gentamicin": 5347,
+    "Escherichia_coli__levofloxacin": 2716,
+    "Escherichia_coli__piperacillin-tazobactam": 4310,
+    "Escherichia_coli__tetracycline": 1444,
+    "Escherichia_coli__tobramycin": 2832,
+    "Escherichia_coli__trimethoprim-sulfamethoxazole": 3853,
+    "Klebsiella_pneumoniae__amikacin": 3436,
+    "Klebsiella_pneumoniae__amoxicillin-clavulanic_acid": 893,
+    "Klebsiella_pneumoniae__cefepime": 3138,
+    "Klebsiella_pneumoniae__ceftazidime": 3482,
+    "Klebsiella_pneumoniae__ceftriaxone": 2403,
+    "Klebsiella_pneumoniae__ciprofloxacin": 3678,
+    "Klebsiella_pneumoniae__ertapenem": 1183,
+    "Klebsiella_pneumoniae__gentamicin": 3511,
+    "Klebsiella_pneumoniae__imipenem": 3264,
+    "Klebsiella_pneumoniae__levofloxacin": 2517,
+    "Klebsiella_pneumoniae__meropenem": 5121,
+    "Klebsiella_pneumoniae__piperacillin-tazobactam": 3025,
+    "Klebsiella_pneumoniae__tetracycline": 1854,
+    "Klebsiella_pneumoniae__tobramycin": 2583,
+    "Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole": 2589,
+    "Salmonella_enterica__amoxicillin-clavulanic_acid": 14914,
+    "Salmonella_enterica__ampicillin": 15702,
+    "Salmonella_enterica__cefoxitin": 15324,
+    "Salmonella_enterica__ceftriaxone": 15153,
+    "Salmonella_enterica__gentamicin": 15425,
+    "Salmonella_enterica__tetracycline": 15339,
+    "Staphylococcus_aureus__clindamycin": 274,
+    "Staphylococcus_aureus__gentamicin": 271
+   },
+   "by_database": {
+    "NARMS": 16542,
+    "PATRIC": 8294,
+    "PATRIC;CABBAGE_PubMed_data": 4284,
+    "CABBAGE_PubMed_data": 935,
+    "COMPARE_ML;CABBAGE_PubMed_data": 566,
+    "COMPARE_ML;PATRIC;CABBAGE_PubMed_data": 306,
+    "COMPARE_ML": 145
+   },
+   "censored_share": 0.6959642490179787,
+   "annotation_versions": {
+    "1.5.0": 24824,
+    "1.6.0": 6248
+   }
+  }
+ },
+ "A9": {
+  "D_min": {
+   "O1_ncbi_locked": {
+    "rho": -0.3342472392126945,
+    "p_one_sided": 0.0006,
+    "n": 53,
+    "at_risk": {
+     "n_at_risk": 20,
+     "mean_penalty_at_risk": 0.25384801353799474,
+     "mean_penalty_rest": 0.15011385424586665,
+     "median_penalty_at_risk": 0.3110306604862772,
+     "median_penalty_rest": 0.1299477354161833
+    },
+    "holm_p": 0.0012
+   },
+   "O2_ncbi_external": {
+    "rho": -0.28305896659644303,
+    "p_one_sided": 0.0025,
+    "n": 49,
+    "at_risk": {
+     "n_at_risk": 19,
+     "mean_penalty_at_risk": 0.2437851920739811,
+     "mean_penalty_rest": 0.12987337188390694,
+     "median_penalty_at_risk": 0.2811933534743202,
+     "median_penalty_rest": 0.1064625014049679
+    },
+    "holm_p": 0.0025
+   },
+   "O3_ebi": {
+    "rho": -0.4129234202204721,
+    "p_one_sided": 0.0003,
+    "n": 50,
+    "at_risk": {
+     "n_at_risk": 19,
+     "mean_penalty_at_risk": 0.23907589550134573,
+     "mean_penalty_rest": 0.11952078047846425,
+     "median_penalty_at_risk": 0.26402570172065754,
+     "median_penalty_rest": 0.09056275698189775
+    },
+    "holm_p": 0.0009
+   }
+  },
+  "D_shift": {
+   "O1_ncbi_locked": {
+    "rho": 0.39319409852861237,
+    "p_one_sided": 0.006,
+    "n": 53,
+    "holm_p": 0.0144
+   },
+   "O2_ncbi_external": {
+    "rho": 0.26947540442529855,
+    "p_one_sided": 0.0402,
+    "n": 49,
+    "holm_p": 0.0402
+   },
+   "O3_ebi": {
+    "rho": 0.39927941191999344,
+    "p_one_sided": 0.0048,
+    "n": 50,
+    "holm_p": 0.0144
+   }
+  },
+  "H1_verdict": "supported"
  },
  "M7": {
   "RQ2_locked_test_all_bacc_reg_exact_xgb": {

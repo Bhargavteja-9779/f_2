@@ -136,6 +136,12 @@ if os.path.exists("results/a7/w4_s2.json"): V["W4S2"] = conv7(json.load(open("re
 if os.path.exists("results/a7/r45_unreported.json"): V["UNREP"] = conv7(json.load(open("results/a7/r45_unreported.json")))   # R45-9/11
 if os.path.exists("results/a7/method_mix.json"): V["mix"] = json.load(open("results/a7/method_mix.json"))
 if os.path.exists("results/a7/statistics_a7.json"): V["A7"] = conv7(json.load(open("results/a7/statistics_a7.json")))
+if os.path.exists("results/a8/statistics_a8.json"):   # A8: independent EBI AMR Portal confirmation
+    _a8 = json.load(open("results/a8/statistics_a8.json")); V["A8"] = conv7(_a8); V["A8"]["build"] = json.load(open("results/a8/build_summary.json"))
+    for _k, _v in _a8["family"].items():
+        _s = _v.get("spearman_task_ncbi_vs_ebi") or {}
+        V["A8"]["family"][slug4(_k)].update(rho=_s.get("rho"), rho_n=_s.get("n"), ncbi=_v.get("ncbi_locked_mean_over_tasks"), verdict=_v.get("verdict"))
+if os.path.exists("results/a9/statistics_a9.json"): V["A9"] = json.load(open("results/a9/statistics_a9.json"))   # A9: training-only diagnostic
 if os.path.exists("results/a7/main_v7.json"):    # R44-2: Tables 2, 3, 5-7 / Figures 4-6 under the corrected truth, genus-level (descriptive, outside family F)
     _M7 = json.load(open("results/a7/main_v7.json"))
     V["M7"] = {k: dict(conv7(v), w=v["wins"], l=v["losses"], truth=v["truth"], mp=v["mean_prop"], mc=v["mean_comp"]) for k, v in _M7["comparisons"].items()}
