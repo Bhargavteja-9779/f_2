@@ -56,3 +56,4 @@
 - 2026-12-03T04:25:00Z responses R18-R21 + author_claims_C_part2.csv (78 rows: 24 fixed, 14 limitation, 40 open).
 - 2026-12-03T04:26:41Z session 10 stopped at user request: R27, R28, responses R14-R21 done; R25/R26/R29 partial.
 - 2026-12-03T04:26:59Z R26 (competitor) received: reject (1 FATAL E2, 6 MAJOR incl. re-censoring gain only when limit crosses breakpoint, unpaired interval-vs-collapse configs, rule recoding sensitivity, multiclass EUCAST bug); controls in REVIEW/r26_controls.
+- 2026-12-03T05:28:55Z session 11: C.0 resume; fast-forward claude/gifted-turing-zoq6eh to origin/claude/eloquent-edison-s7km9p (session 10, 33 steps; all branches ancestors); switched to env f_2.
