@@ -1,0 +1,6 @@
+53 units, workers=4
+Escherichia_coli__tetracycline multiclass_xgb 229s
+Escherichia_coli__trimethoprim-sulfamethoxazole multiclass_xgb 325s
+Escherichia_coli__ampicillin multiclass_xgb 389s
+Escherichia_coli__ciprofloxacin multiclass_xgb 100s
+Escherichia_coli__gentamicin multiclass_xgb 441s
