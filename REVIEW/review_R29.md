@@ -1,46 +1,261 @@
-# Review R29 — Integrity and leakage audit (independent auditor)
+# Review R29: integrity and leakage audit
 
-Manuscript: "Censored MICs inform susceptibility calls and determinant effects but not exact-MIC prediction from public genomes" (v3, REVIEW/kit/manuscript.md), Frontiers in Microbiology.
+Manuscript: "Censored MICs inform susceptibility calls and determinant effects but not exact-MIC prediction from public genomes" (v3, REVIEW/kit/manuscript.md). Target journal: Frontiers in Microbiology.
 
-## Scope of audit
-Read: REVIEW/kit/README.md (rules followed: STATE/, benchmark/, literature/candidates.md, NEGATIVE_RESULTS.md and prior review/response/issues/author_claims files were NOT read), REVIEW/kit/manuscript.md, kit tables, REVIEW/kit/Supplementary_Material.pdf, results/test_access_log.csv, experiments/PREREGISTRATION.md with `git log --follow -p`, git timestamps of results files and of the access log, REVIEW/similarity_report.md, manuscript/references/verification.csv, data/ (DATASETS.md, LEAKAGE_AUDIT.md, QC_V2.md, README.md, licences), code in src/ and scripts/, results/*.json|csv. External checks: doi.org / api.crossref.org where reachable. No release/test evaluation was run; only committed result files were re-analysed. No git state was modified.
+## Scope
+Rules in REVIEW/kit/README.md were followed. I did not read STATE/, benchmark/, literature/candidates.md, NEGATIVE_RESULTS.md, or any prior review, response, issues or author_claims file. The draft of the previous, interrupted R29 instance was used only as a list of leads. I re-checked every finding kept here and dropped those I could not reproduce or that did not hold up.
 
-(Sections below are written incrementally.)
+What I read:
+- the kit manuscript, tables and Supplementary_Material.pdf (extracted with pdftotext)
+- experiments/PREREGISTRATION.md, with its full git history (8 commits, checked line by line for edits to registered sections)
+- results/test_access_log.csv, results/*.json|csv, results/a3/*, results/A3_DECISION.md
+- data/ documentation and frozen files, and the code in src/ and scripts/
+- REVIEW/similarity_report.md and manuscript/references/verification.csv
+
+What I ran or queried:
+- all 37 reference DOIs against api.crossref.org, and against zenodo.org for the Shuaibu deposit
+- scripts/similarity_check.py on v3
+- re-derivations from committed result files only
+
+No release or test-set evaluation was run, and no git state was changed.
+
+Checks against REVIEW/real_reviewer_patterns.md, within this integrity remit:
+- **B1/B2 (lineage and leakage):** disclosed. The overlaps are 52% shared SNP cluster and 64% shared BioProject; the twin removal in E7 was verified as a re-scoring only.
+- **C1 (external validation):** present, but see R29-3 for what the text omits from it.
+- **C3 (uncertainty):** species-cluster CIs throughout.
+- **C4 (fold scheme):** misreported (R29-5).
+- **F2 (mechanistic claims):** see R29-7.
+- **G1/G2 (availability):** URL and DOI placeholders, and no licence (R29-10).
+- **H1 (reporting):** study history incomplete (R29-2).
 
 ## Findings by area
 
-### 1. Locked-test / external access count vs Methods
-- `results/test_access_log.csv` has 2,675 rows; by reason: v1 657 (4 + 170 + 483 over three invocations; 4 task–method units logged twice, matching D1), A1 confirmation 260, A1 secondary 212, learning curve 212 (locked test only), A2 1,287, A3 edition tuning 44, A3 re-scoring 3. These match Methods 2.11 exactly.
-- Ordering vs registration (git author = committer dates): prereg v1 committed 2026-11-30T05:00:32, first access 05:01:56; A1 09:25:02/09:25:19, first A1 access 09:25:34; A2 2026-12-01T16:17:56, first A2 access 16:18:47; A3 2026-12-02T07:48:21, train-only scripts 07:50:58, E6 comparator code 07:52:10, first A3 re-scoring access 07:51:43, E6 accesses 08:10–08:15. No results file under results/ was committed before the first access. Code under src/ and run_all.py did not change during the A2 run (only a wrapper script); the one mid-v1 change (commit 8b2815e) was a thread-count/logging fix. No evidence of an unlogged release run.
-- Problems: (a) the unit is not "task–method accesses" for the 3 A3 rows, each of which re-scored every main task × every v2 method on both sets; (b) several analyses that re-score stored test predictions are NOT logged (scripts/posthoc_v2.py PH1/PH2, scripts/extra_analyses.py per-task isolate-bootstrap CIs, error analysis, per-submitter and human-subgroup analyses, scripts/mechanism_censoring.py), while A3 defines exactly this kind of re-scoring as a logged access, so the logging rule is applied inconsistently; (c) 69 accesses (16 + 53) are of `aft_hier_mono`, a test-evaluated variant that the manuscript never mentions (only the reproduced protocol calls it "exploratory, unreported"; its locked-test bAcc differs from aft_hier by +0.002 on 68 tasks, so nothing is hidden in effect, but it is an unreported test-evaluated method).
+### 1. Test access log vs Methods
+- **Counts match.** results/test_access_log.csv has 2,675 rows, split by reason as v1 4 + 170 + 483 = 657, A1 confirmation 260, A1 secondary 212, learning curve 212, A2 1,287, A3 E6 44 and A3 re-scoring 3. This matches Sec 2.11 exactly.
+- **Ordering is clean.** Registration commits came before the first access of each block: v1 at 05:00:32, first access 05:01:56; A1 at 09:25:02/09:25:19, first access 09:25:34; A2 at 2026-12-01 16:17:56, first access 16:18:47; A3 at 2026-12-02 07:48:21, first re-score 07:51:43 and E6 08:10–08:15. Every logged commit exists. The sections of PREREGISTRATION.md registered before testing were never edited afterwards (append-only).
+- **Problems.** The logging rule is applied inconsistently. Re-scoring stored predictions is logged for A3 but not for scripts/extra_analyses.py, posthoc_v2.py or mechanism_censoring.py, all of which read locked and external predictions and test MICs. There are 69 accesses of aft_hier_mono, which the main text never mentions. The 3 "all_main_tasks × all_v2_methods" rows are not "task–method accesses" (R29-4).
 
-### 2. Test results driving decisions
-- Disclosed: A1 hierarchical features designed after v1 test-set error analysis; A2 corrections found by AI reviewers after v1 test results; A3/E6 re-tuning of stale classifiers after RQ3 failed on test.
-- Not (fully) disclosed in the main text: (i) A3 was motivated in part by an internal "benchmark gate" (novelty/interpretability rubric) failure of manuscript v2 (PREREGISTRATION.md A3 "Why"; reproduced verbatim in the Supplement), i.e. the analyses that now carry the title (E1, E9) were added to raise novelty after the registered hypotheses had failed on test data; Methods 2.11 attributes A3 only to simulated reviews. (ii) The primary inference and effect measure for the already-seen v2 results were switched by A3 (Wilcoxon/Holm + median → species-cluster bootstrap + mean); the manuscript says only "fixed by amendment A3" next to "registered before any of its experiments were run". (iii) The corrected AMRFinderPlus rule (intrinsic genes removed, new drug keys) was introduced "after review of the first analysis", i.e. after v1 test results had been inspected, but unlike the hierarchical features it is not labelled test-informed.
+### 2. Test-informed decisions
+- **Disclosed:** the A1 hierarchical features (designed from a test-set error analysis), the A2 corrections, and E6 re-tuning after RQ3 was not supported.
+- **Not disclosed in the main text:**
+  - The A3 motivation: a novelty and interpretability "benchmark gate" failure, and the amendment titles "novelty iteration 1/2" (R29-2).
+  - The post-test change to the rule comparator, which raised its mean bAcc by +0.044 and flipped AFT − rule from +0.030 to −0.015 (Table S3; R29-6).
 
-### 3. Pre-registration compliance
-- Seeds 0–9: confirmed (raw_results_v2.csv, 10 seeds for all 19 methods). Splits: seed 20261130, counts reproduced from data/splits/isolate_splits.csv restricted to v2 isolates (19,394 / 7,924 / 3,126). Tasks: 53, rule as registered. Tuning: 12 configs, CRC32-seeded (A2 fix), k = min(5, #submitters) as registered, but Methods 2.8 says "5-fold" for all tasks (5 tasks use 3–4 folds). Holm families as registered in A2.
-- Decision rules: RQ2 rule (Holm p < 0.05 and positive median on bAcc OR interval EA vs reg_exact_xgb AND abl_aft_exactified) is met on interval EA (Holm 0.002/0.002, medians +0.019/+0.012) — the manuscript's statement is correct. RQ3 not supported — correctly reported.
-- Deviations not listed among D1–D11: registered secondary Brier score computed but unreported; registered effect size (median) replaced by mean; RQ3 non-inferiority test changed from one-sided 97.5% bootstrap of the median to a two-sided species-cluster 95% CI of the mean; registered E1 bias metric, E1 f = 0 reference and E5 ECE not reported.
+### 3. Pre-registration compliance and seeds
+- **Seeds:** 0–9 for all 19 methods (raw_results_v2.csv).
+- **Splits:** 19,394 / 7,924 / 3,126, reproduced from the split file and mic_long_v2. The v2 file matches its SHA-256; it has 417,895 records, 30,444 isolates and 115 submitter groups.
+- **RQ2 decision rule:** reported correctly. It was formally met on interval EA, and the authors decline to read this as support.
+- **Undeclared deviations (R29-5):**
+  - Brier score is not reported.
+  - Median → mean as the effect measure.
+  - The RQ3 non-inferiority test was changed.
+  - E1 f = 0 reference and bias metric are not reported.
+  - E5 ECE is not reported.
+  - "5-fold" CV is stated, but 5 tasks have 3–4 folds.
 
-### 4. Selective reporting
-- Registered learning curve exists (results/learning_curve.csv) and is not reported (D5, disclosed); it favoured AFT on v1 data, so the omission is not self-serving.
-- Unreported but unfavourable-to-AFT A3/E4 contrasts: at the training-prevalence threshold AFT − CLSI 2026 classifier −0.032 [−0.085, +0.001], AFT − rule −0.031 [−0.078, +0.010], AFT ME +0.076 vs classifier; at 0.5 AFT VME − exactified AFT +0.014 [+0.003, +0.025] (supported). Table 4 shows only the E4 contrasts that reached "supported".
-- A1 fresh tasks, external set: hierarchical AFT − hierarchical classifier −0.033 [−0.078, −0.007] (CI excludes 0) — in Table 7 but not in text, which describes only the locked-test result.
-- Exploratory: text says "no association" for right-censored share; the hierarchical pair has ρ = 0.305, p = 0.026 (Table S5) — omitted from text.
-- Allele-level SHAP shares (results/shap_top10_aft_xgb_v2.csv) for the registered model are not reported; the hierarchical model is used instead (not self-serving: allele-level median share 0.655).
+### 4. Selective reporting (R29-3)
+- **E4 at the prevalence threshold:**
+  - AFT − CLSI 2026 classifier is −0.032 [−0.085, +0.001]. Non-inferiority is not shown, yet Sec 3.5 states non-inferiority, and only at 0.5.
+  - AFT − rule is −0.031.
+  - Table 4 shows only the E4 rows that came out "supported".
+- **Table 7, external set:** the hierarchical AFT beats both matched comparators (CIs exclude 0), and on the fresh tasks it loses to the hierarchical classifier (−0.033 [−0.078, −0.007]). The text describes only the locked test. Omissions go in both directions, but in each case the text drops what the cluster-CI rule calls "supported".
+- **Exploratory association:** ρ = 0.305 (p = 0.026) for the hierarchical pair is omitted, while the text says "no association".
+- **Learning curve:** not reported (D5, disclosed). It is not self-serving.
 
 ### 5. Citation verification
-All 37 references queried on api.crossref.org (36) or zenodo.org API (1) on 2026-12-03: every DOI resolves, first author, year, title, volume and pages match the reference list and manuscript/references/verification.csv (spot-check exceeds the 15 required). The bioRxiv DOI prefix 10.64898 resolves to the Aselstyne et al. openRxiv record (2026-07-08). Shuaibu (2026) is a genuine third-party Zenodo dataset (2026-10-10, CC-BY-4.0, predating this project); its description states it used "random K-fold, leave-one-study-out and label-permutation validation" and argues "random splits conceal the cost", which the Introduction omits when it claims the gap is testing "in laboratories not seen in training". Minor formatting faults: Hammel 2003 is a meeting abstract (no pages) cited for a substantive claim and carries an HTML entity ("Clinical Pharmacology &amp; Therapeutics"); Pesesky 2016 lacks article number 1887; Tamma 2022 is vol. 77 (2023 issue); Holt 2026 lacks volume.
+- **All 37 DOIs resolve.** First author, year and title match Crossref/Zenodo and verification.csv.
+- **Aselstyne et al.** resolves to a 2026 bioRxiv/openRxiv record under the 10.64898 DOI prefix.
+- **Shuaibu (2026)** is a real third-party Zenodo deposit dated 2026-10-10 (CC-BY-4.0). Its description reports leave-one-study-out validation over 22 strata, and the manuscript's account of it leaves this out (R29-9).
+- **Formatting faults:** see R29-12.
 
-### 6. AI-use disclosure
-Main text (Methods 2.11 and Generative AI Statement) correctly says the simulated reviews were produced by the same AI system and were not independent. But: the model name/version is a placeholder although commit trailers record "Claude Opus 5.5"; the end date is a placeholder; the statement itself says "no human verification has taken place"; there are no human authors (Final_Manuscript.pdf: "[Author One]1, [Author Two]2*"). The Supplement reproduces the protocol text "Fourteen independent review rounds" / "error corrections after independent review", contradicting the main-text disclosure.
+### 6. AI-use statement
+- **Main text is accurate about the reviews:** it correctly says the simulated reviews were AI-generated and not independent.
+- **Statement is incomplete:** the model name, version and end date are placeholders, and it states that "no human verification has taken place". The authors are placeholders.
+- **Supplement contradicts the main text:** it reproduces "Fourteen independent review rounds" (R29-1).
 
 ### 7. Data licences
-data/DATASETS.md states NCBI terms and GPL-2 for the AMR package breakpoint table; no licence is stated for the AMRFinderPlus catalogue, and CLSI breakpoint copyright is not addressed. The repository has no LICENSE file (`git ls-files | grep -i licen` empty), so the "released" code, frozen data and per-seed results carry no reuse terms. Data Availability gives "[REPOSITORY URL]" and "[Zenodo DOI]". data/DATASETS.md and data/README.md still declare mic_long_v1.parquet (419,410 rows, 30,475 isolates) authoritative, whereas every reported analysis uses mic_long_v2.parquet.
+NCBI terms and GPL-2 (AMR package) are stated in data/DATASETS.md. Gaps:
+- no LICENSE file in the repository
+- no terms for the AMRFinderPlus catalogue
+- CLSI copyright not addressed
+- placeholder repository URL and DOI
+- stale data/README.md, which still names v1 as authoritative (R29-10)
 
-### 8. Code–paper consistency (numbers re-derived from committed files)
-Re-computed independently (all match unless noted): 417,895 records / 30,444 isolates / 115 submitter groups (mic_long_v2.parquet); censored 58.0% (≤ 39.0%, > 18.9%); split sizes 19,394/7,924/3,126; locked-test SNP-cluster overlap 51.5%, BioProject 64.3% isolate-level (64.9% if matched within species; external 1.8%); platform Sensititre 46%; drop-censored penalty 0.1874 with 46 wins (task_level_v2.csv); median bAcc 0.655 vs 0.911; rule mean 0.889; AFT − rule −0.0154, 22/30; acceptance limits met by 5 (AFT) and 8 (rule) tasks; pooled VME/ME 0.077/0.020 (AFT), 0.036/0.064 (rule); external drop penalty 0.178; hierarchical gains 0.027/0.035/0.031/0.027 with 38/44/43/38 wins; rule-column ablation +0.001; error analysis 0.669 within one dilution, 0.463 at +1, 0.0038 at −2, VME without determinant 0.472, ME with determinant 0.497; σ = 2 selected in 24/53 tasks; E2 0.209/0.055/74%; E9 155 families, 46 tasks, −2.78 with 12/143; E7 1,031 twins; Campylobacter jejuni–ciprofloxacin 0.5% (CLSI) / 79% (EUCAST), pooled 48%; K. pneumoniae polymyxin B 42%, amikacin 27%; human subgroup 0.853/0.890 vs 0.930/0.930 in 40 tasks; cost 6.3 s/5.4 s/36.3 s, 337 kB. `python scripts/check_numbers.py` reports 0 non-placeholder numbers. Inconsistencies: (a) "in the median task 22% of records were exact": train 22.8%, all records 23.3%, locked test 20.4% (rounding/definition, minor); (b) E9 "79% of family shifts" and the SNP-cluster Spearman 0.92 / 1.4 dilutions are computed over 221 interval-model families (scripts/a3_statistics.py, `q = e9[e9.treatment == "interval"]`), not the 155 compared families; (c) SHAP "drug-relevant share" counts the `R:rule_hit` indicator as a drug-relevant determinant (see R29-9).
+### 8. Code–paper consistency
+**Verified:**
+- 417,895 / 30,444 / 115 and the split sizes
+- the E9 headline (−2.78 [−4.52, −2.13], 12/143, −3.59 at ≥50% right-censored, ρ = −0.42)
+- the E2 and E3/E4/E6/E7 figures quoted in the text
+- Table S3
+- the access counts
 
-### 9. Similarity report
-REVIEW/similarity_report.md flags 1 sentence (8-gram overlap with Sallam 2025, a generic phrase). It was produced on manuscript v2 (commit 2026-12-01T23:47) against 386 abstracts only; it has not been re-run on v3 nor against full texts or the Shuaibu deposit.
+**Inconsistent:**
+- The SHAP "drug-relevant share" includes the rule indicator (R29-7). Without it the median is 42%, not 59%, and 30 tasks are below half, not 17.
+- E9 "79%", "0.92" and "1.4 dilutions" are computed over 221 families, not the 155 reported (R29-8).
+
+### 9. Similarity
+The committed report was produced on v2 against abstracts only. I re-ran it on v3. At 8-grams it flags only reference titles plus one generic phrase and the COI boilerplate; at 6-grams, generic phrases. There is no plagiarism concern, but the report is stale (R29-11).
+
+## Issues
+
+### R29-1 — FATAL — No accountable human authorship; AI statement incomplete
+- **Location:** Final_Manuscript.pdf p1; Back matter; Supplementary Methods A2.
+- **Evidence:**
+  - By-line "[Author One]1, [Author Two]2*".
+  - Author Contributions and Funding are template text.
+  - The Generative AI Statement contains "[AUTHORS: insert exact model name and version]" and "[date]", and states "Until this sentence is completed by the authors, no human verification has taken place."
+  - The COI and Ethics statements are declared by "the authors", who do not exist yet.
+  - Commit trailers record the model (Claude Opus 5.5), so the omission is not for lack of information.
+  - The Supplement reproduces "Fourteen independent review rounds", contradicting Sec 2.11's correct "not independent".
+- **Why it matters:** Frontiers, COPE and ICMJE require named human authors who take responsibility for every claim; AI cannot be an author. A manuscript whose own statement says that no human has verified it cannot be assessed as a scholarly submission. This is an integrity gate, not formatting. It is transparently disclosed, but it is unresolved.
+- **Fix:**
+  - Named human authors must complete manuscript/AUTHOR_VERIFICATION_CHECKLIST.md.
+  - Insert the model name and version and the date range.
+  - Replace the placeholder sentence with a signed verification statement.
+  - Complete CRediT, Funding and COI.
+  - Edit the Supplement's reproduced A2 text with an inline note, e.g. "independent [sic: AI-generated, not independent; see Sec 2.11]".
+- **New experiment:** no.
+
+### R29-2 — MAJOR — Study history in main text omits the novelty-gate motivation of A3 and the post-hoc origin of the headline findings
+- **Location:** Sec 2.11; Abstract; Title; PREREGISTRATION.md A1/A3.
+- **Evidence:**
+  - Sec 2.11: "A second cycle of eight simulated reviews led to amendment A3."
+  - The registered A3 "Why" reads: "The fresh E.6 rubric scoring of manuscript v2 failed the benchmark gate (interpretability and novelty below the reference set), and the cycle-1 reviews ..." A1 and A3 are headed "novelty iteration 1/2".
+  - results/A3_DECISION.md calls E9 "the interpretability upgrade for the benchmark gate" and instructs "Reframe around" E1/E2/E9 for v3.
+  - The title and the last three abstract sentences are carried by these A3 analyses. They were added after the registered RQ2 (primary bAcc) and RQ3 were not supported on test data.
+  - E1/E2/E9 are train-only and were registered before running, so there is no test leakage. The problem is disclosure and framing.
+- **Why it matters:** readers judge a registered study by which findings were planned. Here the title-level findings come from a third amendment whose motivation the main text understates, and the Supplement is not a substitute for the main-text history.
+- **Fix:**
+  - Rewrite Sec 2.11 to state that A1 and A3 were "novelty iterations" triggered after the registered hypotheses were not (fully) supported, A3 partly by an internal novelty/interpretability rubric.
+  - Add one abstract sentence saying the controlled experiments (E1, E2, E9) were added by a later amendment, after the registered comparisons were known.
+  - Label E1/E9 as secondary, amendment-registered analyses wherever they are presented as main findings.
+- **New experiment:** no.
+
+### R29-3 — MAJOR — Selective reporting of test-set contrasts
+- **Location:** Sec 3.3 para 1, 3.5, 3.7; Tables 4, 7, S5; results/a3/statistics_a3.json.
+- **Evidence (A3 registered E4 for every probabilistic method):**
+  - At the training-prevalence threshold on the locked test, AFT − binary CLSI 2026 = −0.032 [−0.085, +0.001] and AFT − rule = −0.031 [−0.078, +0.010]. Neither appears in Table 4 or the text.
+  - Sec 3.5 still states "The AFT model was non-inferior to the CLSI 2026 classifier", which is true only at 0.5.
+  - Table 4 includes only the E4 contrasts verdicted "supported".
+- **Evidence (Table 7, external set, main tasks):**
+  - aft_hier − reg_exact_hier = +0.018 [+0.004, +0.040]
+  - aft_hier − binary_harmonised_hier = +0.018 [+0.001, +0.052]
+  - fresh tasks: aft_hier − binary_harmonised_hier = −0.033 [−0.078, −0.007]
+  - All of these are "supported" under the paper's own rule; Sec 3.7 reports only the locked-test "did not differ".
+- **Evidence (Table S5):** aft_hier − reg_exact_hier vs right-censored share gives ρ = 0.305, p = 0.026. The text says "no association".
+- **Why it matters:** the paper defines "supported" as a CI that excludes zero and then does not report several contrasts that meet that bar or that break a stated claim (non-inferiority). Choosing which test-set contrasts to report after seeing them is selective reporting, even when the omissions go in both directions.
+- **Fix:**
+  - Report every E4 contrast at both thresholds and on both sets (a supplementary table is acceptable), and qualify the non-inferiority claim as threshold-dependent.
+  - State the external and fresh-task Table 7 results in Sec 3.7.
+  - Report all eight Table S5 correlations in the text, with the number of tests.
+- **New experiment:** no.
+
+### R29-4 — MODERATE — Test-access accounting incomplete and inconsistent
+- **Location:** Sec 2.11; Sec 2.12; results/test_access_log.csv; scripts/extra_analyses.py, posthoc_v2.py, mechanism_censoring.py.
+- **Evidence:**
+  - A3 defines re-scoring stored predictions as a logged access (scripts/a3_rescore.py log_access).
+  - The pre-specified error analysis, per-submitter, human-subgroup and isolate-bootstrap analyses (extra_analyses.py reads runs_v2 predictions and joins locked-test MICs), PH1/PH2 and the mechanism correlation do the same without logging.
+  - Sec 2.12 even describes PH1/PH2 as "without new test-set access".
+  - 69 accesses are of aft_hier_mono (16 + 53), which the main text never mentions.
+  - The 3 A3 rows are each "all_main_tasks/all_v2_methods", so "2,675 task–method accesses" is not a coherent unit.
+  - I found no evidence of an unlogged model evaluation (no results/runs_v2 commit predates its log row).
+- **Why it matters:** the access count is presented as the study's safeguard against test-set reuse, so it has to measure one defined thing.
+- **Fix:**
+  - Define access consistently: either log all re-scorings, or count A3 re-scoring separately as "re-scoring events".
+  - List every analysis that touched test predictions.
+  - Mention aft_hier_mono and its test results (Δ vs aft_hier) in the Supplement.
+- **New experiment:** no.
+
+### R29-5 — MODERATE — Undeclared deviations from the registered protocol
+- **Location:** Sec 2.8–2.10; PREREGISTRATION.md §6, §8, §9, A3.
+- **Evidence:**
+  - The Brier score was a registered secondary metric. It is computed (raw_results_v2.csv `brier`, statistics_v2 `brier_median`) and never reported.
+  - The registered effect size was the median with a task bootstrap; the paper uses the mean.
+  - The registered RQ3 non-inferiority test was a one-sided 97.5% bootstrap of the median; the paper uses a species-cluster CI of the mean.
+  - A3 E1 registered an f = 0 reference and a bias metric, and E5 registered ECE; none is reported.
+  - Methods says "5-fold", but C. coli ×3, A. baumannii imipenem (4 folds) and ampicillin-sulbactam (3 folds) used fewer folds.
+  - D1–D11 list none of these. D10 covers only the rank-biserial correlation.
+- **Fix:** add these to the deviations list, or report the registered quantities in the Supplement, and correct Sec 2.8.
+- **New experiment:** no.
+
+### R29-6 — MODERATE — Post-test change to the rule comparator not labelled test-informed
+- **Location:** Sec 2.7; Discussion para 6; Abstract; Table S3.
+- **Evidence:**
+  - The intrinsic-gene exclusions and new drug keys were introduced "after review of the first analysis", i.e. after the v1 locked/external results had been seen.
+  - Table S3: the rule's mean bAcc went from 0.845 to 0.889, and AFT − rule from +0.030 to −0.015.
+  - The abstract's "A corrected AMRFinderPlus class rule matched every learner" rests on this change.
+  - The Discussion says the corrections were "defined by the protocol and clinical standards rather than by their effect on results" and "reduced rather than created the advantages of the censoring model".
+  - Which chromosomal genes count as intrinsic is an analyst judgement, not a protocol definition, and the corrections did create the rule's advantage.
+- **Fix:** label the rule correction as test-informed in Sec 2.7 and the Discussion, as is done for the hierarchical features; report v1-rule vs v2-rule per task; soften the abstract to "a rule corrected after the first analysis".
+- **New experiment:** no.
+
+### R29-7 — MODERATE — SHAP "drug-relevant" share counts the rule indicator
+- **Location:** Sec 3.8 last paragraph; Figure 7C; scripts/collect_values.py; results/shap_top10_aft_hier_v2.csv.
+- **Evidence:** collect_values excludes only N:n_tokens. R:rule_hit has `subclass_covers_drug = True` and is the top-ranked feature in about a third of tasks. Recomputed:
+
+  | Share computed | Median share | Tasks below half |
+  |---|---|---|
+  | Including rule_hit | 0.594 | 17 |
+  | Excluding rule_hit | 0.421 | 30 of 53 |
+
+- **Why it matters:** the text calls the 59% "SHAP mass ... on determinants whose catalogue subclass covers the drug". The rule indicator is not a determinant, it is the comparator's own output. With it excluded, most tasks rely mainly on non-drug-relevant features, which reverses the sentence "relied on drug-relevant determinants".
+- **Fix:** report both shares; describe rule_hit separately; redraw Figure 7C.
+- **New experiment:** no.
+
+### R29-8 — MINOR — E9 denominator mismatch
+- **Location:** Sec 3.4; scripts/a3_statistics.py L122–124.
+- **Evidence:** `q = e9[e9.treatment == "interval"]` uses 221 families. The text reports 155 compared families. Restricted to those 155 the values are 78% (not 79%), Spearman 0.95 (not 0.92) and 0.94 dilutions (not 1.4).
+- **Fix:** compute on the 155 families or state n = 221.
+- **New experiment:** no.
+
+### R29-9 — MODERATE — Prior work described in a way that overstates novelty
+- **Location:** Abstract sentence 2; Introduction para 3; Discussion para 2.
+- **Evidence:** the Zenodo record 10.5281/zenodo.23279195 (2026-10-10) describes "fold-level results ... under random K-fold, leave-one-study-out and label-permutation validation" over 22 study strata, under the title "... and random splits conceal the cost". The manuscript describes the deposit only by its scoring rule and claims the question was "argued but not tested across laboratories".
+- **Fix:** describe its held-out-study design and findings accurately, and restate the novelty as multi-species, breakpoint-edition and determinant-effect analyses.
+- **New experiment:** no.
+
+### R29-10 — MODERATE — Licences and data availability
+- **Location:** Data Availability; repository root; data/README.md; data/DATASETS.md.
+- **Evidence:**
+  - `git ls-files | grep -i licen` is empty.
+  - [REPOSITORY URL] and [Zenodo DOI] are placeholders.
+  - No terms are stated for the AMRFinderPlus catalogue annotations used for the features and the rule, and CLSI breakpoint copyright is not mentioned.
+  - data/README.md says "mic_long_v1.parquet ... authoritative", while all reported analyses use v2.
+- **Fix:**
+  - Add a LICENSE for the code (e.g. MIT, or GPL-compatible if AMR-package-derived tables are redistributed) and a separate one for the derived data (e.g. CC-BY-4.0).
+  - State the terms for the third-party sources.
+  - Fill in the URL and DOI.
+  - Update data/README.md.
+- **New experiment:** no.
+
+### R29-11 — MINOR — Similarity report stale
+- **Location:** REVIEW/similarity_report.md.
+- **Evidence:** generated at the v2 commit (2026-12-01), against abstracts only. My v3 re-run found only titles and boilerplate.
+- **Fix:** regenerate on v3, against full texts where available and against the Shuaibu deposit.
+- **New experiment:** no.
+
+### R29-12 — MINOR — Reference details
+- **Location:** References.
+- **Evidence:**
+  - Hammel 2003 is a CPT meeting abstract with no pages and an "&amp;" entity, yet it is used twice for priority claims.
+  - Pesesky 2016 lacks article number 1887.
+  - Holt 2026 lacks a volume or article number.
+  - Everything else verified.
+- **Fix:** correct the entries, and cite a full paper for the censored-regression priority claim or label Hammel as an abstract.
+- **New experiment:** no.
+
+## Severity counts
+FATAL 1, MAJOR 2, MODERATE 6, MINOR 3.
+
+## Scores (1–10)
+| Criterion | Score |
+|---|---|
+| Novelty | 5 |
+| Rigour | 4 |
+| Statistics | 5 |
+| Reproducibility | 6 |
+| Clarity | 6 |
+| Journal fit | 6 |
+
+## Recommendation
+**Reject in current form** (resubmission possible). The test-set log is genuine and well ordered, and I found no unlogged model evaluation and no fabricated citation. The FATAL finding is that no accountable human author has verified the work, and the manuscript states this itself. The MAJOR findings are an incomplete main-text study history and selective reporting of test-set contrasts. R29-1 must be resolved before any editorial assessment; R29-2 and R29-3 require text and table changes, not new experiments.

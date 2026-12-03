@@ -58,3 +58,4 @@
 - 2026-12-03T04:26:59Z R26 (competitor) received: reject (1 FATAL E2, 6 MAJOR incl. re-censoring gain only when limit crosses breakpoint, unpaired interval-vs-collapse configs, rule recoding sensitivity, multiclass EUCAST bug); controls in REVIEW/r26_controls.
 - 2026-12-03T05:28:55Z session 11: C.0 resume; fast-forward claude/gifted-turing-zoq6eh to origin/claude/eloquent-edison-s7km9p (session 10, 33 steps; all branches ancestors); switched to env f_2.
 - 2026-12-03T05:34:52Z D12: E2 size share inverted in a3_statistics.py fixed (size explains 26% [14-36%], not 74%); statistics_a3.json, A3_DECISION, PREREGISTRATION D12, manuscript (Abstract, 2.12, 3.2, Discussion, Conclusion), Fig 3B rebuilt; check_numbers 0, style_lint OK.
+- 2026-12-03T05:37:57Z R29 (integrity) received: reject (1 FATAL no accountable human/AI statement, 2 MAJOR undisclosed A3 motivation + selective E4/A1 reporting, 6 MODERATE). A4 scripts drafted (a4_e9_sim.py, a4_traincv.py; not yet run).
