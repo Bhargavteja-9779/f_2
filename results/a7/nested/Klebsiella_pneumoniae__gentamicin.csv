@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,chosen,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__gentamicin,Klebsiella pneumoniae,gentamicin,0,interval,506,0,0.7923717781827649,0.13605331903200182,0.6076388888888888,0.3770491803278688,61,288
+Klebsiella_pneumoniae__gentamicin,Klebsiella pneumoniae,gentamicin,0,collapse,506,0,0.7635771934392086,0.22021943369922228,0.5451388888888888,0.7377049180327869,61,288
+Klebsiella_pneumoniae__gentamicin,Klebsiella pneumoniae,gentamicin,0,exact_only,93,0,0.6246550377505857,0.11084017466550466,0.3298611111111111,0.6229508196721312,61,288
+Klebsiella_pneumoniae__gentamicin,Klebsiella pneumoniae,gentamicin,1,interval,616,1,0.8974160206718347,0.066908265751584,0.8651685393258427,0.18181818181818182,11,178
+Klebsiella_pneumoniae__gentamicin,Klebsiella pneumoniae,gentamicin,1,collapse,616,0,0.8979328165374676,0.11313519360307556,0.9044943820224719,0.6363636363636364,11,178
+Klebsiella_pneumoniae__gentamicin,Klebsiella pneumoniae,gentamicin,1,exact_only,143,0,0.8857881136950905,0.09733490027682895,0.8595505617977528,0.5454545454545454,11,178
+Klebsiella_pneumoniae__gentamicin,Klebsiella pneumoniae,gentamicin,2,interval,684,0,0.9071259709557582,0.06171789698249476,0.8818181818181818,0.375,8,110
+Klebsiella_pneumoniae__gentamicin,Klebsiella pneumoniae,gentamicin,2,collapse,684,1,0.8622087132725431,0.1770494946363398,0.8363636363636363,0.875,8,110
+Klebsiella_pneumoniae__gentamicin,Klebsiella pneumoniae,gentamicin,2,exact_only,146,0,0.8086795001688618,0.12299933194144763,0.7636363636363637,0.625,8,110
+Klebsiella_pneumoniae__gentamicin,Klebsiella pneumoniae,gentamicin,3,interval,685,0,0.8893405600722675,0.0577762436153692,0.7064220183486238,0.4915254237288136,59,109
+Klebsiella_pneumoniae__gentamicin,Klebsiella pneumoniae,gentamicin,3,collapse,685,0,0.9017615176151761,0.11868790826592984,0.3669724770642202,0.4745762711864407,59,109
+Klebsiella_pneumoniae__gentamicin,Klebsiella pneumoniae,gentamicin,3,exact_only,95,1,0.4839656729900632,0.2611559518014551,0.26605504587155965,0.3559322033898305,59,109
+Klebsiella_pneumoniae__gentamicin,Klebsiella pneumoniae,gentamicin,4,interval,685,0,0.7396825396825397,0.17468104698992082,0.7431192660550459,0.2,15,109
+Klebsiella_pneumoniae__gentamicin,Klebsiella pneumoniae,gentamicin,4,collapse,685,0,0.7428571428571429,0.08192192756650662,0.7614678899082569,0.4,15,109
+Klebsiella_pneumoniae__gentamicin,Klebsiella pneumoniae,gentamicin,4,exact_only,139,0,0.6428571428571428,0.13483182682475112,0.6697247706422018,0.5333333333333333,15,109

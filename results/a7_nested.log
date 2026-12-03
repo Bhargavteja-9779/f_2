@@ -31,3 +31,5 @@ results/a7/nested/Campylobacter_coli__tetracycline.csv 12 rows
 results/a7/nested/Klebsiella_pneumoniae__piperacillin-tazobactam.csv 15 rows
 results/a7/nested/Acinetobacter_baumannii__ciprofloxacin.csv 14 rows
 results/a7/nested/Klebsiella_pneumoniae__meropenem.csv 15 rows
+results/a7/nested/Klebsiella_pneumoniae__gentamicin.csv 15 rows
+results/a7/nested/Klebsiella_pneumoniae__amikacin.csv 15 rows
