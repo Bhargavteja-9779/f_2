@@ -115,3 +115,4 @@
 - 2026-12-03T13:47:30Z session 17: C.0 fast-forward to gifted-turing (session 16); cycle 5 R46-R53 relaunched.
 - 2026-12-03T13:52:16Z R46 (desk) received: desk reject (3F/5M/6Mod/5Min): human back matter/AI statement/data availability placeholders; locked test reused; 6-genus design; F6 exact-EA claim not established; safety metrics on v2 truth.
 - 2026-12-03T13:53:22Z R51 (AE) received: reject (2F/11M/10Mod/4Min): human accountability; no untouched confirmation; registered RQ2 rule met under v7 (interval EA); F6 vs headline; S. aureus degenerate genus; v2 safety metrics; clinical tables; constant beats AFT on exact EA.
+- 2026-12-03T13:55:14Z R48 (stats) received: reject (1F/4M/7Mod/4Min): no real-data contrast survives; WCB coded with unrestricted residuals (genus_inference.py) -> with restricted residuals F7 Holm 0.060; F6 vs abstract; -0.046 fragile (Staph genus ~0); genus weighting.
