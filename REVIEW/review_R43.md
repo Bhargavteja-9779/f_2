@@ -342,4 +342,14 @@ The numbers are reproducible from the committed results. The problems are in wha
 | H5 figures | Minor issues | R43-15. |
 
 ## Scores (1–10)
-- Novelty: 3.
+- Novelty: 3. Censored MICs matter, but the one durable result restates known censored-regression theory; no published predictor is beaten.
+- Rigour: 4. Careful bookkeeping, but the analysis path was optimised against both test sets across seven amendments.
+- Statistics: 4. Honest reporting, yet the estimand and inference unit were chosen after unblinding, k = 6 is underpowered, and verdicts depend on the test.
+- Reproducibility: 5. Code, seeds and results are committed and numbers verify, but the data URL/DOI are placeholders and genotypes mix six database versions.
+- Clarity: 2. An audit trail with main figures the reader is told to disregard.
+- Journal fit: 3. The negative, exploratory message is of limited interest to this section's clinical readers, and the submission is non-compliant.
+
+## Recommendation: Reject
+The submission is non-compliant (R43-1) and the scientific conclusions do not follow strongly enough from the evidence (R43-2, R43-3, R43-5). The one surviving result is near-tautological, every real-data effect is "not established", and the practical recommendation targets a comparator the authors admit no one deploys. A corrected, externally registered, lineage-blocked confirmation on an untouched dataset could in principle support a future submission, but that is new work, not a revision.
+
+Issue counts: 1 FATAL, 6 MAJOR, 6 MODERATE, 3 MINOR (16 total). MAJOR+MODERATE = 12, well above the threshold of 5.
