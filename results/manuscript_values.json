@@ -14827,8 +14827,8 @@
   "external_temporal@no_cluster": 0.5121561100447857
  },
  "access": {
-  "n_lines": 2845,
-  "n_reasons": 16,
+  "n_lines": 2846,
+  "n_reasons": 17,
   "A2 corrected re-analysis": 1287,
   "prereg-v1 release run": 657,
   "amendment A1 confirmation on fresh task set": 260,
@@ -14843,6 +14843,7 @@
   "A7 truth fix re-scoring": 1,
   "A7 lab-clustered re-scoring": 1,
   "R45 descriptive re-scoring of stored A7 predictions": 1,
+  "R45 unreported evaluations": 1,
   "n_v1": 657
  },
  "hdr": {
@@ -27007,6 +27008,158 @@
     "wcb": 0.07160716071607161,
     "holm": null,
     "verdict": ""
+   }
+  }
+ },
+ "UNREP": {
+  "mono": {
+   "locked_test_fresh": {
+    "g": -0.003146064068373424,
+    "med": -0.0024390243902439046,
+    "n": 15,
+    "k": 5,
+    "lo": -0.019906909061547944,
+    "hi": 0.013614780924801095,
+    "p": 0.6297852994586906,
+    "sf": 0.5625,
+    "sfmin": 0.0625,
+    "wcb": 0.6012601260126013,
+    "holm": null,
+    "verdict": ""
+   },
+   "locked_test_main": {
+    "g": 0.003530467701820523,
+    "med": -5.216484089709539e-05,
+    "n": 53,
+    "k": 6,
+    "lo": -0.0017808664104246356,
+    "hi": 0.008841801814065681,
+    "p": 0.14820956339000074,
+    "sf": 0.125,
+    "sfmin": 0.03125,
+    "wcb": 0.18341834183418343,
+    "holm": null,
+    "verdict": ""
+   },
+   "external_temporal_fresh": {
+    "g": -0.01875243601228854,
+    "med": -0.014701681911750697,
+    "n": 12,
+    "k": 4,
+    "lo": -0.052526576103871486,
+    "hi": 0.015021704079294412,
+    "p": 0.17539663853835832,
+    "sf": 0.125,
+    "sfmin": 0.125,
+    "wcb": 0.24292429242924293,
+    "holm": null,
+    "verdict": ""
+   },
+   "external_temporal_main": {
+    "g": -0.004722643486503072,
+    "med": -0.0007849221427776998,
+    "n": 50,
+    "k": 6,
+    "lo": -0.01296425759959844,
+    "hi": 0.0035189706265922977,
+    "p": 0.2007399300469113,
+    "sf": 0.15625,
+    "sfmin": 0.03125,
+    "wcb": 0.2148214821482148,
+    "holm": null,
+    "verdict": ""
+   }
+  },
+  "brier": {
+   "locked_test_aft_xgb": {
+    "mean": 0.07588477815134488,
+    "median": 0.06157595550172509,
+    "n_tasks": 68
+   },
+   "external_temporal_aft_xgb": {
+    "mean": 0.096871168676317,
+    "median": 0.08140937670537926,
+    "n_tasks": 62
+   },
+   "locked_test_binary_harmonised": {
+    "mean": 0.07461404138715412,
+    "median": 0.06722107543607996,
+    "n_tasks": 68
+   },
+   "external_temporal_binary_harmonised": {
+    "mean": 0.10278236417405716,
+    "median": 0.08748053474663978,
+    "n_tasks": 62
+   },
+   "locked_test_binary_deposited": {
+    "mean": 0.08819104785052528,
+    "median": 0.06403797306341276,
+    "n_tasks": 67
+   },
+   "external_temporal_binary_deposited": {
+    "mean": 0.10567830390872637,
+    "median": 0.08699332947430467,
+    "n_tasks": 61
+   },
+   "locked_test_multiclass_xgb": {
+    "mean": 0.07359580858685214,
+    "median": 0.06604808832782563,
+    "n_tasks": 68
+   },
+   "external_temporal_multiclass_xgb": {
+    "mean": 0.10321891588376222,
+    "median": 0.0906208591104302,
+    "n_tasks": 62
+   },
+   "locked_test_reg_exact_xgb": {
+    "mean": 0.0816824926635461,
+    "median": 0.06861753743412523,
+    "n_tasks": 68
+   },
+   "external_temporal_reg_exact_xgb": {
+    "mean": 0.10765834575556744,
+    "median": 0.0910691821845577,
+    "n_tasks": 62
+   },
+   "locked_test_linear_interval": {
+    "mean": 0.07166058734742885,
+    "median": 0.06221333642050784,
+    "n_tasks": 68
+   },
+   "external_temporal_linear_interval": {
+    "mean": 0.09985866064850642,
+    "median": 0.0787409124818213,
+    "n_tasks": 62
+   },
+   "locked_test_aft_hier": {
+    "mean": 0.05873214561854284,
+    "median": 0.042711935599863526,
+    "n_tasks": 68
+   },
+   "external_temporal_aft_hier": {
+    "mean": 0.07713285504991749,
+    "median": 0.06994712481408301,
+    "n_tasks": 62
+   },
+   "locked_test_binary_harmonised_hier": {
+    "mean": 0.06000882884793432,
+    "median": 0.04695976755508144,
+    "n_tasks": 68
+   },
+   "external_temporal_binary_harmonised_hier": {
+    "mean": 0.07946836068973111,
+    "median": 0.06339269209043716,
+    "n_tasks": 62
+   },
+   "locked_test_majority": {
+    "mean": 0.24277862978346995,
+    "median": 0.22713265763016294,
+    "n_tasks": 68
+   },
+   "external_temporal_majority": {
+    "mean": 0.26841551503574734,
+    "median": 0.2456296708807036,
+    "n_tasks": 62
    }
   }
  },

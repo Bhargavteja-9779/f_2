@@ -1,0 +1,185 @@
+{
+ "mono": {
+  "locked_test|fresh": {
+   "n_tasks": 15,
+   "n_genera": 5,
+   "median_over_tasks": -0.0024390243902439046,
+   "mean_over_tasks": -0.004541250850799294,
+   "genus_means": {
+    "Acinetobacter": -0.0024390243902439046,
+    "Escherichia": -0.012937062937062871,
+    "Klebsiella": 0.008802402618966143,
+    "Pseudomonas": -0.020160793003322585,
+    "Staphylococcus": 0.011004157369796097
+   },
+   "mean_of_genus_means": -0.003146064068373424,
+   "t_ci95": [
+    -0.019906909061547944,
+    0.013614780924801095
+   ],
+   "t_p": 0.6297852994586906,
+   "signflip_p": 0.5625,
+   "signflip_min_attainable_p": 0.0625,
+   "wcb_p": 0.6012601260126013
+  },
+  "locked_test|main": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": -5.216484089709539e-05,
+   "mean_over_tasks": 0.003420542220539174,
+   "genus_means": {
+    "Acinetobacter": 0.005227997371865212,
+    "Campylobacter": -0.0006479706052461287,
+    "Escherichia": -0.00241844399713394,
+    "Klebsiella": 0.012018665750567707,
+    "Salmonella": 0.003118095539475859,
+    "Staphylococcus": 0.00388446215139443
+   },
+   "mean_of_genus_means": 0.003530467701820523,
+   "t_ci95": [
+    -0.0017808664104246356,
+    0.008841801814065681
+   ],
+   "t_p": 0.14820956339000074,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.18341834183418343
+  },
+  "external_temporal|fresh": {
+   "n_tasks": 12,
+   "n_genera": 4,
+   "median_over_tasks": -0.014701681911750697,
+   "mean_over_tasks": -0.02047031049423358,
+   "genus_means": {
+    "Acinetobacter": -0.005581395348837281,
+    "Klebsiella": -0.049587616034339733,
+    "Pseudomonas": -0.01588864224050752,
+    "Staphylococcus": -0.003952090425469623
+   },
+   "mean_of_genus_means": -0.01875243601228854,
+   "t_ci95": [
+    -0.052526576103871486,
+    0.015021704079294412
+   ],
+   "t_p": 0.17539663853835832,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.125,
+   "wcb_p": 0.24292429242924293
+  },
+  "external_temporal|main": {
+   "n_tasks": 50,
+   "n_genera": 6,
+   "median_over_tasks": -0.0007849221427776998,
+   "mean_over_tasks": -0.0019148850875678658,
+   "genus_means": {
+    "Acinetobacter": -0.0011697530864197558,
+    "Campylobacter": -8.285175138575963e-05,
+    "Escherichia": 0.0033601500281380094,
+    "Klebsiella": -0.006959565888955236,
+    "Salmonella": -0.004484126984126991,
+    "Staphylococcus": -0.0189997132362687
+   },
+   "mean_of_genus_means": -0.004722643486503072,
+   "t_ci95": [
+    -0.01296425759959844,
+    0.0035189706265922977
+   ],
+   "t_p": 0.2007399300469113,
+   "signflip_p": 0.15625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.2148214821482148
+  }
+ },
+ "brier": {
+  "locked_test|aft_xgb": {
+   "mean": 0.07588477815134488,
+   "median": 0.06157595550172509,
+   "n_tasks": 68
+  },
+  "external_temporal|aft_xgb": {
+   "mean": 0.096871168676317,
+   "median": 0.08140937670537926,
+   "n_tasks": 62
+  },
+  "locked_test|binary_harmonised": {
+   "mean": 0.07461404138715412,
+   "median": 0.06722107543607996,
+   "n_tasks": 68
+  },
+  "external_temporal|binary_harmonised": {
+   "mean": 0.10278236417405716,
+   "median": 0.08748053474663978,
+   "n_tasks": 62
+  },
+  "locked_test|binary_deposited": {
+   "mean": 0.08819104785052528,
+   "median": 0.06403797306341276,
+   "n_tasks": 67
+  },
+  "external_temporal|binary_deposited": {
+   "mean": 0.10567830390872637,
+   "median": 0.08699332947430467,
+   "n_tasks": 61
+  },
+  "locked_test|multiclass_xgb": {
+   "mean": 0.07359580858685214,
+   "median": 0.06604808832782563,
+   "n_tasks": 68
+  },
+  "external_temporal|multiclass_xgb": {
+   "mean": 0.10321891588376222,
+   "median": 0.0906208591104302,
+   "n_tasks": 62
+  },
+  "locked_test|reg_exact_xgb": {
+   "mean": 0.0816824926635461,
+   "median": 0.06861753743412523,
+   "n_tasks": 68
+  },
+  "external_temporal|reg_exact_xgb": {
+   "mean": 0.10765834575556744,
+   "median": 0.0910691821845577,
+   "n_tasks": 62
+  },
+  "locked_test|linear_interval": {
+   "mean": 0.07166058734742885,
+   "median": 0.06221333642050784,
+   "n_tasks": 68
+  },
+  "external_temporal|linear_interval": {
+   "mean": 0.09985866064850642,
+   "median": 0.0787409124818213,
+   "n_tasks": 62
+  },
+  "locked_test|aft_hier": {
+   "mean": 0.05873214561854284,
+   "median": 0.042711935599863526,
+   "n_tasks": 68
+  },
+  "external_temporal|aft_hier": {
+   "mean": 0.07713285504991749,
+   "median": 0.06994712481408301,
+   "n_tasks": 62
+  },
+  "locked_test|binary_harmonised_hier": {
+   "mean": 0.06000882884793432,
+   "median": 0.04695976755508144,
+   "n_tasks": 68
+  },
+  "external_temporal|binary_harmonised_hier": {
+   "mean": 0.07946836068973111,
+   "median": 0.06339269209043716,
+   "n_tasks": 62
+  },
+  "locked_test|majority": {
+   "mean": 0.24277862978346995,
+   "median": 0.22713265763016294,
+   "n_tasks": 68
+  },
+  "external_temporal|majority": {
+   "mean": 0.26841551503574734,
+   "median": 0.2456296708807036,
+   "n_tasks": 62
+  }
+ }
+}

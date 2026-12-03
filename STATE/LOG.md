@@ -107,3 +107,4 @@
 - 2026-12-03T10:54:48Z session 16: responses R38-R45 done; verifier F launched.
 - 2026-12-03T11:00:44Z verifier F applied (36 closed, 12 partial, 55 open).
 - 2026-12-03T11:03:54Z author mode verifier-F items: 25/32 straddling tasks (text, Fig 3A title, caption); 'every genus' -> five of six + Staph level; Table 8 F7 verdict 'simulation property'; Sec 2.4 truth labelling (which results are v2); Abstract VME labelled superseded; post hoc VME Holm p removed; Sec 3.2 decomposition scoped to shared-config models; nested tuning wording; -0.032 (A4) replaced by A7 -0.035; lab bootstrap Staph degeneracy + F4 pre-refit note. make paper OK, 20 tests, verify_state OK.
+- 2026-12-03T11:06:31Z R45-9/11: aft_hier_mono + Brier reported (scripts/r45_unreported.py, 1 logged access, D18); Sec 3.5/3.7/2.11. make paper OK.
