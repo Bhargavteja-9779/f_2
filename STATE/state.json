@@ -67,9 +67,12 @@
   "A7.W4",
   "A7.statistics",
   "J.12_manuscript_v7",
-  "E.6.6_gate_v7"
+  "E.6.6_gate_v7",
+  "A7.W2_nested_complete",
+  "A7.cefotaxime_diag",
+  "J.12_table8_A7"
  ],
- "next_action": "1) Responses R30-R37 (REVIEW/response_R3x.md) + REVIEW/author_claims_E.csv (fresh agents). 2) Fresh verifier E -> REVIEW/verifier_E.csv, apply statuses. 3) Fresh scorer -> gate v7 (benchmark_compare.py --version v7). 4) W2 nested sensitivity still running (scripts/a7_traincv.py --part nested; resumable; report completeness). 5) Review cycle 4 (R38-R45).",
+ "next_action": "Verifier E running on REVIEW/author_claims_E.csv -> REVIEW/verifier_E.csv; apply statuses to issues.csv; cite Table 8 in text, explain E. coli cefotaxime (results/a7/ecoli_cefotaxime_diag.json); rebuild kit; review cycle 4 (R38-R45)",
  "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
  "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
  "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
