@@ -122,3 +122,5 @@
 - Verifier F applied (36 closed, 12 partial, 55 open). Author-mode fixes committed (5403ae5c6, 9adb306de: D18 aft_hier_mono + Brier reported).
 - Network: env f_2 now allows ftp.ebi.ac.uk and www.ebi.ac.uk (for EBI AMR Portal / CABBAGE independent confirmation, R39-5), but the session's auto-mode safety check refused the download. HUMAN decision: allow EBI download (permission rule) or drop this candidate.
 - RUNNING: gate v8 fresh scorer -> benchmark/our_scores_v8_fresh.csv + justification. Then append row to our_scores.csv, `python3 scripts/benchmark_compare.py --version v8 --write`.
+- Gate v8: 41 FAIL (clarity 2). Clarity restructure v9 committed (d1e48cd8b): main text 8,426 words, abstract 248, history/details in manuscript/source/supplementary.md.
+- RUNNING: review cycle 5, R46-R53 (desk, novelty, stats, data, competitor, AE, rejector, integrity) as fresh agents -> REVIEW/review_R4x/R5x.md + issues_R4x/R5x.csv. If session dies: relaunch only those missing "## Recommendation". Then merge into issues.csv, responses, verifier G, gate v9.
