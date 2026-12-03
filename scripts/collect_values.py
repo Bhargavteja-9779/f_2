@@ -108,6 +108,7 @@ def conv4(o):
 if os.path.exists("results/a4/statistics_a4.json"): V["A4"] = conv4(json.load(open("results/a4/statistics_a4.json")))
 if os.path.exists("results/a4/s8_multiclass.json"): V["A4"]["S8"] = conv4(json.load(open("results/a4/s8_multiclass.json")))
 if os.path.exists("results/a7_summary.json"): V["A7"] = json.load(open("results/a7_summary.json"))
+if os.path.exists("results/cycle3_extras.json"): V["C3"] = conv4(json.load(open("results/cycle3_extras.json")))
 if os.path.exists("results/a5/statistics_a5.json"):
     V["A5"] = conv4(json.load(open("results/a5/statistics_a5.json")))
     _ts = pd.read_csv("results/a4/task_indeterminate_share.csv", index_col=0).iloc[:, 0]
