@@ -1,0 +1,16 @@
+id,claimed_status,location,evidence_file,note
+R30-1,open,"Title page; back matter (Data Availability, Author Contributions, Funding)",manuscript/build/matter.json; manuscript/AUTHOR_VERIFICATION_CHECKLIST.md,"Human authors required: author names, affiliations, CRediT, Funding, repository URL, Zenodo DOI still placeholders"
+R30-2,open,Sec 2.13; Acknowledgments; Generative AI Statement,manuscript/build/matter.json; manuscript/rendered/manuscript.md,"AI disclosed in 2.13 and Acknowledgments (de82003d6); model/version, end date and human-verification sentence still placeholders; no accountable human author"
+R30-3,fixed,Title; Abstract; Sec 1; Sec 3.4; Sec 4 para 3; Sec 5,results/a7/statistics_a7.json (W3; F.F7); scripts/a7_e9_sim.py,"Title now 'an exploratory re-analysis'; Abstract states post hoc/exploratory; determinant claim from non-circular W3 sim (collapse bias -2.44, interval +0.10, abs gain 1.46 CI 0.88-2.03, Holm p 0.010); T2 null stated"
+R30-4,limitation,Abstract; Sec 1; Sec 2.11; Sec 4 limitations,experiments/PREREGISTRATION.md,"No external registry; v7 states registration is in project repository, seven amendments within five days"
+R30-5,limitation,Abstract; Sec 2.11; Sec 4 limitations; Sec 5,results/test_access_log.csv,"No new independent dataset available; v7 states corrected re-analysis not untouched confirmation, locked test resembles internal validation; 2,838 accesses"
+R30-6,open,Sec 2.11; Sec 2.13; README.md; Supplementary Methods,README.md; experiments/PREREGISTRATION.md,"Manuscript says simulated review by same AI; README line 27 still says 'independent review'; protocol still cites R07, R22-2, Verifier D"
+R30-7,open,Sec 2.10; Sec 3.2-3.5; Table 4,results/a7/statistics_a7.json (F); tables/Table4_amendment_A3.md,Genus-level t-interval + Holm F1-F8 and sign-flip floor stated; but Table 4 still shows species-cluster 'supported' verdicts and text still quotes species-level sign-flip p
+R30-8,limitation,Sec 1; Sec 3.2; Sec 4 paras 1-3,manuscript/rendered/manuscript.md; results/a7/w1_discard_direction.csv,"Novelty judgement cannot be revised away; v7 cites Hammel 'not new', reports null likelihood result, positions determinant contribution after existing censored models"
+R30-9,open,Sec 2.11-2.12; Table 4,tables/Table4_amendment_A3.md,Bookkeeping labels remain (A7 added); A6 still before A5; Table 4 unchanged since v3
+R30-10,open,Sec 1 para 3; Sec 4 para 2,manuscript/references/references.md; manuscript/AUTHOR_VERIFICATION_CHECKLIST.md,"Shuaibu now 'non-peer-reviewed deposit', no longer frames Discussion; human reading of the record still unticked"
+R30-11,open,PDF page 1; figures; back matter,manuscript/build/build_docx.js; figures/,"No counts, no line numbers, figures RGBA, back-matter order unchanged"
+R30-12,open,Sec 2.1; References,manuscript/references/references.md,Versions in text only; no dataset entries in reference list; DOI pending human Zenodo deposit
+R30-13,open,Sec 2.3,manuscript/source/manuscript.md,'>=' and '<' coding still not described
+R30-14,open,Throughout,manuscript/source/manuscript.md; manuscript/build/build_docx.js,Binomials and gene symbols not italicised
+R30-15,open,Sec 3.4 para 3,manuscript/source/manuscript.md,T2 sign convention still not defined in text
