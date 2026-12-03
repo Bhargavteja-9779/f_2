@@ -16,13 +16,17 @@ Ellington, M., Ekelund, O., Aarestrup, F., Canton, R., Doumith, M., Giske, C., e
 
 Elseifi, N., Rogers, H., Ferraro, M., and Boucher, C. (2026). Bridging generalizability and reproducibility in machine learning-based antimicrobial resistance prediction. mSphere 11, e00647-26. doi: 10.1128/msphere.00647-26
 
-Feldgarden, M., Brover, V., Gonzalez-Escalona, N., Frye, J.G., Haendiges, J., Haft, D.H., et al. (2021). AMRFinderPlus and the Reference Gene Catalog facilitate examination of the genomic links among antimicrobial resistance, stress response, and virulence. Scientific Reports 11, 12728. doi: 10.1038/s41598-021-91456-0
-
 Feldgarden, M., Brover, V., Haft, D.H., Prasad, A.B., Slotta, D.J., Tolstoy, I., et al. (2019). Validating the AMRFinder Tool and Resistance Gene Database by Using Antimicrobial Resistance Genotype-Phenotype Correlations in a Collection of Isolates. Antimicrobial Agents and Chemotherapy 63, e00483-19. doi: 10.1128/AAC.00483-19
+
+Feldgarden, M., Brover, V., Gonzalez-Escalona, N., Frye, J.G., Haendiges, J., Haft, D.H., et al. (2021). AMRFinderPlus and the Reference Gene Catalog facilitate examination of the genomic links among antimicrobial resistance, stress response, and virulence. Scientific Reports 11, 12728. doi: 10.1038/s41598-021-91456-0
 
 Gerada, A., Zhong, Y., Harper, N., Velluva, A., Reza, N., Dubey, V., et al. (2026). Prediction of antimicrobial minimum inhibitory concentration from bacterial genomes using a scalable and interpretable machine learning approach. npj Antimicrobials and Resistance 4, 51. doi: 10.1038/s44259-026-00217-4
 
+Greene, W.H. (1981). On the Asymptotic Bias of the Ordinary Least Squares Estimator of the Tobit Model. Econometrica 49, 505. doi: 10.2307/1913323
+
 Hammel, J., Bhavnani, S., Ambrose, P., Forrest, A., Jones, R., and Piedmonte, M. (2003). Comparison of censored regression (CR) vs standard regression (SR) analyses for modeling relationships between minimum inhibitory concentrations (MIC) and patient‐ and institution‐specific variables. Clinical Pharmacology & Therapeutics 73. doi: 10.1016/s0009-9236(03)90441-3
+
+Helsel, D.R. (2006). Fabricating data: How substituting values for nondetects can ruin results, and what can be done about it. Chemosphere 65, 2434-2439. doi: 10.1016/j.chemosphere.2006.04.051
 
 Hicks, A.L., Wheeler, N., Sánchez-Busó, L., Rakeman, J.L., Harris, S.R., and Grad, Y.H. (2019). Evaluation of parameters affecting performance and reliability of machine learning-based antibiotic susceptibility testing from whole genome sequencing data. PLOS Computational Biology 15, e1007349. doi: 10.1371/journal.pcbi.1007349
 
@@ -62,17 +66,17 @@ Tamma, P.D., Harris, P.N.A., Mathers, A.J., Wenzler, E., and Humphries, R.M. (20
 
 Tamma, P.D., Harris, P.N.A., Mathers, A.J., Wenzler, E., and Humphries, R.M. (2023). Deconstructing the 2023 Clinical and Laboratory Standards Institute Revised Piperacillin-Tazobactam Breakpoints Against Pseudomonas aeruginosa. Clinical Infectious Diseases 76, 1868-1870. doi: 10.1093/cid/ciad012
 
+The CRyPTIC Consortium, Barilar, I., Battaglia, S., Borroni, E., Brandao, A.P., Brankin, A., et al. (2024). Quantitative measurement of antibiotic resistance in Mycobacterium tuberculosis reveals genetic determinants of resistance and susceptibility in a target gene approach. Nature Communications 15, 488. doi: 10.1038/s41467-023-44325-5
+
 The CRyPTIC Consortium (2022). Genome-wide association studies of global Mycobacterium tuberculosis resistance to 13 antimicrobials in 10,228 genomes identify new resistance mechanisms. PLOS Biology 20, e3001755. doi: 10.1371/journal.pbio.3001755
 
 The CRyPTIC consortium (2024). Quantitative drug susceptibility testing for Mycobacterium tuberculosis using unassembled sequencing data and machine learning. PLOS Computational Biology 20, e1012260. doi: 10.1371/journal.pcbi.1012260
 
-The CRyPTIC Consortium, Barilar, I., Battaglia, S., Borroni, E., Brandao, A.P., Brankin, A., et al. (2024). Quantitative measurement of antibiotic resistance in Mycobacterium tuberculosis reveals genetic determinants of resistance and susceptibility in a target gene approach. Nature Communications 15, 488. doi: 10.1038/s41467-023-44325-5
-
 Toussaint, J., Hellewell, J., Mäklin, T., Horsfield, S.T., and Lees, J.A. (2026). Bayesian bacterial GWAS model reveals threshold-dependent genetic changes in antimicrobial resistance phenotypes. bioRxiv. doi: 10.64898/2026.09.24.754083 [Preprint]
 
-van de Kassteele, J., van Santen-Verheuvel, M.G., Koedijk, F.D.H., van Dam, A.P., van der Sande, M.A.B., and de Neeling, A.J. (2012). New Statistical Technique for Analyzing MIC-Based Susceptibility Data. Antimicrobial Agents and Chemotherapy 56, 1557-1563. doi: 10.1128/AAC.05777-11
-
 Van, T.T., Minejima, E., Chiu, C.A., and Butler-Wu, S.M. (2019). Don't Get Wound Up: Revised Fluoroquinolone Breakpoints for Enterobacteriaceae and Pseudomonas aeruginosa. Journal of Clinical Microbiology 57, e02072-18. doi: 10.1128/jcm.02072-18
+
+van de Kassteele, J., van Santen-Verheuvel, M.G., Koedijk, F.D.H., van Dam, A.P., van der Sande, M.A.B., and de Neeling, A.J. (2012). New Statistical Technique for Analyzing MIC-Based Susceptibility Data. Antimicrobial Agents and Chemotherapy 56, 1557-1563. doi: 10.1128/AAC.05777-11
 
 VanOeffelen, M., Nguyen, M., Aytan-Aktug, D., Brettin, T., Dietrich, E.M., Kenyon, R.W., et al. (2021). A genomic data resource for predicting antimicrobial resistance from laboratory-derived antimicrobial susceptibility phenotypes. Briefings in Bioinformatics 22, bbab313. doi: 10.1093/bib/bbab313
 

@@ -98,7 +98,7 @@
   ],
   [
    "tables/Table8_amendment_A7.csv",
-   "Table 8. Amendment A7 registered family F1–F8 under the corrected categorical truth. Effect = mean of genus means of per-task paired differences; 95% CI from a t distribution over the 6 genera (5 df); sign-flip p over genera (smallest attainable 1/32) and Webb wild cluster bootstrap p are sensitivity analyses; Holm adjustment over F1–F8. Supported = Holm p < 0.05 and CI excludes 0; otherwise not established. F5 uses arms tuned for their own data handling; F7 uses the non-circular simulation W3 (training design only).",
+   "Table 8. Amendment A7 registered family F1–F8 under the corrected categorical truth. Effect = mean of genus means of per-task paired differences; 95% CI from a t distribution over the 6 genera (5 df); sign-flip p over genera (smallest attainable 1/32) and Webb wild cluster bootstrap p are sensitivity analyses; Holm adjustment over F1–F8. Supported = Holm p < 0.05 and CI excludes 0; otherwise not established. F5 uses arms tuned for their own data handling; F7 uses the non-circular simulation W3 (training design only); its p-values are computed over simulation replicates and describe the chosen simulation design (shift distribution and number of replicates), not an effect in any population, so its 'supported' verdict is kept as registered but is not evidence about real data. The verdicts depend on the test: after Holm adjustment, only F7 has p < 0.05 under the t-test, F1, F2 and F7 under the wild cluster bootstrap, and no contrast under the sign-flip test.",
    null
   ]
  ],

@@ -129,6 +129,15 @@ if os.path.exists("results/a7/main_v7.json"):    # R44-2: Tables 2, 3, 5-7 / Fig
     _M7 = json.load(open("results/a7/main_v7.json"))
     V["M7"] = {k: dict(conv7(v), w=v["wins"], l=v["losses"], truth=v["truth"], mp=v["mean_prop"], mc=v["mean_comp"]) for k, v in _M7["comparisons"].items()}
     V["M7ms"] = {ev: {m: {kk: vv for kk, vv in d.items() if vv is not None} for m, d in x.items()} for ev, x in _M7["method_summary"].items()}
+if os.path.exists("results/a7/r45_descriptives.json"):   # review cycle R39-R45 descriptives (scripts/a7_r45_descriptives.py; no refits)
+    V["R45"] = json.load(open("results/a7/r45_descriptives.json"))
+    _a3e2 = json.load(open("results/a3/statistics_a3.json"))["E2"]["bacc"]; _w2 = json.load(open("results/a7/statistics_a7.json"))["W2_sym"]["all_minus_exact_only|bacc"]
+    V["R45"]["pen"] = dict(shared_task_mean=_a3e2["all - exact_only"]["mean"], own_task_mean=_w2["mean_over_tasks"], size_component=_a3e2["all - size_matched"]["mean"],
+                           diff_task_mean=_a3e2["all - exact_only"]["mean"] - _w2["mean_over_tasks"])
+    import glob as _glob   # exact-only training folds of W2_sym/W1 (corrected truth) with < 10 records in the minority category (minority share x exact-only size)
+    _sy = pd.concat([pd.read_csv(f) for f in _glob.glob("results/a7/sym/*.csv")]); _sy = _sy[_sy.arm == "exact_only"][["task", "fold", "n_fit"]]
+    _q = pd.read_csv("results/a7/w1_discard_direction.csv").merge(_sy, on=["task", "fold"]); _q["nmin"] = _q.minority_exact * _q.n_fit; _tm = _q.groupby("task").nmin.min()
+    V["R45"]["w1small"] = dict(n_folds=int(len(_q)), n_folds_lt10=int((_q.nmin < 10).sum()), n_tasks=int(len(_tm)), n_tasks_lt10=int((_tm < 10).sum()))
 if os.path.exists("results/a7/a5/statistics_a5.json"): V["A7a5"] = conv4(json.load(open("results/a7/a5/statistics_a5.json")))
 if os.path.exists("results/a7/ecoli_cefotaxime_diag.json"): V["A7cef"] = json.load(open("results/a7/ecoli_cefotaxime_diag.json"))
 # ---- disclosures requested in review cycle 1 (platforms, per-species locked share, first A1 confirmation) ----
@@ -146,6 +155,6 @@ V["const"] = dict(a6_min_exact=200, a6_f25="25%", a6_f40="40%", py="3.13", xgb="
                   n_boot=10000, n_boot_task=2000, seed=20261130, n_configs=12, n_folds=5, n_seeds=10, min_count=5, cores=4, margin="0.02", qc_tol="0.15", min_train=500, min_test=100, min_minority="5%", fresh_train=200, fresh_test=50, vme_limit="1.5%", me_limit="3%",
                   thr="0.5", ci90="90%", margin_ea="0.05", e1_min_exact=200, e1_fracs="0.1, 0.25 or 0.4", f10="10%", f25="25%", f40="40%", sigmas="{0.25, 0.5, 1, 1.5, 2}", sig_lo="0.5", sig_hi="2",
                   e9_min_carriers=20, e9_boot=200, multisub_share="10%",
-                  a7_alpha="0.05", a7_shift_max=10, a7_sxt="1:19", a7_wcb="9,999", a7_ci="95%", a7_ex_s=8, a7_ex_r=32, a7_ex_gt=8, a7_nconf=4, a7_ninner=2, a7_minor="5%")  # A3 protocol constants (experiments/PREREGISTRATION.md, amendment A3)
+                  a7_alpha="0.05", a7_shift_max=10, a7_sxt="1:19", a7_wcb="9,999", a7_ci="95%", a7_ex_s=8, a7_ex_r=32, a7_ex_gt=8, a7_nconf=4, a7_ninner=2, a7_minor="5%", power="80%", n_family=8)  # A3 protocol constants (experiments/PREREGISTRATION.md, amendment A3)
 json.dump(V, open("results/manuscript_values.json", "w"), indent=1, default=lambda o: float(o) if isinstance(o, (np.floating, np.integer)) else str(o))
 print("keys:", list(V))
