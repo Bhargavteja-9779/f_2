@@ -119,3 +119,6 @@
 - Responses R38-R45 DONE (author_claims_F.csv: 16 fixed, 32 limitation, 55 open). EBI AMR Portal hosts unreachable from this environment (R39-5 blocked by network).
 - RUNNING: verifier F (fresh agent) -> REVIEW/verifier_F.csv (written incrementally). If session dies: relaunch from scratch.
 - Quick fixable items found by responders: 25 vs 32 straddling tasks (Sec 3.3, Fig 3A; results/a7/w4_s2.json says 25); -0.035 vs -0.032 same contrast (Sec 3.2/3.5); Figure 3 layout (R43-15/R44-16); Fig 1 graphic "held-out submitters"; Sec 2.4 "all results corrected truth" vs Table 4 E1 rows; aft_hier_mono accesses + Brier unreported (R45-9/11); LEAKAGE_AUDIT stale.
+- Verifier F applied (36 closed, 12 partial, 55 open). Author-mode fixes committed (5403ae5c6, 9adb306de: D18 aft_hier_mono + Brier reported).
+- Network: env f_2 now allows ftp.ebi.ac.uk and www.ebi.ac.uk (for EBI AMR Portal / CABBAGE independent confirmation, R39-5), but the session's auto-mode safety check refused the download. HUMAN decision: allow EBI download (permission rule) or drop this candidate.
+- RUNNING: gate v8 fresh scorer -> benchmark/our_scores_v8_fresh.csv + justification. Then append row to our_scores.csv, `python3 scripts/benchmark_compare.py --version v8 --write`.
