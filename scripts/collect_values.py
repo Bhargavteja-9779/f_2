@@ -59,6 +59,7 @@ V["overlap"] = ov
 log = pd.read_csv("results/test_access_log.csv")
 V["access"] = dict(n_lines=len(log), n_reasons=int(log.reason.nunique()), **{k: int(v) for k, v in log.reason.str.replace(r"\s*\(.*\)", "", regex=True).value_counts().items()})
 V["access"]["n_v1"] = int(log.reason.str.startswith("prereg-v1").sum())
+V["access"]["by_method"] = {"aft_hier_mono": int((log.method.astype(str) == "aft_hier_mono").sum())}
 T = pd.read_csv("results/task_level_v2.csv"); x = T[(T.taskset == "main") & (T.edition == "CLSI 2026") & (T.eval_set == "locked_test")].pivot(index="task", columns="method", values="bacc")
 V["hdr"] = dict(aft_q1=float(x.aft_xgb.quantile(.25)), aft_q3=float(x.aft_xgb.quantile(.75)), hier_q1=float(x.aft_hier.quantile(.25)), hier_q3=float(x.aft_hier.quantile(.75)),
                 n_aft_below_075=int((x.aft_xgb < 0.75).sum()), n_hier_below_075=int((x.aft_hier < 0.75).sum()))

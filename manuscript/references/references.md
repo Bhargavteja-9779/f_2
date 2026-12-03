@@ -38,6 +38,8 @@ Kim, J., Greenberg, D.E., Pifer, R., Jiang, S., Xiao, G., Shelburne, S.A., et al
 
 Kim, J.I., Maguire, F., Tsang, K.K., Gouliouris, T., Peacock, S.J., McAllister, T.A., et al. (2022). Machine Learning for Antimicrobial Resistance Prediction: Current Practice, Limitations, and Clinical Perspective. Clinical Microbiology Reviews 35, e00179-21. doi: 10.1128/cmr.00179-21
 
+Kulkarni, S.G., Green, A.G., Mann, B.C., Malatesta, S., Kulkarni-Goodwin, S., Cesare, N., et al. (2026). Convolutional neural networks quantify antibiotic resistance in Mycobacterium tuberculosis with diagnostic grade accuracy and predict treatment response. Nature Communications 17, 5667. doi: 10.1038/s41467-026-72225-x
+
 Lipworth, S., Chau, K., Oakley, S., Barrett, L., Crook, D., Peto, T., et al. (2025). Estimating the association of antimicrobial resistance genes with minimum inhibitory concentration in Escherichia coli: an observational study. The Lancet Microbe 6, 101183. doi: 10.1016/j.lanmic.2025.101183
 
 Mahfouz, N., Ferreira, I., Beisken, S., von Haeseler, A., and Posch, A.E. (2020). Large-scale assessment of antimicrobial resistance marker databases for genetic phenotype prediction: a systematic review. Journal of Antimicrobial Chemotherapy 75, 3099-3108. doi: 10.1093/jac/dkaa257
