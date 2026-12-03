@@ -14,3 +14,7 @@ Salmonella_enterica__gentamicin multiclass_xgb 123s
 Escherichia_coli__chloramphenicol multiclass_xgb 55s
 Salmonella_enterica__cefoxitin multiclass_xgb 94s
 Escherichia_coli__ceftazidime multiclass_xgb 25s
+Escherichia_coli__amikacin multiclass_xgb 88s
+Escherichia_coli__piperacillin-tazobactam multiclass_xgb 70s
+Escherichia_coli__cefazolin multiclass_xgb 66s
+Escherichia_coli__tobramycin multiclass_xgb 16s

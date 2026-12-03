@@ -1,0 +1,18 @@
+commit: d323d4bf2e647dcf9650b8b4aa27e6738d7185a9
+config_hash: e1761b39ae
+data: data/frozen/mic_long_v2.parquet
+drug: cefazolin
+method: multiclass_xgb
+mode: full
+params:
+  colsample: 0.8
+  eta: 0.03
+  max_depth: 6
+  min_child_weight: 1
+  n_estimators: 300
+  reg_lambda: 1
+  subsample: 0.7
+release: true
+seed: 9
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv
