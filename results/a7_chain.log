@@ -60,3 +60,175 @@ Staphylococcus_aureus__gentamicin 10 units
 python3 scripts/summarise_runs.py results/runs_v2 results/raw_results_v2.csv
 161080 rows -> results/raw_results_v2.csv
 python3 scripts/statistics_v2.py
+written results/statistics_v2.json
+python3 scripts/posthoc_v2.py
+PH1_locked_test aft_hier aft_xgb 53 0.0272 38 10 0.0001
+PH1_locked_test reg_exact_hier reg_exact_xgb 53 0.0344 43 8 0.0
+PH1_locked_test linear_interval_hier linear_interval 53 0.0307 43 6 0.0
+PH1_locked_test binary_harmonised_hier binary_harmonised 53 0.0256 38 10 0.0001
+PH2_locked_test_bacc aft_hier amrfinder_rule 53 0.0122 27 24 0.5645
+PH2_locked_test_bacc binary_harmonised_hier amrfinder_rule 53 -0.0049 29 20 0.7901
+PH2_locked_test_bacc logistic_hier amrfinder_rule 53 -0.0026 24 27 0.7901
+PH2_locked_test_bacc aft_xgb amrfinder_rule 53 -0.015 22 30 0.7536
+PH2_locked_test_vme aft_hier amrfinder_rule 53 0.0231 30 13 0.1669
+PH2_locked_test_vme binary_harmonised_hier amrfinder_rule 53 0.0399 27 13 0.1669
+PH2_locked_test_vme logistic_hier amrfinder_rule 53 0.0323 29 13 0.1669
+PH2_locked_test_vme aft_xgb amrfinder_rule 53 0.0519 38 10 0.0019
+PH1_external_temporal aft_hier aft_xgb 50 0.0397 32 11 0.0003
+PH1_external_temporal reg_exact_hier reg_exact_xgb 50 0.0286 31 10 0.0024
+PH1_external_temporal linear_interval_hier linear_interval 50 0.0207 28 15 0.0909
+PH1_external_temporal binary_harmonised_hier binary_harmonised 50 0.027 29 12 0.0195
+PH2_external_temporal_bacc aft_hier amrfinder_rule 50 0.0363 28 12 0.0175
+PH2_external_temporal_bacc binary_harmonised_hier amrfinder_rule 50 0.0193 29 9 0.0356
+PH2_external_temporal_bacc logistic_hier amrfinder_rule 50 0.0168 28 14 0.095
+PH2_external_temporal_bacc aft_xgb amrfinder_rule 50 -0.0034 25 20 0.4067
+PH2_external_temporal_vme aft_hier amrfinder_rule 50 0.0175 28 7 0.0366
+PH2_external_temporal_vme binary_harmonised_hier amrfinder_rule 50 0.033 24 7 0.0433
+PH2_external_temporal_vme logistic_hier amrfinder_rule 50 0.0336 24 9 0.0433
+PH2_external_temporal_vme aft_xgb amrfinder_rule 50 0.0524 32 8 0.0191
+python3 scripts/audit_rq1.py
+{
+ "n_records": 417895,
+ "n_isolates": 30444,
+ "n_species": 8,
+ "n_species_drug": 450,
+ "censored_share": 0.5796144964644229,
+ "censored_share_ci": [
+  0.57647,
+  0.58068525
+ ],
+ "left_censored_share": 0.3902200313475873,
+ "right_censored_share": 0.18939446511683558,
+ "median_left_limits_per_task_selected": 5.0,
+ "max_left_limits_per_task": 11,
+ "n_compared_calls": 254803,
+ "disagree_share": 0.027542846826764205,
+ "disagree_ci": [
+  0.026871740128648406,
+  0.028190405921437345
+ ],
+ "s_flip_share": 0.018512340906504242,
+ "s_flip_ci": [
+  0.01795897222560174,
+  0.019022637096109542
+ ],
+ "r_flip_share": 0.013296546743955135,
+ "r_flip_ci": [
+  0.012853066879118379,
+  0.013728350922084905
+ ],
+ "disagree_by_pair_top": [
+  {
+   "species": "Pseudomonas aeruginosa",
+   "drug": "polymyxin b",
+   "n": 140,
+   "disagree": 1.0,
+   "s_flip": 0.9928571428571429,
+   "r_flip": 0.007142857142857143
+  },
+  {
+   "species": "Pseudomonas aeruginosa",
+   "drug": "colistin",
+   "n": 152,
+   "disagree": 0.881578947368421,
+   "s_flip": 0.881578947368421,
+   "r_flip": 0.0
+  },
+  {
+   "species": "Escherichia coli",
+   "drug": "polymyxin b",
+   "n": 131,
+   "disagree": 0.7557251908396947,
+   "s_flip": 0.7557251908396947,
+   "r_flip": 0.007633587786259542
+  },
+  {
+   "species": "Campylobacter coli",
+   "drug": "ciprofloxacin",
+   "n": 1426,
+   "disagree": 0.514726507713885,
+   "s_flip": 0.514726507713885,
+   "r_flip": 0.0
+  },
+  {
+   "species": "Campylobacter jejuni",
+   "drug": "ciprofloxacin",
+   "n": 2993,
+   "disagree": 0.48245907116605413,
+   "s_flip": 0.48078850651520216,
+   "r_flip": 0.0020046775810223854
+  },
+  {
+   "species": "Klebsiella pneumoniae",
+   "drug": "polymyxin b",
+   "n": 350,
+   "disagree": 0.4228571428571429,
+   "s_flip": 0.42,
+   "r_flip": 0.008571428571428572
+  },
+  {
+   "species": "Klebsiella pneumoniae",
+   "drug": "amikacin",
+   "n": 686,
+   "disagree": 0.2653061224489796,
+   "s_flip": 0.1457725947521866,
+   "r_flip": 0.21137026239067055
+  },
+  {
+   "species": "Staphylococcus aureus",
+   "drug": "doxycycline",
+   "n": 128,
+   "disagree": 0.1953125,
+   "s_flip": 0.1640625,
+   "r_flip": 0.1953125
+  }
+ ],
+ "tasks_disagree_ge_10pct": 22,
+ "selected_tasks_median_censored": 0.7671957671957672,
+ "selected_tasks_median_indeterminate_clsi2026": 0.0006013229104028864,
+ "selected_tasks_median_clsi_vs_eucast_S_flip": 0.0
+}
+python3 scripts/mechanism_censoring.py
+{
+ "fresh16|aft_hier-reg_exact_hier": {
+  "n": 15,
+  "rho_ambiguous": -0.17694377038727674,
+  "p_ambiguous": 0.5281341561656636,
+  "rho_right": -0.16428571428571426,
+  "p_right": 0.5584973732486013,
+  "gain_high_amb": 0.01070619091778465,
+  "n_high": 6,
+  "gain_low_amb": -0.002078419280813093
+ },
+ "fresh16|aft_xgb-reg_exact_xgb": {
+  "n": 15,
+  "rho_ambiguous": 0.23792486583184255,
+  "p_ambiguous": 0.3931613495907116,
+  "rho_right": 0.19839150013118906,
+  "p_right": 0.4784470805501366,
+  "gain_high_amb": 0.056316660347854375,
+  "n_high": 6,
+  "gain_low_amb": 0.01178580902367226
+ },
+ "main53|aft_hier-reg_exact_hier": {
+  "n": 53,
+  "rho_ambiguous": 0.09368947713260002,
+  "p_ambiguous": 0.504596096673522,
+  "rho_right": 0.2853973897748041,
+  "p_right": 0.038313966635416544,
+  "gain_high_amb": 0.018873104646664796,
+  "n_high": 32,
+  "gain_low_amb": 0.0027242254554058435
+ },
+ "main53|aft_xgb-reg_exact_xgb": {
+  "n": 53,
+  "rho_ambiguous": 0.009439671013756507,
+  "p_ambiguous": 0.9465143481494334,
+  "rho_right": 0.2150893224894685,
+  "p_right": 0.12193545767548188,
+  "gain_high_amb": 0.027872440597018808,
+  "n_high": 32,
+  "gain_low_amb": 0.0069698197637697
+ }
+}
+for p in ci cost subgroups; do python3 scripts/extra_analyses.py --part $p; done
