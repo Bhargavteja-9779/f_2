@@ -112,3 +112,7 @@
   E. coli cefotaxime bAcc 0.5 explained (results/a7/ecoli_cefotaxime_diag.json, Section 3.8); README/limitations wording fixed.
 - Next: see state.json next_action (PARTIAL list from verifier_E.csv; S2 recompute under v7; then cycle 4 R38-R45).
 - No background jobs running. HUMAN BLOCKERS unchanged: authors, affiliations, CRediT, funding, repo URL/Zenodo DOI, AI model version, human verification sentence.
+
+## Session 16 (claude/gifted-turing-zoq6eh)
+- C.0: fast-forwarded to eloquent-edison (session 15; all branches ancestors). verify_state OK.
+- RUNNING: responses R38-R41 (-> author_claims_F_part1.csv) and R42-R45 (-> author_claims_F_part2.csv) by fresh agents. If session dies: relaunch only missing outputs.
