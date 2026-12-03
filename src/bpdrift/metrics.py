@@ -9,6 +9,7 @@ def essential_agreement(pred_step, a, b, exact_only=False):
     pred_step, a, b = map(np.asarray, (pred_step, a, b))
     ok = (pred_step >= a - 1) & (pred_step <= b + 1)
     mask = (a == b) if exact_only else np.ones_like(ok, bool)
+    mask = mask & ~(np.isnan(a.astype(float)) | np.isnan(b.astype(float)))   # A7/V1: QC-excluded readings
     return float(ok[mask].mean()) if mask.any() else float("nan"), int(mask.sum())
 
 def binary_metrics(y_true_ns, p_ns, thr=0.5):
