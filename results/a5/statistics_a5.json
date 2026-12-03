@@ -1,0 +1,63 @@
+{
+ "n_tasks_with_folds": 1,
+ "n_cells": 3,
+ "n_cells_included": 3,
+ "n_editions_scored": 32,
+ "seed": 20261203,
+ "n_boot": 10000,
+ "thresholds": {
+  "straddle": 0.05,
+  "determinate": 0.01
+ },
+ "H1_straddling": {
+  "n_tasks": 0,
+  "species_level": {
+   "n_species": 0
+  },
+  "text_verdict": null,
+  "registered_verdict": "not supported",
+  "n_cells": 0
+ },
+ "H2_determinate": {
+  "n_tasks": 1,
+  "species_level": {
+   "n_species": 1
+  },
+  "text_verdict": null,
+  "registered_verdict": "not shown equivalent",
+  "n_cells": 3
+ },
+ "descriptive_intermediate_1_to_5pct": {
+  "n_tasks": 0,
+  "mean": null
+ },
+ "H3_spearman": {
+  "rho": 0.5000000000000001,
+  "ci95": [
+   0.5000000000000001,
+   0.5000000000000001
+  ],
+  "n_cells": 3,
+  "n_tasks": 1,
+  "n_species": 1,
+  "registered_verdict": "supported (rho > 0)"
+ },
+ "descriptive": {
+  "n_task_standard": 99,
+  "share_any_edition_ge5pct": 0.09090909090909091,
+  "n_any_edition_ge5pct": 9,
+  "share_revised": 0.2727272727272727,
+  "by_standard": {
+   "CLSI": {
+    "n": 53,
+    "share_any_ge5": 0.09433962264150944,
+    "share_revised": 0.22641509433962265
+   },
+   "EUCAST": {
+    "n": 46,
+    "share_any_ge5": 0.08695652173913043,
+    "share_revised": 0.32608695652173914
+   }
+  }
+ }
+}
