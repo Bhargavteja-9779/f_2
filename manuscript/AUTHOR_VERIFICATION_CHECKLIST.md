@@ -26,7 +26,7 @@ This manuscript was produced by an autonomous AI research agent. Frontiers' poli
 - [ ] Review `REVIEW/similarity_report.md`; run your institution's plagiarism check on the final DOCX.
 
 ## D. Data and licences
-- [ ] Confirm NCBI data reuse terms and the AMR R package licence (GPL-2) for redistribution of derived tables; confirm the licence of the released code.
+- [ ] Confirm NCBI data reuse terms and the AMR R package licence (GPL-2) for redistribution of derived tables; choose and add a LICENSE file for the released code (none is present yet; R29-10).
 - [ ] Confirm the frozen data files' checksums (`data/SHA256SUMS`).
 
 ## E. Submission
