@@ -69,3 +69,9 @@
 - A benchmark-scorer subagent was once stopped by an API safeguard flag; keep agent prompts strictly computational.
 ## HUMAN BLOCKERS
 - None blocking the loop. Human placeholders (authors, affiliations, CRediT, funding, repo URL/Zenodo DOI, exact AI model version + verification sentence) — manuscript/AUTHOR_VERIFICATION_CHECKLIST.md.
+
+## Session 11 — stopped at user request (account limit), 2026-12-03
+- Done: responses R22–R29 + REVIEW/author_claims_D.csv; Abstract/Conclusion wording; amendment A5 registered (experiments/PREREGISTRATION.md, STATE/DECISIONS.md); scripts/a5_editions.py written and tested on 1 task (results/a5/cells.csv, results/a5/folds/Escherichia_coli__gentamicin.csv).
+- Interrupted: verifier D (fresh agent) was stopped before finishing; rerun it from scratch (discard any partial REVIEW/verifier_D.csv).
+- Prospective NCBI data: none exists since freeze (0 records); BV-BRC blocked by network policy — recorded in DECISIONS.
+- Next: see state.json next_action. No HUMAN BLOCKER beyond checklist items (authors, AI statement, LICENSE, repo URL/DOI).
