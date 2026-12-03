@@ -116,3 +116,6 @@
 ## Session 16 (claude/gifted-turing-zoq6eh)
 - C.0: fast-forwarded to eloquent-edison (session 15; all branches ancestors). verify_state OK.
 - RUNNING: responses R38-R41 (-> author_claims_F_part1.csv) and R42-R45 (-> author_claims_F_part2.csv) by fresh agents. If session dies: relaunch only missing outputs.
+- Responses R38-R45 DONE (author_claims_F.csv: 16 fixed, 32 limitation, 55 open). EBI AMR Portal hosts unreachable from this environment (R39-5 blocked by network).
+- RUNNING: verifier F (fresh agent) -> REVIEW/verifier_F.csv (written incrementally). If session dies: relaunch from scratch.
+- Quick fixable items found by responders: 25 vs 32 straddling tasks (Sec 3.3, Fig 3A; results/a7/w4_s2.json says 25); -0.035 vs -0.032 same contrast (Sec 3.2/3.5); Figure 3 layout (R43-15/R44-16); Fig 1 graphic "held-out submitters"; Sec 2.4 "all results corrected truth" vs Table 4 E1 rows; aft_hier_mono accesses + Brier unreported (R45-9/11); LEAKAGE_AUDIT stale.
