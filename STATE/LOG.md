@@ -119,3 +119,4 @@
 - 2026-12-03T13:55:47Z R47 (novelty) received: reject (1F/2M/4Mod/2Min): no verified novel contribution; Shuaibu 2026 and Lipworth 2025 are prior art for both claimed gaps; CABBAGE (Dickens 2025) uncited.
 - 2026-12-03T13:56:59Z R52 (rejector) received: reject (1F/6M/8Mod/6Min): no real-data contrast establishable; independent subset confounded (EUCAST/Vitek/country/DB version); F6 vs abstract; RQ2 rule formally met; labboot F4 CI excludes 0 unreported; v2 safety metrics.
 - 2026-12-03T13:57:31Z R53 (integrity) received: reject (2F/4M/6Mod/5Min): F6 selective reporting (abstract claim kept after registered test failed); no accountable human; A4/A6 registration timing unprovable; v2-truth headline numbers unlabelled; access log lower bound/inconsistent.
+- 2026-12-03T13:57:55Z R49 (data) reject (1F/5M/6Mod/4Min) and R50 (competitor) reject (1F/6M/7Mod/2Min) received. Cycle 5 complete: all 8 reject; issues merged.
