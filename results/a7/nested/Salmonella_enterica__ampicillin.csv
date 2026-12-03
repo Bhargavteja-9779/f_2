@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,chosen,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,0,interval,3217,0,0.9805354389062355,0.0068142135701245625,0.8916636063165626,0.05223880597014925,268,2723
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,0,collapse,3217,0,0.9827260194100691,0.08827574151689702,0.9665809768637532,0.9291044776119403,268,2723
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,0,exact_only,357,0,0.5,0.20298469546570663,0.6345941975762027,0.9888059701492538,268,2723
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,1,interval,3748,0,0.9713094715727449,0.010756001882414792,0.8795620437956204,0.021834061135371178,229,2192
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,1,collapse,3748,0,0.9729706011408512,0.07295826136331725,0.9721715328467153,0.9432314410480349,229,2192
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,1,exact_only,396,0,0.5,0.14523058353195206,0.7203467153284672,0.9912663755458515,229,2192
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,2,interval,5331,0,0.9787234042553192,0.005288785338723664,0.9573070607553367,0.0,22,609
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,2,collapse,5331,0,0.9787234042553192,0.08329216750615716,0.986863711001642,0.9090909090909091,22,609
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,2,exact_only,603,0,0.5,0.02701473981329441,0.8341543513957307,0.9545454545454546,22,609
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,3,interval,5732,0,1.0,0.008347283547197368,0.6442307692307693,0.013333333333333334,75,208
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,3,collapse,5732,1,1.0,0.08023872506324686,0.9759615384615384,0.9466666666666667,75,208
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,3,exact_only,550,0,0.5,0.051709399183912666,0.8076923076923077,0.9733333333333334,75,208
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,4,interval,5732,0,0.9543440570217685,0.021955686460133943,0.8365384615384616,0.12903225806451613,31,208
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,4,collapse,5732,1,0.9543440570217685,0.055593293873586566,0.9615384615384616,1.0,31,208
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,4,exact_only,594,1,0.5,0.09459282815235842,0.8317307692307693,1.0,31,208

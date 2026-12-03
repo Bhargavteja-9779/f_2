@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__imipenem binary_harmonised_hier seed=6 seconds=0.5 tuning_seconds=10.0

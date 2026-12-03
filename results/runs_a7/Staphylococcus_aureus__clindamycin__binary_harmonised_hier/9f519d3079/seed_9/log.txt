@@ -1,0 +1,1 @@
+Staphylococcus_aureus__clindamycin binary_harmonised_hier seed=9 seconds=0.5 tuning_seconds=6.5

@@ -1,0 +1,1 @@
+Staphylococcus_aureus__gentamicin binary_harmonised_hier seed=9 seconds=0.4 tuning_seconds=5.9

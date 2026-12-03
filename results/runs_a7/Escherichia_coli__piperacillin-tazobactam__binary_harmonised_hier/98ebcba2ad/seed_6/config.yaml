@@ -1,0 +1,18 @@
+commit: 5fa1699414dfca3e28e8146b6173ac03780ffb39
+config_hash: 98ebcba2ad
+data: data/frozen/mic_long_v2.parquet
+drug: piperacillin-tazobactam
+method: binary_harmonised_hier
+mode: full
+params:
+  colsample: 0.8
+  eta: 0.03
+  max_depth: 3
+  min_child_weight: 3
+  n_estimators: 600
+  reg_lambda: 0.1
+  subsample: 0.9
+release: true
+seed: 6
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv

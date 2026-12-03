@@ -16,9 +16,9 @@ Ellington, M., Ekelund, O., Aarestrup, F., Canton, R., Doumith, M., Giske, C., e
 
 Elseifi, N., Rogers, H., Ferraro, M., and Boucher, C. (2026). Bridging generalizability and reproducibility in machine learning-based antimicrobial resistance prediction. mSphere 11, e00647-26. doi: 10.1128/msphere.00647-26
 
-Feldgarden, M., Brover, V., Haft, D.H., Prasad, A.B., Slotta, D.J., Tolstoy, I., et al. (2019). Validating the AMRFinder Tool and Resistance Gene Database by Using Antimicrobial Resistance Genotype-Phenotype Correlations in a Collection of Isolates. Antimicrobial Agents and Chemotherapy 63, e00483-19. doi: 10.1128/AAC.00483-19
-
 Feldgarden, M., Brover, V., Gonzalez-Escalona, N., Frye, J.G., Haendiges, J., Haft, D.H., et al. (2021). AMRFinderPlus and the Reference Gene Catalog facilitate examination of the genomic links among antimicrobial resistance, stress response, and virulence. Scientific Reports 11, 12728. doi: 10.1038/s41598-021-91456-0
+
+Feldgarden, M., Brover, V., Haft, D.H., Prasad, A.B., Slotta, D.J., Tolstoy, I., et al. (2019). Validating the AMRFinder Tool and Resistance Gene Database by Using Antimicrobial Resistance Genotype-Phenotype Correlations in a Collection of Isolates. Antimicrobial Agents and Chemotherapy 63, e00483-19. doi: 10.1128/AAC.00483-19
 
 Gerada, A., Zhong, Y., Harper, N., Velluva, A., Reza, N., Dubey, V., et al. (2026). Prediction of antimicrobial minimum inhibitory concentration from bacterial genomes using a scalable and interpretable machine learning approach. npj Antimicrobials and Resistance 4, 51. doi: 10.1038/s44259-026-00217-4
 
@@ -37,6 +37,8 @@ Kahlmeter, G., and Turnidge, J. (2023). Wild-type distributions of minimum inhib
 Kim, J., Greenberg, D.E., Pifer, R., Jiang, S., Xiao, G., Shelburne, S.A., et al. (2020). VAMPr: VAriant Mapping and Prediction of antibiotic resistance via explainable features and machine learning. PLOS Computational Biology 16, e1007511. doi: 10.1371/journal.pcbi.1007511
 
 Kim, J.I., Maguire, F., Tsang, K.K., Gouliouris, T., Peacock, S.J., McAllister, T.A., et al. (2022). Machine Learning for Antimicrobial Resistance Prediction: Current Practice, Limitations, and Clinical Perspective. Clinical Microbiology Reviews 35, e00179-21. doi: 10.1128/cmr.00179-21
+
+Kulkarni, S.G., Green, A.G., Mann, B.C., Malatesta, S., Kulkarni-Goodwin, S., Cesare, N., et al. (2026). Convolutional neural networks quantify antibiotic resistance in Mycobacterium tuberculosis with diagnostic grade accuracy and predict treatment response. Nature Communications 17, 5667. doi: 10.1038/s41467-026-72225-x
 
 Lipworth, S., Chau, K., Oakley, S., Barrett, L., Crook, D., Peto, T., et al. (2025). Estimating the association of antimicrobial resistance genes with minimum inhibitory concentration in Escherichia coli: an observational study. The Lancet Microbe 6, 101183. doi: 10.1016/j.lanmic.2025.101183
 
