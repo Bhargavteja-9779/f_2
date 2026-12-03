@@ -1,0 +1,56 @@
+id,claimed_status,location,evidence_file,note
+R14-1,open,Sec 2.11 (fixed); Supplementary Methods; Generative AI statement; PDF metadata (not fixed),manuscript/rendered/manuscript.md; manuscript/Supplementary_Material.pdf; manuscript/build/matter.json; pdfinfo of manuscript/Final_Manuscript.pdf,Partly addressed.
+R14-2,open,Abstract; Sec 2.5; Sec 2.11; Sec 4; Sec 5,manuscript/rendered/manuscript.md; results/test_access_log.csv,Partly addressed.
+R14-3,open,"Title; Sec 3.3; Table 4 (E1, E5); Abstract (not changed on this point)","results/A3_DECISION.md; results/a3/statistics_a3.json (E1, E5); tables/Table3_censoring.md",Partly addressed.
+R14-4,open,Abstract; Sec 3.5; Sec 3.6; Table 4 (E4); Table S6,tables/Table4_amendment_A3.md; tables/TableS6_posthoc.md; tables/Table6_portability.md,"The portability claim was removed: the Abstract now says ""re-reading MIC predictions under new breakpoints did not outperform keeping classifiers per edition"", with no non-inferiority claim."
+R14-5,open,Abstract; Sec 2.6; Sec 3.7; Sec 4 para 5; Sec 5; Table 7,tables/Table7_hierarchical.md; results/statistics_v2.json,Mostly addressed.
+R14-6,open,Abstract; Sec 3.3; Sec 4 recommendations; Tables 2–4,results/a3/statistics_a3.json (rescore E3_ea_exact); tables/Table2_methods.md; tables/Table3_censoring.md,Partly addressed.
+R14-7,open,"Sec 2.10; Sec 3.5; Table 5; PREREGISTRATION.md D10, A3",experiments/PREREGISTRATION.md; tables/Table5_comparators.md,Partly addressed.
+R14-8,limitation,Sec 2.12 (E7); Sec 3.8; Sec 4 limitations,results/a3/statistics_a3.json (rescore E7_*); results/a3/rescore_subsets.json; tables/Table4_amendment_A3.md,Partly addressed.
+R14-9,open,Sec 2.7; Sec 2.11; Supplementary Table S3,src/bpdrift/rules.py; tables/TableS3_v1_to_v2.md,Not addressed beyond disclosure.
+R14-10,open,Abstract; Sec 1 paras 3 and 5; Sec 3.2; Sec 4 para 2,manuscript/references/references.md; manuscript/AUTHOR_VERIFICATION_CHECKLIST.md; scripts/a3_statistics.py; results/a3/statistics_a3.json (E2),Partly addressed.
+R14-11,open,Title page; Data Availability; Author Contributions; Funding; Generative AI statement,manuscript/build/matter.json; manuscript/AUTHOR_VERIFICATION_CHECKLIST.md,Not addressed; only the human authors can complete these.
+R14-12,fixed,Sec 1; Sec 2.10; Sec 3.2–3.8; Final_Manuscript.pdf,manuscript/rendered/manuscript.md; manuscript/Final_Manuscript.pdf,"Figure 1 is cited in Sec 1 (""a protocol-registered benchmark (Figure 1)""); Supplementary Table S2 in Sec 2.10 (""Per-task results are in Supplementary Table S2"") and S4 in Sec 3.2 (""per-species results are in Supplementary Table S4"")."
+R14-13,open,Title page; References; back matter; Table 1; Supplementary Table S2,manuscript/build/matter.json; manuscript/references/references.md; tables/TableS2_per_task_bacc_locked_test.md,Not addressed.
+R14-14,open,Title; Sec 1 last paragraph; Sec 3.8 para 1; Supplement,manuscript/rendered/manuscript.md,Partly addressed.
+R15-1,open,Title; Abstract; Sec 1 para 3; Sec 3.2; Sec 4; Sec 5,manuscript/references/references.md; scripts/a3_statistics.py; results/a3/statistics_a3.json (E2),Partly addressed.
+R15-2,open,Abstract; Sec 2.12 (E2); Sec 3.2 para 2; Table 4 (E2 rows); Sec 4 para 1; Sec 5,results/a3/statistics_a3.json (E2); results/a3/e2_task_level.csv; scripts/a3_statistics.py; tables/Table4_amendment_A3.md,"The requested controls were run on training data (amendment A3, E2; 52 tasks, 7 species)."
+R15-3,open,Sec 2.9; Sec 4 paras 2 and 7,manuscript/rendered/manuscript.md; manuscript/references/references.md,Partly addressed.
+R15-4,open,Sec 1 paras 2 and 5; Sec 4 paras 4–5,manuscript/references/references.md,Partly addressed.
+R15-5,open,Sec 2.6; Sec 3.7; Sec 4 para 5; Table 5 (ablation rows); Table 7,src/bpdrift/hierfeat.py; tables/Table5_comparators.md; tables/Table7_hierarchical.md,Partly addressed.
+R15-6,open,Abstract; Sec 1 para 3; Sec 4 para 2,manuscript/references/verification.csv; manuscript/AUTHOR_VERIFICATION_CHECKLIST.md,Partly addressed.
+R15-7,limitation,"Sec 3.3 paras 2–3; Sec 4 para 2; Table 4 (E1, E5)","results/a3/statistics_a3.json (E1, E5); results/A3_DECISION.md","Partly addressed, and the remaining part is stated as untested."
+R15-8,limitation,Title; Sec 2.5; Sec 3.3; Sec 4 limitations,tables/Table3_censoring.md; data/splits/isolate_splits.csv,Acknowledged as a limitation.
+R15-9,open,Sec 3.1; Sec 3.6; Sec 4 para 4,tables/Table6_portability.md; tables/Table4_amendment_A3.md (E6),Partly addressed.
+R15-10,open,Sec 1 para 3; Sec 2.12 (E1),manuscript/references/references.md; results/A3_DECISION.md,Partly addressed.
+R15-11,open,Data Availability; Generative AI statement; Author Contributions; Funding,manuscript/build/matter.json,Not addressed; these must be completed by the human authors.
+R15-12,open,Sec 2.11; Sec 3.7,"experiments/PREREGISTRATION.md (A2, Runs)",Not addressed.
+R16-1,open,Sec 2.10; Sec 3.3; Sec 3.5; Sec 3.7; Sec 4; Abstract,experiments/PREREGISTRATION.md (A3); scripts/a3_statistics.py; results/a3/statistics_a3.json; tables/Table3_censoring.md; tables/TableS6_posthoc.md,Partly addressed.
+R16-2,open,Sec 3.3 para 4; Sec 3.6; PREREGISTRATION.md Sec 10,tables/Table3_censoring.md; experiments/PREREGISTRATION.md,Partly addressed.
+R16-3,open,Abstract; Sec 3.7 heading; Sec 4 para 5; Sec 5,manuscript/rendered/manuscript.md; tables/TableS6_posthoc.md; tables/Table5_comparators.md,Partly addressed.
+R16-4,open,Abstract; Sec 3.3 para 1; Sec 4 para 1; Sec 5,"tables/Table3_censoring.md; results/a3/statistics_a3.json (rescore E7_all_bacc, ci90)",Partly addressed.
+R16-5,open,Sec 3.7 para 2; Table 7,tables/Table7_hierarchical.md; results/statistics_v2.json (A1_fresh_*),Partly addressed.
+R16-6,open,"Tables 3, 5 and 7; Sec 2.12; Sec 3.7",tables/Table7_hierarchical.md; tables/Table3_censoring.md; tables/Table5_comparators.md,Not addressed in the tables.
+R16-7,open,Sec 2.5; Sec 2.10; Sec 3.5; Table 2,tables/Table2_methods.md,Not addressed.
+R16-8,limitation,"Sec 2.9; Sec 3.3 paras 2–3; Table 4 (E1, E5)","results/a3/statistics_a3.json (E1, E5); results/a3/e5_task_level.csv",Partly addressed; the rest is stated.
+R16-9,fixed,Abstract; Sec 3.5 para 2; Table 4 (E4),results/a3/statistics_a3.json (rescore E4_vme_std_*); tables/Table2_methods.md,The Abstract claim was removed.
+R16-10,open,Sec 3.3 para 1; Supplementary Table S5,tables/TableS5_mechanism_exploratory.md,Partly addressed.
+R16-11,fixed,Abstract; Sec 2.6; Sec 2.10; Sec 2.11; Sec 3.7; Sec 4 para 5,"manuscript/rendered/manuscript.md; experiments/PREREGISTRATION.md (A1, A3)",The post hoc effect is no longer in the Abstract or Conclusion.
+R16-12,open,Abstract; Sec 2.10; Sec 3.5 para 1; Sec 3.6; Table 6,results/statistics_v2.json (NI_*); tables/Table5_comparators.md; tables/Table6_portability.md,Partly addressed.
+R16-13,open,"Sec 2.11; Sec 3.7; PREREGISTRATION.md Sec 9, A1, D5",experiments/PREREGISTRATION.md,Not addressed.
+R16-14,limitation,Sec 3.1; PREREGISTRATION.md D9,scripts/audit_rq1.py; results/audit_rq1.json,"A caveat was added in the text, but the interval was not recomputed."
+R16-15,open,"Abstract; Tables 3, 5–7, S6","tables/Table3_censoring.md; experiments/PREREGISTRATION.md (A3, D10)",Not addressed.
+R16-16,open,Sec 3.8 para 2,results/subgroup_human_v2.csv,Not addressed.
+R16-17,open,Supplementary Table S2; Table 2,tables/TableS2_per_task_bacc_locked_test.md; tables/Table2_methods.md,Not addressed.
+R17-1,open,Abstract; Sec 2.12 (E2); Sec 3.2 para 2; Sec 4 para 1; Sec 5; Table 4 (E2 rows),"results/a3/statistics_a3.json (E2); results/a3/e2_task_level.csv; scripts/a3_statistics.py; experiments/PREREGISTRATION.md (A3, E2 definition)","The requested control was registered and run (amendment A3, E2; training-set CV, 52 tasks, 7 species; Sec 2.12, Table 4)."
+R17-2,fixed,Sec 2.12 (E7); Sec 3.8 para 3; Table 4 (E7 rows),results/a3/rescore_subsets.json; results/a3/statistics_a3.json (rescore E7_no_twins_*); tables/Table4_amendment_A3.md; data/LEAKAGE_AUDIT.md,"A submitter-agnostic twin check and re-scoring were added (amendment A3, E7; stored predictions, no refit)."
+R17-3,limitation,Title; Sec 1 last paragraph; Sec 2.12 (E7); Sec 3.8; Sec 4 limitations,results/a3/rescore_subsets.json; tables/Table4_amendment_A3.md; data/splits/isolate_splits.csv,"Acknowledged as a limitation, with one sensitivity analysis."
+R17-4,limitation,Sec 2.10; Sec 3.3; Sec 3.7; Sec 4 limitations; Supplementary Table S4,tables/TableS4_per_species.md; tables/Table1_data.md,Partly addressed.
+R17-5,open,Sec 2.2; Sec 2.5,data/splits/task_selection.csv; experiments/PREREGISTRATION.md (no deviation entry),Not addressed.
+R17-6,limitation,Sec 2.5; Sec 3.3; Sec 4 limitations,tables/Table4_amendment_A3.md (E3 rows); tables/Table3_censoring.md,"Acknowledged as a limitation in Sec 4: ""The external set is defined by submission date, and most of its isolates were collected earlier, so it combines new laboratories, countries and AMRFinderPlus versions rather than isolating temporal change; the catalogue version used for features and the rule post-dates it."" Not done: stratification of the external results by host and country, flagging or excluding external tasks with fewer than 10 minority isolates, and quantifying the host and country shift in Results."
+R17-7,open,Sec 2.2; Sec 2.4,src/bpdrift/interpret.py; manuscript/rendered/manuscript.md,Not addressed.
+R17-8,open,Sec 2.7; Sec 2.12 (E1); Sec 3.3,results/A3_DECISION.md; results/a3/statistics_a3.json (E1 contrasts); results/a3/e1_contrasts.csv,"Partly addressed in results, not in the manuscript."
+R17-9,open,Sec 3.3; Sec 4 para 2; Table 3,results/task_level_v2.csv; tables/Table3_censoring.md,Not addressed.
+R17-10,limitation,Sec 4 limitations,manuscript/rendered/manuscript.md,"Stated as a limitation in Sec 4: ""the catalogue version used for features and the rule post-dates it"", ""The genotype is the AMRFinderPlus call, whose catalogue has been curated against surveillance phenotypes that overlap our test data, and all determinant-based methods inherit its gaps"", and ""Finally, these are retrospective, in silico results."" The manuscript does not say explicitly that prospective performance is likely lower than these estimates."
+R17-11,open,Sec 2.4; Sec 2.5; Supplementary Table S2,tables/TableS2_per_task_bacc_locked_test.md,Not addressed.
+R17-12,open,Sec 3.8 para 2; Sec 4,results/subgroup_human_v2.csv,Not addressed beyond the existing subgroup sentence.
