@@ -112,3 +112,4 @@
 - 2026-12-03T11:18:02Z gate v8 fresh: 41 (v7 45; clarity 2, interpretability 3, novelty 3) FAIL; stall_counter+1. Next: clarity restructure, A8 independent confirmation (needs EBI permission).
 - 2026-12-03T11:29:15Z clarity restructure (manuscript v9): main text 13,563 -> 8,426 words, abstract 248; history/amendments/accesses/detailed results moved verbatim to manuscript/source/supplementary.md (S1-S4); Fig 3 titles fixed; kit includes supplementary.md. make paper OK, 20 tests, verify_state OK.
 - 2026-12-03T11:30:11Z review cycle 5 (R46-R53) launched on rebuilt kit (v9).
+- 2026-12-03T13:47:30Z session 17: C.0 fast-forward to gifted-turing (session 16); cycle 5 R46-R53 relaunched.

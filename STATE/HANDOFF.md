@@ -124,3 +124,8 @@
 - RUNNING: gate v8 fresh scorer -> benchmark/our_scores_v8_fresh.csv + justification. Then append row to our_scores.csv, `python3 scripts/benchmark_compare.py --version v8 --write`.
 - Gate v8: 41 FAIL (clarity 2). Clarity restructure v9 committed (d1e48cd8b): main text 8,426 words, abstract 248, history/details in manuscript/source/supplementary.md.
 - RUNNING: review cycle 5, R46-R53 (desk, novelty, stats, data, competitor, AE, rejector, integrity) as fresh agents -> REVIEW/review_R4x/R5x.md + issues_R4x/R5x.csv. If session dies: relaunch only those missing "## Recommendation". Then merge into issues.csv, responses, verifier G, gate v9.
+
+## Session 17 (claude/brave-planck-bqxtkw)
+- C.0: fast-forwarded to claude/gifted-turing-zoq6eh (session 16, most advanced; contains all other active lines except the stale session-12 dreamy-albattani branch). verify_state OK.
+- Cycle 5 reviews had not been written in session 16; kit rebuilt (header v9) and R46-R53 relaunched as fresh agents.
+- RUNNING: R46-R53 -> REVIEW/review_R46..R53.md + issues_R46..R53.csv. If session dies: relaunch only those missing "## Recommendation". Then merge into issues.csv, responses, verifier G, gate v9.
