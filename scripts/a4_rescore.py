@@ -56,7 +56,7 @@ def main():
     c = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
     import datetime
     with open("results/test_access_log.csv", "a") as f:
-        f.write(f"{datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')},{c},all_main_tasks,{'+'.join(METHODS)},locked_test+external_temporal,\"A4 re-scoring (stored predictions, no refit)\"\n")
+        f.write(f"{datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')},{c},all_main_tasks,{'+'.join(METHODS)},locked_test+external_temporal,\"A7 label correction: A4 re-scoring (stored predictions, no refit)\"\n")
     ts = pd.read_csv("data/splits/task_selection.csv").query("selected"); rows = []
     dd = d.merge(sp[["biosample", "split"]], on="biosample")
     from bpdrift.interpret import categorise
@@ -74,7 +74,7 @@ def main():
                     Pe = P0[P0.set == evset].reset_index(drop=True)
                     ck = (evset, tuple(Pe.biosample))
                     if ck not in cache:                      # labels depend only on the evaluation rows, not on the method/seed
-                        c = np.array([categorise(l, h, bp["S"], bp["R"], "CLSI") for l, h in zip(Pe.lo, Pe.hi)])
+                        c = np.array([categorise(l, h, bp["S"], bp["S"], "EUCAST") for l, h in zip(Pe.lo, Pe.hi)])  # A7
                         y = np.where(c == "S", 0.0, np.where(np.isin(c, ["I", "R"]), 1.0, np.nan))
                         st = np.array([step_interval(l, h) for l, h in zip(Pe.lo, Pe.hi)]).reshape(-1, 2)
                         masks = {"all": np.ones(len(Pe), bool), "bmd_only": bmd_mask(Pe, dtask)}
