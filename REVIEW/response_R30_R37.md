@@ -32,7 +32,7 @@ Claimed fix commit: cffd59d08 plus the following cycle-3 commit. Statuses are th
 - **R32-7** (MODERATE, limitation): Configuration-choice sensitivity (S4) reported in 3.3; seed variance only covers refits.
 - **R32-8** (MODERATE, limitation): Unweighted task means are the registered unit; unequal precision acknowledged in limitations.
 - **R32-9** (MODERATE, limitation): Margins fixed in A3 before amendment runs; no power planning, acknowledged.
-- **R32-10** (MODERATE, open): Access-log units: 2.11 to state that re-scoring rows cover many task-method pairs (pending).
+- **R32-10** (MODERATE, fixed): 2.11 states that a log row is a task-method pair except A3/A4 re-scoring rows that cover all tasks.
 - **R32-11** (MINOR, fixed): E1-H1 verdict and opposite-direction rhos reported in 3.3 and Discussion.
 - **R32-12** (MINOR, open): Leakage interaction contrast not yet computed.
 - **R32-13** (MINOR, limitation): Record-level CI kept with Deviation D9 caveat.
@@ -45,7 +45,7 @@ Claimed fix commit: cffd59d08 plus the following cycle-3 commit. Statuses are th
 - **R33-5** (MAJOR, fixed): Limitations and Supplementary Table S11 report AMRFinderPlus database version by species and split.
 - **R33-6** (MODERATE, open): Left-censoring contribution to the decomposition not yet separated.
 - **R33-7** (MODERATE, open): Panel-limit shift between splits not yet reported in the text.
-- **R33-8** (MINOR, open): Combination-agent parsing note pending in 2.3.
+- **R33-8** (MINOR, fixed): 2.2 states that combination agents use the first reported component (trimethoprim for TMP-SMX) (4e38e95fc).
 - **R33-9** (MODERATE, limitation): Human breakpoints on non-human isolates acknowledged in limitations; host-restricted sensitivity reported in 3.8.
 - **R33-10** (MODERATE, fixed): Test-informed elements labelled in Abstract (rule revision), Intro (exploratory amendments) and 3.7.
 - **R33-11** (MINOR, open): Per-task count table not in main text (Table 1 has species-level counts).
@@ -76,7 +76,7 @@ Claimed fix commit: cffd59d08 plus the following cycle-3 commit. Statuses are th
 - **R35-16** (MINOR, limitation): Acceptance limits reported as point counts; stated as descriptive.
 - **R35-17** (MINOR, open): Figure 3A CIs/counts pending.
 - **R35-18** (MINOR, fixed): Learning curve (D5) and matched-ME VME (D11) disclosed in 3.5/3.8.
-- **R35-19** (MINOR, open): Independent-subset denominator wording pending.
+- **R35-19** (MINOR, fixed): 3.5 gives independent counts per set: 1,044 of 7,926 locked-test and 2,290 of 3,135 external isolates (results/cycle3_extras.json independent_by_set) (4e38e95fc).
 - **R36-1** (FATAL, author): See R30-1/R30-2 (HUMAN, at end).
 - **R36-2** (MAJOR, fixed): Registered discard finding leads; exploratory status of title-adjacent claims stated.
 - **R36-3** (MAJOR, fixed): One reporting rule (D16, Table S10).
@@ -87,17 +87,17 @@ Claimed fix commit: cffd59d08 plus the following cycle-3 commit. Statuses are th
 - **R36-8** (MAJOR, fixed): Determinant recommendation hedged; T2 null and unidentified estimates stated.
 - **R36-9** (MODERATE, fixed): Salmonella gentamicin/cefoxitin exclusion sensitivity reported (3.2, limitations): loss unchanged.
 - **R36-10** (MODERATE, limitation): Comparator set is registered; no alternative indeterminate-label rule was registered.
-- **R36-11** (MINOR, open): Off-series QC description pending correction.
+- **R36-11** (MINOR, fixed): 2.2 now says the QC also removed gradient-strip half-dilution readings and reversed combination values (4e38e95fc).
 - **R36-12** (MINOR, fixed): See R33-5 (Table S11).
-- **R36-13** (MINOR, open): Breakpoint lookup order description pending.
+- **R36-13** (MINOR, fixed): 2.4 now states that site preference precedes organism rank in the breakpoint lookup (src/bpdrift/breakpoints.py L76-88) (4e38e95fc).
 - **R36-14** (MINOR, open): See R32-14.
 - **R36-15** (MINOR, open): See R35-17.
 - **R36-16** (MODERATE, open): See R30-9.
 - **R37-1** (FATAL, author): See R30-1/R30-2 (HUMAN, at end).
 - **R37-2** (MAJOR, fixed): Rule applied: external and independent discard penalties and straddle gain labelled task level only.
 - **R37-3** (MAJOR, fixed): Symmetric reporting of interval and exact EA under the primary rule (3.3, Discussion).
-- **R37-4** (MAJOR, open): 2.11 study-history additions (A5 as novelty iteration; S2 formulated after E1) pending.
-- **R37-5** (MAJOR, open): 2.11 'every access logged' wording pending correction for pre-A4 re-scoring.
+- **R37-4** (MAJOR, fixed): 2.11 names A5 among benchmark-motivated amendments and states that S2 was formulated after the A3 E1 results (4e38e95fc).
+- **R37-5** (MAJOR, fixed): 2.11 already states that pre-A4 re-scoring was not logged and that from A4 on every analysis is logged.
 - **R37-6** (MAJOR, fixed): Post hoc status stated throughout; registered failures reported.
 - **R37-7** (MODERATE, limitation): Order of amendment and runs verifiable only from git timestamps; stated.
 - **R37-8** (MODERATE, fixed): 3.8 paragraph reports Brier, RQ5 cluster-disjoint, external exactified Holm p, hierarchical mechanism rho, learning curve (D5).
@@ -107,4 +107,4 @@ Claimed fix commit: cffd59d08 plus the following cycle-3 commit. Statuses are th
 - **R37-12** (MINOR, limitation): Similarity check scope acknowledged.
 - **R37-13** (MINOR, open): Hammel 2003 page/abstract status in reference list pending.
 - **R37-14** (MINOR, limitation): Train-only experiments use seed 0; acknowledged.
-- **R37-15** (MINOR, open): See R32-14/R35-19.
+- **R37-15** (MINOR, fixed): Independent-subset denominators per set given (3.5); E7 denominator not changed.

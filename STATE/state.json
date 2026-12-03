@@ -1,6 +1,6 @@
 {
  "phase": "P7_review",
- "step": "J.12_A7_done",
+ "step": "J.13_author_mode_cycle3_done",
  "status": "in_progress",
  "completed_steps": [
   "C.1",
@@ -62,9 +62,10 @@
   "A7.rescore_runs_v2",
   "A7.reanalysis",
   "A7.decision",
-  "J.12_manuscript_v7_partial"
+  "J.12_manuscript_v7_partial",
+  "J.13_author_mode_cycle3"
  ],
- "next_action": "Author mode for cycle 3 (R30-R37; see REVIEW/issues.csv open rows R30-*..R37-*). Done so far: R33-1 (A7), R31-1 (Kulkarni cited), R37-5 (aft_hier_mono + access-log wording), R36-6 (ME definition), R30-13 (>= / < intervals), R35-4 ('confirmed'). Next: (a) restructure Abstract/Intro/Results/Conclusion so the registered robust finding (discard penalty) leads and every amendment analysis is labelled exploratory; apply ONE inference rule everywhere (species-cluster CI + sign-flip; state sign-flip floors 0.016/0.031/0.0625 for 7/6/5 species) - fixes R32-2/3, R36-3, R37-2/3; (b) R32-1: report collapse-model bAcc in straddling folds (median 0.500) and say the +0.143 is vs a model left without NS labels; (c) R36-5: report tprev AFT < rule; (d) R36-9 Salmonella gentamicin/cefoxitin sensitivity; (e) R35-3: report E1-H1 opposite-direction rho; (f) R37-8 unreported registered analyses; (g) R33-3/4 describe 'held-out batches' and submission-date gate honestly; (h) R33-5 AMRFinderPlus DB version by split. Then responses R30-R37 + author_claims_E, verifier E, gate v7, cycle 4 (R38-R45).",
+ "next_action": "Verifier E (fresh subagent) checks REVIEW/author_claims_E.csv against evidence and writes REVIEW/verifier_E.csv; apply its verdicts to REVIEW/issues.csv (only verifier closes). Then: benchmark gate v7 with a fresh scorer (benchmark/), review cycle 4 (R38-R45) on the rebuilt manuscript, continue loop. Deferred cycle-3 items (claimed 'deferred' in author_claims_E.csv) for the next author pass: R30-9/R35-13/R36-16 readability (Methods history), R31-2 Lubin 2004, R32-6 medians, R32-12 leakage interaction, R32-14 counts, R33-6/R34-4 decomposition degeneracy, R33-7 panel shift, R33-11 per-task counts, R35-10 E. coli cefotaxime, R35-12 audit semantics, R35-15 platform, R35-17/R36-15 Fig 3A CIs, R37-13 Hammel. HUMAN at end: author names/affiliations/CRediT, repository URL/DOI, AI model/version, licence decision (R37-9).",
  "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
  "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
  "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -84,7 +85,7 @@
  "stall_counter": 1,
  "session_seq": 12,
  "working_branch": "claude/dreamy-albattani-k2pkrs",
- "last_commit": "1ac3cbaee",
- "updated_utc": "2026-12-03T13:04:50Z",
- "current_step": "J.13_author_mode_cycle3"
+ "last_commit": "4e38e95fc",
+ "updated_utc": "2026-12-03T13:38:09Z",
+ "current_step": "J.13b_verifier_E"
 }
