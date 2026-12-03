@@ -142,5 +142,6 @@
  ],
  "vme_without_known_determinant": 0.6646603611349957,
  "me_with_determinant": 0.7170111287758346,
- "error_within_1_dilution_of_breakpoint": 0.7188378631677601
+ "error_at_breakpoint_or_one_above": 0.7188378631677601,
+ "error_within_1_dilution_of_breakpoint": 0.7628865979381443
 }

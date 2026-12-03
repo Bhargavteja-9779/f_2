@@ -2679,3 +2679,8 @@ timestamp_utc,commit,task,method,sets,reason
 2026-12-03T05:45:54+00:00,8674884392ff56e1f6f315082618168ddc206c8a,Escherichia_coli__trimethoprim-sulfamethoxazole,multiclass_xgb,locked_test+external_temporal,"A4 multiclass EUCAST fix"
 2026-12-03T05:45:54+00:00,8674884392ff56e1f6f315082618168ddc206c8a,Escherichia_coli__ampicillin,multiclass_xgb,locked_test+external_temporal,"A4 multiclass EUCAST fix"
 2026-12-03T05:45:54+00:00,8674884392ff56e1f6f315082618168ddc206c8a,Escherichia_coli__tetracycline,multiclass_xgb,locked_test+external_temporal,"A4 multiclass EUCAST fix"
+2026-12-03T05:49:43+00:00,8489218ddf0daffb72ec93623c198e7498b76beb,all_main_tasks,aft_xgb+abl_aft_drop_censored+abl_aft_exactified+amrfinder_rule+binary_harmonised+binary_deposited+reg_exact_xgb+multiclass_xgb+linear_interval+majority+aft_hier+binary_harmonised_hier,locked_test+external_temporal,"A4 re-scoring (stored predictions, no refit)"
+2026-12-03T05:49:44+00:00,8489218ddf0daffb72ec93623c198e7498b76beb,Escherichia_coli__amoxicillin-clavulanic_acid,multiclass_xgb,locked_test+external_temporal,"A4 multiclass EUCAST fix"
+2026-12-03T05:51:19+00:00,8489218ddf0daffb72ec93623c198e7498b76beb,Escherichia_coli__ciprofloxacin,multiclass_xgb,locked_test+external_temporal,"A4 multiclass EUCAST fix"
+2026-12-03T05:52:24+00:00,8489218ddf0daffb72ec93623c198e7498b76beb,Escherichia_coli__ceftriaxone,multiclass_xgb,locked_test+external_temporal,"A4 multiclass EUCAST fix"
+2026-12-03T05:53:00+00:00,8489218ddf0daffb72ec93623c198e7498b76beb,Salmonella_enterica__ampicillin,multiclass_xgb,locked_test+external_temporal,"A4 multiclass EUCAST fix"
