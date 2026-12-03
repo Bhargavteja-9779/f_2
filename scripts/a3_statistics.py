@@ -78,14 +78,16 @@ if len(e2):
                     "size_matched - exact_only": compare((Z - X).values, sp, met)}
         if (met, "size_class_matched") in W:
             C = W[(met, "size_class_matched")]; out[met]["size_class_matched - exact_only"] = compare((C - X).values, sp, met)
-        # share of the discard penalty explained by size = mean(all - size_matched) / mean(all - exact_only), species-cluster CI
+        # share of the discard penalty explained by size = mean(all - size_matched) / mean(all - exact_only) (registered formula, A3 E2), species-cluster CI
+        # Deviation D12: versions before 2026-12-03 reported 1 - this ratio (the share NOT explained by size) under this name.
         rng = np.random.default_rng(SEED); s = pd.DataFrame(dict(a=(A - Z).values, b=(A - X).values), index=sp)
         groups = [g.values for _, g in s.groupby(level=0)]; bs = []
         for _ in range(NB):
             pick = rng.integers(0, len(groups), len(groups)); v = np.concatenate([groups[j][rng.integers(0, len(groups[j]), len(groups[j]))] for j in pick])
             bs.append(v[:, 0].mean() / v[:, 1].mean() if v[:, 1].mean() != 0 else np.nan)
-        share_size = 1 - s.a.mean() / s.b.mean()
-        out[met]["share_of_penalty_explained_by_size"] = dict(estimate=float(share_size), ci95=[float(1 - np.nanpercentile(bs, 97.5)), float(1 - np.nanpercentile(bs, 2.5))])
+        share_size = s.a.mean() / s.b.mean()
+        out[met]["share_of_penalty_explained_by_size"] = dict(estimate=float(share_size), ci95=[float(np.nanpercentile(bs, 2.5)), float(np.nanpercentile(bs, 97.5))])
+        out[met]["share_of_penalty_not_explained_by_size"] = dict(estimate=float(1 - share_size), ci95=[float(1 - np.nanpercentile(bs, 97.5)), float(1 - np.nanpercentile(bs, 2.5))])
     out["median_exact_share"] = float(e2[e2.treatment == "all"].exact_share.median()); out["n_tasks"] = int(len(W))
     S["E2"] = out
 
