@@ -12,3 +12,9 @@ results/a7/nested/Salmonella_enterica__amoxicillin-clavulanic_acid.csv 15 rows
 results/a7/nested/Salmonella_enterica__ceftriaxone.csv 15 rows
 results/a7/nested/Salmonella_enterica__cefoxitin.csv 15 rows
 results/a7/nested/Escherichia_coli__chloramphenicol.csv 15 rows
+results/a7/nested/Escherichia_coli__cefoxitin.csv 15 rows
+results/a7/nested/Escherichia_coli__amikacin.csv 15 rows
+results/a7/nested/Escherichia_coli__ceftazidime.csv 15 rows
+results/a7/nested/Escherichia_coli__piperacillin-tazobactam.csv 15 rows
+results/a7/nested/Escherichia_coli__cefazolin.csv 15 rows
+results/a7/nested/Escherichia_coli__cefepime.csv 15 rows
