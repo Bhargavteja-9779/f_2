@@ -11,7 +11,7 @@ open(f"{K}/manuscript.md", "w", encoding="utf-8").write(md)
 for f in ["manuscript/Final_Manuscript.pdf", "manuscript/Supplementary_Material.pdf"]: shutil.copy(f, K)
 for f in glob.glob("figures/*.png"): shutil.copy(f, f"{K}/figures/")
 for f in glob.glob("tables/*.md"): shutil.copy(f, K)
-open(f"{K}/README.md", "w").write("""# Review kit (independent reviewers), manuscript v3
+open(f"{K}/README.md", "w").write("""# Review kit (independent reviewers), manuscript v7
 You are reviewing a manuscript submitted to Frontiers in Microbiology (section Antimicrobials, Resistance and Chemotherapy). Materials:
 - manuscript.md (full text with numbers, back matter, references, figure legends), Final_Manuscript.pdf, Supplementary_Material.pdf (Tables S1–S8, Figure S1 legend, registered protocol with deviations and amendments)
 - figures/*.png, tables Table1..7 and TableS1..S8 (.md)
