@@ -113,3 +113,4 @@
 - 2026-12-03T11:29:15Z clarity restructure (manuscript v9): main text 13,563 -> 8,426 words, abstract 248; history/amendments/accesses/detailed results moved verbatim to manuscript/source/supplementary.md (S1-S4); Fig 3 titles fixed; kit includes supplementary.md. make paper OK, 20 tests, verify_state OK.
 - 2026-12-03T11:30:11Z review cycle 5 (R46-R53) launched on rebuilt kit (v9).
 - 2026-12-03T13:47:30Z session 17: C.0 fast-forward to gifted-turing (session 16); cycle 5 R46-R53 relaunched.
+- 2026-12-03T13:52:16Z R46 (desk) received: desk reject (3F/5M/6Mod/5Min): human back matter/AI statement/data availability placeholders; locked test reused; 6-genus design; F6 exact-EA claim not established; safety metrics on v2 truth.
