@@ -81,3 +81,4 @@
 - 2026-12-03T06:54:02Z R31 (novelty) received: major revision (1 MAJOR uncited censor-aware TB MIC CNN Kulkarni 2026 Nat Commun; 4 MODERATE prior-art/framing); no redundancy found.
 - 2026-12-03T06:54:10Z R34 (competitor) received: major revision (3 MAJOR simulation circularity, straddling synthetic-only, sign-flip floor p-values; 4 MODERATE incl. one-class exact-only folds inflate discard penalty); controls in REVIEW/r34_controls.
 - 2026-12-03T06:54:18Z R36 (rejector) received: reject (1 FATAL accountability; 3 MAJOR all confirmatory tests of new claims failed, 7-cluster inference/S5 non-support of text claims, determinant claim no real-data support; 7 MODERATE incl. ME code counts S->I, unreported tprev AFT inferiority, Salmonella gentamicin/cefoxitin breakpoints).
+- 2026-12-03T11:44:02Z R32/R33/R37 stopped by usage limit (partials committed); resumed after reset.

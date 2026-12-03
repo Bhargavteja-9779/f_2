@@ -8,7 +8,7 @@
 - Gate v6 (fresh scorer on v5): 42, FAIL on novelty only (stall_counter 1).
 - Amendment A6 registered then run (T1 misspecified-error simulation; T2 real exact-MIC re-censoring): collapse always understates ~2 dilutions; interval more accurate in simulation but biased under misspecification; T2 inconclusive. 'Unbiased' claim withdrawn. results/A6_DECISION.md.
 - Manuscript v6: A6 in 2.12/3.4/Discussion/Conclusion; Abstract rewritten (316 words, <=350; states post-hoc status and test-informed rule); back matter D1-D14, A1-A6; denominators 7,924/3,126 consistent. make paper OK, check_numbers 0.
-- RUNNING: review cycle 3 R30-R37 (fresh background agents). If the session dies, relaunch only reviews whose review_R3x.md lacks Scores/Recommendation or whose issues_R3x.csv is missing.
+- Cycle 3: R30, R31, R34, R35, R36 complete and committed. R32, R33, R37 were stopped by the usage limit (partials committed) and resumed at 11:45 UTC. If they die again: resend them to finish (or relaunch fresh) — R32/R33 lack review_R3x.md.
 - NEXT: see state.json next_action (review cycle 3 R30-R37).
 
 ## Session 11 (claude/gifted-turing-zoq6eh) — in progress
