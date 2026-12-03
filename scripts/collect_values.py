@@ -122,6 +122,7 @@ def conv7(o):
     if isinstance(o, dict) and "point" in o and "ci95" in o: return dict(pt=o["point"], lo=o["ci95"][0], hi=o["ci95"][1])
     if isinstance(o, dict): return {slug4(k): conv7(v) for k, v in o.items()}
     return o
+if os.path.exists("results/a7/w4_s2.json"): V["W4S2"] = conv7(json.load(open("results/a7/w4_s2.json")))
 if os.path.exists("results/a7/method_mix.json"): V["mix"] = json.load(open("results/a7/method_mix.json"))
 if os.path.exists("results/a7/statistics_a7.json"): V["A7"] = conv7(json.load(open("results/a7/statistics_a7.json")))
 if os.path.exists("results/a7/a5/statistics_a5.json"): V["A7a5"] = conv4(json.load(open("results/a7/a5/statistics_a5.json")))

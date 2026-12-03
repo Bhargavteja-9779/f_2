@@ -1,6 +1,6 @@
 {
   "phase": "P7_review",
-  "step": "J.12_responses_cycle3",
+  "step": "J.13_review_cycle_4",
   "status": "in_progress",
   "completed_steps": [
     "C.1",
@@ -71,9 +71,10 @@
     "A7.W2_nested_complete",
     "A7.cefotaxime_diag",
     "J.12_table8_A7",
-    "J.3b_verifier_E"
+    "J.3b_verifier_E",
+    "J.12b_verifierE_partial_fixes"
   ],
-  "next_action": "Fix verifier_E PARTIAL items (R32-2,R32-9,R33-3,R33-4,R33-5,R34-3,R34-6,R34-8,R35-4,R35-6,R35-14,R36-3,R37-9,R33-8,R37-6): recompute A4/S2 under v7 truth at genus level, remove sign-flip-at-floor support, drop species-cluster 'beat/fell short' wording, Abstract caveats, label external set, D11 duplicate label; then rebuild kit and run review cycle 4 (R38-R45)",
+  "next_action": "Review cycle 4 (R38-R45: desk, novelty, stats, data, competitor, AE, rejector, integrity) on rebuilt kit (python3 scripts/make_review_kit.py); WAIT in-session; commit each review as it lands; then merge issues, responses, verifier F; E.6.5 novelty (gate v7 FAIL on novelty q75 only).",
   "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
   "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
   "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -94,6 +95,6 @@
   "session_seq": 14,
   "working_branch": "claude/fervent-newton-enqf6y",
   "last_commit": "1ac3cbaee",
-  "updated_utc": "2026-12-03T08:32:43Z",
+  "updated_utc": "2026-12-03T08:41:05Z",
   "current_step": "J.11_review_cycle3"
 }

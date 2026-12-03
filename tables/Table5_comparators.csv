@@ -8,12 +8,12 @@ RQ4,locked_test,AFT (interval likelihood) vs AMRFinderPlus class rule,balanced a
 RQ4,locked_test,AFT (interval likelihood) vs Majority,balanced accuracy,53,7,0.37403001216684534,"[+0.338, +0.446]",0.4113095238095237,52/0/1,<0.001,<0.001,<0.001,<0.001
 ablation,locked_test,"AFT (interval likelihood) vs AFT, genes only",balanced accuracy,53,7,0.04542288965508794,"[+0.014, +0.128]",0.003981432252259776,32/19/2,0.009,0.092,0.017,0.096
 ablation,locked_test,"AFT, hierarchical features vs AFT, hierarchical, without rule column",balanced accuracy,53,7,0.0007832776789508321,"[-0.010, +0.015]",0.0,20/26/7,0.367,0.461,0.367,0.906
-RQ4,external_temporal,"AFT (interval likelihood) vs Regression, censored as exact",balanced accuracy,50,7,0.007479850180610901,"[-0.028, +0.037]",0.0,21/20/9,0.636,1.000,1.000,0.856
-RQ4,external_temporal,AFT (interval likelihood) vs MIC multiclass,balanced accuracy,50,7,0.014942320382509597,"[+0.002, +0.040]",0.0063955957086391235,27/14/9,0.026,0.060,0.158,0.244
-RQ4,external_temporal,AFT (interval likelihood) vs Linear interval regression,balanced accuracy,50,7,-0.008296356603701543,"[-0.022, +0.008]",-0.0030421580385137648,15/26/9,0.040,0.117,0.200,0.302
-RQ4,external_temporal,"AFT (interval likelihood) vs Binary, deposited labels",balanced accuracy,49,7,0.009722674782627066,"[-0.042, +0.038]",0.0,23/18/8,0.279,0.533,1.000,0.338
-RQ4,external_temporal,"AFT (interval likelihood) vs Binary, CLSI 2026 labels",balanced accuracy,50,7,0.004336557506785901,"[-0.036, +0.032]",0.0,21/19/10,0.405,0.875,1.000,0.808
-RQ4,external_temporal,AFT (interval likelihood) vs AMRFinderPlus class rule,balanced accuracy,50,7,-0.003388135334489335,"[-0.086, +0.042]",0.0009578544061302208,25/20/5,0.407,0.551,1.000,0.513
-RQ4,external_temporal,AFT (interval likelihood) vs Majority,balanced accuracy,50,7,0.33389434293511655,"[+0.290, +0.391]",0.3716828986672768,48/0/2,<0.001,<0.001,<0.001,<0.001
-ablation,external_temporal,"AFT (interval likelihood) vs AFT, genes only",balanced accuracy,50,7,0.028099793656101255,"[-0.005, +0.117]",0.0,22/23/5,0.538,1.000,0.837,0.904
-ablation,external_temporal,"AFT, hierarchical features vs AFT, hierarchical, without rule column",balanced accuracy,50,7,0.005663758184205232,"[-0.002, +0.026]",0.0,21/18/11,0.418,0.749,0.837,0.667
+RQ4,external,"AFT (interval likelihood) vs Regression, censored as exact",balanced accuracy,50,7,0.007479850180610901,"[-0.028, +0.037]",0.0,21/20/9,0.636,1.000,1.000,0.856
+RQ4,external,AFT (interval likelihood) vs MIC multiclass,balanced accuracy,50,7,0.014942320382509597,"[+0.002, +0.040]",0.0063955957086391235,27/14/9,0.026,0.060,0.158,0.244
+RQ4,external,AFT (interval likelihood) vs Linear interval regression,balanced accuracy,50,7,-0.008296356603701543,"[-0.022, +0.008]",-0.0030421580385137648,15/26/9,0.040,0.117,0.200,0.302
+RQ4,external,"AFT (interval likelihood) vs Binary, deposited labels",balanced accuracy,49,7,0.009722674782627066,"[-0.042, +0.038]",0.0,23/18/8,0.279,0.533,1.000,0.338
+RQ4,external,"AFT (interval likelihood) vs Binary, CLSI 2026 labels",balanced accuracy,50,7,0.004336557506785901,"[-0.036, +0.032]",0.0,21/19/10,0.405,0.875,1.000,0.808
+RQ4,external,AFT (interval likelihood) vs AMRFinderPlus class rule,balanced accuracy,50,7,-0.003388135334489335,"[-0.086, +0.042]",0.0009578544061302208,25/20/5,0.407,0.551,1.000,0.513
+RQ4,external,AFT (interval likelihood) vs Majority,balanced accuracy,50,7,0.33389434293511655,"[+0.290, +0.391]",0.3716828986672768,48/0/2,<0.001,<0.001,<0.001,<0.001
+ablation,external,"AFT (interval likelihood) vs AFT, genes only",balanced accuracy,50,7,0.028099793656101255,"[-0.005, +0.117]",0.0,22/23/5,0.538,1.000,0.837,0.904
+ablation,external,"AFT, hierarchical features vs AFT, hierarchical, without rule column",balanced accuracy,50,7,0.005663758184205232,"[-0.002, +0.026]",0.0,21/18/11,0.418,0.749,0.837,0.667
