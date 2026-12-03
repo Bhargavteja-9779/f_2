@@ -1,4 +1,4 @@
-# Review kit (independent reviewers), manuscript v7
+# Review kit (independent reviewers), manuscript v9
 You are reviewing a manuscript submitted to Frontiers in Microbiology (section Antimicrobials, Resistance and Chemotherapy). Materials:
 - manuscript.md (full text with numbers, back matter, references, figure legends), Final_Manuscript.pdf, supplementary.md (Supplementary Methods and Results S1–S4: study history, amendments, test-set accesses, detailed results), Supplementary_Material.pdf (Tables S1–S8, Figure S1 legend, registered protocol with deviations and amendments)
 - figures/*.png, tables Table1..7 and TableS1..S8 (.md)
