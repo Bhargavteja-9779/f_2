@@ -146,3 +146,10 @@
   NOT yet rerun: a7_w4_s2.py, a7_main_tables.py, a7_r45_descriptives.py, r45_unreported.py; manuscript not rebuilt since. See state.json next_action.
 - USER INSTRUCTION (session 17): focus on FATAL/MAJOR issues, not MINOR.
 - Session 17 stopped at user request (account limit). No background jobs running.
+
+### Session 20 (cont.) — paper rewrite
+- Manuscript reframed: title "Discarding censored MICs in public genome–phenotype data: a cross-archive replication and a training-only diagnostic".
+- New Methods 2.12 (A8/A9), renumbered 2.13 Study conduct and 2.14 Software; Results 3.7 with Figure 8; Discussion opens with the replicated result; Conclusion rewritten.
+- Constants added to collect_values (a8_min_n, a8_min_class, a8_seeds, a9_risk, a9_perm, a8_release). Figure 8 caption in matter.json.
+- `make paper`: 0 unresolved placeholders, 0 non-structural numbers, style_lint OK, abstract 329 words.
+- Remaining HUMAN items: authors/affiliations/CRediT, data DOI, AI statement verification sentence.

@@ -79,7 +79,7 @@
   "E.6.5_clarity_restructure_v9",
   "J.15_review_cycle5_R46-R53"
  ],
- "next_action": "USER INSTRUCTION (session 20): STOP review cycles; improve novelty with new experiments first (use all CPUs), get strong results, then write the paper. A8 registered and EBI set built (31,072 independent isolates); scripts/a8_ebi_eval.py running (results/a8/units, 500 units); then python scripts/a8_statistics.py -> results/a8/statistics_a8.json; write results/A8_DECISION.md; decide further novelty experiments from A8 results; then manuscript rewrite.",
+ "next_action": "Manuscript rewritten around A8 (EBI replication) and A9 (training-only diagnostic): new title, abstract, Intro contributions, Methods 2.12, Results 3.7 + Figure 8, Discussion lead, Conclusion; make paper passes (0 non-structural numbers, style_lint OK). Next: optional page-by-page PDF check; then HUMAN items (authors, data DOI, AI statement verification sentence). User instructed: no more review cycles.",
  "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
  "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
  "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -101,5 +101,5 @@
  "working_branch": "claude/dreamy-albattani-k2pkrs",
  "last_commit": "1ac3cbaee",
  "updated_utc": "2026-12-03T22:18:49Z",
- "current_step": "E.6.5_A8_EBI_confirmation"
+ "current_step": "E.7_manuscript_rewrite_A8A9"
 }

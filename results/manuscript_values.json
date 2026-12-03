@@ -33634,6 +33634,12 @@
   "a7_ninner": 2,
   "a7_minor": "5%",
   "power": "80%",
-  "n_family": 8
+  "n_family": 8,
+  "a8_min_n": 100,
+  "a8_min_class": 10,
+  "a8_seeds": "ten",
+  "a9_risk": "0.10",
+  "a9_perm": "9,999",
+  "a8_release": "July 2026"
  }
 }

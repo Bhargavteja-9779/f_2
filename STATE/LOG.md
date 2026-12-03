@@ -129,3 +129,4 @@
 - 2026-12-03T19:04:51Z cycle-5 R46-8/R51-6/R52-6/R53-5: safety metrics re-scored under v7 (scripts/a7_safety_v7.py, 1 logged access): pooled VME AFT 0.109 vs rule 0.082 ('twice as often' removed), acceptance 4 vs 7, Table 2 and Fig 7 all v7, Fig 3B own-tuned v7; EUCAST-target RQ3 and shared-config decomposition stay v2 (D17). Checks OK.
 - 2026-12-03T19:18:38Z session 19 stopped at user request; env f_2 +EBI hosts; next: amendment A8 (EBI AMR Portal independent confirmation).
 - 2026-12-03T22:18:49Z session 20: adopted eloquent-edison lineage; user: stop reviews, novelty first. A8 EBI registered, built (31,072 isolates, 53 tasks, 50 eligible), eval running.
+2026-12-03T22:33:23Z session20: manuscript rewritten around A8/A9; make paper clean
