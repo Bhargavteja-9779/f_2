@@ -124,6 +124,7 @@ def conv7(o):
     return o
 if os.path.exists("results/a7/statistics_a7.json"): V["A7"] = conv7(json.load(open("results/a7/statistics_a7.json")))
 if os.path.exists("results/a7/a5/statistics_a5.json"): V["A7a5"] = conv4(json.load(open("results/a7/a5/statistics_a5.json")))
+if os.path.exists("results/a7/ecoli_cefotaxime_diag.json"): V["A7cef"] = json.load(open("results/a7/ecoli_cefotaxime_diag.json"))
 # ---- disclosures requested in review cycle 1 (platforms, per-species locked share, first A1 confirmation) ----
 pl = d.laboratory_typing_platform.fillna("unknown").str.lower()
 fam = np.select([pl.str.contains("sensitit"), pl.str.contains("vitek"), pl.str.contains("phoenix"), pl.isin(["unknown", "na", "missing"])], ["sensititre", "vitek", "phoenix", "unknown"], "other")
