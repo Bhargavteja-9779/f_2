@@ -1,6 +1,6 @@
 # Response to Reviewer R31 (prior-art and novelty audit)
 
-Manuscript version answered: v7 (manuscript/source/manuscript.md; numbers from manuscript/rendered/manuscript.md; repository HEAD 77ad438b6). The review was written against v6 (manuscript/source/manuscript_v6.md). Relevant changes since v6:
+Manuscript version answered: v7 (manuscript/source/manuscript.md; numbers from manuscript/rendered/manuscript.md; repository HEAD 59751c892, which includes the v7 corrections from the response audit: D14 counts and relaxed H3, the ME definition, exploratory headings, the 3.8 subset wording). The review was written against v6 (manuscript/source/manuscript_v6.md). Relevant changes since v6:
 - **Citation:** Kulkarni et al. 2026 is cited in the Introduction and Discussion, and its DOI was checked against Crossref (manuscript/references/verification.csv; de82003d6).
 - **New simulation:** a determinant-shift simulation whose truth is drawn from no fitted model (amendment A7/W3; e81cefe2c, 7e9f258a0).
 - **Discussion:** paragraph 3 rewritten to place the determinant analysis after existing censored-MIC models (528e3c53d, de82003d6).

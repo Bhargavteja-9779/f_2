@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,chosen,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,0,interval,67,0,0.7273863308660964,0.24569224006612905,0.5814360770577933,0.5217391304347826,23,571
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,0,collapse,67,0,0.8360809381909065,0.19884931134580744,0.8283712784588442,0.782608695652174,23,571
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,0,exact_only,31,0,0.6013569803582299,0.2607422469553907,0.51138353765324,0.34782608695652173,23,571
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,1,interval,578,0,0.6931818181818181,0.10150222408385118,0.45,0.13333333333333333,30,60
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,1,collapse,578,0,0.6136363636363636,0.1494135218835122,0.5666666666666667,0.6,30,60
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,1,exact_only,24,0,0.5,0.03233786438722383,0.3,0.6,30,60
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,2,interval,634,1,,,1.0,,0,4
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,2,collapse,634,0,,,1.0,,0,4
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,2,exact_only,54,0,,,1.0,,0,4
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,3,interval,636,1,,,1.0,,0,2
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,3,collapse,636,1,,,0.5,,0,2
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,3,exact_only,54,0,,,1.0,,0,2
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,4,interval,637,1,,,0.0,0.0,1,1
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,4,collapse,637,0,,,1.0,1.0,1,1
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,4,exact_only,53,1,,,1.0,1.0,1,1

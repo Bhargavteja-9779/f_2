@@ -37,3 +37,10 @@ results/a7/nested/Escherichia_coli__doxycycline.csv 15 rows
 results/a7/nested/Acinetobacter_baumannii__imipenem.csv 12 rows
 results/a7/nested/Acinetobacter_baumannii__gentamicin.csv 15 rows
 results/a7/nested/Escherichia_coli__cefpodoxime.csv 14 rows
+results/a7/nested/Klebsiella_pneumoniae__ciprofloxacin.csv 15 rows
+results/a7/nested/Acinetobacter_baumannii__ampicillin-sulbactam.csv 9 rows
+results/a7/nested/Acinetobacter_baumannii__amikacin.csv 15 rows
+results/a7/nested/Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole.csv 15 rows
+results/a7/nested/Klebsiella_pneumoniae__ertapenem.csv 14 rows
+results/a7/nested/Klebsiella_pneumoniae__tobramycin.csv 15 rows
+results/a7/nested/Klebsiella_pneumoniae__amoxicillin-clavulanic_acid.csv 15 rows

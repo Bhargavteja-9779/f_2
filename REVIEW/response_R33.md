@@ -1,6 +1,6 @@
 # Response to Reviewer R33 (data and labels)
 
-Manuscript version answered: v7 (manuscript/source/manuscript.md; numbers from manuscript/rendered/manuscript.md; repository HEAD 77ad438b6). The review was written against v6 (manuscript/source/manuscript_v6.md). Amendment A7 was registered before any A7 run (e81cefe2c). It implements several of this review's requests:
+Manuscript version answered: v7 (manuscript/source/manuscript.md; numbers from manuscript/rendered/manuscript.md; repository HEAD 59751c892, which includes the v7 corrections from the response audit: D14 counts and relaxed H3, the ME definition, exploratory headings, the 3.8 subset wording). The review was written against v6 (manuscript/source/manuscript_v6.md). Amendment A7 was registered before any A7 run (e81cefe2c). It implements several of this review's requests:
 - **V1:** the binary-truth fix (I/R-spanning censored readings become non-susceptible) and the fixed-clavulanate and SXT-ratio QC (f378ae254), with all stored predictions re-scored (c508ce774; results/a7/rescore_task_level.csv).
 - **V2:** the CLSI-label classifiers refitted on corrected labels (results/runs_a7).
 - **V3:** an extended alias rule and laboratory-clustered bootstrap (64b914afc).
@@ -24,7 +24,7 @@ Claimed status (for the independent verifier): fixed 6, limitation 3, open 4.
 
   The penalty correlated with the size of the change in NS share (Spearman ρ = 0.42), not with its direction (ρ = 0.19) (results/a7/statistics_a7.json W1).
 - **Text changes:**
-  - Section 3.2 is retitled "Discarding censored records lowered accuracy, mostly by unbalancing the training categories" and reports these numbers.
+  - Section 3.2 is retitled "Discarding censored records was associated with lower accuracy, mostly through unbalanced training categories" (59751c892) and reports these numbers.
   - The Abstract now says "The loss came mostly from exact-only training sets that lost one category, often susceptible isolates, rather than from losing resistant isolates".
   - Discussion para 1 says "Most of the penalty did not come from the selective loss of resistant isolates that we had first proposed".
   - The Conclusion says "mostly by unbalancing the training categories".
@@ -78,10 +78,10 @@ Claimed status (for the independent verifier): fixed 6, limitation 3, open 4.
 
 **Response:** Corrected (A7/V1).
 - **Code:** truth_ns() in src/bpdrift/experiment.py now calls a CLSI reading non-susceptible whenever its whole interval lies above S, and tests were added (f378ae254).
-- **Section 2.4:** It now states the rule and the defect: "Until amendment A7 the code required the interval to lie within a single category of S, I and R and treated such readings as indeterminate (378 locked-test, 325 training and 31 external readings); all results below use the corrected definition, and Supplementary Table S3 gives both." These counts match results/a7/statistics_a7.json (V1_counts.gained_ns).
+- **Section 2.4:** It now states the rule and the defect: "Until amendment A7 the code required the interval to lie within a single category of S, I and R and treated such readings as indeterminate (378 locked-test, 325 training and 31 external readings); all results below use the corrected definition, and estimates under both definitions are in results/a7/rescore_task_level.csv." These counts match results/a7/statistics_a7.json (V1_counts.gained_ns).
 - **Re-analysis:** All stored predictions were re-scored. The CLSI-label classifiers were refitted on corrected labels (106 logged units). A5 was re-run under the corrected truth (results/a7/a5/statistics_a5.json).
 
-*Where:* Section 2.4; Section 2.11; Section 3.3 (A5); Sections 3.2–3.5. *Evidence:* src/bpdrift/experiment.py; results/a7/truth_change_counts.csv; results/a7/statistics_a7.json (V1_counts); results/a7/a5/statistics_a5.json. *Commit:* f378ae254, c508ce774, eec84501d, 5fa169941. *Claimed status:* fixed.
+*Where:* Section 2.4; Section 2.11; Section 3.3 (A5); Sections 3.2–3.5. *Evidence:* src/bpdrift/experiment.py; results/a7/truth_change_counts.csv; results/a7/statistics_a7.json (V1_counts); results/a7/a5/statistics_a5.json. *Commit:* f378ae254, c508ce774, eec84501d, 5fa169941, 59751c892. *Claimed status:* fixed.
 
 ## R33-6 (MODERATE)
 
@@ -142,7 +142,7 @@ The genus weighting differs from the reviewer's species weighting because C. col
 
 > No platform-stratified results although platform is recorded; re-scoring shows the discard penalty holds per platform (0.127-0.214) but the AFT-collapse gain is confined to records without platform (+0.025 vs +0.001 Sensititre)
 
-**Response:** Not addressed. v7 reports a broth-microdilution-only re-scoring (Section 3.8: discard cost 0.174, interval − collapse +0.011), but no stratification by platform (Sensititre, Vitek, Phoenix, none).
+**Response:** Not addressed. v7 reports a broth-microdilution-only re-scoring: Section 3.8 gives a discard cost of 0.211 (genus CI −0.008 to 0.430; corrected truth). It has no stratification by platform (Sensititre, Vitek, Phoenix, none), and the AFT − collapse gain is not reported by platform.
 
 *Where:* Section 3.8; Table S4. *Evidence:* results/a7/statistics_a7.json (V1 bmd_only keys). *Commit:* none. *Claimed status:* open.
 

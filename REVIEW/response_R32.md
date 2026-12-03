@@ -1,6 +1,6 @@
 # Response to Reviewer R32 (statistics)
 
-Manuscript version answered: v7 (manuscript/source/manuscript.md; numbers from manuscript/rendered/manuscript.md; repository HEAD 77ad438b6). The review was written against v6 (manuscript/source/manuscript_v6.md). Amendment A7 was registered before any A7 run (experiments/PREREGISTRATION.md, A7; commit e81cefe2c). Its statistical parts respond directly to this review:
+Manuscript version answered: v7 (manuscript/source/manuscript.md; numbers from manuscript/rendered/manuscript.md; repository HEAD 59751c892, which includes the v7 corrections from the response audit: D14 counts and relaxed H3, the ME definition, exploratory headings, the 3.8 subset wording). The review was written against v6 (manuscript/source/manuscript_v6.md). Amendment A7 was registered before any A7 run (experiments/PREREGISTRATION.md, A7; commit e81cefe2c). Its statistical parts respond directly to this review:
 - **W0:** genus as the unit, t-interval, Holm over the fixed family F1–F8, sign-flip and wild cluster bootstrap as sensitivity analyses (scripts/a7_statistics.py; results/a7/statistics_a7.json key F).
 - **V3:** a genus → test-laboratory bootstrap (results/a7/labboot.json; 64b914afc).
 - **W1:** the discard-penalty direction.
@@ -84,12 +84,12 @@ Some findings are therefore still worded from the secondary test.
   - A5-H3 is reported as not shown (ρ = 0.27, CI −0.24 to 0.75).
 
 **Still open:**
-- Under the corrected truth, the D14 relaxation gives H2 +0.005 (90% CI +0.0002 to +0.0099; 36 tasks, 5 species), which is still equivalent. Neither this nor the relaxed H3 is reported in the text.
-- **Mismatch to correct:** the text says the relaxation contained "three eligible straddling cells, all in Escherichia coli", but statistics_a5.json (D14_exploratory_min3folds.H1_straddling) gives 4 cells in 4 tasks. The word "three" is hard-coded in manuscript/source/manuscript.md.
-- The H2 interval is still a percentile bootstrap over 3 species clusters.
+- **Fixed in commit 59751c892:** Section 3.3 now reports the D14 relaxation correctly: "the eligible straddling cells, one in each of 4 Escherichia coli tasks, favoured the likelihood (+0.071 on average), and across all 86 included cells the difference rose with the indeterminate share (ρ = 0.34, CI 0.05 to 0.75); these exploratory results come from one species and cannot be generalised". The earlier hard-coded "three" cells no longer appears.
+- **Not reported:** the relaxed H2 under the corrected truth (+0.005, 90% CI +0.0002 to +0.0099; 36 tasks, 5 species).
+- The registered H2 interval is still a percentile bootstrap over 3 species clusters.
 - No power planning is reported.
 
-*Where:* Section 3.3 para 2; Abstract; Section 5. *Evidence:* results/a7/a5/statistics_a5.json; results/a7/a5/cell_level_D14.csv. *Commit:* eec84501d, 528e3c53d. *Claimed status:* open.
+*Where:* Section 3.3 para 2; Abstract; Section 5. *Evidence:* results/a7/a5/statistics_a5.json; results/a7/a5/cell_level_D14.csv. *Commit:* eec84501d, 528e3c53d, 59751c892. *Claimed status:* open.
 
 ## R32-6 (MODERATE)
 
@@ -130,7 +130,7 @@ Verdicts derived from the old tool therefore remain in the paper.
 
 **Response:**
 - **Registration:** The mean-vs-median switch is listed among the reasons for amendment A7 ("Why", item viii). A7/W0 registers the new estimand: the mean over genera of genus-mean task differences (equal weight per genus), with the median over tasks always reported alongside.
-- **Discard penalty:** on the locked test it is now 0.170 as a mean of genus means, against 0.189 as a task mean, with a median over tasks of 0.165. Section 3.2 reports both.
+- **Discard penalty:** on the locked test it is now 0.170 as a mean of genus means, with a median over tasks of 0.165. Section 3.2 also gives the task-weighted mean from Table 3 (0.187; 0.189 under the corrected truth in statistics_a7.json).
 - **Independent-subset rule advantage:** −0.046 genus-weighted with a median of −0.020. It is called not established, and the corresponding claim was withdrawn (Section 3.5).
 - **Not reported:** isolate-weighted estimates, and the small-task sensitivity.
 
