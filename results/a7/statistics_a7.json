@@ -3004,122 +3004,146 @@
  },
  "V2": {
   "locked_test|aft_minus_binary": {
-   "n_tasks": 19,
-   "n_genera": 2,
-   "median_over_tasks": 0.002450980392156854,
-   "mean_over_tasks": 0.016928777533664757,
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.0018181818181818299,
+   "mean_over_tasks": 0.020750954059066684,
    "genus_means": {
-    "Escherichia": 0.017663925712325914,
-    "Salmonella": 0.015335956479898919
+    "Acinetobacter": -0.004811878332077124,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.028045292824063324,
+    "Klebsiella": 0.023332904611381777,
+    "Salmonella": 0.015335956479898919,
+    "Staphylococcus": 0.060472396129766626
    },
-   "mean_of_genus_means": 0.016499941096112417,
+   "mean_of_genus_means": 0.020395778618838917,
    "t_ci95": [
-    0.001710114252745993,
-    0.03128976793947884
+    -0.004216978007024547,
+    0.045008535244702386
    ],
-   "t_p": 0.04483592014245096,
-   "signflip_p": 0.5,
-   "signflip_min_attainable_p": 0.5,
-   "wcb_p": 0.16141614161416143,
-   "holm_p": 0.17934368056980385,
+   "t_p": 0.08638703732801184,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.0884088408840884,
+   "holm_p": 0.34554814931204736,
    "text_verdict": "not established"
   },
   "locked_test|hier_minus_rule": {
-   "n_tasks": 18,
-   "n_genera": 2,
-   "median_over_tasks": 0.0004220625147086099,
-   "mean_over_tasks": 0.00163276977630939,
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.0034827377347061983,
+   "mean_over_tasks": -0.0005279292654419151,
    "genus_means": {
-    "Escherichia": -0.01876516191423826,
-    "Salmonella": 0.042428633157404694
+    "Acinetobacter": 0.0011456424225278594,
+    "Campylobacter": 0.003090669017412151,
+    "Escherichia": -0.010343289270420853,
+    "Klebsiella": 0.01059773238816691,
+    "Salmonella": 0.042428633157404694,
+    "Staphylococcus": -0.12791690381331816
    },
-   "mean_of_genus_means": 0.011831735621583217,
+   "mean_of_genus_means": -0.013499586016371232,
    "t_ci95": [
-    -0.3769387087603234,
-    0.4006021800034899
+    -0.07522861882365958,
+    0.04822944679091711
    ],
-   "t_p": 0.7650961295642712,
-   "signflip_p": 1.0,
-   "signflip_min_attainable_p": 0.5,
-   "wcb_p": 0.3266326632663266
+   "t_p": 0.5982717115606638,
+   "signflip_p": 0.875,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.656065606560656
   },
   "locked_test|binary_minus_rule": {
-   "n_tasks": 19,
-   "n_genera": 2,
+   "n_tasks": 53,
+   "n_genera": 6,
    "median_over_tasks": -0.007263485130180047,
-   "mean_over_tasks": -0.017478728251603768,
+   "mean_over_tasks": -0.03297268689543379,
    "genus_means": {
-    "Escherichia": -0.03957685753315397,
-    "Salmonella": 0.030400551858421665
+    "Acinetobacter": -0.008332626802805287,
+    "Campylobacter": 0.003090669017412151,
+    "Escherichia": -0.06085511782062827,
+    "Klebsiella": -0.03771218525023015,
+    "Salmonella": 0.030400551858421665,
+    "Staphylococcus": -0.06048039625776869
    },
-   "mean_of_genus_means": -0.004588152837366154,
+   "mean_of_genus_means": -0.022314850875933098,
    "t_ci95": [
-    -0.449161798155603,
-    0.4399854924808707
+    -0.061012982275885114,
+    0.016383280524018915
    ],
-   "t_p": 0.9169921515815277,
-   "signflip_p": 1.0,
-   "signflip_min_attainable_p": 0.5,
-   "wcb_p": 0.5596559655965596
+   "t_p": 0.19836089407352847,
+   "signflip_p": 0.1875,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.1866186618661866
   },
   "external_temporal|aft_minus_binary": {
-   "n_tasks": 18,
-   "n_genera": 2,
-   "median_over_tasks": -0.0023776847594866868,
-   "mean_over_tasks": -0.02432038141929603,
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.004262378551888908,
    "genus_means": {
-    "Escherichia": 0.0006172600187628586,
-    "Salmonella": -0.08915824915824914
+    "Acinetobacter": 0.04449074074074075,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.005503973829399161,
+    "Klebsiella": 0.016547188845822437,
+    "Salmonella": -0.08915824915824914,
+    "Staphylococcus": 0.07574595014358215
    },
-   "mean_of_genus_means": -0.04427049456974314,
+   "mean_of_genus_means": 0.008854934066882559,
    "t_ci95": [
-    -0.6146234945184654,
-    0.526082505378979
+    -0.049574627438633806,
+    0.06728449557239892
    ],
-   "t_p": 0.5044073729380414,
-   "signflip_p": 1.0,
-   "signflip_min_attainable_p": 0.5,
-   "wcb_p": 0.3266326632663266
+   "t_p": 0.7128959125480517,
+   "signflip_p": 0.6875,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.6922692269226922
   },
   "external_temporal|hier_minus_rule": {
-   "n_tasks": 17,
-   "n_genera": 2,
+   "n_tasks": 49,
+   "n_genera": 6,
    "median_over_tasks": 0.005462156041995514,
-   "mean_over_tasks": 0.048240274580834165,
+   "mean_over_tasks": 0.020210073654543612,
    "genus_means": {
-    "Escherichia": 0.07142680874260147,
-    "Salmonella": -0.0074074074074073955
+    "Acinetobacter": -0.04777777777777775,
+    "Campylobacter": 0.02765586903517938,
+    "Escherichia": 0.06146706606193336,
+    "Klebsiella": 0.019453992034874166,
+    "Salmonella": -0.0074074074074073955,
+    "Staphylococcus": -0.2010404028235716
    },
-   "mean_of_genus_means": 0.03200970066759704,
+   "mean_of_genus_means": -0.024608110146128306,
    "t_ci95": [
-    -0.468832144641334,
-    0.5328515459765281
+    -0.12310196940247353,
+    0.07388574911021692
    ],
-   "t_p": 0.5657862865161686,
-   "signflip_p": 1.0,
-   "signflip_min_attainable_p": 0.5,
-   "wcb_p": 0.4880488048804881
+   "t_p": 0.5489987920074286,
+   "signflip_p": 0.71875,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.5955595559555955
   },
   "external_temporal|binary_minus_rule": {
-   "n_tasks": 18,
-   "n_genera": 2,
-   "median_over_tasks": 0.04366819078357531,
-   "mean_over_tasks": 0.04239726870919389,
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": -0.007569833482095256,
    "genus_means": {
-    "Escherichia": 0.06281868463519644,
-    "Salmonella": -0.010698412698412697
+    "Acinetobacter": -0.08590488215488215,
+    "Campylobacter": 0.02765586903517938,
+    "Escherichia": 0.03568996683733328,
+    "Klebsiella": -0.025173934997101837,
+    "Salmonella": -0.010698412698412697,
+    "Staphylococcus": -0.24931388773565705
    },
-   "mean_of_genus_means": 0.026060135968391872,
+   "mean_of_genus_means": -0.05129088028559018,
    "t_ci95": [
-    -0.4410015091966683,
-    0.493121781133452
+    -0.16288625057462594,
+    0.06030449000344557
    ],
-   "t_p": 0.607389963676167,
-   "signflip_p": 1.0,
-   "signflip_min_attainable_p": 0.5,
-   "wcb_p": 0.4880488048804881
+   "t_p": 0.29054088462894073,
+   "signflip_p": 0.34375,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.2986298629862986
   },
-  "n_tasks_binary_refit": 19
+  "n_tasks_binary_refit": 53
  },
  "V3_labboot": {
   "locked_test": {
@@ -3364,6 +3388,123 @@
    "signflip_p": 0.03125,
    "signflip_min_attainable_p": 0.03125,
    "wcb_p": 0.003000300030003
+  }
+ },
+ "W2_nested": {
+  "n_tasks": 10,
+  "all_minus_exact_only|bacc": {
+   "n_tasks": 10,
+   "n_genera": 2,
+   "median_over_tasks": 0.370811475118491,
+   "mean_over_tasks": 0.2763581445729979,
+   "genus_means": {
+    "Escherichia": 0.25982304520820304,
+    "Salmonella": 0.3149400430908524
+   },
+   "mean_of_genus_means": 0.2873815441495277,
+   "t_ci95": [
+    -0.06278238562059707,
+    0.6375454739196524
+   ],
+   "t_p": 0.06086264785447218,
+   "signflip_p": 0.5,
+   "signflip_min_attainable_p": 0.5,
+   "wcb_p": 0.0
+  },
+  "all_minus_exact_only|ea_interval": {
+   "n_tasks": 10,
+   "n_genera": 2,
+   "median_over_tasks": 0.2516316732337417,
+   "mean_over_tasks": 0.22081249136521044,
+   "genus_means": {
+    "Escherichia": 0.27980323168421,
+    "Salmonella": 0.08316743062087806
+   },
+   "mean_of_genus_means": 0.18148533115254403,
+   "t_ci95": [
+    -1.0677620422336627,
+    1.4307327045387506
+   ],
+   "t_p": 0.31606873519491335,
+   "signflip_p": 0.5,
+   "signflip_min_attainable_p": 0.5,
+   "wcb_p": 0.3266326632663266
+  },
+  "all_minus_exact_only|ea_exact": {
+   "n_tasks": 10,
+   "n_genera": 2,
+   "median_over_tasks": -0.18731407746094667,
+   "mean_over_tasks": -0.3160453095032679,
+   "genus_means": {
+    "Escherichia": -0.27967895678317184,
+    "Salmonella": -0.4009001325168254
+   },
+   "mean_of_genus_means": -0.3402895446499986,
+   "t_ci95": [
+    -1.1104200832658053,
+    0.4298409939658081
+   ],
+   "t_p": 0.11221458438557416,
+   "signflip_p": 0.5,
+   "signflip_min_attainable_p": 0.5,
+   "wcb_p": 0.21772177217721772
+  },
+  "interval_minus_collapse|bacc": {
+   "n_tasks": 10,
+   "n_genera": 2,
+   "median_over_tasks": 0.0020309004619679105,
+   "mean_over_tasks": 0.009609279987724817,
+   "genus_means": {
+    "Escherichia": 0.013418279462001645,
+    "Salmonella": 0.0007216145477455527
+   },
+   "mean_of_genus_means": 0.007069947004873599,
+   "t_ci95": [
+    -0.07359326492869832,
+    0.08773315893844551
+   ],
+   "t_p": 0.46579651046374293,
+   "signflip_p": 0.5,
+   "signflip_min_attainable_p": 0.5,
+   "wcb_p": 0.3266326632663266
+  },
+  "interval_minus_collapse|ea_interval": {
+   "n_tasks": 10,
+   "n_genera": 2,
+   "median_over_tasks": 0.012289385702432432,
+   "mean_over_tasks": 0.008193156673849733,
+   "genus_means": {
+    "Escherichia": 0.040998666190872037,
+    "Salmonella": -0.0683530321992023
+   },
+   "mean_of_genus_means": -0.013677183004165133,
+   "t_ci95": [
+    -0.7083997170005196,
+    0.6810453509921894
+   ],
+   "t_p": 0.8439516548918427,
+   "signflip_p": 1.0,
+   "signflip_min_attainable_p": 0.5,
+   "wcb_p": 0.446044604460446
+  },
+  "interval_minus_collapse|ea_exact": {
+   "n_tasks": 10,
+   "n_genera": 2,
+   "median_over_tasks": -0.239314866377808,
+   "mean_over_tasks": -0.3169324732385993,
+   "genus_means": {
+    "Escherichia": -0.2635453783713166,
+    "Salmonella": -0.441502361262259
+   },
+   "mean_of_genus_means": -0.3525238698167878,
+   "t_ci95": [
+    -1.4831027992389134,
+    0.7780550596053377
+   ],
+   "t_p": 0.15739794851172725,
+   "signflip_p": 0.5,
+   "signflip_min_attainable_p": 0.5,
+   "wcb_p": 0.21772177217721772
   }
  },
  "W1": {
@@ -3741,24 +3882,28 @@
    "text_verdict": "not established"
   },
   "F4_aft_minus_binary_locked": {
-   "n_tasks": 19,
-   "n_genera": 2,
-   "median_over_tasks": 0.002450980392156854,
-   "mean_over_tasks": 0.016928777533664757,
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.0018181818181818299,
+   "mean_over_tasks": 0.020750954059066684,
    "genus_means": {
-    "Escherichia": 0.017663925712325914,
-    "Salmonella": 0.015335956479898919
+    "Acinetobacter": -0.004811878332077124,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.028045292824063324,
+    "Klebsiella": 0.023332904611381777,
+    "Salmonella": 0.015335956479898919,
+    "Staphylococcus": 0.060472396129766626
    },
-   "mean_of_genus_means": 0.016499941096112417,
+   "mean_of_genus_means": 0.020395778618838917,
    "t_ci95": [
-    0.001710114252745993,
-    0.03128976793947884
+    -0.004216978007024547,
+    0.045008535244702386
    ],
-   "t_p": 0.04483592014245096,
-   "signflip_p": 0.5,
-   "signflip_min_attainable_p": 0.5,
-   "wcb_p": 0.16141614161416143,
-   "holm_p": 0.17934368056980385,
+   "t_p": 0.08638703732801184,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.0884088408840884,
+   "holm_p": 0.34554814931204736,
    "text_verdict": "not established"
   },
   "F5_interval_minus_collapse_bacc_trainCV": {
