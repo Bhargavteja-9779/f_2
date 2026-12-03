@@ -1,0 +1,18 @@
+commit: 89a4aad4fb7b35098d5b685b063952e346513079
+config_hash: b9fb4e6d33
+data: data/frozen/mic_long_v2.parquet
+drug: ceftriaxone
+method: multiclass_xgb
+mode: full
+params:
+  colsample: 1.0
+  eta: 0.03
+  max_depth: 6
+  min_child_weight: 3
+  n_estimators: 300
+  reg_lambda: 10
+  subsample: 0.9
+release: true
+seed: 5
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

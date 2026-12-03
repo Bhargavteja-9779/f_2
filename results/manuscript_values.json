@@ -14827,15 +14827,15 @@
   "external_temporal@no_cluster": 0.5121561100447857
  },
  "access": {
-  "n_lines": 2709,
+  "n_lines": 2730,
   "n_reasons": 11,
   "A2 corrected re-analysis": 1287,
   "prereg-v1 release run": 657,
   "amendment A1 confirmation on fresh task set": 260,
   "amendment A1 secondary on v1 tasks": 212,
   "prereg \u00a712 learning curve": 212,
+  "A4 multiclass EUCAST fix": 53,
   "A3 edition-specific tuning": 44,
-  "A4 multiclass EUCAST fix": 32,
   "A3 re-scoring": 3,
   "A4 re-scoring": 2,
   "n_v1": 657
@@ -25096,6 +25096,152 @@
     "sp_lo": -0.0892908413866264,
     "sp_hi": 0.031444892724675766,
     "sp_p": 0.359375
+   }
+  },
+  "S8": {
+   "locked_test_CLSI_2026": {
+    "n_tasks": 53,
+    "multiclass_old_mean": 0.8465853844315295,
+    "multiclass_new_mean": 0.8465853844315295,
+    "max_abs_change": 0.0,
+    "aft_minus_multiclass_new": {
+     "mean": 0.027444627735315825,
+     "median": 0.01110003624501632,
+     "lo": 0.0029652298256681994,
+     "hi": 0.06838777377524649,
+     "wins": 35,
+     "losses": 13,
+     "n": 53,
+     "nsp": 7,
+     "verdict": "supported",
+     "sp_mean": 0.04351158605215751,
+     "sp_lo": -0.03794229232123877,
+     "sp_hi": 0.12496546442555378,
+     "sp_p": 0.03125
+    },
+    "aft_minus_multiclass_old": {
+     "mean": 0.027444627735315825,
+     "median": 0.01110003624501632,
+     "lo": 0.0029652298256681994,
+     "hi": 0.06838777377524649,
+     "wins": 35,
+     "losses": 13,
+     "n": 53,
+     "nsp": 7,
+     "verdict": "supported",
+     "sp_mean": 0.04351158605215751,
+     "sp_lo": -0.03794229232123877,
+     "sp_hi": 0.12496546442555378,
+     "sp_p": 0.03125
+    }
+   },
+   "locked_test_EUCAST_2026": {
+    "n_tasks": 33,
+    "multiclass_old_mean": 0.7819326507825913,
+    "multiclass_new_mean": 0.8606900846015808,
+    "max_abs_change": 0.5,
+    "aft_minus_multiclass_new": {
+     "mean": 0.011706171814686125,
+     "median": 0.006723159623712172,
+     "lo": 0.0008047001826690733,
+     "hi": 0.021962099400400774,
+     "wins": 21,
+     "losses": 7,
+     "n": 33,
+     "nsp": 7,
+     "verdict": "supported",
+     "sp_mean": 0.00897181681660242,
+     "sp_lo": 0.004227357320330961,
+     "sp_hi": 0.013716276312873879,
+     "sp_p": 0.03125
+    },
+    "aft_minus_multiclass_old": {
+     "mean": 0.09046360563367571,
+     "median": 0.01871775976418566,
+     "lo": 0.037882990128069546,
+     "hi": 0.19239780008281052,
+     "wins": 26,
+     "losses": 5,
+     "n": 33,
+     "nsp": 7,
+     "verdict": "supported",
+     "sp_mean": 0.1163684947191277,
+     "sp_lo": 0.019946392769914667,
+     "sp_hi": 0.21279059666834074,
+     "sp_p": 0.015625
+    }
+   },
+   "external_temporal_CLSI_2026": {
+    "n_tasks": 50,
+    "multiclass_old_mean": 0.818952022552607,
+    "multiclass_new_mean": 0.818952022552607,
+    "max_abs_change": 0.0,
+    "aft_minus_multiclass_new": {
+     "mean": 0.01494232038250959,
+     "median": 0.0063955957086391235,
+     "lo": 0.0016654299734051436,
+     "hi": 0.038688533054923514,
+     "wins": 27,
+     "losses": 14,
+     "n": 50,
+     "nsp": 7,
+     "verdict": "supported at task level only",
+     "sp_mean": 0.023506307262382363,
+     "sp_lo": -0.011538047284270783,
+     "sp_hi": 0.05855066180903551,
+     "sp_p": 0.125
+    },
+    "aft_minus_multiclass_old": {
+     "mean": 0.01494232038250959,
+     "median": 0.0063955957086391235,
+     "lo": 0.0016654299734051436,
+     "hi": 0.038688533054923514,
+     "wins": 27,
+     "losses": 14,
+     "n": 50,
+     "nsp": 7,
+     "verdict": "supported at task level only",
+     "sp_mean": 0.023506307262382363,
+     "sp_lo": -0.011538047284270783,
+     "sp_hi": 0.05855066180903551,
+     "sp_p": 0.125
+    }
+   },
+   "external_temporal_EUCAST_2026": {
+    "n_tasks": 33,
+    "multiclass_old_mean": 0.766997590663142,
+    "multiclass_new_mean": 0.8349432883248445,
+    "max_abs_change": 0.5,
+    "aft_minus_multiclass_new": {
+     "mean": 0.005900563712803496,
+     "median": 0.0,
+     "lo": -0.009639298807827526,
+     "hi": 0.01749788720010128,
+     "wins": 14,
+     "losses": 11,
+     "n": 33,
+     "nsp": 7,
+     "verdict": "equivalent",
+     "sp_mean": -0.004237154036990263,
+     "sp_lo": -0.02213102181040301,
+     "sp_hi": 0.013656713736422481,
+     "sp_p": 0.6875
+    },
+    "aft_minus_multiclass_old": {
+     "mean": 0.07384626137450602,
+     "median": 0.01731482292487807,
+     "lo": 0.021882300490342177,
+     "hi": 0.17527828495409667,
+     "wins": 19,
+     "losses": 9,
+     "n": 33,
+     "nsp": 7,
+     "verdict": "supported at task level only",
+     "sp_mean": 0.09656996932699233,
+     "sp_lo": -0.008675681779092836,
+     "sp_hi": 0.2018156204330775,
+     "sp_p": 0.09375
+    }
    }
   }
  },

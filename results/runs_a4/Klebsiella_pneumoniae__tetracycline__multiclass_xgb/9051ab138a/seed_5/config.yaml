@@ -1,0 +1,18 @@
+commit: 9e1c984997e565b66501f6e05d958ac3e7ba8297
+config_hash: 9051ab138a
+data: data/frozen/mic_long_v2.parquet
+drug: tetracycline
+method: multiclass_xgb
+mode: full
+params:
+  colsample: 1.0
+  eta: 0.03
+  max_depth: 4
+  min_child_weight: 10
+  n_estimators: 600
+  reg_lambda: 0.1
+  subsample: 0.9
+release: true
+seed: 5
+species: Klebsiella pneumoniae
+splits: data/splits/isolate_splits.csv

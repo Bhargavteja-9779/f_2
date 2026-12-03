@@ -1,0 +1,18 @@
+commit: 9e1c984997e565b66501f6e05d958ac3e7ba8297
+config_hash: cc4a87660a
+data: data/frozen/mic_long_v2.parquet
+drug: gentamicin
+method: multiclass_xgb
+mode: full
+params:
+  colsample: 0.8
+  eta: 0.3
+  max_depth: 2
+  min_child_weight: 10
+  n_estimators: 600
+  reg_lambda: 10
+  subsample: 0.9
+release: true
+seed: 8
+species: Staphylococcus aureus
+splits: data/splits/isolate_splits.csv

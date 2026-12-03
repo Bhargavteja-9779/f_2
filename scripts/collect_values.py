@@ -104,6 +104,7 @@ def conv4(o):
     if isinstance(o, dict): return {slug4(k): conv4(v) for k, v in o.items()}
     return o
 if os.path.exists("results/a4/statistics_a4.json"): V["A4"] = conv4(json.load(open("results/a4/statistics_a4.json")))
+if os.path.exists("results/a4/s8_multiclass.json"): V["A4"]["S8"] = conv4(json.load(open("results/a4/s8_multiclass.json")))
 # ---- disclosures requested in review cycle 1 (platforms, per-species locked share, first A1 confirmation) ----
 pl = d.laboratory_typing_platform.fillna("unknown").str.lower()
 fam = np.select([pl.str.contains("sensitit"), pl.str.contains("vitek"), pl.str.contains("phoenix"), pl.isin(["unknown", "na", "missing"])], ["sensititre", "vitek", "phoenix", "unknown"], "other")

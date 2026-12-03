@@ -1,0 +1,1 @@
+Escherichia_coli__cefoxitin multiclass_xgb seed=8 seconds=21.7 tuning_seconds=334.1
