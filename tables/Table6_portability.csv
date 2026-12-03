@@ -1,11 +1,11 @@
-question,eval_set,scenario,comparator,tasks,AFT_mean,comparator_mean,mean_diff,species_cluster_ci95,median_diff,wins_losses_ties,p_holm
-RQ3 (stale classifier),locked_test,CLSI 2020 -> CLSI 2026,"Binary, CLSI 2020 labels",11,0.8638928820951005,0.8326113574700027,0.031281524625097944,"[-0.005, +0.064]",0.01816105082809849,7/4/0,0.295
-RQ3 (stale classifier),locked_test,CLSI 2026 -> EUCAST 2026,"Binary, CLSI 2026 labels",33,0.872396256416267,0.849898236821014,0.022498019595252886,"[-0.002, +0.049]",0.003581199695752324,19/8/6,0.103
-RQ3 (stale classifier),locked_test,EUCAST 2026 -> CLSI 2026,"Binary, EUCAST 2026 labels",33,0.870588320307361,0.8789805926540151,-0.00839227234665407,"[-0.030, +0.009]",0.0,14/13/6,0.866
-reference (retrained classifier),locked_test,CLSI 2026 retrained,"Binary, CLSI 2026 labels",11,0.8638928820951005,0.8392606411101604,0.02463224098494001,"[-0.001, +0.048]",0.013306451612903447,9/2/0,0.135
-reference (retrained classifier),locked_test,EUCAST 2026 retrained,"Binary, EUCAST 2026 labels",33,0.872396256416267,0.8767890427732331,-0.004392786356966137,"[-0.016, +0.009]",0.0,14/13/6,0.810
-RQ3 (stale classifier),external,CLSI 2020 -> CLSI 2026,"Binary, CLSI 2020 labels",11,0.8393904362800398,0.812498789827218,0.026891646452821785,"[-0.047, +0.082]",0.000816831683168151,6/4/1,1.000
-RQ3 (stale classifier),external,CLSI 2026 -> EUCAST 2026,"Binary, CLSI 2026 labels",33,0.840843852037648,0.8347281129990696,0.006115739038578441,"[-0.057, +0.038]",0.0,16/10/7,0.626
-RQ3 (stale classifier),external,EUCAST 2026 -> CLSI 2026,"Binary, EUCAST 2026 labels",33,0.838217872669402,0.8381076193300122,0.00011025333938976669,"[-0.045, +0.023]",0.0,12/15/6,1.000
-reference (retrained classifier),external,CLSI 2026 retrained,"Binary, CLSI 2026 labels",11,0.8393904362800398,0.8084845097942351,0.030905926485804824,"[-0.008, +0.100]",0.0,5/4/2,0.602
-reference (retrained classifier),external,EUCAST 2026 retrained,"Binary, EUCAST 2026 labels",33,0.840843852037648,0.843316404218885,-0.002472552181237101,"[-0.045, +0.022]",0.0,14/13/6,0.962
+question,eval_set,scenario,comparator,truth,tasks,mean_of_genus_means,genus_t_ci95,signflip_p,median_diff,wins_losses_ties,AFT_mean,comparator_mean
+RQ3 (stale classifier),locked_test,CLSI 2020 -> CLSI 2026,"Binary, CLSI 2020 labels",superseded (v2; D17),11 (4 genera),0.02140306911640307,"[-0.024, +0.067]",0.250,0.0181610508280986,7/4/0,0.8638928820951005,0.8326113574700027
+RQ3 (stale classifier),locked_test,CLSI 2026 -> EUCAST 2026,"Binary, CLSI 2026 labels",superseded (v2; D17),33 (6 genera),0.013729747230453742,"[-0.002, +0.029]",0.125,0.003581199695752435,19/8/6,0.872396256416267,0.849898236821014
+RQ3 (stale classifier),locked_test,EUCAST 2026 -> CLSI 2026,"Binary, EUCAST 2026 labels",superseded (v2; D17),33 (6 genera),-0.0006035051214630735,"[-0.019, +0.018]",0.938,0.0,14/13/6,0.870588320307361,0.8789805926540151
+reference (retrained classifier),locked_test,CLSI 2026 retrained,"Binary, CLSI 2026 labels",corrected (A7),11 (4 genera),0.01912032452631636,"[-0.003, +0.041]",0.125,0.016129032258064613,10/1/0,0.8630952354671166,0.8384649280767982
+reference (retrained classifier),locked_test,EUCAST 2026 retrained,"Binary, EUCAST 2026 labels",superseded (v2; D17),33 (6 genera),0.004858632502620592,"[-0.016, +0.025]",0.562,0.0,14/13/6,0.872396256416267,0.8767890427732331
+RQ3 (stale classifier),external,CLSI 2020 -> CLSI 2026,"Binary, CLSI 2020 labels",superseded (v2; D17),11 (4 genera),0.0138965717511298,"[-0.060, +0.088]",0.750,0.000816831683168151,6/4/1,0.8393904362800398,0.812498789827218
+RQ3 (stale classifier),external,CLSI 2026 -> EUCAST 2026,"Binary, CLSI 2026 labels",superseded (v2; D17),33 (6 genera),-0.006781180685373631,"[-0.085, +0.071]",0.938,0.0,16/10/7,0.840843852037648,0.8347281129990696
+RQ3 (stale classifier),external,EUCAST 2026 -> CLSI 2026,"Binary, EUCAST 2026 labels",superseded (v2; D17),33 (6 genera),-0.0014651529608734962,"[-0.072, +0.069]",0.938,0.0,12/15/6,0.838217872669402,0.8381076193300122
+reference (retrained classifier),external,CLSI 2026 retrained,"Binary, CLSI 2026 labels",corrected (A7),11 (4 genera),0.03039050164687656,"[-0.036, +0.097]",0.250,0.0,5/4/2,0.8368227334092382,0.8087968185558687
+reference (retrained classifier),external,EUCAST 2026 retrained,"Binary, EUCAST 2026 labels",superseded (v2; D17),33 (6 genera),-0.0009791563012194286,"[-0.072, +0.070]",0.938,0.0,14/13/6,0.840843852037648,0.8433164042188851

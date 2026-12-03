@@ -125,6 +125,10 @@ def conv7(o):
 if os.path.exists("results/a7/w4_s2.json"): V["W4S2"] = conv7(json.load(open("results/a7/w4_s2.json")))
 if os.path.exists("results/a7/method_mix.json"): V["mix"] = json.load(open("results/a7/method_mix.json"))
 if os.path.exists("results/a7/statistics_a7.json"): V["A7"] = conv7(json.load(open("results/a7/statistics_a7.json")))
+if os.path.exists("results/a7/main_v7.json"):    # R44-2: Tables 2, 3, 5-7 / Figures 4-6 under the corrected truth, genus-level (descriptive, outside family F)
+    _M7 = json.load(open("results/a7/main_v7.json"))
+    V["M7"] = {k: dict(conv7(v), w=v["wins"], l=v["losses"], truth=v["truth"], mp=v["mean_prop"], mc=v["mean_comp"]) for k, v in _M7["comparisons"].items()}
+    V["M7ms"] = {ev: {m: {kk: vv for kk, vv in d.items() if vv is not None} for m, d in x.items()} for ev, x in _M7["method_summary"].items()}
 if os.path.exists("results/a7/a5/statistics_a5.json"): V["A7a5"] = conv4(json.load(open("results/a7/a5/statistics_a5.json")))
 if os.path.exists("results/a7/ecoli_cefotaxime_diag.json"): V["A7cef"] = json.load(open("results/a7/ecoli_cefotaxime_diag.json"))
 # ---- disclosures requested in review cycle 1 (platforms, per-species locked share, first A1 confirmation) ----

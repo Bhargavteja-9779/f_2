@@ -8,8 +8,8 @@ import glob, json, math, sys
 sys.path.insert(0, "src")
 import numpy as np, pandas as pd
 from bpdrift.breakpoints import lookup
-src = open("scripts/a7_statistics.py").read().split("\ndef holm")[0]; ns = {}; exec(compile(src, "a7_helpers", "exec"), ns)
-genus_level = ns["genus_level"]
+sys.path.insert(0, "scripts")
+from genus_inference import genus_level   # moved out of scripts/a7_statistics.py (R44-2)
 
 def kS(species, drug):
     bp = lookup(species, drug, "CLSI 2026"); return round(math.log2(bp["S"])) if bp else None

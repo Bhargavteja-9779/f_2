@@ -12,6 +12,7 @@ analysis:
 	for p in ci cost subgroups; do python3 scripts/extra_analyses.py --part $$p; done
 	for m in aft_xgb aft_hier; do python3 scripts/extra_analyses.py --part errors --method $$m; python3 scripts/extra_analyses.py --part shap --method $$m; done
 	python3 scripts/extra_analyses.py --part predcost
+	python3 scripts/a7_main_tables.py
 paper:
 	python3 scripts/make_tables.py
 	python3 scripts/make_figures.py

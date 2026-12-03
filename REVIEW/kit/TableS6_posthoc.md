@@ -15,7 +15,7 @@
 | PH1      | external    | balanced accuracy | AFT, hierarchical features vs AFT (interval likelihood)                       |      50 |       0.040 | [+0.013, +0.087]       | 32/11/7            | <0.001   |
 | PH1      | external    | balanced accuracy | Regression (censored as exact), hierarchical vs Regression, censored as exact |      50 |       0.029 | [+0.003, +0.058]       | 32/9/9             | 0.001    |
 | PH1      | external    | balanced accuracy | Linear interval regression, hierarchical vs Linear interval regression        |      50 |       0.020 | [-0.002, +0.060]       | 28/15/7            | 0.101    |
-| PH1      | external    | balanced accuracy | Binary CLSI 2026, hierarchical vs Binary, CLSI 2026 labels                    |      50 |       0.026 | [-0.000, +0.051]       | 29/12/9            | 0.019    |
+| PH1      | external    | balanced accuracy | Binary CLSI 2026, hierarchical vs Binary, CLSI 2026 labels                    |      50 |       0.026 | [-0.0004, +0.051]      | 29/12/9            | 0.019    |
 | PH2      | external    | balanced accuracy | AFT, hierarchical features vs AMRFinderPlus class rule                        |      50 |       0.036 | [-0.012, +0.064]       | 28/12/10           | 0.018    |
 | PH2      | external    | balanced accuracy | Binary CLSI 2026, hierarchical vs AMRFinderPlus class rule                    |      50 |       0.019 | [-0.060, +0.055]       | 29/9/12            | 0.037    |
 | PH2      | external    | balanced accuracy | Logistic regression CLSI 2026, hierarchical vs AMRFinderPlus class rule       |      50 |       0.017 | [-0.064, +0.057]       | 28/14/8            | 0.098    |
