@@ -162,7 +162,7 @@
 "{{A4::S2::determinate::ea_exact::mean|+.3f}}": "−0.075",
 "{{A4::S2::determinate::ea_exact::lo|.3f}}": "−0.106",
 "{{A4::S2::determinate::ea_exact::hi|.3f}}": "−0.043",
-"{{A4::S4::median_task_indeterminate_share_train|pct2}}": "0.02%",
+"{{audit::selected_tasks_median_indeterminate_clsi2026|pct1}}": "0.1%",
 "{{A4::S4::aft_cfg::bacc::mean|+.3f}}": "+0.028",
 "{{A4::S4::aft_cfg::bacc::lo|+.3f}}": "+0.006",
 "{{A4::S4::aft_cfg::bacc::hi|+.3f}}": "+0.049",
@@ -245,7 +245,6 @@
 "{{A4::S7::E4all_locked_test_tprev_aft_xgb_m_binary_harmonised::lo|+.3f}}": "−0.085",
 "{{A4::S7::E4all_locked_test_tprev_aft_xgb_m_binary_harmonised::hi|+.3f}}": "+0.001",
 "{{A4::S7::subset_sizes::independent|,}}": "3,334",
-"{{A4::S7::subset_sizes::n_locked|,}}": "7,926",
 "{{A4::S7::subset_sizes::n_external|,}}": "3,135",
 "{{A4::S7::locked_test_independent_t05_aft_xgb_m_amrfinder_rule::n}}": "47",
 "{{A4::S7::locked_test_independent_t05_aft_xgb_m_amrfinder_rule::mean|+.3f}}": "−0.056",
@@ -362,6 +361,5 @@
 "{{cost::AFT (interval likelihood)::model_kb|.0f}}": "337",
 "{{S::RQ2_locked_test::abl_aft_drop_censored::mean_diff|.2f}}": "0.19",
 "{{A4::S3::bacc::shares::within_submitter|pct0}}": "74%",
-"{{S::RQ2_locked_test::abl_aft_exactified::mean_diff|.2f}}": "0.01",
-"{{audit::selected_tasks_median_indeterminate_clsi2026|pct1}}": "0.1%"
+"{{S::RQ2_locked_test::abl_aft_exactified::mean_diff|.2f}}": "0.01"
 }
