@@ -1,16 +1,12 @@
 # HANDOFF
 
 ## Session 11 (claude/gifted-turing-zoq6eh) — in progress
-- C.0 done (fast-forward to eloquent-edison); env f_2; get_data/tests/verify_state OK.
-- DONE: cycle-2 reviews R22-R29 all received and merged (REVIEW/issues.csv 424 rows); fresh verifier C on R14-R21 (11 closed, 122 open); D12 E2 fix (size explains 26%, not 74%).
-- DONE: amendment A4 registered (commit 309acd1a0) before runs. Results in results/a4/statistics_a4.json (scripts/a4_statistics.py):
-  S1 known-truth sim: interval unbiased (+0.01), collapse -1.70 dilutions (-1.95 when >=50% right-censored); ridge worse.
-  S1b: ridge real-data attenuation -1.41 (median -1.01); 146/155 families identified; unpenalised -2.78 (median -2.10).
-  S2: E1 interval gain only when synthetic limit leaves readings category-indeterminate (+0.143) vs determinate -0.001 (equivalent).
-  S3: discard penalty = size 26% + submitter composition ~0 (equivalent) + within-submitter selection 74%; +0.094 after S/NS matching.
-  S4: common-config interval-collapse bAcc +0.028 / +0.001; exact EA -0.15/-0.18. S5: species-level sign-flip verdicts (several claims task-level only). S6 rule coding: rule 0.874 v2 vs 0.84/0.83.
-- RUNNING (background): S7 re-scoring (scripts/a4_rescore.py, logged once; output results/a4/rescore_task_level.csv + error_analysis rerun) and S8 multiclass EUCAST release (scripts/run_a4_release.sh -> results/runs_a4, log results/release_a4_multiclass.log). Both resumable/rerunnable: S7 reruns fully (logs another row: record as deviation), S8 resumes by DONE markers.
-- NEXT: (1) rerun a4_statistics.py after S7/S8, add S8 summary; (2) manuscript v4: Abstract/Results/Discussion around S1-S7 findings with species-level verdicts; Methods: A4, study history incl. internal novelty gates (R29-2), access counts; cite Toussaint 2026, CRyPTIC 2022/2024 (DOIs added to cited_dois.txt; run scripts/verify_refs.py); Figure 3 update (A by limit stratum, C simulation); report all E4 contrasts; drop 'rule matched every learner' unless supported; (3) responses R22-R29, verifier, gate v5, cycle 3.
+- C.0 done; env f_2; get_data/tests/verify_state OK. Cycle-2 reviews R22-R29 all in and merged (REVIEW/issues.csv, 424 rows); verifier C applied (R14-R21: 11 closed).
+- D12 (E2 inversion) fixed; amendment A4 registered (309acd1a0) and run: S1-S7 done (results/a4/statistics_a4.json); D13 recorded (S7 rerun).
+- Key A4 results: simulation shows collapse understates determinant shifts by ~2 dilutions (interval unbiased); E1 gain only when censored readings straddle the breakpoint; discard penalty = 26% size + 0% laboratory mix + 74% within-lab selection; on independent locked-test isolates the corrected rule beats AFT (-0.056) and the classifier; discard penalty robust on all subsets.
+- Manuscript v4 written and built (Abstract, Intro, 2.11 study history incl. internal benchmark motivation, 2.12 A4, 3.2-3.5, 3.8, Discussion, Conclusion, Figure 3, refs 40/40). check_numbers 0, style_lint OK.
+- RUNNING: S8 multiclass EUCAST release (scripts/run_a4_release.sh -> results/runs_a4; resumable by DONE markers; log results/release_a4_multiclass.log); response agent writing REVIEW/response_R22..R29.md + author_claims_D.csv (if missing, relaunch).
+- NEXT: (1) when S8 done: summarise EUCAST multiclass metrics (compare with runs_v2 metrics.json), mention in 3.5/Table 5 note; commit; (2) fresh verifier on author_claims_D -> verifier_D.csv, apply statuses; (3) fresh rubric scorer -> gate v5 (benchmark_compare.py --version v5), novelty_iteration 3; tag novelty-v3 (tag push is refused by the git proxy: record only); (4) review cycle 3 (R30-R37: desk, novelty, stats, data, competitor, AE, rejector, integrity) on rebuilt kit (python3 scripts/make_review_kit.py). Remaining known open items: human authorship/AI statement placeholders (HUMAN), LICENSE (human choice), SHAP share without rule indicator (R29-7), Holm-vs-CI wording in 3.3/3.5 (R24-3), Table 4 lacks A4 rows.
 
 ## Session 10 STOP (user request: usage limit; continue in new account)
 - DONE this session: R27 AE (reject; 2 FATAL 6 MAJOR), R28 rejector (reject; 1 FATAL 4 MAJOR), responses R14-R17 (author_claims_C_part1.csv, 55 rows) and R18-R21 (author_claims_C_part2.csv, 78 rows) — all committed.

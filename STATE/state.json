@@ -1,6 +1,6 @@
 {
   "phase": "P7_review",
-  "step": "J.7_A4_registered",
+  "step": "J.8_manuscript_v4_and_S8",
   "status": "in_progress",
   "completed_steps": [
     "C.1",
@@ -39,9 +39,11 @@
     "J.7_cycle2_reviews_R22-R29",
     "J.7_verifier_C",
     "D12_E2_fix",
-    "E.6.5_A4_registered"
+    "E.6.5_A4_registered",
+    "A4.S1-S7",
+    "J.8_manuscript_v4"
   ],
-  "next_action": "Run A4 train-only parts: a4_e9_sim.py, a4_traincv.py --part e2s/pair, S1b, S2, S5, S6 analyses; then S7 re-scoring (log once), S8 multiclass release; then manuscript v4.",
+  "next_action": "Finish S8 multiclass release; verifier on author_claims_D; gate v5 by fresh scorer; review cycle 3 (R30-R37). See HANDOFF session 11.",
   "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
   "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
   "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -62,5 +64,5 @@
   "session_seq": 11,
   "working_branch": "claude/gifted-turing-zoq6eh",
   "last_commit": "1ac3cbaee",
-  "updated_utc": "2026-12-03T05:41:19Z"
+  "updated_utc": "2026-12-03T05:58:26Z"
 }
