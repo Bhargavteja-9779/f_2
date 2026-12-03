@@ -1,6 +1,6 @@
 {
  "phase": "P7_review",
- "step": "J.8_gate_v5_done",
+ "step": "J.9_manuscript_v5_done",
  "status": "in_progress",
  "completed_steps": [
   "C.1",
@@ -45,9 +45,13 @@
   "A4.S8",
   "E.6.6_gate_v5",
   "J.8_responses_R22-R29",
-  "E.6.5_A5_registered"
+  "E.6.5_A5_registered",
+  "A5.run",
+  "A5.statistics",
+  "J.8_verifier_D",
+  "J.9_manuscript_v5"
  ],
- "next_action": "1) Rerun verifier D (fresh agent) on REVIEW/author_claims_D.csv -> REVIEW/verifier_D.csv (any partial file is from an interrupted run: discard and redo), apply to issues.csv. 2) A5: run `python scripts/a5_editions.py --workers 4` (resumable; 1/53 tasks done in results/a5/folds; ~20 min per task on 1 worker), then write A5 statistics per PREREGISTRATION A5 (straddling cells >=5% indeterminate, species-cluster bootstrap + sign-flip; H2 equivalence <1%; H3 Spearman), add to manuscript, clarity restructure, re-score gate (v6). 3) Review cycle 3 (R30-R37).",
+ "next_action": "1) Fresh rubric scorer on manuscript v5 -> benchmark/our_scores (v6 row), run scripts/benchmark_compare.py --version v6 --write; novelty_iteration 4. 2) Author mode on verifier-D open items: E9 simulation misspecification (re-censor real exact MICs, logistic/heavy-tailed errors; reconcile R26 -0.78), rule comparator disclosure in Abstract, label post-hoc analyses exploratory in Title/Abstract, ECOFF/host/EA-variant sensitivities, 7,924 vs 7,926, Fig 3A realised fractions. 3) Review cycle 3 (R30-R37) on rebuilt kit (python3 scripts/make_review_kit.py).",
  "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
  "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
  "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -57,9 +61,9 @@
   "AMR R package clinical_breakpoints (CLSI/EUCAST 2011-2026)"
  ],
  "review_round": 21,
- "open_fatal": 10,
- "open_major": 96,
- "open_moderate": 127,
+ "open_fatal": 7,
+ "open_major": 89,
+ "open_moderate": 123,
  "novelty_iteration": 3,
  "benchmark_score": 42,
  "benchmark_gate_passed": false,
@@ -68,6 +72,6 @@
  "session_seq": 12,
  "working_branch": "claude/dreamy-albattani-k2pkrs",
  "last_commit": "1ac3cbaee",
- "updated_utc": "2026-12-03T06:30:20Z",
- "current_step": "E.6.5_A5_in_progress"
+ "updated_utc": "2026-12-03T06:37:35Z",
+ "current_step": "E.6.6_gate_v6"
 }

@@ -106,7 +106,10 @@ def conv4(o):
     return o
 if os.path.exists("results/a4/statistics_a4.json"): V["A4"] = conv4(json.load(open("results/a4/statistics_a4.json")))
 if os.path.exists("results/a4/s8_multiclass.json"): V["A4"]["S8"] = conv4(json.load(open("results/a4/s8_multiclass.json")))
-if os.path.exists("results/a5/statistics_a5.json"): V["A5"] = conv4(json.load(open("results/a5/statistics_a5.json")))
+if os.path.exists("results/a5/statistics_a5.json"):
+    V["A5"] = conv4(json.load(open("results/a5/statistics_a5.json")))
+    _ts = pd.read_csv("results/a4/task_indeterminate_share.csv", index_col=0).iloc[:, 0]
+    V["A5"]["clsi2026_task_share"] = dict(mean=float(_ts.mean()), median=float(_ts.median()), max=float(_ts.max()), n_ge5=int((_ts >= 0.05).sum()), n=int(len(_ts)))
 # ---- disclosures requested in review cycle 1 (platforms, per-species locked share, first A1 confirmation) ----
 pl = d.laboratory_typing_platform.fillna("unknown").str.lower()
 fam = np.select([pl.str.contains("sensitit"), pl.str.contains("vitek"), pl.str.contains("phoenix"), pl.isin(["unknown", "na", "missing"])], ["sensititre", "vitek", "phoenix", "unknown"], "other")

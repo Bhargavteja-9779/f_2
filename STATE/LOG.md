@@ -72,3 +72,4 @@
 - 2026-12-03T06:30:20Z session 12: C.0 resume; fast-forward claude/dreamy-albattani-k2pkrs to origin/claude/gifted-turing-zoq6eh (session 11, 43 steps; all branches ancestors); switched to env f_2.
 - 2026-12-03T06:35:35Z A5 run complete (53 tasks, TRAIN only). Registered: H1 not testable (9/9 straddling cells excluded), H2 equivalent (+0.002), H3 not supported (rho 0.25). D14 exploratory: 3 E. coli tasks +0.087, no species replication. results/A5_DECISION.md.
 - 2026-12-03T06:35:35Z verifier D (fresh agent) on R22-R29 claims: 17 closed, 1 limitation, 99 open; applied to issues.csv (open FATAL 7, MAJOR 89, MODERATE 123).
+- 2026-12-03T06:37:35Z manuscript v5 (A5 integrated, Abstract/Conclusion hedges, D1-D14); make paper OK, check_numbers 0, style_lint OK, verify_state OK.

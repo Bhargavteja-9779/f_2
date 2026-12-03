@@ -1,5 +1,12 @@
 # HANDOFF
 
+## Session 12 (claude/dreamy-albattani-k2pkrs)
+- C.0: fast-forwarded to gifted-turing (session 11, all branches ancestors); env f_2; get_data OK, 17 tests, verify_state OK.
+- Verifier D (fresh agent) done: REVIEW/verifier_D.csv (17 closed, 1 limitation, 99 open) applied to issues.csv -> open FATAL 7, MAJOR 89, MODERATE 123. Top open: E9 simulation correctly specified by construction (needs real exact-MIC re-censoring + misspecified errors); test-informed rule not flagged in Abstract; post-hoc status not in Title/Abstract; missing ECOFF/host/EA-variant sensitivities; small inconsistencies (7,924 vs 7,926; Fig 3A nominal fractions).
+- A5 run complete (53 tasks, TRAIN only, ~15 min on 4 CPUs) + scripts/a5_statistics.py: registered H1 NOT TESTABLE (9/127 cells straddle, all excluded by >=10/class/fold rule), H2 equivalent, H3 n.s.; D14 exploratory: 3 E. coli tasks +0.087, no species replication. results/A5_DECISION.md; NEGATIVE_RESULTS updated.
+- Manuscript v5: A5 in 2.12/3.3/Discussion, Abstract/Conclusion hedged (simulation correctly specified; post-hoc framing; straddling share skewed). make paper OK, check_numbers 0.
+- NEXT: see state.json next_action (gate v6 by fresh scorer; author-mode fixes; review cycle 3).
+
 ## Session 11 (claude/gifted-turing-zoq6eh) — in progress
 - C.0 done; env f_2; get_data/tests/verify_state OK. Cycle-2 reviews R22-R29 all in and merged (REVIEW/issues.csv, 424 rows); verifier C applied (R14-R21: 11 closed).
 - D12 (E2 inversion) fixed; amendment A4 registered (309acd1a0) and run: S1-S7 done (results/a4/statistics_a4.json); D13 recorded (S7 rerun).
