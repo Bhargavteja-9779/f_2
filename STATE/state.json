@@ -49,7 +49,8 @@
   "A5.run",
   "A5.statistics",
   "J.8_verifier_D",
-  "J.9_manuscript_v5"
+  "J.9_manuscript_v5",
+  "E.6.6_gate_v6"
  ],
  "next_action": "1) Fresh rubric scorer on manuscript v5 -> benchmark/our_scores (v6 row), run scripts/benchmark_compare.py --version v6 --write; novelty_iteration 4. 2) Author mode on verifier-D open items: E9 simulation misspecification (re-censor real exact MICs, logistic/heavy-tailed errors; reconcile R26 -0.78), rule comparator disclosure in Abstract, label post-hoc analyses exploratory in Title/Abstract, ECOFF/host/EA-variant sensitivities, 7,924 vs 7,926, Fig 3A realised fractions. 3) Review cycle 3 (R30-R37) on rebuilt kit (python3 scripts/make_review_kit.py).",
  "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
@@ -64,14 +65,14 @@
  "open_fatal": 7,
  "open_major": 89,
  "open_moderate": 123,
- "novelty_iteration": 3,
+ "novelty_iteration": 4,
  "benchmark_score": 42,
  "benchmark_gate_passed": false,
  "consecutive_minor_only_rounds": 0,
- "stall_counter": 0,
+ "stall_counter": 1,
  "session_seq": 12,
  "working_branch": "claude/dreamy-albattani-k2pkrs",
  "last_commit": "1ac3cbaee",
- "updated_utc": "2026-12-03T06:37:35Z",
+ "updated_utc": "2026-12-03T06:40:13Z",
  "current_step": "E.6.6_gate_v6"
 }
