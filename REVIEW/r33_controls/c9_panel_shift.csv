@@ -1,0 +1,54 @@
+species,drug,novel_limit_locked_test,modal_right_limit_locked_test,novel_limit_external_temporal,modal_right_limit_external_temporal,modal_right_limit_train,modal_left_limit_train,modal_left_limit_locked
+Escherichia coli,gentamicin,0.048600105652403594,32.0,0.15673289183222958,128.0,32.0,2.0,1.0
+Escherichia coli,ampicillin,0.0031479538300104933,64.0,0.010115606936416185,32.0,32.0,4.0,1.0
+Escherichia coli,tetracycline,0.0011074197120708748,64.0,0.0,64.0,64.0,4.0,4.0
+Escherichia coli,trimethoprim-sulfamethoxazole,0.03070407623080995,8.0,0.005504587155963303,16.0,4.0,0.12,0.5
+Escherichia coli,amoxicillin-clavulanic acid,0.0011068068622025456,16.0,0.608130081300813,128.0,32.0,4.0,2.0
+Escherichia coli,ciprofloxacin,0.048225659690627844,16.0,0.00959409594095941,8.0,4.0,0.015,0.015
+Escherichia coli,ceftriaxone,0.06285178236397748,64.0,0.1891891891891892,128.0,64.0,0.25,0.25
+Salmonella enterica,ampicillin,0.008646998982706003,64.0,0.0,64.0,64.0,1.0,1.0
+Salmonella enterica,gentamicin,0.0017889087656529517,32.0,0.0,,32.0,0.25,0.25
+Salmonella enterica,tetracycline,0.01507794531050345,64.0,0.0,64.0,64.0,4.0,4.0
+Salmonella enterica,amoxicillin-clavulanic acid,0.0002664535038635758,64.0,0.0,64.0,64.0,1.0,1.0
+Salmonella enterica,ceftriaxone,0.0007959671000265323,128.0,0.0,128.0,128.0,0.25,0.25
+Salmonella enterica,cefoxitin,0.0,64.0,0.0,,64.0,4.0,1.0
+Escherichia coli,chloramphenicol,0.0005970149253731343,64.0,0.007667031763417305,128.0,64.0,8.0,2.0
+Escherichia coli,cefoxitin,0.0,32.0,0.0,128.0,64.0,4.0,2.0
+Escherichia coli,amikacin,0.06534653465346535,128.0,0.029411764705882353,512.0,64.0,8.0,4.0
+Escherichia coli,ceftazidime,0.13862332695984703,256.0,0.2365063788027478,128.0,32.0,2.0,4.0
+Escherichia coli,piperacillin-tazobactam,0.061083743842364535,256.0,0.18404907975460122,256.0,128.0,2.0,8.0
+Escherichia coli,cefazolin,0.013812154696132596,64.0,0.0,64.0,64.0,1.0,1.0
+Escherichia coli,cefepime,0.04657534246575343,64.0,0.41596638655462187,128.0,64.0,1.0,0.5
+Escherichia coli,tobramycin,0.29515418502202645,32.0,0.06994818652849741,16.0,16.0,2.0,1.0
+Escherichia coli,levofloxacin,0.04819277108433735,16.0,0.0,8.0,8.0,1.0,0.12
+Escherichia coli,aztreonam,0.4915254237288136,128.0,0.6909090909090909,128.0,32.0,2.0,2.0
+Campylobacter jejuni,ciprofloxacin,0.040584415584415584,64.0,0.0075,64.0,,0.015,0.015
+Campylobacter jejuni,tetracycline,0.027597402597402596,128.0,0.77,64.0,128.0,0.12,0.06
+Klebsiella pneumoniae,ceftriaxone,0.0,64.0,0.033962264150943396,128.0,64.0,1.0,1.0
+Klebsiella pneumoniae,ceftazidime,0.005813953488372093,32.0,0.01818181818181818,128.0,256.0,1.0,1.0
+Campylobacter coli,ciprofloxacin,0.015789473684210527,64.0,0.0,,128.0,,
+Campylobacter coli,erythromycin,0.0,128.0,0.15384615384615385,64.0,128.0,,
+Campylobacter coli,tetracycline,0.005263157894736842,128.0,0.6153846153846154,64.0,128.0,0.12,
+Klebsiella pneumoniae,piperacillin-tazobactam,0.3853211009174312,128.0,0.0036900369003690036,256.0,256.0,4.0,8.0
+Acinetobacter baumannii,ciprofloxacin,0.005128205128205128,4.0,0.8152173913043478,8.0,4.0,1.0,0.25
+Klebsiella pneumoniae,meropenem,0.07303370786516854,16.0,0.02023121387283237,32.0,16.0,0.25,0.25
+Klebsiella pneumoniae,gentamicin,0.003952569169960474,16.0,0.0034965034965034965,32.0,16.0,1.0,0.25
+Klebsiella pneumoniae,amikacin,0.0,128.0,0.003076923076923077,512.0,64.0,2.0,4.0
+Escherichia coli,doxycycline,0.002577319587628866,16.0,0.0,16.0,16.0,2.0,2.0
+Acinetobacter baumannii,imipenem,0.005076142131979695,16.0,0.8260869565217391,32.0,16.0,1.0,1.0
+Acinetobacter baumannii,gentamicin,0.005154639175257732,16.0,0.2413793103448276,32.0,16.0,4.0,1.0
+Escherichia coli,cefpodoxime,0.1309278350515464,16.0,0.0,8.0,16.0,1.0,1.0
+Klebsiella pneumoniae,ciprofloxacin,0.05847953216374269,4.0,0.018421052631578946,8.0,16.0,0.25,0.25
+Acinetobacter baumannii,ampicillin-sulbactam,0.0,32.0,,,32.0,8.0,8.0
+Acinetobacter baumannii,amikacin,0.005847953216374269,64.0,0.0,128.0,64.0,8.0,4.0
+Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,0.008368200836820083,8.0,0.5483870967741935,32.0,16.0,1.0,0.5
+Klebsiella pneumoniae,ertapenem,0.10614525139664804,8.0,0.008064516129032258,16.0,16.0,0.5,0.5
+Klebsiella pneumoniae,tobramycin,0.013422818791946308,16.0,0.005154639175257732,32.0,16.0,1.0,0.25
+Klebsiella pneumoniae,amoxicillin-clavulanic acid,0.22325581395348837,16.0,0.023166023166023165,64.0,64.0,2.0,2.0
+Klebsiella pneumoniae,cefepime,0.0783132530120482,64.0,0.2572178477690289,64.0,64.0,1.0,0.25
+Klebsiella pneumoniae,tetracycline,0.007407407407407408,32.0,0.0,32.0,16.0,1.0,4.0
+Klebsiella pneumoniae,levofloxacin,0.0,16.0,0.0,8.0,16.0,0.12,0.12
+Klebsiella pneumoniae,imipenem,0.01327433628318584,16.0,0.16666666666666666,32.0,16.0,0.5,1.0
+Escherichia coli,cefotaxime,0.2818181818181818,128.0,0.8490566037735849,8.0,128.0,1.0,0.125
+Staphylococcus aureus,clindamycin,0.0,8.0,0.034666666666666665,8.0,4.0,0.5,0.25
+Staphylococcus aureus,gentamicin,0.0,16.0,0.08888888888888889,8.0,64.0,1.0,0.5
