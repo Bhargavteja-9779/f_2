@@ -14611,6 +14611,8 @@
   }
  },
  "shap": {
+  "median_relevant_share_norule": 0.42145977515874633,
+  "n_tasks_below_half_norule": 30,
   "median_relevant_share": 0.5941165545400432,
   "n_tasks_below_half": 17,
   "n_tasks": 53,
@@ -14825,7 +14827,7 @@
   "external_temporal@no_cluster": 0.5121561100447857
  },
  "access": {
-  "n_lines": 2700,
+  "n_lines": 2709,
   "n_reasons": 11,
   "A2 corrected re-analysis": 1287,
   "prereg-v1 release run": 657,
@@ -14833,7 +14835,7 @@
   "amendment A1 secondary on v1 tasks": 212,
   "prereg \u00a712 learning curve": 212,
   "A3 edition-specific tuning": 44,
-  "A4 multiclass EUCAST fix": 23,
+  "A4 multiclass EUCAST fix": 32,
   "A3 re-scoring": 3,
   "A4 re-scoring": 2,
   "n_v1": 657

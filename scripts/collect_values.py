@@ -38,7 +38,8 @@ V["err"] = dict(aft=err("aft_xgb"), hier=err("aft_hier"))
 Sh0 = pd.read_csv("results/shap_top10_aft_hier_v2.csv"); ntok = Sh0[Sh0.determinant == "N:n_tokens"]; Sh = Sh0[Sh0.determinant != "N:n_tokens"]
 share = Sh.groupby("task").apply(lambda g: (g.mean_abs_log2 * g.subclass_covers_drug).sum() / g.mean_abs_log2.sum())
 r1 = Sh[Sh["rank"] == Sh.groupby("task")["rank"].transform("min")]
-V["shap"] = dict(median_relevant_share=float(share.median()), n_tasks_below_half=int((share < 0.5).sum()), n_tasks=int(len(share)),
+Sr = Sh[Sh.determinant != "R:rule_hit"]; share_nr = Sr.groupby("task").apply(lambda g: (g.mean_abs_log2 * g.subclass_covers_drug).sum() / g.mean_abs_log2.sum())
+V["shap"] = dict(median_relevant_share_norule=float(share_nr.median()), n_tasks_below_half_norule=int((share_nr < 0.5).sum()), median_relevant_share=float(share.median()), n_tasks_below_half=int((share < 0.5).sum()), n_tasks=int(len(share)),
                  rank1_relevant=float(r1.subclass_covers_drug.mean()), rank1_rule_hit=float((r1.determinant == "R:rule_hit").mean()), ntok_tasks=int(ntok.task.nunique()), ntok_median_rank=float(ntok["rank"].median()))
 C = pd.read_csv("tables/TableS8_cost.csv").set_index("method"); V["cost"] = {m: {k: (None if pd.isna(v) else float(v)) for k, v in r.items()} for m, r in C.iterrows()}
 P = pd.read_csv("results/per_submitter_v2.csv"); g = P[P.method == "aft_xgb"].groupby("task").bacc.agg(["count", "min", "max"]); g = g[g["count"] >= 2]
