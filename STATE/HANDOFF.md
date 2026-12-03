@@ -5,7 +5,9 @@
 - Issues R30, R31, R34, R35, R36 merged into REVIEW/issues.csv.
 - RUNNING: R32 (stats), R33 (data), R37 (integrity) fresh agents -> REVIEW/review_R3x.md + issues_R3x.csv. If session dies, relaunch only those missing Scores/Recommendation.
 - Cycle 3 complete (R30-R37 merged; open F11 M119 Mod163). Amendment A7 registered (PREREGISTRATION.md) and V1 done.
-- RUNNING (resumable): V2 binary release (bash scripts/run_a7_release.sh; DONE markers), V3 (python3 scripts/a7_rescore.py labboot; logs 1 access each call), W3 (python3 scripts/a7_e9_sim.py). TODO: W2 sym/nested, W4 A5 rerun (corrected truth), a7_statistics, manuscript v7, responses, verifier E, gate v7.
+- A7 DONE (results/A7_DECISION.md, results/a7/statistics_a7.json): only F7 (non-circular simulation) supported after Holm; manuscript v7 built (exploratory), check_numbers 0, style_lint OK.
+- RUNNING: W2 nested sensitivity (python3 scripts/a7_traincv.py --part nested --workers 1; resumable, slow ~15 min/task; report completeness); responses R30-R33 (-> author_claims_E_part1.csv) and R34-R37 (-> author_claims_E_part2.csv) by fresh agents; gate v7 fresh scorer (-> benchmark/our_scores_v7_fresh.csv). If session dies: relaunch only missing outputs.
+- NEXT: concat author_claims_E parts; fresh verifier E -> REVIEW/verifier_E.csv, apply to issues.csv; append v7 row to benchmark/our_scores.csv, python3 scripts/benchmark_compare.py --version v7 --write; review cycle 4 (R38-R45) on rebuilt kit.
 
 ## Session 12 (claude/dreamy-albattani-k2pkrs)
 - C.0: fast-forwarded to gifted-turing (session 11, all branches ancestors); env f_2; get_data OK, 17 tests, verify_state OK.
