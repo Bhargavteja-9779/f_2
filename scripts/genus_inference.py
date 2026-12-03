@@ -24,7 +24,7 @@ def genus_level(diff, species, B=9999):
     out.update(t_ci95=[mean - q * se, mean + q * se], t_p=float(2 * tdist.sf(abs(tstat), k - 1)))
     flips = [abs(np.mean(g.values * np.array(sg))) for sg in itertools.product([1, -1], repeat=k)]
     out["signflip_p"] = float(np.mean([f >= abs(mean) - 1e-15 for f in flips])); out["signflip_min_attainable_p"] = 2 / 2 ** k
-    rng = np.random.default_rng(SEED); u = g.values - mean; ts = []          # null-imposed wild cluster bootstrap-t
+    rng = np.random.default_rng(SEED); u = g.values.copy(); ts = []          # null-imposed (restricted: residuals under H0 mean = 0) wild cluster bootstrap-t
     for _ in range(B):
         w = rng.choice(WEBB, k); gs = w * u; m = gs.mean(); sd = gs.std(ddof=1) / math.sqrt(k)
         ts.append(m / sd if sd > 0 else 0.0)

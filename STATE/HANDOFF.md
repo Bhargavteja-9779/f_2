@@ -129,3 +129,9 @@
 - C.0: fast-forwarded to claude/gifted-turing-zoq6eh (session 16, most advanced; contains all other active lines except the stale session-12 dreamy-albattani branch). verify_state OK.
 - Cycle 5 reviews had not been written in session 16; kit rebuilt (header v9) and R46-R53 relaunched as fresh agents.
 - RUNNING: R46-R53 -> REVIEW/review_R46..R53.md + issues_R46..R53.csv. If session dies: relaunch only those missing "## Recommendation". Then merge into issues.csv, responses, verifier G, gate v9.
+- Cycle 5 COMPLETE: all 8 reviews R46-R53 received (all reject); 141 issues merged into REVIEW/issues.csv (12 FATAL, 43 MAJOR).
+- Author mode started: F6 exact-EA claim and RQ2 decision-rule statement corrected throughout (commit 8d3200667).
+- IN PROGRESS (stopped at user request): WCB restricted-residual fix (R48-2). genus_inference.py changed and a7_statistics.py rerun (results/a7/statistics_a7.json updated, one access logged).
+  NOT yet rerun: a7_w4_s2.py, a7_main_tables.py, a7_r45_descriptives.py, r45_unreported.py; manuscript not rebuilt since. See state.json next_action.
+- USER INSTRUCTION (session 17): focus on FATAL/MAJOR issues, not MINOR.
+- Session 17 stopped at user request (account limit). No background jobs running.

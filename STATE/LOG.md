@@ -121,3 +121,4 @@
 - 2026-12-03T13:57:31Z R53 (integrity) received: reject (2F/4M/6Mod/5Min): F6 selective reporting (abstract claim kept after registered test failed); no accountable human; A4/A6 registration timing unprovable; v2-truth headline numbers unlabelled; access log lower bound/inconsistent.
 - 2026-12-03T13:57:55Z R49 (data) reject (1F/5M/6Mod/4Min) and R50 (competitor) reject (1F/6M/7Mod/2Min) received. Cycle 5 complete: all 8 reject; issues merged.
 - 2026-12-03T13:58:57Z author mode cycle 5: F6 exact-EA claim corrected (Abstract, Intro, 3.3 heading/text, Discussion, Conclusion: CV-only, test contrast F6 not established, value reported); registered RQ2 rule stated as met on interval EA only (Holm p 0.002). make paper OK.
+- 2026-12-03T14:01:36Z session 17 stopped at user request: WCB fix partial (a7_statistics rerun only); user asks to focus on MAJOR issues.
