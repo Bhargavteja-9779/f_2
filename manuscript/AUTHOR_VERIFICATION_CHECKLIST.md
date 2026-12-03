@@ -4,9 +4,9 @@ This manuscript was produced by an autonomous AI research agent. Frontiers' poli
 
 ## A. Placeholders only you can fill
 - [ ] Author names, affiliations, corresponding author and e-mail (`manuscript/build/matter.json` → `front`).
-- [ ] Author Contributions (CRediT roles), Funding, Conflict of Interest.
+- [ ] Author names, affiliations, corresponding author and Author Contributions (CRediT roles): to be filled by the authors at submission (decision 2026-12-03). Funding (none) and Conflict of Interest (none) are filled as instructed by the authors.
 - [ ] Repository URL and Zenodo DOI in the Data Availability Statement (create the Zenodo archive of this repository first).
-- [ ] Generative AI statement: insert the exact model name and version used (from the session records), the end date, and the sentence confirming that you verified data, code, results, figures and citations. Also mention AI use in the Acknowledgements if your institution requires it.
+- [ ] Generative AI statement: insert the exact model name and version used (from the session records), the end date, and confirm (remove the bracket from) the verification sentence, which is true only once you have completed this checklist. Also mention AI use in the Acknowledgements if your institution requires it.
 - [ ] Suggested reviewers in the cover letter: real people without conflicts of interest.
 
 ## B. Scientific content
