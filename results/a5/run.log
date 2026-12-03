@@ -47,3 +47,8 @@ results/a5/folds/Klebsiella_pneumoniae__tobramycin.csv 140
 results/a5/folds/Klebsiella_pneumoniae__cefepime.csv 210
 results/a5/folds/Klebsiella_pneumoniae__tetracycline.csv 70
 results/a5/folds/Klebsiella_pneumoniae__amoxicillin-clavulanic_acid.csv 210
+results/a5/folds/Klebsiella_pneumoniae__levofloxacin.csv 210
+results/a5/folds/Escherichia_coli__cefotaxime.csv 210
+results/a5/folds/Klebsiella_pneumoniae__imipenem.csv 210
+results/a5/folds/Staphylococcus_aureus__clindamycin.csv 310
+results/a5/folds/Staphylococcus_aureus__gentamicin.csv 240
