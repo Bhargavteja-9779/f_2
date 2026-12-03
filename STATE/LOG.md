@@ -74,3 +74,4 @@
 - 2026-12-03T06:35:35Z verifier D (fresh agent) on R22-R29 claims: 17 closed, 1 limitation, 99 open; applied to issues.csv (open FATAL 7, MAJOR 89, MODERATE 123).
 - 2026-12-03T06:37:35Z manuscript v5 (A5 integrated, Abstract/Conclusion hedges, D1-D14); make paper OK, check_numbers 0, style_lint OK, verify_state OK.
 - 2026-12-03T06:40:13Z gate v6 (fresh scorer on v5): total 42 (= v5), FAIL on novelty q75 only; stall_counter 1. Scorer flags: abstract 369 words > 350, stale D1-D13/A1-A4 back matter, 7,924 vs 7,926.
+- 2026-12-03T06:45:00Z A6 registered and run (T1 106 sims, T2 30 tasks): interval more accurate under misspecified sim (sp p 0.031) but biased +0.24/+0.61; T2 inconclusive. Manuscript v6 (Abstract 316 words, A6 integrated); check_numbers 0, style_lint OK.

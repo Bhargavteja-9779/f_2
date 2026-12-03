@@ -22,3 +22,6 @@
 
 ## 2026-12-03 — Amendment A5 (real breakpoint editions as natural experiment)
 Registered H1 (interval > collapse in straddling cells) not testable: all 9 straddling cells failed the >=10-per-class-per-fold rule. H2 equivalence confirmed; H3 not supported. Exploratory D14 relaxation gives 3 E. coli tasks only (mean +0.087), no species replication. The A4 mechanism stays synthetic-only. See results/A5_DECISION.md.
+
+## 2026-12-03 — Amendment A6 T2 (real exact-MIC re-censoring)
+The interval likelihood's advantage for determinant-shift estimation was not shown on real exactly measured MICs censored synthetically (all three scenarios inconclusive); both estimators understated shifts. Under misspecified simulated residuals the interval estimator was more accurate but biased upward (+0.24 to +0.61). "Unbiased" claim withdrawn. results/A6_DECISION.md.

@@ -109,6 +109,7 @@ if os.path.exists("results/a4/s8_multiclass.json"): V["A4"]["S8"] = conv4(json.l
 if os.path.exists("results/a5/statistics_a5.json"):
     V["A5"] = conv4(json.load(open("results/a5/statistics_a5.json")))
     _ts = pd.read_csv("results/a4/task_indeterminate_share.csv", index_col=0).iloc[:, 0]
+    if os.path.exists("results/a6/statistics_a6.json"): V["A6"] = conv4(json.load(open("results/a6/statistics_a6.json")))
     V["A5"]["clsi2026_task_share"] = dict(mean=float(_ts.mean()), median=float(_ts.median()), max=float(_ts.max()), n_ge5=int((_ts >= 0.05).sum()), n=int(len(_ts)))
 # ---- disclosures requested in review cycle 1 (platforms, per-species locked share, first A1 confirmation) ----
 pl = d.laboratory_typing_platform.fillna("unknown").str.lower()
@@ -121,7 +122,7 @@ V["disc"] = dict(plat_sensititre=float(sh.get("sensititre", 0)), plat_vitek=floa
                  a1v1_h1_diff=A1v["A1H1_fresh_locked_test"]["results"][0]["mean_diff"], a1v1_h1_p=A1v["A1H1_fresh_locked_test"]["results"][0]["p_holm"],
                  a1v1_h2reg_diff=A1v["A1H2_fresh_locked_test"]["results"][0]["mean_diff"], a1v1_h2reg_p=A1v["A1H2_fresh_locked_test"]["results"][0]["p_holm"],
                  a1v1_h2bin_diff=A1v["A1H2_fresh_locked_test"]["results"][1]["mean_diff"], a1v1_h2bin_p=A1v["A1H2_fresh_locked_test"]["results"][1]["p_holm"])
-V["const"] = dict(py="3.13", xgb="3.4.1", skl="1.9.1", scipy="1.18.1", statsmodels="0.15.0", db="2026-10-29.1", amr_commit="bcd1d06",
+V["const"] = dict(a6_min_exact=200, a6_f25="25%", a6_f40="40%", py="3.13", xgb="3.4.1", skl="1.9.1", scipy="1.18.1", statsmodels="0.15.0", db="2026-10-29.1", amr_commit="bcd1d06",
                   n_boot=10000, n_boot_task=2000, seed=20261130, n_configs=12, n_folds=5, n_seeds=10, min_count=5, cores=4, margin="0.02", qc_tol="0.15", min_train=500, min_test=100, min_minority="5%", fresh_train=200, fresh_test=50, vme_limit="1.5%", me_limit="3%",
                   thr="0.5", ci90="90%", margin_ea="0.05", e1_min_exact=200, e1_fracs="0.1, 0.25 or 0.4", f10="10%", f25="25%", f40="40%", sigmas="{0.25, 0.5, 1, 1.5, 2}", sig_lo="0.5", sig_hi="2",
                   e9_min_carriers=20, e9_boot=200, multisub_share="10%")  # A3 protocol constants (experiments/PREREGISTRATION.md, amendment A3)

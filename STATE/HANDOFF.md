@@ -5,7 +5,10 @@
 - Verifier D (fresh agent) done: REVIEW/verifier_D.csv (17 closed, 1 limitation, 99 open) applied to issues.csv -> open FATAL 7, MAJOR 89, MODERATE 123. Top open: E9 simulation correctly specified by construction (needs real exact-MIC re-censoring + misspecified errors); test-informed rule not flagged in Abstract; post-hoc status not in Title/Abstract; missing ECOFF/host/EA-variant sensitivities; small inconsistencies (7,924 vs 7,926; Fig 3A nominal fractions).
 - A5 run complete (53 tasks, TRAIN only, ~15 min on 4 CPUs) + scripts/a5_statistics.py: registered H1 NOT TESTABLE (9/127 cells straddle, all excluded by >=10/class/fold rule), H2 equivalent, H3 n.s.; D14 exploratory: 3 E. coli tasks +0.087, no species replication. results/A5_DECISION.md; NEGATIVE_RESULTS updated.
 - Manuscript v5: A5 in 2.12/3.3/Discussion, Abstract/Conclusion hedged (simulation correctly specified; post-hoc framing; straddling share skewed). make paper OK, check_numbers 0.
-- NEXT: see state.json next_action (gate v6 by fresh scorer; author-mode fixes; review cycle 3).
+- Gate v6 (fresh scorer on v5): 42, FAIL on novelty only (stall_counter 1).
+- Amendment A6 registered then run (T1 misspecified-error simulation; T2 real exact-MIC re-censoring): collapse always understates ~2 dilutions; interval more accurate in simulation but biased under misspecification; T2 inconclusive. 'Unbiased' claim withdrawn. results/A6_DECISION.md.
+- Manuscript v6: A6 in 2.12/3.4/Discussion/Conclusion; Abstract rewritten (316 words, <=350; states post-hoc status and test-informed rule); back matter D1-D14, A1-A6; denominators 7,924/3,126 consistent. make paper OK, check_numbers 0.
+- NEXT: see state.json next_action (review cycle 3 R30-R37).
 
 ## Session 11 (claude/gifted-turing-zoq6eh) — in progress
 - C.0 done; env f_2; get_data/tests/verify_state OK. Cycle-2 reviews R22-R29 all in and merged (REVIEW/issues.csv, 424 rows); verifier C applied (R14-R21: 11 closed).
