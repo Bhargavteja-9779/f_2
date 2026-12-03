@@ -1,12 +1,16 @@
 # HANDOFF
 
 ## Session 11 (claude/gifted-turing-zoq6eh) — in progress
-- C.0: fast-forwarded to eloquent-edison (session 10). Env f_2 (env_01L4CGb2YWGPVsL2zQEDV9D2) via switch_environment; get_data OK, 17 tests, verify_state OK, kit rebuilt.
-- DONE: issues R22-R28 merged into REVIEW/issues.csv (402 rows); author_claims_C.csv = part1+part2 (133 rows).
-- DONE: D12 E2 fix (commit 6805d85e2): size explains 26% [14-36%] of the discard penalty (registered formula), not 74%. Code, statistics_a3.json, A3_DECISION, PREREGISTRATION D12, manuscript Abstract/2.12/3.2/4/5, Fig 3B rebuilt; check_numbers 0, style_lint OK.
-- RUNNING (fresh agents, this session): R25 data and R29 integrity (relaunched, given their partial drafts to re-verify), verifier C on author_claims_C -> REVIEW/verifier_C.csv. If the session dies: check issues_R25.csv / issues_R29.csv / verifier_C.csv row counts and relaunch only what is missing.
-- NEXT: (1) when R25/R29 land: merge into issues.csv; apply verifier_C statuses to R14-R21; (2) register amendment A4 (E.6.5 iteration 3) BEFORE new runs: E9 known-truth simulation + penalised/identifiable shifts; E1 stratified by synthetic limit vs breakpoint, realised fractions; E2 submitter-stratified size-matched control; paired common-config interval vs collapse; species-level sensitivity inference; rule-coding sensitivity on train; multiclass EUCAST p_ns fix (logged release re-eval), errors within +-1 dilution (logged re-score), AFT log clip; (3) implement/run, manuscript v4 (cite Toussaint/Lees 2026 and CRyPTIC 2022/2024 per R23), responses R22-R29, gate v5.
-
+- C.0 done (fast-forward to eloquent-edison); env f_2; get_data/tests/verify_state OK.
+- DONE: cycle-2 reviews R22-R29 all received and merged (REVIEW/issues.csv 424 rows); fresh verifier C on R14-R21 (11 closed, 122 open); D12 E2 fix (size explains 26%, not 74%).
+- DONE: amendment A4 registered (commit 309acd1a0) before runs. Results in results/a4/statistics_a4.json (scripts/a4_statistics.py):
+  S1 known-truth sim: interval unbiased (+0.01), collapse -1.70 dilutions (-1.95 when >=50% right-censored); ridge worse.
+  S1b: ridge real-data attenuation -1.41 (median -1.01); 146/155 families identified; unpenalised -2.78 (median -2.10).
+  S2: E1 interval gain only when synthetic limit leaves readings category-indeterminate (+0.143) vs determinate -0.001 (equivalent).
+  S3: discard penalty = size 26% + submitter composition ~0 (equivalent) + within-submitter selection 74%; +0.094 after S/NS matching.
+  S4: common-config interval-collapse bAcc +0.028 / +0.001; exact EA -0.15/-0.18. S5: species-level sign-flip verdicts (several claims task-level only). S6 rule coding: rule 0.874 v2 vs 0.84/0.83.
+- RUNNING (background): S7 re-scoring (scripts/a4_rescore.py, logged once; output results/a4/rescore_task_level.csv + error_analysis rerun) and S8 multiclass EUCAST release (scripts/run_a4_release.sh -> results/runs_a4, log results/release_a4_multiclass.log). Both resumable/rerunnable: S7 reruns fully (logs another row: record as deviation), S8 resumes by DONE markers.
+- NEXT: (1) rerun a4_statistics.py after S7/S8, add S8 summary; (2) manuscript v4: Abstract/Results/Discussion around S1-S7 findings with species-level verdicts; Methods: A4, study history incl. internal novelty gates (R29-2), access counts; cite Toussaint 2026, CRyPTIC 2022/2024 (DOIs added to cited_dois.txt; run scripts/verify_refs.py); Figure 3 update (A by limit stratum, C simulation); report all E4 contrasts; drop 'rule matched every learner' unless supported; (3) responses R22-R29, verifier, gate v5, cycle 3.
 
 ## Session 10 STOP (user request: usage limit; continue in new account)
 - DONE this session: R27 AE (reject; 2 FATAL 6 MAJOR), R28 rejector (reject; 1 FATAL 4 MAJOR), responses R14-R17 (author_claims_C_part1.csv, 55 rows) and R18-R21 (author_claims_C_part2.csv, 78 rows) — all committed.

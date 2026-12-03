@@ -35,3 +35,6 @@
 10.1093/jac/dkaa257 # Mahfouz 2020 (rule databases, bAcc/VME/ME)
 10.1371/journal.pcbi.1007511 # Kim 2020 VAMPr (NCBI antibiograms, gene-family features)
 10.1016/s0009-9236(03)90441-3 # Hammel 2003 (censored vs standard regression of MIC; meeting abstract)
+10.64898/2026.09.24.754083 # Toussaint 2026
+10.1371/journal.pbio.3001755 # CRyPTIC 2022
+10.1038/s41467-023-44325-5 # CRyPTIC 2024
