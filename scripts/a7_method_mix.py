@@ -13,4 +13,7 @@ d["genus"] = d.species.str.split().str[0]
 out = {"by_split": {sp: dict(n=int(len(g)), share_automated=float(g.auto.mean()), share_eucast_standard=float(g.eucast_std.mean())) for sp, g in d.groupby("split")}}
 out["submitters_by_genus"] = {f"{sp}@{gen}": int(g.submitter.nunique()) for (sp, gen), g in d[d.split != "train"].groupby(["split", "genus"])}
 out["eucast_share_by_genus_external"] = {gen: float(g.eucast_std.mean()) for gen, g in d[d.split == "external_temporal"].groupby("genus")}
+g = pd.read_csv("data/derived/pd_genotypes.csv.gz", usecols=["biosample_acc", "amrfinder_analysis_type"]).rename(columns={"biosample_acc": "biosample"})
+x = pd.read_csv("data/splits/isolate_splits.csv").merge(g, on="biosample"); x["nuc"] = x.amrfinder_analysis_type.astype(str).str.upper().eq("NUCLEOTIDE")
+out["nucleotide_only"] = {f"{a}@{b}": float(v) for (a, b), v in x.groupby(["species", "split"]).nuc.mean().items()}   # R49-6
 json.dump(out, open("results/a7/method_mix.json", "w"), indent=1); print(json.dumps(out, indent=1))

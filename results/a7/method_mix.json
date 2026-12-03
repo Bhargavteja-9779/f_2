@@ -37,5 +37,31 @@
   "Klebsiella": 0.7781472684085511,
   "Salmonella": 0.0,
   "Staphylococcus": 0.0
+ },
+ "nucleotide_only": {
+  "Acinetobacter baumannii@external_temporal": 0.020833333333333332,
+  "Acinetobacter baumannii@locked_test": 0.00904977375565611,
+  "Acinetobacter baumannii@train": 0.05090909090909091,
+  "Campylobacter coli@external_temporal": 0.0,
+  "Campylobacter coli@locked_test": 0.010526315789473684,
+  "Campylobacter coli@train": 0.027450980392156862,
+  "Campylobacter jejuni@external_temporal": 0.0,
+  "Campylobacter jejuni@locked_test": 0.0016233766233766235,
+  "Campylobacter jejuni@train": 0.011116725618999495,
+  "Escherichia coli@external_temporal": 0.09910529938059189,
+  "Escherichia coli@locked_test": 0.1460559796437659,
+  "Escherichia coli@train": 0.34321394263757377,
+  "Klebsiella pneumoniae@external_temporal": 0.5990453460620525,
+  "Klebsiella pneumoniae@locked_test": 0.0049382716049382715,
+  "Klebsiella pneumoniae@train": 0.176,
+  "Pseudomonas aeruginosa@external_temporal": 0.013157894736842105,
+  "Pseudomonas aeruginosa@locked_test": 0.6524822695035462,
+  "Pseudomonas aeruginosa@train": 0.6882793017456359,
+  "Salmonella enterica@external_temporal": 0.7837837837837838,
+  "Salmonella enterica@locked_test": 0.032766065532131065,
+  "Salmonella enterica@train": 0.011934778954446125,
+  "Staphylococcus aureus@external_temporal": 0.004201680672268907,
+  "Staphylococcus aureus@locked_test": 0.003816793893129771,
+  "Staphylococcus aureus@train": 0.2594670406732118
  }
 }

@@ -124,3 +124,4 @@
 - 2026-12-03T14:01:36Z session 17 stopped at user request: WCB fix partial (a7_statistics rerun only); user asks to focus on MAJOR issues.
 - 2026-12-03T14:30:04Z session 18: C.0 fast-forward to brave-planck (session 17); duplicate cycle-4 reviews from session 14 discarded (canonical R38-R45 already on branch).
 - 2026-12-03T14:32:51Z WCB fix (R48-2) step 0 done: reran a7_w4_s2, a7_main_tables, a7_r45_descriptives, r45_unreported; text now: no contrast survives Holm under restricted-residual WCB (min adj p 0.060). make paper OK.
+- 2026-12-03T14:35:07Z session 18: cycle-5 MAJOR disclosures added (Supplementary S4.9 + Limitations pointer); make paper OK.
