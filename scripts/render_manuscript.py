@@ -14,6 +14,7 @@ def rep(m):
     key, fmt = (m.group(1).split("|") + [""])[:2]
     v = get(key.strip())
     if fmt == "pct1": s = f"{100 * v:.1f}%"
+    elif fmt == "pct2": s = f"{100 * v:.2f}%"
     elif fmt == "pct0": s = f"{100 * v:.0f}%"
     elif fmt == "p": s = ("< 0.001" if v < 0.001 else f"{v:.3f}") if v < 0.1 else f"{v:.2f}"
     elif fmt == "pe": s = ("< 0.001" if v < 0.001 else f"= {v:.3f}") if v < 0.1 else f"= {v:.2f}"
