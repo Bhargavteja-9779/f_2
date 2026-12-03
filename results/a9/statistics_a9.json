@@ -1,0 +1,64 @@
+{
+ "D_min": {
+  "O1_ncbi_locked": {
+   "rho": -0.3342472392126945,
+   "p_one_sided": 0.0006,
+   "n": 53,
+   "at_risk": {
+    "n_at_risk": 20,
+    "mean_penalty_at_risk": 0.25384801353799474,
+    "mean_penalty_rest": 0.15011385424586665,
+    "median_penalty_at_risk": 0.3110306604862772,
+    "median_penalty_rest": 0.1299477354161833
+   },
+   "holm_p": 0.0012
+  },
+  "O2_ncbi_external": {
+   "rho": -0.28305896659644303,
+   "p_one_sided": 0.0025,
+   "n": 49,
+   "at_risk": {
+    "n_at_risk": 19,
+    "mean_penalty_at_risk": 0.2437851920739811,
+    "mean_penalty_rest": 0.12987337188390694,
+    "median_penalty_at_risk": 0.2811933534743202,
+    "median_penalty_rest": 0.1064625014049679
+   },
+   "holm_p": 0.0025
+  },
+  "O3_ebi": {
+   "rho": -0.4129234202204721,
+   "p_one_sided": 0.0003,
+   "n": 50,
+   "at_risk": {
+    "n_at_risk": 19,
+    "mean_penalty_at_risk": 0.23907589550134573,
+    "mean_penalty_rest": 0.11952078047846425,
+    "median_penalty_at_risk": 0.26402570172065754,
+    "median_penalty_rest": 0.09056275698189775
+   },
+   "holm_p": 0.0009
+  }
+ },
+ "D_shift": {
+  "O1_ncbi_locked": {
+   "rho": 0.39319409852861237,
+   "p_one_sided": 0.006,
+   "n": 53,
+   "holm_p": 0.0144
+  },
+  "O2_ncbi_external": {
+   "rho": 0.26947540442529855,
+   "p_one_sided": 0.0402,
+   "n": 49,
+   "holm_p": 0.0402
+  },
+  "O3_ebi": {
+   "rho": 0.39927941191999344,
+   "p_one_sided": 0.0048,
+   "n": 50,
+   "holm_p": 0.0144
+  }
+ },
+ "H1_verdict": "supported"
+}
