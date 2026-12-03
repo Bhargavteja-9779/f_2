@@ -12,6 +12,9 @@ LAB = {"aft_hier": "AFT, hierarchical features", "reg_exact_hier": "Regression (
        "binary_clsi2020": "Binary, CLSI 2020 labels", "binary_eucast2026": "Binary, EUCAST 2026 labels"}
 S = json.load(open("results/statistics_v2.json")) if __name__ == "__main__" else None
 def out(df, name, floatfmt=".3f"):
+    # A7/W4 (R37-9): the post-2024 set is labelled 'external' everywhere (it is not a clean temporal test)
+    df = df.rename(columns=lambda c: str(c).replace("external_temporal", "external"))
+    df = df.apply(lambda col: col.map(lambda v: v.replace("external_temporal", "external") if isinstance(v, str) else v))
     df.to_csv(f"tables/{name}.csv", index=False); open(f"tables/{name}.md", "w").write(df.to_markdown(index=False, floatfmt=floatfmt) + "\n")
 def fp(p): return "<0.001" if p < 0.001 else f"{p:.3f}"
 def ci(v): return f"[{v[0]:+.3f}, {v[1]:+.3f}]"
@@ -149,7 +152,7 @@ def t7_a3():
     def row(exp, data, contrast, metric, r):
         if r is None or "mean" not in r: return
         rows.append(dict(experiment=exp, data=data, contrast=contrast, metric=metric, tasks=f"{r['n_tasks']} ({r['n_species']} sp.)", mean_diff=r["mean"],
-                         species_cluster_ci95=ci(r["ci95"]), wins_losses=f"{r['wins']}/{r['losses']}", A3_verdict_superseded=r["verdict"].split(" (")[0]))
+                         species_cluster_ci95=ci(r["ci95"]), wins_losses=f"{r['wins']}/{r['losses']}"))   # species-cluster verdicts removed (R35-6): see Table 8 for genus-level inference
     for sd in ["right", "left", "both"]:
         for met in ["bacc", "ea_exact"]:
             r = C[(C.side == sd) & (C.frac == 0.25) & (C.contrast == "interval - collapse") & (C.metric == met)].iloc[0].to_dict()
