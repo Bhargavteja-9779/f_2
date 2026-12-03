@@ -69,3 +69,4 @@
 - 2026-12-03T06:01:23Z A4 S8 multiclass EUCAST release complete (53 units logged): CLSI unchanged; EUCAST 2026 locked bAcc 0.782 -> 0.861, external 0.767 -> 0.835; AFT-multiclass EUCAST +0.012 (locked). Manuscript 3.5 updated; SHAP share without rule indicator reported (42%).
 - 2026-12-03T06:03:54Z gate v5 (fresh scorer on v4): total 42 (v4 37); all items >= median; FAIL only on novelty q75 (3 < 3.25). Clarity inconsistencies fixed (D1-D13 in supplement text, locked n 7,924, indeterminate share harmonised).
 - 2026-12-03T06:16:12Z session 11 stopped at user request; A5 registered, a5_editions.py tested on 1 task; verifier D interrupted (rerun).
+- 2026-12-03T06:30:20Z session 12: C.0 resume; fast-forward claude/dreamy-albattani-k2pkrs to origin/claude/gifted-turing-zoq6eh (session 11, 43 steps; all branches ancestors); switched to env f_2.
