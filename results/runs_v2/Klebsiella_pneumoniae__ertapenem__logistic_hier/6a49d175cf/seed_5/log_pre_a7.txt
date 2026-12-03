@@ -1,1 +1,0 @@
-Klebsiella_pneumoniae__ertapenem logistic_hier seed=5 seconds=0.3 tuning_seconds=4.4

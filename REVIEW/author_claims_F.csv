@@ -1,0 +1,104 @@
+id,claimed_status,location,evidence_file,note
+R38-1,open,Title block; Author Contributions; Funding; Data Availability,manuscript/Final_Manuscript.pdf; manuscript/AUTHOR_VERIFICATION_CHECKLIST.md,"HUMAN: author names, affiliations, corresponding author/email, CRediT, funding, LICENSE, repository URL and Zenodo DOI are still placeholders"
+R38-2,open,Generative AI Statement; Sec 2.11; Sec 2.13,manuscript/AUTHOR_VERIFICATION_CHECKLIST.md,HUMAN: attestation sentence and model name/version unfilled ('no human verification has taken place'); simulated reviews are already labelled as not independent human review
+R38-3,open,Sec 1 para 3; Sec 4 para 2; Sec 2.11; Table S3,REVIEW/similarity_report.md,No explicit originality statement or reconciliation with Shuaibu 2026; confirming no prior/duplicate publication and journal similarity screening is HUMAN
+R38-4,open,Title page,manuscript/rendered/manuscript.md,"HUMAN: article type not declared; Sections 1-5 are about 13,200 words (wc), probably above the usual Original Research limit; text not shortened"
+R38-5,open,none,,HUMAN/editorial: section choice and reviewer suggestions belong in the cover letter; no manuscript change
+R38-6,limitation,Sec 2.4; Sec 4 limitations,,"Human breakpoints on non-human isolates, ECOFF caveat, clindamycin and amoxicillin-clavulanate label issues stated; optional ECOFF sensitivity not run (see R41-6)"
+R38-7,open,Abstract,manuscript/rendered/manuscript.md,"Abstract now 348 words (was 342), still dense with CIs/p-values; not trimmed"
+R38-8,open,Title page,manuscript/Final_Manuscript.pdf,Running title unchanged at 7 words
+R38-9,open,figures/,figures/*.tiff,"TIFFs verified at 300 dpi; colour-blind safety, minimum font size and axis labels not checked"
+R38-10,open,References,manuscript/references/verification.csv,43/43 DOIs verified automatically and bioRxiv items tagged [Preprint]; Hammel 2003 not labelled as meeting abstract; human reference check pending
+R39-1,open,Generative AI Statement; Author Contributions; Funding; Data Availability; Sec 2.13,manuscript/AUTHOR_VERIFICATION_CHECKLIST.md,HUMAN: no human verification or accountable author; repository URL/DOI placeholders; no citable deposit
+R39-2,fixed,Abstract; Sec 1 para 5; Sec 2.10; Sec 3.4 para 1; Sec 4 para 3; Table 8,results/a7/r45_descriptives.json; results/a7/w3_family_level.csv,"db2a72919: Greene 1981/Helsel 2006 cited; F7 framed as property of simulation design (94% vs 54% regime, results by shift band, T2 null in Abstract); 'adds ... an illustration ..., not a measurement'. Not done: calibrated shift grid, analytic attenuation comparison, Nelson/Lubin citations"
+R39-3,open,Sec 1 para 3; Sec 4 para 2,,Gap statement unchanged; no re-analysis/reconciliation with Shuaibu 2026 public fold results or K. pneumoniae re-run
+R39-4,open,"Sec 1 paras 2,4,5; Sec 3.1",,Audit still listed as a contribution; 2.8%/42% not reconciled with Aselstyne up to 19%; Nguyen 2018/2019 not credited for portability idea
+R39-5,open,Sec 1; Sec 2.1; Supplementary Methods A5; Sec 4,,CABBAGE/EBI AMR Portal not cited; Supplement A5 still says BV-BRC unreachable; no independent confirmation run
+R39-6,limitation,Title; Abstract; Sec 1 last para; Sec 2.11; Sec 4 limitations,experiments/PREREGISTRATION.md,"02b5421d3: Sec 2.11 discloses four amendments motivated by internal novelty benchmark (A5 entirely) and title-carrying analyses added after RQ2/RQ3 failed; not reframed/retitled, A3-A7 not separated, no confirmation"
+R39-7,limitation,Abstract; Sec 3.2; Sec 4 para 1,,"States exact-only is not a realistic comparator, gives F4 alongside F1, cites Hammel for known deletion bias; no table of prior encodings, F1 still leads Abstract"
+R39-8,open,Sec 3.3 last para; Sec 4 para 2,,'weak ... whatever the censoring model' and 'no model reliably beat the training mode' still contradict collapse +0.098 vs constant; Nguyen/Lipworth/Gerada accuracies not discussed
+R39-9,open,Sec 2.7; Sec 3.5; Sec 4,,No published rule (ResFinder/abritAMR) or published MIC learner run; absence not stated as limitation
+R39-10,open,Sec 1 para 3; Sec 4 para 3,,"Turnidge 2006, Jaspers 2014/2016, ECOFFinder not cited; CRyPTIC/Toussaint still only in Discussion; Introduction 'known truth' gap unchanged"
+R39-11,open,Sec 1; Sec 4 paras 3-4; References,,Kim 2022 still cited as benchmark; Hammel not labelled abstract; Pesesky wording only partly clarified; Toussaint preprint unlabelled in text
+R39-12,open,Sec 1 para 5; Sec 3.7; Sec 4 para 5,,"Hierarchical representation still listed among research questions/contributions, though Results/Discussion report failed confirmation and no recommendation"
+R39-13,open,none,,HUMAN: venue/condensation decision for authors; no change
+R40-1,limitation,Abstract; Sec 2.10; Sec 4 limitations,results/a7/r45_descriptives.json; results/a7/labboot.json,"db2a72919: states 12/50 cross-genus groups supply 77% of locked isolates, genus means share lab effects, intervals probably too narrow; no crossed model or 3-cluster analysis"
+R40-2,open,Abstract; Sec 2.10; Sec 3.5; Sec 5,,"F's post hoc timing now disclosed and 'better than' claims withdrawn; but Sec 2.10 still says F covers Abstract/Conclusion statements while Abstract/Conclusion state out-of-family contrasts (independent-isolate AFT-rule, T2, VME); post hoc VME Holm p 0.002 remains"
+R40-3,limitation,Abstract; Sec 2.10; Sec 3.4; Sec 4 para 3; Table 8 legend,results/a7/r45_descriptives.json,"db2a72919: censoring regime 94% vs 54%, truncated residuals, oracle, test dependence and T2 null stated; F7 p declared not evidence about real data. F7 still in family; no calibrated simulation or MC SEs"
+R40-4,limitation,Sec 2.10; Sec 4 limitations; Table 8,results/a7/r45_descriptives.json,"db2a72919: Holm survivors under t/WCB/sign-flip, D15 post hoc switch and F1 MDE (0.256/0.157) stated; no MDE for other contrasts, no single prespecified multilevel framework"
+R40-5,fixed,Abstract; Sec 2.10; Sec 3.2; Sec 3.3; Sec 4 paras 1-2,results/a7/r45_descriptives.json,"db2a72919: 'did not change'/'neither better nor worse' removed; F5 and F4 90% CIs reported as crossing the +0.02 margin, equivalence not shown"
+R40-6,limitation,Sec 3.2 para 2; Sec 4 para 1,results/a7/w1_discard_direction.csv; results/a3/statistics_a3.json,Sec 3.2 states decomposition uses shared config and superseded truth and size share is not identified; 'mostly by unbalancing' removed from Abstract/Conclusion; W1 actually uses own-tuned folds. E2/S3 not re-run; no intervals on shares
+R40-7,open,Sec 2.4; Sec 3.3; Tables 2-5,results/a7/main_v7.json; tables/Table4_amendment_A3.md,"a17f8ae3b moved Tables 3/5 and RQ2/RQ4 text to corrected truth (D17); Sec 2.4 still says all results use corrected definition; Table 4 E1 rows pre-correction, 40% scenarios missing; rescore v2-column discrepancy undocumented"
+R40-8,open,Abstract; Sec 1; Sec 2.11; Sec 3.3,,Body qualifies RQ2b as met via interval-aware EA; Abstract still says registered censoring hypothesis not supported without the qualification
+R40-9,open,Sec 3.1; Sec 3.3 para 2; Sec 3.4 para 2; Table 4,,E9 'tasks' column still families; E1-H1 'contradicted' on task-scenario Spearman p; audit CI still resamples records
+R40-10,limitation,Sec 2.10; Sec 4 limitations; Table 8,,"Equal genus weighting, post hoc adoption (D15) and single-submitter cells stated; medians reported; no task/inverse-variance-weighted or leave-one-genus-out estimates"
+R40-11,fixed,Abstract; Sec 3.5; Sec 4; Sec 5,results/a7/r45_descriptives.json; results/a7/statistics_a7.json,"db2a72919: independent-isolate AFT-rule -0.046 [-0.080,-0.011], all six genera below, stated in Abstract, heading and Conclusion; labelled outside family F"
+R40-12,open,Abstract; Sec 3.3 para 2; Sec 4 para 2,results/a7/w4_s2.json,'only' removed from Abstract; text still says 32 tasks for the straddling estimate (25 tasks); right 40%/two-sided 25% omitted; interaction not tested
+R40-13,open,Sec 3.5 para 2,,Counts labelled point estimates but no upper-confidence-bound counts
+R40-14,fixed,Sec 2.11; Supplementary Methods,experiments/PREREGISTRATION.md,8662c396d/a17f8ae3b: now 'D1-D17'; D15-D17 reproduced in Supplement
+R40-15,open,Sec 3.4 para 2; Table 4,,"Median, skew cause (31 estimates >8) and ridge comparison added, interval labelled secondary; no robust estimator or task/genus-level interval"
+R41-1,fixed,Abstract; Sec 3.5; Sec 4; Sec 5,results/a7/r45_descriptives.json; results/a7/statistics_a7.json,"db2a72919: related +0.001 vs independent -0.046, paired interaction -0.041 [-0.067,-0.015] p 0.012, external overall -0.042 reported; Abstract revised. Not done: binary-rule interaction, non-USA stratum, inclusion in F, clade holdout"
+R41-2,open,Abstract; Sec 2.5; Figure 1,figures/Figure1_overview.png,"Abstract, Sec 2.5 and Fig 1 legend re-describe split (66% from training institutions, 948 independent); Figure 1 graphic still says 'held-out submitters'; F contrasts not all reported on independent subset"
+R41-3,open,Sec 2.10; Sec 4 limitations,,"Single-submitter cells named; no minimum minority-count rule, no exclusion sensitivity, no lab-weighted estimate, tiny-minority tasks undisclosed"
+R41-4,open,Sec 2.2; Sec 4 limitations,results/a7/method_mix.json,"Only external vs training method mix reported; locked-test mix (3.7% automated), Phoenix imbalance, host by split, MicroScan inconsistency and missing-platform handling unaddressed"
+R41-5,open,Abstract; Sec 3.2; Sec 4; Sec 5,,F1 not stratified by censored vs exact test readings; 0.17 magnitude not qualified as panel-dependent
+R41-6,open,Sec 2.4; Sec 4 limitations,,"General clinical-breakpoint caveat disclosed, but Salmonella gentamicin/cefoxitin tasks not flagged, dropped or re-scored; no ECOFF re-scoring"
+R41-7,open,Sec 2.5; Sec 2.8; Sec 3.8,,Top-submitter share per task not reported; no capped/undominated CV rerun; selective collections not flagged
+R41-8,open,Sec 2.5; Sec 3.4; Sec 3.8,,No ST/clonal-complex stratification or holdout; missing-cluster handling and SNP-cluster-only lineage control not stated as limitation
+R41-9,open,Sec 2.4; Supplement,src/bpdrift/breakpoints.py,No per-task x edition breakpoint table; lookup order unchanged; values not cross-checked against M100/EUCAST
+R41-10,open,Sec 3.5; Sec 3.8,results/a7/statistics_a7.json,External overall AFT-rule -0.042 now reported (db2a72919); human-host subgroup still pooled across sets
+R41-11,open,Table 1; Table S2,tables/TableS2_per_task_bacc_locked_test.md,Per-task S/NS/indeterminate counts per split still absent
+R42-1,limitation,Sec 3.4; Sec 4; Abstract,results/a7/r45_descriptives.json,Shift-size dependence (0.27 vs 2.60) and regime (94% vs 54%) disclosed; no empirical shift prior or sweep of the maximum shift (new experiment)
+R42-2,fixed,Sec 3.4 para 1; Sec 4 para 3,results/a7/r45_descriptives.json,Interval bias by shift bin reported (+0.17/+0.45/+0.25/-0.71); 'close to the complete-data estimate' removed; censoring-share strata only >=50%
+R42-3,limitation,Sec 1; Sec 2.12; Sec 3.3; Figure 3 legend,results/a7/w4_s2.json,Introduction corrected (shared AFT configuration); shared tuning disclosed with S4 +0.028 vs +0.001; own-tuned E1/S2 re-run not done
+R42-4,limitation,Sec 2.10; Sec 3.4; Sec 4; Table 8 caption,tables/Table8_amendment_A7.md,F7 kept in family as registered with caveat that p describes the design; still labelled 'supported'
+R42-5,limitation,Sec 3.2; Sec 4,results/a7/statistics_a7.json,"Own-tuned arms (W2) and degeneracy caveat (22/53 tasks, 60/252 folds) stated; recommendation removed; reweighted exact-only arm and exact-only classifier not run"
+R42-6,fixed,Sec 3.2; Sec 4 para 1,results/a7/statistics_a7.json,"Prevalence-threshold -0.035 reported in Results and Discussion; Sec 3.5 gives -0.032 (A4 S7) for the same contrast, not reconciled; no weighted classifier"
+R42-7,limitation,Sec 2.10; Sec 3.3; Table 3,results/a7/main_v7.json,Locked-test +0.013 reported alongside F5; post hoc family disclosed; no explicit rationale for F5 over the locked-test contrast
+R42-8,limitation,Sec 2.9; Sec 3.3,manuscript/rendered/manuscript.md,Leniency of interval-aware EA stated; not read as support; 'formally met' wording retained
+R42-9,open,Sec 2.11; Sec 3.5,src/bpdrift/rules.py,No training-CV selection among rule codings with equal budget; asymmetry not stated
+R42-10,open,Sec 3.3; Sec 3.4; Figure 3A,results/a7/w4_s2.json,Text still says 32 tasks for indeterminate stratum (file: 25); MAEs 1.10/2.69/3.48 aggregation level unlabelled
+R42-11,limitation,Sec 2.12; Sec 3.4,scripts/a7_e9_sim.py,Oracle disclosed as 'the quantity the linear interval model estimates'; no non-additive oracle
+R43-1,open,Title page; back matter; Sec 2.13,manuscript/Final_Manuscript.pdf,"HUMAN: authors, affiliations, CRediT, funding, repository URL, Zenodo DOI, AI model/version/date, human verification; article type not printed"
+R43-2,fixed,Abstract; Sec 3.2; Sec 4; Sec 5,tables/Table8_amendment_A7.md,Recommendation removed; F4 reported next to F1; findings framed as hypotheses (db2a72919)
+R43-3,limitation,Abstract; Sec 3.4; Sec 4,results/a7/r45_descriptives.json,"F7 framed as known theory, T2 non-replication in Abstract, design dependence reported; empirical shift prior not simulated"
+R43-4,limitation,Title; Abstract; Sec 2.10; Sec 2.11; Sec 4,results/test_access_log.csv,"Exploratory status and full history disclosed (2,845 accesses, A1-A7, D1-D17); no external registration or untouched collection; history not moved to Supplement"
+R43-5,fixed,Abstract; Sec 3.5; Sec 4,results/a7/r45_descriptives.json,Abstract states independent-isolate -0.046 and VME 7.7% vs 3.6%; prevalence-threshold -0.027 reported; 5/53 vs 8/53 not in Abstract; no both-threshold main table; VME on superseded truth
+R43-6,limitation,Abstract; Sec 2.5; Sec 3.8; Sec 4,results/a7/rescore_subsets.json,Overlap and external-set confounding stated; no lineage-blocked split; external set not renamed or stratified by standard
+R43-7,limitation,Sec 2.10; Sec 4,results/a7/r45_descriptives.json,MDE (0.256/0.157) and test-dependence of Holm verdicts reported; equal weighting acknowledged not justified; no random-effects model
+R43-8,limitation,Sec 2.2; Sec 2.4; Sec 3.8; Sec 4,results/a7/rescore_subsets.json,Human breakpoints and unmodelled platforms stated; human and BMD subgroups reported; no ECOFF; platform-censoring confounding not explicitly stated
+R43-9,open,Table 1; Sec 2.9; Sec 3.8,tables/Table1_data.md,"No per-task S/NS/censored table, no MCC/PR-AUC, ECE not discussed in Results; only cefotaxime prevalence shift reported"
+R43-10,fixed,Abstract; Sec 2.9; Sec 3.3; Sec 5,tables/Table8_amendment_A7.md,Abstract/Conclusion state AFT exact EA below constant (-0.243); interval-aware EA leniency stated
+R43-11,open,"Sec 2.11-2.12; Sec 3; Figures 4-6; Tables 2,6,7",results/a7/main_v7.json,"Figs 4-5 and Tables 3,5 moved to corrected truth (D17); Fig 6, Table 2 error rates, Table 6 still v2; audit-trail structure unchanged"
+R43-12,limitation,Sec 2.2; Sec 4,data/derived/pd_genotypes.csv.gz,Six DB versions and no re-genotyping stated; no modal-version sensitivity
+R43-13,open,Sec 1; Sec 4,manuscript/references/references.md,"Censored-regression literature added (Greene, Helsel); no published-predictor/ResFinder benchmark and its absence not stated as limitation"
+R43-14,open,Sec 2.11; Figure 1 and 3 legends; Sec 3.3,manuscript/Final_Manuscript.pdf,D1-D17 and Table 8 now consistent; Fig 3B 52 vs 53 unexplained; Fig 1 legend mentions only A3; genus-level AFT-constant locked exact EA not reported
+R43-15,open,Figures 2 and 3,figures/Figure3_censoring_mechanism.png,"Figure 3 unchanged since c55012fb8: panel B title into plot, panel C y-label overlaps B; Fig 2C n not shown"
+R43-16,open,Sec 2.11; Sec 2.13,manuscript/rendered/manuscript.md,Simulated LLM review rounds still described in Methods; HUMAN decision whether to move to AI statement/supplement
+R44-1,limitation,Abstract; Sec 2.10; Sec 3.4; Sec 4; Sec 5; Table 8,results/a7/r45_descriptives.json,"Prescriptive recommendations removed, 'no real-data contrast established' stated; W3 by oracle size, shift-range runs, l2 sensitivity not done; F7 still Holm-tested"
+R44-2,limitation,Tables 2-7; Figures 4-6; Sec 3.3-3.7,results/a7/main_v7.json,"D17 (a17f8ae3b) moved most comparisons to corrected truth with genus-level intervals; VME/ME/ECE, stale-edition RQ3, A1 tasks, 3 hierarchical learners remain v2 and labelled; VME 'Holm p = 0.002' still quoted"
+R44-3,limitation,Abstract; Sec 3.5; Sec 4; Sec 5,results/a7/r45_descriptives.json,Independent-isolate result and related/independent interaction (-0.041) reported plainly; still outside family F; per-task n not reported
+R44-4,limitation,Title; Abstract; Sec 1; Sec 2.10; Sec 2.11,experiments/PREREGISTRATION.md,Post hoc framework and self-registration disclosed; 'supported'/Holm verdict language retained; no external re-registration
+R44-5,limitation,Abstract; Sec 3.2; Sec 4,tables/Table8_amendment_A7.md,Strawman headline withdrawn (F4 alongside F1); limited novelty acknowledged ('illustration ... not a measurement')
+R44-6,open,Back matter,manuscript/Final_Manuscript.pdf,"HUMAN: AI statement model/version/date and human verification, CRediT, funding, repository URL, Zenodo DOI"
+R44-7,limitation,Sec 2.10; Sec 4; Table 8,results/a7/r45_descriptives.json,"Test-dependence of verdicts, sign-flip floor and MDE reported; equal genus weighting acknowledged, not justified; simulation still tested over genera"
+R44-8,limitation,Sec 3.4,results/a7/r45_descriptives.json,"Cancelling errors stated with bias by shift bin; no oracle-size strata, no separate report of fully censored families, no l2 sensitivity"
+R44-9,open,Table 1; Table 2; Sec 3.5,tables/Table2_methods.md,No per-task n_R/n_S/% censored and per-task VME/ME with CI in main text
+R44-10,limitation,Sec 2.2; Sec 4,results/a7/method_mix.json,"Platform/standard/DB-version confounding stated, external set not a test of temporal drift; no re-genotyping or stratification"
+R44-11,limitation,Sec 2.4; Sec 3.8; Sec 4,manuscript/rendered/manuscript.md,Stated; Homo sapiens subgroup reported; no ECOFF sensitivity
+R44-12,limitation,Sec 2.5; Sec 3.5; Sec 3.8; Sec 4,results/a7/rescore_subsets.json,Lineage confounding stated and independent subset reported; no lineage-blocked primary split
+R44-13,open,Whole manuscript,manuscript/source/manuscript.md,"Length increased (~13,600 words source, D1-D17); Sec 3.3 still interleaves estimates"
+R44-14,open,Sec 3.4; Figure 3 legend,manuscript/rendered/manuscript.md,221 vs 155 basis named but not explained; E2 52 vs 53 tasks unexplained
+R44-15,open,Sec 2.11; Sec 2.13,manuscript/rendered/manuscript.md,Simulated review rounds still in Methods; not moved to supplementary provenance note (HUMAN decision)
+R44-16,open,Figure 3 panel C and legend,figures/Figure3_censoring_mechanism.png,Legend clarifies title is simulation bias; panel title unchanged and panels not separated
+R45-1,fixed,Sec 2.11; PREREGISTRATION D16,results/test_access_log.csv,"Six retro-logged rows, D16, corrected total 2,845 and policy sentence, scripts/access_log.py (8662c396d); cefotaxime paragraph not explicitly labelled post hoc"
+R45-2,fixed,Sec 2.11; Sec 3.3,experiments/PREREGISTRATION.md,A5 disclosed as entirely benchmark-driven; A5-H1 not testable stated (02b5421d3)
+R45-3,open,Back matter,manuscript/Final_Manuscript.pdf,"HUMAN: AI statement model/version/date, human verification, CRediT, funding, repository URL, Zenodo DOI"
+R45-4,fixed,Sec 2.10,manuscript/rendered/manuscript.md,Family composition stated as fixed after results of all but F7 were seen; no list of excluded contrasts or broader-family Holm sensitivity
+R45-5,fixed,Abstract; Sec 2.10; Sec 3.4; Sec 4; Table 8,results/a7/r45_descriptives.json,F7 as simulation property; T2 in same Abstract sentence; W3 after two earlier designs disclosed; optional panel-range re-run not done
+R45-6,limitation,Sec 2.10; Sec 4,results/a7/labboot.json,"Single-submitter S. aureus locked test and equal weighting stated; no labs-per-genus in Table 1, no leave-one-genus-out, bootstrap degeneracy not stated"
+R45-7,fixed,Abstract; Sec 3.2; Sec 4; Sec 5,tables/Table8_amendment_A7.md,F8 -0.243 in Abstract and Conclusion; 'associated with'; recommendation reframed as hypothesis
+R45-8,fixed,Sec 2.11; back matter,manuscript/Supplementary_Material.pdf,D1-D17 throughout; 'D1-D14' absent from both PDFs
+R45-9,open,Supplement / PREREGISTRATION,results/test_access_log.csv,aft_hier_mono (69 accesses) and Brier score neither reported nor covered by a deviation
+R45-10,open,data/LEAKAGE_AUDIT.md,data/LEAKAGE_AUDIT.md,"Still v1 counts (7926/3135), no institution-alias overlap; not regenerated"
+R45-11,open,Sec 2.11; PREREGISTRATION D11,results/test_access_log.csv,"D11 'session end ... no decisions taken between' and Methods 'interrupted twice' still inconsistent with log (07:51, 08:15, 08:33; E6 between)"

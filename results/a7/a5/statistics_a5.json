@@ -1,0 +1,220 @@
+{
+ "n_tasks_with_folds": 53,
+ "n_cells": 127,
+ "n_cells_included": 49,
+ "n_editions_scored": 32,
+ "seed": 20261203,
+ "n_boot": 10000,
+ "thresholds": {
+  "straddle": 0.05,
+  "determinate": 0.01
+ },
+ "H1_straddling": {
+  "n_tasks": 1,
+  "registered_verdict": "not testable (fewer than 3 tasks with an eligible straddling cell)",
+  "n_cells": 1
+ },
+ "H2_determinate": {
+  "mean": 0.0021365922693591965,
+  "median": 0.0022255664357783258,
+  "ci95": [
+   -0.007155477242107528,
+   0.007997860319883983
+  ],
+  "ci90": [
+   -0.005687654464868646,
+   0.007183914140227839
+  ],
+  "margin": 0.02,
+  "verdict": "equivalent",
+  "wins": 15,
+  "losses": 7,
+  "n_tasks": 22,
+  "n_species": 3,
+  "wilcoxon_p": 0.30530881881713867,
+  "species_level": {
+   "n_species": 3,
+   "mean_of_species_means": 0.00090159684288593,
+   "t_ci95": [
+    -0.01531882090597242,
+    0.01712201459174428
+   ],
+   "signflip_p": 1.0,
+   "species_means": {
+    "Escherichia coli": 0.0061277297010115415,
+    "Klebsiella pneumoniae": -0.006417984898410579,
+    "Salmonella enterica": 0.0029950457260568275
+   }
+  },
+  "text_verdict": "equivalent",
+  "registered_verdict": "equivalent",
+  "n_cells": 41
+ },
+ "descriptive_intermediate_1_to_5pct": {
+  "n_tasks": 6,
+  "mean": 0.022139761207636933
+ },
+ "H3_spearman": {
+  "rho": 0.27261815719944277,
+  "ci95": [
+   -0.2384483987496207,
+   0.7476857525128191
+  ],
+  "n_cells": 49,
+  "n_tasks": 24,
+  "n_species": 3,
+  "registered_verdict": "not supported"
+ },
+ "descriptive": {
+  "n_task_standard": 99,
+  "share_any_edition_ge5pct": 0.1111111111111111,
+  "n_any_edition_ge5pct": 11,
+  "share_revised": 0.2727272727272727,
+  "by_standard": {
+   "CLSI": {
+    "n": 53,
+    "share_any_ge5": 0.1320754716981132,
+    "share_revised": 0.22641509433962265
+   },
+   "EUCAST": {
+    "n": 46,
+    "share_any_ge5": 0.08695652173913043,
+    "share_revised": 0.32608695652173914
+   }
+  }
+ },
+ "excluded_straddling_cells": 10,
+ "n_cells_straddling_any": 11,
+ "n_cells_any": 127,
+ "D14_exploratory_min3folds": {
+  "n_tasks_with_folds": 53,
+  "n_cells": 127,
+  "n_cells_included": 86,
+  "n_editions_scored": 32,
+  "seed": 20261203,
+  "n_boot": 10000,
+  "thresholds": {
+   "straddle": 0.05,
+   "determinate": 0.01
+  },
+  "H1_straddling": {
+   "mean": 0.07081749243192115,
+   "median": 0.0199070940598149,
+   "ci95": [
+    0.010846998814474733,
+    0.1816983844214738
+   ],
+   "ci90": [
+    0.012407055011323068,
+    0.12922792985251924
+   ],
+   "margin": 0.02,
+   "verdict": "supported (CI excludes 0)",
+   "wins": 4,
+   "losses": 0,
+   "n_tasks": 4,
+   "n_species": 1,
+   "wilcoxon_p": 0.125,
+   "species_level": {
+    "n_species": 1
+   },
+   "text_verdict": "supported at task level only",
+   "registered_verdict": "not supported",
+   "n_cells": 4
+  },
+  "H2_determinate": {
+   "mean": 0.004650538977080619,
+   "median": 0.0011999593168418865,
+   "ci95": [
+    -0.0005072501371365945,
+    0.011161275964101
+   ],
+   "ci90": [
+    0.00020134592373401974,
+    0.009946216770753264
+   ],
+   "margin": 0.02,
+   "verdict": "equivalent",
+   "wins": 22,
+   "losses": 12,
+   "n_tasks": 36,
+   "n_species": 5,
+   "wilcoxon_p": 0.12180668099456991,
+   "species_level": {
+    "n_species": 5,
+    "mean_of_species_means": 0.0021343348384820554,
+    "t_ci95": [
+     -0.004325289520087083,
+     0.008593959197051193
+    ],
+    "signflip_p": 0.5,
+    "species_means": {
+     "Campylobacter jejuni": 0.0,
+     "Escherichia coli": 0.003115015786327395,
+     "Klebsiella pneumoniae": 0.009736639640000792,
+     "Salmonella enterica": 0.00238527000031144,
+     "Staphylococcus aureus": -0.0045652512342293505
+    }
+   },
+   "text_verdict": "equivalent",
+   "registered_verdict": "equivalent",
+   "n_cells": 70
+  },
+  "descriptive_intermediate_1_to_5pct": {
+   "n_tasks": 9,
+   "mean": 0.04788552545884636
+  },
+  "H3_spearman": {
+   "rho": 0.3377856160825039,
+   "ci95": [
+    0.045303942375834724,
+    0.7493203373206703
+   ],
+   "n_cells": 86,
+   "n_tasks": 39,
+   "n_species": 5,
+   "registered_verdict": "supported (rho > 0)"
+  },
+  "descriptive": {
+   "n_task_standard": 99,
+   "share_any_edition_ge5pct": 0.1111111111111111,
+   "n_any_edition_ge5pct": 11,
+   "share_revised": 0.2727272727272727,
+   "by_standard": {
+    "CLSI": {
+     "n": 53,
+     "share_any_ge5": 0.1320754716981132,
+     "share_revised": 0.22641509433962265
+    },
+    "EUCAST": {
+     "n": 46,
+     "share_any_ge5": 0.08695652173913043,
+     "share_revised": 0.32608695652173914
+    }
+   }
+  },
+  "descriptive_within_task_straddling_minus_determinate": {
+   "mean": 0.07580961452207652,
+   "median": 0.016544899402843594,
+   "ci95": [
+    -0.009091984244578022,
+    0.21997592840796398
+   ],
+   "ci90": [
+    -0.0005463563621041501,
+    0.1521655854062572
+   ],
+   "margin": 0.02,
+   "verdict": "inconclusive",
+   "wins": 2,
+   "losses": 1,
+   "n_tasks": 3,
+   "n_species": 1,
+   "wilcoxon_p": 0.5,
+   "species_level": {
+    "n_species": 1
+   },
+   "text_verdict": "inconclusive"
+  }
+ }
+}

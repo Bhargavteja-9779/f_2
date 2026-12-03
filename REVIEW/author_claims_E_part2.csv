@@ -1,0 +1,54 @@
+id,claimed_status,location,evidence_file,note
+R34-1,fixed,Abstract; Sec 2.12 (A7); Sec 3.4; Sec 4 para 3; Sec 5,results/a7/statistics_a7.json (W3; F.F7); scripts/a7_e9_sim.py,"W3 non-circular sim: collapse -2.44, interval +0.10 [-0.54,0.75], abs-error adv 1.46 [0.88,2.03] Holm p 0.010; T2 null reported; estimand still additive"
+R34-2,limitation,Abstract; Sec 3.3 para 2; Sec 4 para 2,results/a7/a5/statistics_a5.json,"A5 rerun: 1 eligible cell, H1 untestable; text says explanation rests on synthetic re-censoring; text '3 cells' vs JSON 4 cells"
+R34-3,fixed,Sec 2.10; Sec 3.2-3.5; Abstract,results/a7/statistics_a7.json (F); scripts/a7_statistics.py,"Genus-level t, Holm F1-F8, sign-flip floor stated; legacy species sign-flip p (0.062, 0.016, 0.031) remain as descriptors"
+R34-4,fixed,Sec 3.2; Sec 4 para 1,results/a7/w1_discard_direction.csv; results/a7/statistics_a7.json (W1),"Loses S 24 tasks 50%, near single-class 8 tasks 26%, loses NS 21 tasks 25%; rho 0.42 vs 0.19"
+R34-5,fixed,Sec 3.5; Sec 2.11; Sec 4 para 4; Abstract,results/a7/statistics_a7.json (F.F3; V1 hier_rule),"'No learner was shown to differ'; rule test-informed; hier classifier +0.024 [-0.002,0.050] not treated as finding"
+R34-6,fixed,Sec 3.3 para 2; Abstract; Sec 4 para 2,results/a3/statistics_a3.json; results/a4/statistics_a4.json (S2),'partly true by construction'; realised 22%/58% stated; Figure 3A axis unchanged
+R34-7,limitation,Title; Abstract; Sec 1; Sec 2.11; Sec 4; Sec 5,experiments/PREREGISTRATION.md; results/test_access_log.csv,"Exploratory framing throughout; history cannot be undone; 2,838 accesses"
+R34-8,fixed,Sec 3.4 para 2; Sec 4; Abstract,results/a3/e9/; results/a4/statistics_a4.json (S1b),Real-data means explained by 31/155 >8 dilutions; size read from simulation; lower bounds; Figure 3C unchanged
+R35-1,open,Front/back matter; Sec 2.13,manuscript/build/matter.json; manuscript/AUTHOR_VERIFICATION_CHECKLIST.md,Human-only placeholders remain; 'no human verification has taken place'
+R35-2,open,Title; Abstract; Sec 1; Sec 2.11; Results headings; Sec 5,experiments/PREREGISTRATION.md (A7),"Title/abstract/conclusion exploratory; Results headings (3.2, 3.4, 3.7) still declarative despite A7 promise"
+R35-3,fixed,Sec 3.3 para 2; Sec 4 para 2,results/a3/statistics_a3.json,E1-H1 reported as contradicted (rho -0.29/-0.30/-0.24); Table 4 not extended
+R35-4,fixed,Abstract; Sec 3.3; Sec 4 para 2; Sec 5,"results/a7/statistics_a7.json (F.F5, W2_sym); results/a7/a5/statistics_a5.json","By construction, not established at genus level, A5 untestable; S4 no longer 'confirmed'; F5 +0.015 Holm p 0.477"
+R35-5,fixed,Title; Abstract; Sec 3.2; Sec 4 paras 1 and 7,"results/a7/statistics_a7.json (F.F1, F.F4, W1)",Title changed; comparator that matters = classifier on all isolates (+0.020)
+R35-6,fixed,Sec 2.10; Sec 3.2-3.5; Abstract,results/a7/statistics_a7.json (F); results/a7/labboot.json,"6 genera (Campylobacter merged), t-interval, Holm F1-F8, uniform 'supported'; secondary species-cluster CIs still quoted"
+R35-7,open,Sec 3.4; Figure 3C; Sec 4,results/a7/statistics_a7.json (W3); figures/Figure3_censoring_mechanism.png,"W3 added and claims softened; Figure 3C not regenerated, discrepancies at 0% right-censored unexplained"
+R35-8,limitation,Sec 3.5; Sec 3.8; Sec 4,tables/Table2_methods.md; tables/TableS7_per_submitter_spread.md,"Limited clinical significance stated; ECOFF re-scoring not done, stated as limitation"
+R35-9,open,Abstract; Sec 3.3 para 4; Sec 5,tables/Table4_amendment_A3.md,+0.098 sentence already in v6; Abstract/Conclusion 'reliably' wording unchanged
+R35-10,open,Table S2; Sec 3.5,results/a7/rescore_task_level.csv,"E. coli cefotaxime AFT bAcc 0.500 at t0.5 (0.720 at tprev) persists, unexplained"
+R35-11,open,Sec 2.5; Table 1; Sec 4,data/splits/task_selection.csv,No new tasks/data; excluded cases not named
+R35-12,open,Sec 3.1; Figure 2C,results/audit_rq1_by_task.csv,Audit not recomputed; drug names not normalised
+R35-13,open,Sec 2.10-2.12; Sec 3,manuscript/rendered/manuscript.md,"F1-F8 family clarifies main findings, but Methods still amendment log"
+R35-14,fixed,Abstract; Sec 3.2,"results/a7/statistics_a7.json (F.F1, F.F2)",Abstract no longer mixes 0.187 with 26% of 0.209
+R35-15,open,Sec 2.2; Sec 3.8; Sec 4,manuscript/rendered/manuscript.md,No platform stratification of indeterminate share
+R35-16,open,Sec 3.5; Table 1; Table S2,tables/TableS2_per_task_bacc_locked_test.md,Acceptance counts still point estimates; no class counts table
+R35-17,open,Figure 3,figures/Figure3_censoring_mechanism.png,Figure 3 not regenerated for v7
+R35-18,open,Sec 2.11; 2.12; 3.5,experiments/PREREGISTRATION.md,"D5, D6, D11 omissions disclosed but not run/reported"
+R35-19,open,Sec 2.5; Sec 3.5,results/a7/statistics_a7.json (V1_subsets),"Per set given (948 locked, 2,290 external); per-species counts missing"
+R36-1,open,Front/back matter; Sec 2.11; 2.13,manuscript/build/matter.json,Human-only placeholders remain
+R36-2,fixed,Title; Abstract; Sec 1; Sec 3.2; Sec 5,"results/a7/statistics_a7.json (F, W1)","Exploratory framing; discard penalty attributed to category imbalance, not established after Holm (p 0.087)"
+R36-3,fixed,Sec 2.10; Sec 3.2-3.6,results/a7/statistics_a7.json (F); results/a7/labboot.json,Genus-level + Holm primary; residue: E6 +0.042 (4 species) still worded 'beat' with species-cluster CI
+R36-4,open,Sec 2.12; 3.2; 3.3,"results/a7/sym/; results/a7/nested/; results/a7/statistics_a7.json (W2_sym, W2_nested)","E2/S4 own-tuned done; E1 not re-tuned; nested only 10 tasks/2 genera, not reported in Results"
+R36-5,open,Sec 3.5; Table 2,results/a7/statistics_a7.json (V1 tprev),AFT-rule at tprev (-0.027 genus) not in text; fixed-sigma ECE caveat absent
+R36-6,open,Sec 2.9; Sec 3.5; Figure 7B,src/bpdrift/experiment.py,me_std still counts S called NS (incl. S->I); minor errors not reported
+R36-7,open,Sec 2.5; 3.5; 3.8,results/a7/statistics_a7.json (V1_subsets),Per-set independent counts given; minority counts and weighting unchanged
+R36-8,fixed,Title; Abstract; Sec 3.4; Sec 4,"results/a7/statistics_a7.json (W3, F.F7)",Title claim removed; lower-bound wording; W3 non-circular; T2 null reported; exact-only vs interval not tested on real data
+R36-9,open,Sec 2.4-2.5; Table 1,data/splits/task_selection.csv,"Salmonella gentamicin/cefoxitin retained, not discussed"
+R36-10,open,Sec 2.7; 2.12; 3.3; 4,manuscript/rendered/manuscript.md,No Tobit/offset/missing-indeterminate comparators run
+R36-11,open,Sec 2.2,results/a7/truth_change_counts.csv,"QC description unchanged; E-test half dilutions not re-included; TMP-SMX ratio check excludes, does not parse"
+R36-12,fixed,Sec 2.2; Sec 4,results/a7/statistics_a7.json (desc),6 DB versions differing by split now reported and discussed; per-split shares not in text
+R36-13,open,Sec 2.4,src/bpdrift/breakpoints.py,Lookup order unchanged; not quantified
+R36-14,open,Sec 2.2; 2.5,data/splits/isolate_splits.csv,Counts not reconciled; platform variants unchanged
+R36-15,open,Figure 3; Sec 3.3,figures/Figure3_censoring_mechanism.png,Realised fractions in text only; figure unchanged
+R36-16,open,Sec 2.10-2.12,manuscript/rendered/manuscript.md,Still amendment log; no timeline/glossary
+R37-1,fixed,Title; Abstract; Sec 1; Sec 3.3; 3.6; Sec 5,experiments/PREREGISTRATION.md (A7),Explicitly exploratory re-analysis after failed registered hypotheses
+R37-2,limitation,Sec 2.6; 2.11; 3.5; 3.7; 4,tables/TableS3_v1_to_v2.md; results/a4/statistics_a4.json (S6),Test-informed rule/features and prior test access stated; cannot be undone
+R37-3,open,Back matter,manuscript/build/matter.json,Human-only placeholders remain
+R37-4,fixed,Abstract; Sec 3.3; Sec 4 para 2,results/a7/a5/statistics_a5.json; results/a7/statistics_a7.json (F.F5),"+0.143 qualified: not established at genus level, by construction, A5-H1 untestable, A5-H3 rho 0.27 n.s.; not in Abstract"
+R37-5,open,"Tables 1, S2, S4",tables/TableS2_per_task_bacc_locked_test.md,No per-task class-count table
+R37-6,limitation,Sec 1; Sec 4 para 2; References,manuscript/references/references.md; manuscript/AUTHOR_VERIFICATION_CHECKLIST.md,Labelled non-peer-reviewed; Kulkarni 2026 added; independence to be verified by human authors
+R37-7,open,Sec 3.3 para 2,results/a7/a5/statistics_a5.json (D14_exploratory_min3folds),"A7 rerun D14 H3 rho 0.34 [0.05,0.75] 'supported' still omitted; text '3 cells' vs JSON 4"
+R37-8,open,Sec 2.1; 2.2; 2.13,data/DATASETS.md,Catalogue version and '6 DB versions' in text; tool versions and DB range absent
+R37-9,fixed,Abstract; Sec 2.5; Sec 4,manuscript/rendered/manuscript.md,'external set' throughout; Discussion states it mixes labs/countries/AMRFinder versions
+R37-10,open,Sec 2.11-2.12,manuscript/rendered/manuscript.md,No timeline or glossary added

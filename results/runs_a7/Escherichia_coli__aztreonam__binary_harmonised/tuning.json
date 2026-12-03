@@ -19,7 +19,7 @@
     "reg_lambda": 10,
     "subsample": 0.9
    },
-   "inner_bacc": 0.729740438371179,
+   "inner_bacc": 0.7327705995701382,
    "n_folds": 4
   },
   {
@@ -32,7 +32,7 @@
     "reg_lambda": 10,
     "subsample": 0.7
    },
-   "inner_bacc": 0.7788099640728534,
+   "inner_bacc": 0.7685828849999154,
    "n_folds": 4
   },
   {
@@ -45,7 +45,7 @@
     "reg_lambda": 0.1,
     "subsample": 0.9
    },
-   "inner_bacc": 0.7790798424207828,
+   "inner_bacc": 0.7847277710940179,
    "n_folds": 4
   },
   {
@@ -58,7 +58,7 @@
     "reg_lambda": 10,
     "subsample": 0.7
    },
-   "inner_bacc": 0.752487738981884,
+   "inner_bacc": 0.7526879775640243,
    "n_folds": 4
   },
   {
@@ -71,7 +71,7 @@
     "reg_lambda": 0.1,
     "subsample": 0.9
    },
-   "inner_bacc": 0.7795011564763781,
+   "inner_bacc": 0.7941155244288545,
    "n_folds": 4
   },
   {
@@ -84,7 +84,7 @@
     "reg_lambda": 1,
     "subsample": 0.9
    },
-   "inner_bacc": 0.7706956783229235,
+   "inner_bacc": 0.7740656510563932,
    "n_folds": 4
   },
   {
@@ -97,7 +97,7 @@
     "reg_lambda": 10,
     "subsample": 0.9
    },
-   "inner_bacc": 0.7408946209101486,
+   "inner_bacc": 0.7413121396558882,
    "n_folds": 4
   },
   {
@@ -110,7 +110,7 @@
     "reg_lambda": 10,
     "subsample": 0.7
    },
-   "inner_bacc": 0.7514823880003891,
+   "inner_bacc": 0.7549546102226112,
    "n_folds": 4
   },
   {
@@ -123,7 +123,7 @@
     "reg_lambda": 10,
     "subsample": 0.7
    },
-   "inner_bacc": 0.7425391781439192,
+   "inner_bacc": 0.7800156559610606,
    "n_folds": 4
   },
   {
@@ -136,7 +136,7 @@
     "reg_lambda": 10,
     "subsample": 0.9
    },
-   "inner_bacc": 0.7164300666243555,
+   "inner_bacc": 0.7244907346543488,
    "n_folds": 4
   },
   {
@@ -149,7 +149,7 @@
     "reg_lambda": 0.1,
     "subsample": 0.9
    },
-   "inner_bacc": 0.7613833343350298,
+   "inner_bacc": 0.7649615509389853,
    "n_folds": 4
   },
   {
@@ -162,7 +162,7 @@
     "reg_lambda": 1,
     "subsample": 0.9
    },
-   "inner_bacc": 0.7436469483984149,
+   "inner_bacc": 0.7537031498747816,
    "n_folds": 4
   }
  ],

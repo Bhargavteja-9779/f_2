@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,chosen,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,0,interval,98,0,0.5816816816816817,0.5330658917144044,0.13609467455621302,0.26785714285714285,168,338
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,0,collapse,98,0,0.3207207207207207,0.49845059765722477,0.15976331360946747,0.31547619047619047,168,338
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,0,exact_only,64,0,0.4042042042042042,0.47168003617993914,0.1893491124260355,0.38095238095238093,168,338
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,1,interval,349,0,0.5,0.27275141962048266,0.4482758620689655,0.5,60,87
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,1,collapse,349,0,0.5,0.30326778061358534,0.40229885057471265,0.5666666666666667,60,87
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,1,exact_only,172,0,0.5,0.2581268946666511,0.367816091954023,0.5333333333333333,60,87
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,2,interval,432,0,,,0.5,0.5,4,4
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,2,collapse,432,2,,,0.75,0.75,4,4
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,2,exact_only,228,1,,,0.75,0.75,4,4
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,3,interval,432,1,,,0.5,,0,4
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,3,collapse,432,2,,,0.5,,0,4
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,3,exact_only,232,2,,,0.0,,0,4
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,4,interval,433,1,,,0.6666666666666666,,0,3
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,4,collapse,433,2,,,0.6666666666666666,,0,3
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,4,exact_only,232,2,,,0.3333333333333333,,0,3

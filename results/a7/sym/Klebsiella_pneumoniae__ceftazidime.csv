@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__ceftazidime,Klebsiella pneumoniae,ceftazidime,0,interval,752,0.905155776123518,0.09023394828953513,0.7568493150684932,0.4318181818181818,44,292
+Klebsiella_pneumoniae__ceftazidime,Klebsiella pneumoniae,ceftazidime,0,collapse,752,0.9123242349048801,0.14561076277054996,0.1267123287671233,0.5909090909090909,44,292
+Klebsiella_pneumoniae__ceftazidime,Klebsiella pneumoniae,ceftazidime,0,exact_only,178,0.7110559691204852,0.20272493281055445,0.0410958904109589,0.2727272727272727,44,292
+Klebsiella_pneumoniae__ceftazidime,Klebsiella pneumoniae,ceftazidime,1,interval,829,0.896340372226199,0.08149506498973125,0.772093023255814,0.24390243902439024,41,215
+Klebsiella_pneumoniae__ceftazidime,Klebsiella pneumoniae,ceftazidime,1,collapse,829,0.9142806012884753,0.05747188057260237,0.7023255813953488,0.4146341463414634,41,215
+Klebsiella_pneumoniae__ceftazidime,Klebsiella pneumoniae,ceftazidime,1,exact_only,181,0.5314513242662848,0.23901622781672752,0.5069767441860465,0.5365853658536586,41,215
+Klebsiella_pneumoniae__ceftazidime,Klebsiella pneumoniae,ceftazidime,2,interval,840,0.5877659574468085,0.0818126007168059,0.8186274509803921,0.5,8,204
+Klebsiella_pneumoniae__ceftazidime,Klebsiella pneumoniae,ceftazidime,2,collapse,840,0.543218085106383,0.10923995463371121,0.7745098039215687,0.5,8,204
+Klebsiella_pneumoniae__ceftazidime,Klebsiella pneumoniae,ceftazidime,2,exact_only,214,0.5511968085106382,0.3048048481991282,0.2549019607843137,0.625,8,204
+Klebsiella_pneumoniae__ceftazidime,Klebsiella pneumoniae,ceftazidime,3,interval,867,0.595662100456621,0.08917233046959863,0.5310734463276836,0.2441860465116279,86,177
+Klebsiella_pneumoniae__ceftazidime,Klebsiella pneumoniae,ceftazidime,3,collapse,867,0.6093607305936073,0.06192140070829316,0.5819209039548022,0.43023255813953487,86,177
+Klebsiella_pneumoniae__ceftazidime,Klebsiella pneumoniae,ceftazidime,3,exact_only,136,0.6127853881278539,0.1098908083280519,0.559322033898305,0.7093023255813954,86,177
+Klebsiella_pneumoniae__ceftazidime,Klebsiella pneumoniae,ceftazidime,4,interval,888,0.8474605353466027,0.08018802000637361,0.7435897435897436,0.32558139534883723,43,156
+Klebsiella_pneumoniae__ceftazidime,Klebsiella pneumoniae,ceftazidime,4,collapse,888,0.8900137268359644,0.11822385587703296,0.7307692307692307,0.5813953488372093,43,156
+Klebsiella_pneumoniae__ceftazidime,Klebsiella pneumoniae,ceftazidime,4,exact_only,179,0.7824296499656829,0.12563324418252703,0.5641025641025641,0.6744186046511628,43,156

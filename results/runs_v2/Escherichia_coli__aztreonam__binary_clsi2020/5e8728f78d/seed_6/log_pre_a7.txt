@@ -1,1 +1,0 @@
-Escherichia_coli__aztreonam binary_clsi2020 seed=6 seconds=0.6 tuning_seconds=10.6

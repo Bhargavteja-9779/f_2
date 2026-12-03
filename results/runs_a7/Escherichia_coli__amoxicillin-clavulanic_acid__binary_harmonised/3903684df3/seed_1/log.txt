@@ -1,1 +1,0 @@
-Escherichia_coli__amoxicillin-clavulanic_acid binary_harmonised seed=1 seconds=2.0 tuning_seconds=36.7

@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__amikacin binary_harmonised seed=8 seconds=0.5 tuning_seconds=12.8

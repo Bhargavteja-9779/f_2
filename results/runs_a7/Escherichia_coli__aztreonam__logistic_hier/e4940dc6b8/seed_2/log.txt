@@ -1,1 +1,0 @@
-Escherichia_coli__aztreonam logistic_hier seed=2 seconds=0.9 tuning_seconds=8.1

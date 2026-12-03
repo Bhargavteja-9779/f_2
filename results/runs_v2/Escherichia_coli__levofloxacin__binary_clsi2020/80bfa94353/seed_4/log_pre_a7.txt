@@ -1,1 +1,0 @@
-Escherichia_coli__levofloxacin binary_clsi2020 seed=4 seconds=0.2 tuning_seconds=5.4

@@ -1,1 +1,1 @@
-Escherichia_coli__tobramycin binary_clsi2020_ed seed=1 seconds=0.4 tuning_seconds=26.7
+Escherichia_coli__tobramycin binary_clsi2020_ed seed=1 seconds=0.6 tuning_seconds=26.7

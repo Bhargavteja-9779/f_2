@@ -1,0 +1,18 @@
+commit: eec84501d1803c27d40e1c9b31d2f840f2575724
+config_hash: cb49287dda
+data: data/frozen/mic_long_v2.parquet
+drug: cefpodoxime
+method: binary_harmonised_hier
+mode: full
+params:
+  colsample: 0.8
+  eta: 0.3
+  max_depth: 2
+  min_child_weight: 3
+  n_estimators: 600
+  reg_lambda: 1
+  subsample: 0.7
+release: true
+seed: 0
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv

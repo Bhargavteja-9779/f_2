@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__meropenem,Klebsiella pneumoniae,meropenem,0,interval,428,0.791905548537557,0.11954598232642318,0.7568493150684932,0.5,50,292
+Klebsiella_pneumoniae__meropenem,Klebsiella pneumoniae,meropenem,0,collapse,428,0.7819453891750072,0.16565365683031152,0.5445205479452054,0.62,50,292
+Klebsiella_pneumoniae__meropenem,Klebsiella pneumoniae,meropenem,0,exact_only,118,0.6657273345641823,0.2523151443258089,0.17465753424657535,0.64,50,292
+Klebsiella_pneumoniae__meropenem,Klebsiella pneumoniae,meropenem,1,interval,550,0.7118838763575606,0.21680213720102648,0.4588235294117647,0.34782608695652173,23,170
+Klebsiella_pneumoniae__meropenem,Klebsiella pneumoniae,meropenem,1,collapse,550,0.6916248955722639,0.1793381650669002,0.5764705882352941,0.21739130434782608,23,170
+Klebsiella_pneumoniae__meropenem,Klebsiella pneumoniae,meropenem,1,exact_only,145,0.6514202172096909,0.24732324944411194,0.25882352941176473,0.4782608695652174,23,170
+Klebsiella_pneumoniae__meropenem,Klebsiella pneumoniae,meropenem,2,interval,624,0.7355263157894737,0.04547490318686326,0.6041666666666666,0.5,58,96
+Klebsiella_pneumoniae__meropenem,Klebsiella pneumoniae,meropenem,2,collapse,624,0.7986842105263158,0.12035152205386271,0.4166666666666667,0.603448275862069,58,96
+Klebsiella_pneumoniae__meropenem,Klebsiella pneumoniae,meropenem,2,exact_only,110,0.4776315789473684,0.19212694674206163,0.15625,0.25862068965517243,58,96
+Klebsiella_pneumoniae__meropenem,Klebsiella pneumoniae,meropenem,3,interval,628,0.8913690476190477,0.04855202223829421,0.7717391304347826,0.3125,16,92
+Klebsiella_pneumoniae__meropenem,Klebsiella pneumoniae,meropenem,3,collapse,628,0.8928571428571428,0.10689542288726916,0.8043478260869565,0.5,16,92
+Klebsiella_pneumoniae__meropenem,Klebsiella pneumoniae,meropenem,3,exact_only,152,0.8586309523809523,0.2427060212788627,0.17391304347826086,0.5625,16,92
+Klebsiella_pneumoniae__meropenem,Klebsiella pneumoniae,meropenem,4,interval,650,0.8857142857142857,0.06392383132382691,0.7571428571428571,0.5714285714285714,21,70
+Klebsiella_pneumoniae__meropenem,Klebsiella pneumoniae,meropenem,4,collapse,650,0.9,0.1440991708741632,0.6285714285714286,0.19047619047619047,21,70
+Klebsiella_pneumoniae__meropenem,Klebsiella pneumoniae,meropenem,4,exact_only,147,0.6428571428571428,0.20545520450139257,0.07142857142857142,0.23809523809523808,21,70

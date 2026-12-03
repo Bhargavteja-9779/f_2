@@ -1,0 +1,1 @@
+Klebsiella_pneumoniae__ceftazidime binary_harmonised seed=3 seconds=0.8 tuning_seconds=8.7

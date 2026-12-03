@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,0,interval,202,0.7881390593047035,0.06463749054248817,0.9296724470134875,0.3380281690140845,71,2076
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,0,collapse,202,0.7771728016359918,0.40318561635865613,0.7957610789980732,0.8028169014084507,71,2076
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,0,exact_only,108,0.532157464212679,0.6536701352373643,0.22254335260115607,0.8309859154929577,71,2076
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,1,interval,2184,0.6347213717085118,0.27219333529538403,0.48936170212765956,0.3888888888888889,72,94
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,1,collapse,2184,0.6769748928352725,0.13502200625977695,0.6276595744680851,0.6527777777777778,72,94
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,1,exact_only,107,0.7033067973055726,0.12709345583567946,0.6914893617021277,0.9027777777777778,72,94
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,2,interval,2225,0.9330808080808081,0.08186818969671486,0.49056603773584906,0.2903225806451613,31,53
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,2,collapse,2225,0.821969696969697,0.1738616865803992,0.8490566037735849,0.9354838709677419,31,53
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,2,exact_only,148,0.7108585858585859,0.25290137040362204,0.5283018867924528,0.8709677419354839,31,53
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,3,interval,2227,0.8849206349206349,0.08921090994124765,0.8627450980392157,0.25,4,51
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,3,collapse,2227,0.9404761904761905,0.23614151615239043,0.9215686274509803,1.0,4,51
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,3,exact_only,175,0.6190476190476191,0.4873417117334351,0.6666666666666666,1.0,4,51
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,4,interval,2274,,,0.75,1.0,1,4
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,4,collapse,2274,,,0.5,1.0,1,4
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,4,exact_only,178,,,0.5,1.0,1,4

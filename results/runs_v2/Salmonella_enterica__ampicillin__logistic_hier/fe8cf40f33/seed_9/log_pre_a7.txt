@@ -1,1 +1,0 @@
-Salmonella_enterica__ampicillin logistic_hier seed=9 seconds=0.6 tuning_seconds=9.6

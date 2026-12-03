@@ -1,0 +1,18 @@
+commit: 5fa1699414dfca3e28e8146b6173ac03780ffb39
+config_hash: f0758f26ba
+data: data/frozen/mic_long_v2.parquet
+drug: tetracycline
+method: binary_harmonised
+mode: full
+params:
+  colsample: 0.8
+  eta: 0.3
+  max_depth: 4
+  min_child_weight: 10
+  n_estimators: 100
+  reg_lambda: 1
+  subsample: 0.7
+release: true
+seed: 0
+species: Campylobacter coli
+splits: data/splits/isolate_splits.csv

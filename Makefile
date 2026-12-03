@@ -12,12 +12,14 @@ analysis:
 	for p in ci cost subgroups; do python3 scripts/extra_analyses.py --part $$p; done
 	for m in aft_xgb aft_hier; do python3 scripts/extra_analyses.py --part errors --method $$m; python3 scripts/extra_analyses.py --part shap --method $$m; done
 	python3 scripts/extra_analyses.py --part predcost
+	python3 scripts/a7_main_tables.py
 paper:
 	python3 scripts/make_tables.py
 	python3 scripts/make_figures.py
 	python3 scripts/collect_values.py
 	python3 scripts/render_manuscript.py
 	python3 scripts/check_numbers.py
+	python3 scripts/check_numbers.py manuscript/rendered/supplementary_marked.md manuscript/rendered/supplementary.md
 	python3 scripts/style_lint.py manuscript/rendered/manuscript.md
 	-python3 scripts/similarity_check.py manuscript/rendered/manuscript.md > REVIEW/similarity_report.md
 	node manuscript/build/build_docx.js

@@ -12,7 +12,7 @@ from bpdrift import experiment as E
 from bpdrift.metrics import binary_metrics
 from a3_traincv import tname, best, load_task, fit_aft, TASKS
 
-OUT = "results/a5"
+OUT = os.environ.get("A5_OUT", "results/a5")  # A7/W4: corrected-truth rerun uses A5_OUT=results/a7/a5
 EDITIONS = [f"{s} {y}" for s in ("CLSI", "EUCAST") for y in range(2011, 2027)]
 
 def bps(species, drug):

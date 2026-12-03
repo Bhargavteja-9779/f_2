@@ -61,13 +61,18 @@ def fig1_overview():
         ax.annotate("", (x1, y1), (x0, y0), arrowprops=arr)
     save(fig, "Figure1_overview")
 
+M7 = json.load(open("results/a7/main_v7.json"))["comparisons"]      # R44-2: corrected (A7) truth, genus-level inference (scripts/a7_main_tables.py)
+
 def _forest(ax, items, title, xlab, xlim=None):
-    """items: (label, row, colour). Mean paired difference over tasks, species-cluster bootstrap 95% CI; wins/losses and Holm p at right."""
-    items = [it for it in items if it[1] is not None]
+    """items: (label, main_v7 comparison id, colour). Mean of genus means of paired task differences with genus-level 95% t-interval
+    (not multiplicity-adjusted, outside family F); tasks won/lost at right. Rows still on the superseded v2 truth (Deviation D17) are drawn
+    with open markers and dashed bars and marked 'v2' at right."""
+    items = [(lab, M7[k], c) for lab, k, c in items if k in M7]
     for i, (lab, r, c) in enumerate(items):
-        lo, hi = r["mean_diff_species_ci95"]
-        ax.plot([lo, hi], [i, i], color=c, lw=1.3); ax.plot(r["mean_diff"], i, "o", color=c, ms=3.8)
-        ax.text(1.02, i, f"{r['wins']}/{r['losses']}  {fp(r['p_holm'])}", transform=ax.get_yaxis_transform(), va="center", fontsize=5.6, color=GREY)
+        lo, hi = r["t_ci95"]; old = r["truth"] == "v2"
+        ax.plot([lo, hi], [i, i], color=c, lw=1.3, ls="--" if old else "-")
+        ax.plot(r["mean_of_genus_means"], i, "o", color=c, mfc="white" if old else c, ms=3.8)
+        ax.text(1.02, i, f"{r['wins']}/{r['losses']}" + ("  v2" if old else ""), transform=ax.get_yaxis_transform(), va="center", fontsize=5.6, color=GREY)
     ax.axvline(0, color=GREY, lw=0.6, ls="--"); ax.set_yticks(range(len(items)), [it[0] for it in items]); ax.invert_yaxis()
     ax.set_xlabel(xlab); ax.set_title(title, loc="left", fontsize=7, fontweight="bold")
     if xlim: ax.set_xlim(*xlim)
@@ -75,43 +80,44 @@ def _forest(ax, items, title, xlab, xlim=None):
 def fig3_censoring():
     fig, axs = plt.subplots(2, 1, figsize=(150 * MM, 120 * MM), gridspec_kw=dict(hspace=0.55))
     for ax, ev, t in zip(axs, ["locked_test", "external_temporal"], ["A  Locked test (held-out submitters)", "B  External set (submitted ≥ 2025)"]):
-        R = S2[f"RQ2_{ev}"]["results"]; E = S2[f"RQ2EA_{ev}"]["results"]; it = []
+        it = []
         for comp, nm in [("reg_exact_xgb", "regression, censored as exact"), ("abl_aft_exactified", "AFT, censored collapsed to exact"), ("abl_aft_drop_censored", "AFT, censored records dropped")]:
-            it += [(f"bAcc vs {nm}", _find(R, comp), PAL[0]), (f"EA (interval) vs {nm}", _find(E, comp, "ea_interval"), PAL[2]), (f"EA (exact MICs) vs {nm}", _find(E, comp, "ea_exact"), PAL[1])]
-        _forest(ax, it, t, "Mean paired difference, AFT minus comparator (species-cluster bootstrap 95% CI)")
+            it += [(f"bAcc vs {nm}", f"RQ2_{ev}_all_bacc_{comp}", PAL[0]), (f"EA (interval) vs {nm}", f"RQ2_{ev}_all_ea_interval_{comp}", PAL[2]),
+                   (f"EA (exact MICs) vs {nm}", f"RQ2_{ev}_all_ea_exact_{comp}", PAL[1])]
+        _forest(ax, it, t, "Mean of genus means, AFT minus comparator (genus-level 95% t-interval)")
     save(fig, "Figure4_censoring")
 
 def fig4_features():
     fig, axs = plt.subplots(1, 2, figsize=(180 * MM, 62 * MM), gridspec_kw=dict(wspace=1.55))
-    it = [(METHOD_LABEL[r["comparator"]].split(",")[0], r, PAL[2]) for r in PH["PH1_locked_test"]]
-    _forest(axs[0], it, "A  Hierarchical minus allele-level features,\n    same learner (post hoc)", "Δ balanced accuracy", (-0.03, 0.08))
-    A1 = S2["A1_main_locked_test"]["results"]; C = S2["A2ctrl_main_locked_test"]["results"]; R4 = S2["RQ4_locked_test"]["results"]
-    it = [("allele: vs regression, as exact", _find(R4, "reg_exact_xgb"), PAL[0]), ("allele: vs linear interval", _find(R4, "linear_interval"), PAL[0]),
-          ("allele: vs binary CLSI 2026", _find(R4, "binary_harmonised"), PAL[0]), ("allele: vs AMRFinderPlus rule", _find(R4, "amrfinder_rule"), PAL[0]),
-          ("hier.: vs regression, as exact", _find(A1, "reg_exact_hier"), PAL[1]), ("hier.: vs linear interval", _find(C, "linear_interval_hier"), PAL[1]),
-          ("hier.: vs binary CLSI 2026", _find(A1, "binary_harmonised_hier"), PAL[1]), ("hier.: vs logistic regression", _find(C, "logistic_hier"), PAL[1])]
-    _forest(axs[1], it, "B  AFT minus other learners,\n    matched features", "Δ balanced accuracy", (-0.06, 0.08)); axs[1].set_xticks([-0.05, 0, 0.05])
+    it = [(METHOD_LABEL[a].split(",")[0], f"PH1_locked_test_{a}", PAL[2]) for a in ["aft_xgb", "reg_exact_xgb", "linear_interval", "binary_harmonised"]]
+    _forest(axs[0], it, "A  Hierarchical minus allele-level features,\n    same learner (post hoc)", "Δ balanced accuracy", (-0.06, 0.08))
+    it = [("allele: vs regression, as exact", "RQ4_locked_test_reg_exact_xgb", PAL[0]), ("allele: vs linear interval", "RQ4_locked_test_linear_interval", PAL[0]),
+          ("allele: vs binary CLSI 2026", "RQ4_locked_test_binary_harmonised", PAL[0]), ("allele: vs AMRFinderPlus rule", "RQ4_locked_test_amrfinder_rule", PAL[0]),
+          ("hier.: vs regression, as exact", "A1_main_locked_test_reg_exact_hier", PAL[1]), ("hier.: vs linear interval", "A1_main_locked_test_linear_interval_hier", PAL[1]),
+          ("hier.: vs binary CLSI 2026", "A1_main_locked_test_binary_harmonised_hier", PAL[1]), ("hier.: vs logistic regression", "A1_main_locked_test_logistic_hier", PAL[1])]
+    _forest(axs[1], it, "B  AFT minus other learners,\n    matched features", "Δ balanced accuracy", (-0.06, 0.11)); axs[1].set_xticks([-0.05, 0, 0.05, 0.1])
     save(fig, "Figure5_features_vs_learners")
 
 def fig5_portability():
     fig, ax = plt.subplots(figsize=(120 * MM, 50 * MM)); it = []
-    for r in S2["RQ3_locked_test"]["results"]: it.append((f"{r['label'].replace('->', '→')}: vs classifier left on source", r, PAL[1]))
-    for r in S2["RQ3ref_locked_test"]["results"]: it.append((f"{r['label'].replace(' retrained', '')}: vs classifier retrained", r, PAL[0]))
-    _forest(ax, it, "Re-thresholded AFT MIC predictions vs binary classifiers (locked test)", "Δ balanced accuracy, AFT minus classifier")
+    for k, lab in [("CLSI2020_to_CLSI2026", "CLSI 2020 → CLSI 2026"), ("CLSI2026_to_EUCAST2026", "CLSI 2026 → EUCAST 2026"), ("EUCAST2026_to_CLSI2026", "EUCAST 2026 → CLSI 2026")]:
+        it.append((f"{lab}: vs classifier left on source", f"RQ3_locked_test_{k}", PAL[1]))
+    for k, lab in [("CLSI2026", "CLSI 2026"), ("EUCAST2026", "EUCAST 2026")]: it.append((f"{lab}: vs classifier retrained", f"RQ3ref_locked_test_{k}", PAL[0]))
+    _forest(ax, it, "Re-thresholded AFT MIC predictions vs binary classifiers (locked test)", "Δ balanced accuracy, AFT minus classifier (genus-level 95% t-interval)")
     save(fig, "Figure6_portability")
 
 def fig6_errors():
     fig, axs = plt.subplots(1, 3, figsize=(180 * MM, 62 * MM), gridspec_kw=dict(wspace=0.55, width_ratios=[1.1, 1, 0.9]))
     ax = axs[0]
     for k, m in enumerate(["aft_xgb", "aft_hier"]):
-        e = pd.DataFrame(json.load(open(f"results/error_analysis_{m}_v2.json"))["by_distance"])
+        e = pd.DataFrame(json.load(open("results/a7/safety_v7.json"))["errors"][m]["by_distance"])   # corrected truth (scripts/a7_safety_v7.py)
         ax.plot(e.dist + (k - 0.5) * 0.12, e.error_rate, marker="os"[k], ms=3.5, lw=1.2, color=PAL[k], label=METHOD_LABEL[m])
     ax.axvline(0.5, color=GREY, lw=0.6, ls="--")
     ax.set_xlabel("Observed MIC minus susceptible breakpoint\n(dilution steps; ±4 includes further)"); ax.set_ylabel("Categorical error rate (locked test)")
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.32), ncol=1); ax.set_title("A", loc="left", fontweight="bold")
-    ax = axs[1]; M = S2["method_summary"]["main_locked_test"]
+    ax = axs[1]; M = json.load(open("results/a7/safety_v7.json"))["method_summary"]["locked_test"]   # corrected truth, VME = NS called S
     for k, m in enumerate(["amrfinder_rule", "aft_xgb", "reg_exact_xgb", "linear_interval", "binary_harmonised", "aft_hier", "binary_harmonised_hier", "logistic_hier"]):
-        x = M[m]; ax.plot(x["me_std_pooled"], x["vme_std_pooled"], "osD^v<>p"[k], color=PAL[k], ms=4.5, label=METHOD_LABEL[m])
+        x = M[m]; ax.plot(x["me_pooled"], x["vme_pooled"], "osD^v<>p"[k], color=PAL[k], ms=4.5, label=METHOD_LABEL[m])
     ax.axhline(0.015, color=GREY, lw=0.6, ls=":"); ax.axvline(0.03, color=GREY, lw=0.6, ls=":")
     ax.set_xlabel("Major-error rate (pooled)"); ax.set_ylabel("Very-major-error rate (pooled)"); ax.set_xlim(0, None); ax.set_ylim(0, None)
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.32), ncol=2, fontsize=5.2); ax.set_title("B", loc="left", fontweight="bold")
@@ -135,41 +141,46 @@ def figS1_mechanism():
 def fig7_a3():
     """Amendment A3 (TRAIN-only cross-validation): (A) controlled re-censoring, interval likelihood minus collapse-to-exact; (B) size-matched discard control;
     (C) determinant MIC shifts: attenuation under collapse vs share of carriers right-censored. Species-cluster bootstrap 95% CIs."""
-    A3 = json.load(open("results/a3/statistics_a3.json")); C = pd.DataFrame(A3["E1"]["contrasts"])
+    A3 = json.load(open("results/a3/statistics_a3.json")); W4 = json.load(open("results/a7/w4_s2.json"))   # A7/W4: E1 under corrected truth, genus-level t-intervals
     fig = plt.figure(figsize=(180 * MM, 128 * MM)); gs = fig.add_gridspec(2, 2, height_ratios=[1.0, 1.0], width_ratios=[1.25, 1.0], hspace=0.62, wspace=0.42)
     ax = fig.add_subplot(gs[0, :]); sides = ["right", "left", "both"]; fr = [0.1, 0.25, 0.4]; off = dict(bacc=-0.12, ea_exact=0.12)
     lab = dict(bacc="balanced accuracy (CLSI 2026)", ea_exact="essential agreement on exact MICs")
     for met, c, mk in [("bacc", PAL[0], "o"), ("ea_exact", PAL[1], "s")]:
         for i, (sd, f) in enumerate([(a, b) for a in sides for b in fr]):
-            r = C[(C.side == sd) & (C.frac == f) & (C.contrast == "interval - collapse") & (C.metric == met)].iloc[0]
-            ax.plot([i + off[met]] * 2, r.ci95, color=c, lw=1.3); ax.plot(i + off[met], r["mean"], mk, color=c, ms=3.8, label=lab[met] if i == 0 else None)
-    S2 = json.load(open("results/a4/statistics_a4.json"))["S2"]
-    for st, mk, lab2 in [("indeterminate", "^", "bAcc, limit leaves readings indeterminate (A4)"), ("determinate", "v", "bAcc, readings determinate (A4)")]:
+            r = W4[f"all|{sd}{int(f * 100)}"][met]
+            ax.plot([i + off[met]] * 2, r["t_ci95"], color=c, lw=1.3); ax.plot(i + off[met], r["mean_of_genus_means"], mk, color=c, ms=3.8, label=lab[met] if i == 0 else None)
+    for st, mk, lab2 in [("indeterminate", "^", "bAcc, limit leaves readings indeterminate (task mean, no interval)"), ("determinate", "v", "bAcc, readings determinate (task mean, no interval)")]:
         xs, ys = [], []
         for i, (sd, f) in enumerate([(a, b) for a in sides for b in fr]):
             k = f"{st}|{sd}{int(f * 100)}"
-            if k in S2: xs.append(i - 0.3); ys.append(S2[k]["mean_d_bacc"])
+            if k in W4: xs.append(i - 0.3); ys.append(W4[k]["mean_d_bacc"])
         ax.plot(xs, ys, mk, mfc="none", mec=PAL[2] if st == "indeterminate" else GREY, ms=4, ls="none", label=lab2)
-    ax.axhline(0, color=GREY, lw=0.6, ls="--"); ax.set_xticks(range(9), [f"{a}\n{int(b * 100)}%" for a in sides for b in fr])
+    ax.axhline(0, color=GREY, lw=0.6, ls="--"); rf = W4["realised_frac"]
+    ax.set_xticks(range(9), [f"{a}\n{rf[f'{a}{int(b * 100)}']:.0%}" for a in sides for b in fr])
     for x in (2.5, 5.5): ax.axvline(x, color="#dddddd", lw=0.6)
-    ax.set_xlabel("Synthetic censoring: side and fraction of training MICs censored"); ax.set_ylabel("Interval likelihood minus\ncollapse-to-exact")
-    ax.legend(loc="lower left", ncol=2, fontsize=5.5); ax.set_title(f"A  Controlled re-censoring ({A3['E1']['n_tasks']} tasks, {A3['E1']['n_species']} species, training-set CV)", loc="left", fontsize=7, fontweight="bold")
+    ax.set_xlabel("Synthetic censoring: side and realised share of training MICs censored"); ax.set_ylabel("Interval likelihood minus\ncollapse-to-exact")
+    ax.legend(loc="lower left", ncol=2, fontsize=5.3); ax.set_title(f"A  Re-censoring, train CV ({W4['n_tasks']} tasks; straddling {W4['indeterminate']['bacc']['n_tasks']})", loc="left", fontsize=7, fontweight="bold")
     ax = fig.add_subplot(gs[1, 0]); E2 = A3["E2"]["bacc"]
-    items = [("all records − exact only", E2["all - exact_only"]), ("size-matched subsample − exact only", E2["size_matched - exact_only"]),
-             ("size- and class-matched − exact only", E2["size_class_matched - exact_only"]),
-             ("size- and submitter-matched − exact only (A4)", json.load(open("results/a4/statistics_a4.json"))["S3"]["bacc"]["within_submitter_selection"]),
-             ("all records − size-matched subsample", E2["all - size_matched"])]
+    w2 = json.load(open("results/a7/statistics_a7.json"))["W2_sym"]["all_minus_exact_only|bacc"]   # R51-6: own-tuned arms, corrected truth (text value)
+    items = [("all − exact only; own tuning, corrected truth", dict(mean=w2["mean_of_genus_means"], ci95=w2["t_ci95"])),
+             ("all records − exact only [v2]", E2["all - exact_only"]), ("size-matched subsample − exact only [v2]", E2["size_matched - exact_only"]),
+             ("size- and class-matched − exact only [v2]", E2["size_class_matched - exact_only"]),
+             ("size- and submitter-matched − exact only [v2]", json.load(open("results/a4/statistics_a4.json"))["S3"]["bacc"]["within_submitter_selection"]),
+             ("all records − size-matched subsample [v2]", E2["all - size_matched"])]
     for i, (l, r) in enumerate(items):
-        ax.barh(i, r["mean"], color=[PAL[0], PAL[2], PAL[2], PAL[2], PAL[1]][i], height=0.6); ax.plot(r["ci95"], [i, i], color=INK, lw=0.9)
+        ax.barh(i, r["mean"], color=[PAL[3], PAL[0], PAL[2], PAL[2], PAL[2], PAL[1]][i], height=0.6)
+        ax.plot(r["ci95"], [i, i], color=INK, lw=0.9)
+    ax.axhline(0.5, color=GREY, lw=0.6, ls=":")
     ax.set_yticks(range(len(items)), [l for l, _ in items]); ax.invert_yaxis(); ax.set_xlabel("Δ balanced accuracy (AFT, real censoring)")
     sh = E2["share_of_penalty_explained_by_size"]
-    ax.set_title(f"B  Discarding censored MICs: size explains {sh['estimate']:.0%}\n    (95% CI {sh['ci95'][0]:.0%}–{sh['ci95'][1]:.0%}) of the penalty", loc="left", fontsize=7, fontweight="bold")
+    ax.set_title("B  Discarding censored MICs", loc="left", fontsize=7, fontweight="bold")   # size share ({sh['estimate']:.0%}) is given in the caption
     ax = fig.add_subplot(gs[1, 1]); W = pd.read_csv("results/a3/e9_family_level.csv")
     ax.scatter(W.rc, W.att_collapse, s=7, color=PAL[1], alpha=0.65, linewidths=0, label="collapse to exact")
     ax.scatter(W.rc, W.att_exact, s=7, color=PAL[6], alpha=0.5, linewidths=0, marker="^", label="exact records only")
     ax.axhline(0, color=GREY, lw=0.6, ls="--"); ax.set_xlabel("Share of determinant carriers right-censored"); ax.xaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0, decimals=0))
-    ax.set_ylabel("Shift minus interval-likelihood shift\n(log2 dilutions)"); ax.legend(loc="lower left")
-    e9 = A3["E9"]; sim = json.load(open("results/a4/statistics_a4.json"))["S1"]["rc>=0.5"]["collapse"]["mean_signed_error"]; ax.set_title(f"C  Determinant MIC shifts ({e9['n_families']} families, {e9['n_tasks']} tasks)\n    ρ = {e9['att_collapse']['spearman_vs_right_censored']['rho']:.2f} (collapse); simulated bias {sim:.1f} at ≥50%".replace("= -", "= −").replace(" -", " −"), loc="left", fontsize=7, fontweight="bold")
+    ax.set_ylabel("Shift minus interval shift\n(log2 dilutions)"); ax.legend(loc="lower left")
+    e9 = A3["E9"]; sim = json.load(open("results/a7/statistics_a7.json"))["W3"]["rc>=0.5"]["bias_collapse"]["mean_of_genus_means"]
+    ax.set_title("C  Determinant MIC shifts", loc="left", fontsize=7, fontweight="bold")   # families, tasks and simulated collapse bias ({sim:.1f}) are given in the caption
     save(fig, "Figure3_censoring_mechanism")
 
 if __name__ == "__main__":

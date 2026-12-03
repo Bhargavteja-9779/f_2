@@ -1,0 +1,1 @@
+Salmonella_enterica__gentamicin binary_harmonised_hier seed=0 seconds=3.4 tuning_seconds=56.3

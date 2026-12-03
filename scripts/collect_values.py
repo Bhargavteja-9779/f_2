@@ -35,6 +35,15 @@ def err(m):
     return dict(vme_no_det=e["vme_without_known_determinant"], me_with_det=e["me_with_determinant"], within1=e["error_within_1_dilution_of_breakpoint"],
                 err_plus1=bd[1]["error_rate"], err_0=bd[0]["error_rate"], err_minus2=bd[-2]["error_rate"])
 V["err"] = dict(aft=err("aft_xgb"), hier=err("aft_hier"))
+V["err_v2"] = V["err"]
+if os.path.exists("results/a7/safety_v7.json"):   # R46-8/R51-6/R52-6/R53-5: safety metrics, error analysis and subgroups under the corrected truth
+    _SF = json.load(open("results/a7/safety_v7.json"))
+    def err7(m):
+        e = _SF["errors"][m]; bd = {int(r["dist"]): r for r in e["by_distance"]}
+        return dict(vme_no_det=e["vme_without_known_determinant"], me_with_det=e["me_with_determinant"], within1=e["error_within_1_dilution_of_breakpoint"],
+                    err_plus1=bd[1]["error_rate"], err_0=bd[0]["error_rate"], err_minus2=bd[-2]["error_rate"], n_vme=e["n_vme"], n_me=e["n_me"])
+    V["err"] = dict(aft=err7("aft_xgb"), hier=err7("aft_hier"))
+    V["SF"] = dict(ms=_SF["method_summary"], ratio=_SF["ratios_locked"])
 Sh0 = pd.read_csv("results/shap_top10_aft_hier_v2.csv"); ntok = Sh0[Sh0.determinant == "N:n_tokens"]; Sh = Sh0[Sh0.determinant != "N:n_tokens"]
 share = Sh.groupby("task").apply(lambda g: (g.mean_abs_log2 * g.subclass_covers_drug).sum() / g.mean_abs_log2.sum())
 r1 = Sh[Sh["rank"] == Sh.groupby("task")["rank"].transform("min")]
@@ -47,6 +56,7 @@ V["sub"] = dict(aft_min=float(P[P.method == "aft_xgb"].bacc.min()), aft_max=floa
 H = pd.read_csv("results/subgroup_human_v2.csv").groupby(["method", "subgroup"]).bacc.median()
 V["human"] = {f"{m}@{g}": float(v) for (m, g), v in H.items()}
 V["human"]["n_tasks_human"] = int(pd.read_csv("results/subgroup_human_v2.csv").query("subgroup == 'human' and method == 'aft_xgb'").shape[0])
+if os.path.exists("results/a7/safety_v7.json"): V["sub_v2"], V["human_v2"], V["sub"], V["human"] = V["sub"], V["human"], _SF["sub"], _SF["human"]
 G = pd.read_csv("data/derived/pd_genotypes.csv.gz", usecols=["biosample_acc", "bioproject_acc", "PDS_acc"]).drop_duplicates("biosample_acc").rename(columns={"biosample_acc": "biosample"})
 Z = s.merge(G, on="biosample", how="left"); ov = {}
 for ev in ["locked_test", "external_temporal"]:
@@ -59,7 +69,6 @@ V["overlap"] = ov
 log = pd.read_csv("results/test_access_log.csv")
 V["access"] = dict(n_lines=len(log), n_reasons=int(log.reason.nunique()), **{k: int(v) for k, v in log.reason.str.replace(r"\s*\(.*\)", "", regex=True).value_counts().items()})
 V["access"]["n_v1"] = int(log.reason.str.startswith("prereg-v1").sum())
-V["access"]["by_method"] = {"aft_hier_mono": int((log.method.astype(str) == "aft_hier_mono").sum())}
 T = pd.read_csv("results/task_level_v2.csv"); x = T[(T.taskset == "main") & (T.edition == "CLSI 2026") & (T.eval_set == "locked_test")].pivot(index="task", columns="method", values="bacc")
 V["hdr"] = dict(aft_q1=float(x.aft_xgb.quantile(.25)), aft_q3=float(x.aft_xgb.quantile(.75)), hier_q1=float(x.aft_hier.quantile(.25)), hier_q3=float(x.aft_hier.quantile(.75)),
                 n_aft_below_075=int((x.aft_xgb < 0.75).sum()), n_hier_below_075=int((x.aft_hier < 0.75).sum()))
@@ -107,20 +116,41 @@ def conv4(o):
     return o
 if os.path.exists("results/a4/statistics_a4.json"): V["A4"] = conv4(json.load(open("results/a4/statistics_a4.json")))
 if os.path.exists("results/a4/s8_multiclass.json"): V["A4"]["S8"] = conv4(json.load(open("results/a4/s8_multiclass.json")))
-if os.path.exists("results/a7_summary.json"): V["A7"] = json.load(open("results/a7_summary.json"))
-if os.path.exists("results/cycle3_extras.json"):
-    _c3 = json.load(open("results/cycle3_extras.json")); V["C3"] = conv4(_c3)
-    V["C3"]["tprev_below"] = {slug4(k): v["n_species_below"] for k, v in _c3["tprev"].items()}
-if os.path.exists("results/cycle3_unified_inference.csv"):
-    _u = pd.read_csv("results/cycle3_unified_inference.csv"); V["U"] = {}
-    for r in _u.itertuples():
-        k = ("L" if r.eval_set == "locked_test" else "X") + "_" + r.metric + ("_tp" if "prevalence" in r.edition_or_threshold else "") + "_" + r.contrast.replace(" - ", "__")
-        V["U"][k] = dict(mean=r.mean, lo=r.ci95_lo, hi=r.ci95_hi, p=r.signflip_p, nsp=int(r.n_species), n=int(r.n_tasks), verdict=r.verdict)
 if os.path.exists("results/a5/statistics_a5.json"):
     V["A5"] = conv4(json.load(open("results/a5/statistics_a5.json")))
     _ts = pd.read_csv("results/a4/task_indeterminate_share.csv", index_col=0).iloc[:, 0]
     if os.path.exists("results/a6/statistics_a6.json"): V["A6"] = conv4(json.load(open("results/a6/statistics_a6.json")))
     V["A5"]["clsi2026_task_share"] = dict(mean=float(_ts.mean()), median=float(_ts.median()), max=float(_ts.max()), n_ge5=int((_ts >= 0.05).sum()), n=int(len(_ts)))
+
+# ---- amendment A7 (genus-level inference, Holm over family F) ----
+def conv7(o):
+    if isinstance(o, dict) and "mean_of_genus_means" in o:
+        r = dict(g=o["mean_of_genus_means"], med=o.get("median_over_tasks"), tm=o.get("mean_over_tasks"), n=o.get("n_tasks"), k=o.get("n_genera"),
+                 lo=(o.get("t_ci95") or [None, None])[0], hi=(o.get("t_ci95") or [None, None])[1], p=o.get("t_p"), sf=o.get("signflip_p"),
+                 sfmin=o.get("signflip_min_attainable_p"), wcb=o.get("wcb_p"), holm=o.get("holm_p"), verdict=o.get("text_verdict", ""))
+        return r
+    if isinstance(o, dict) and "point" in o and "ci95" in o: return dict(pt=o["point"], lo=o["ci95"][0], hi=o["ci95"][1])
+    if isinstance(o, dict): return {slug4(k): conv7(v) for k, v in o.items()}
+    return o
+if os.path.exists("results/a7/w4_s2.json"): V["W4S2"] = conv7(json.load(open("results/a7/w4_s2.json")))
+if os.path.exists("results/a7/r45_unreported.json"): V["UNREP"] = conv7(json.load(open("results/a7/r45_unreported.json")))   # R45-9/11
+if os.path.exists("results/a7/method_mix.json"): V["mix"] = json.load(open("results/a7/method_mix.json"))
+if os.path.exists("results/a7/statistics_a7.json"): V["A7"] = conv7(json.load(open("results/a7/statistics_a7.json")))
+if os.path.exists("results/a7/main_v7.json"):    # R44-2: Tables 2, 3, 5-7 / Figures 4-6 under the corrected truth, genus-level (descriptive, outside family F)
+    _M7 = json.load(open("results/a7/main_v7.json"))
+    V["M7"] = {k: dict(conv7(v), w=v["wins"], l=v["losses"], truth=v["truth"], mp=v["mean_prop"], mc=v["mean_comp"]) for k, v in _M7["comparisons"].items()}
+    V["M7ms"] = {ev: {m: {kk: vv for kk, vv in d.items() if vv is not None} for m, d in x.items()} for ev, x in _M7["method_summary"].items()}
+if os.path.exists("results/a7/r45_descriptives.json"):   # review cycle R39-R45 descriptives (scripts/a7_r45_descriptives.py; no refits)
+    V["R45"] = json.load(open("results/a7/r45_descriptives.json"))
+    _a3e2 = json.load(open("results/a3/statistics_a3.json"))["E2"]["bacc"]; _w2 = json.load(open("results/a7/statistics_a7.json"))["W2_sym"]["all_minus_exact_only|bacc"]
+    V["R45"]["pen"] = dict(shared_task_mean=_a3e2["all - exact_only"]["mean"], own_task_mean=_w2["mean_over_tasks"], size_component=_a3e2["all - size_matched"]["mean"],
+                           diff_task_mean=_a3e2["all - exact_only"]["mean"] - _w2["mean_over_tasks"])
+    import glob as _glob   # exact-only training folds of W2_sym/W1 (corrected truth) with < 10 records in the minority category (minority share x exact-only size)
+    _sy = pd.concat([pd.read_csv(f) for f in _glob.glob("results/a7/sym/*.csv")]); _sy = _sy[_sy.arm == "exact_only"][["task", "fold", "n_fit"]]
+    _q = pd.read_csv("results/a7/w1_discard_direction.csv").merge(_sy, on=["task", "fold"]); _q["nmin"] = _q.minority_exact * _q.n_fit; _tm = _q.groupby("task").nmin.min()
+    V["R45"]["w1small"] = dict(n_folds=int(len(_q)), n_folds_lt10=int((_q.nmin < 10).sum()), n_tasks=int(len(_tm)), n_tasks_lt10=int((_tm < 10).sum()))
+if os.path.exists("results/a7/a5/statistics_a5.json"): V["A7a5"] = conv4(json.load(open("results/a7/a5/statistics_a5.json")))
+if os.path.exists("results/a7/ecoli_cefotaxime_diag.json"): V["A7cef"] = json.load(open("results/a7/ecoli_cefotaxime_diag.json"))
 # ---- disclosures requested in review cycle 1 (platforms, per-species locked share, first A1 confirmation) ----
 pl = d.laboratory_typing_platform.fillna("unknown").str.lower()
 fam = np.select([pl.str.contains("sensitit"), pl.str.contains("vitek"), pl.str.contains("phoenix"), pl.isin(["unknown", "na", "missing"])], ["sensititre", "vitek", "phoenix", "unknown"], "other")
@@ -135,6 +165,7 @@ V["disc"] = dict(plat_sensititre=float(sh.get("sensititre", 0)), plat_vitek=floa
 V["const"] = dict(a6_min_exact=200, a6_f25="25%", a6_f40="40%", py="3.13", xgb="3.4.1", skl="1.9.1", scipy="1.18.1", statsmodels="0.15.0", db="2026-10-29.1", amr_commit="bcd1d06",
                   n_boot=10000, n_boot_task=2000, seed=20261130, n_configs=12, n_folds=5, n_seeds=10, min_count=5, cores=4, margin="0.02", qc_tol="0.15", min_train=500, min_test=100, min_minority="5%", fresh_train=200, fresh_test=50, vme_limit="1.5%", me_limit="3%",
                   thr="0.5", ci90="90%", margin_ea="0.05", e1_min_exact=200, e1_fracs="0.1, 0.25 or 0.4", f10="10%", f25="25%", f40="40%", sigmas="{0.25, 0.5, 1, 1.5, 2}", sig_lo="0.5", sig_hi="2",
-                  e9_min_carriers=20, e9_boot=200, multisub_share="10%", alpha="0.05", sf7=f"{2 / 2 ** 7:.3f}", sf6=f"{2 / 2 ** 6:.3f}", sf5=f"{2 / 2 ** 5:.4f}", sf4=f"{2 / 2 ** 4:.3f}", le052="0.52", top80="80%")  # A3 protocol constants (experiments/PREREGISTRATION.md, amendment A3)
+                  e9_min_carriers=20, e9_boot=200, multisub_share="10%",
+                  a7_alpha="0.05", a7_shift_max=10, a7_sxt="1:19", a7_wcb="9,999", a7_ci="95%", a7_ex_s=8, a7_ex_r=32, a7_ex_gt=8, a7_nconf=4, a7_ninner=2, a7_minor="5%", power="80%", n_family=8)  # A3 protocol constants (experiments/PREREGISTRATION.md, amendment A3)
 json.dump(V, open("results/manuscript_values.json", "w"), indent=1, default=lambda o: float(o) if isinstance(o, (np.floating, np.integer)) else str(o))
 print("keys:", list(V))

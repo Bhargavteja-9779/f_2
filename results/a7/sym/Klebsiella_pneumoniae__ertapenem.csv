@@ -1,0 +1,15 @@
+task,species,drug,fold,arm,n_fit,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,0,interval,252,0.8219251336898395,0.09888086147107536,0.6840277777777778,0.23333333333333334,30,288
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,0,collapse,252,0.7775401069518717,0.04495556892067529,0.2708333333333333,0.5666666666666667,30,288
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,1,interval,403,0.9108527131782946,0.1719614148859206,0.8394160583941606,0.5,2,137
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,1,collapse,403,0.7984496124031008,0.4144142485963188,0.8467153284671532,1.0,2,137
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,1,exact_only,39,0.6143410852713178,0.634594571489224,0.5912408759124088,0.5,2,137
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,2,interval,481,0.8293103448275863,0.16591726693263198,0.711864406779661,0.0,5,59
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,2,collapse,481,0.7942528735632184,0.17395477258291908,0.7457627118644068,0.4,5,59
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,2,exact_only,36,0.40057471264367817,0.4823687749609232,0.3050847457627119,0.4,5,59
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,3,interval,510,,,0.7666666666666667,0.0,2,30
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,3,collapse,510,,,0.8666666666666667,0.5,2,30
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,3,exact_only,39,,,0.5666666666666667,0.5,2,30
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,4,interval,514,0.95,0.06919636862448397,0.8846153846153846,0.0,2,26
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,4,collapse,514,0.95,0.24334538458012644,0.5,0.0,2,26
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,4,exact_only,39,0.7333333333333334,0.3986699165435718,0.3076923076923077,0.5,2,26

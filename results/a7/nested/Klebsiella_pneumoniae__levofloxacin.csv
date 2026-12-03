@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,chosen,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,0,interval,253,1,0.696923076923077,0.04726024576324558,0.8466898954703833,0.42857142857142855,35,287
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,0,collapse,253,1,0.6865384615384615,0.04684045732697421,0.7665505226480837,0.7142857142857143,35,287
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,0,exact_only,123,1,0.6330769230769231,0.2398773557125699,0.08013937282229965,0.5428571428571428,35,287
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,1,interval,363,1,0.6965104431991849,0.29007733424643967,0.5649717514124294,0.3764705882352941,85,177
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,1,collapse,363,1,0.6639072847682119,0.15791370438276492,0.6214689265536724,0.6352941176470588,85,177
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,1,exact_only,73,1,0.4854814060112074,0.17329502473687428,0.4576271186440678,0.7294117647058823,85,177
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,2,interval,468,0,,,0.6527777777777778,0.40540540540540543,37,72
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,2,collapse,468,0,,,0.6805555555555556,0.4864864864864865,37,72
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,2,exact_only,121,2,,,0.6388888888888888,0.8378378378378378,37,72
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,3,interval,538,0,,,1.0,1.0,1,2
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,3,collapse,538,2,,,1.0,1.0,1,2
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,3,exact_only,157,1,,,0.5,0.0,1,2
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,4,interval,538,0,,,1.0,,0,2
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,4,collapse,538,3,,,1.0,,0,2
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,4,exact_only,158,1,,,0.5,,0,2

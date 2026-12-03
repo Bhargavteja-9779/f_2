@@ -1,0 +1,15 @@
+task,species,drug,fold,arm,n_fit,chosen,ea_interval,ea_exact,n_exact,n_val,bacc,ece
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,0,interval,575,0,0.9807507218479307,0.5,10,2078,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,0,collapse,575,0,0.9846005774783445,0.8,10,2078,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,0,exact_only,99,1,0.8445620789220404,0.7,10,2078,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,1,interval,2148,1,0.803960396039604,0.23958333333333334,96,505,0.8560616466580588,0.12105715646198711
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,1,collapse,2148,0,0.7861386138613862,0.8645833333333334,96,505,0.5,0.09461960861837082
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,2,interval,2592,1,0.9672131147540983,,0,61,0.8154761904761905,0.06168709477731811
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,2,collapse,2592,0,0.9672131147540983,,0,61,0.5,0.04288670918742374
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,2,exact_only,109,0,0.7868852459016393,,0,61,0.5,0.10725603848246677
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,3,interval,2648,1,0.6,,0,5,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,3,collapse,2648,0,0.2,,0,5,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,3,exact_only,109,0,0.2,,0,5,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,4,interval,2649,1,0.75,0.6666666666666666,3,4,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,4,collapse,2649,0,0.75,0.6666666666666666,3,4,,
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,4,exact_only,106,0,0.75,0.6666666666666666,3,4,,

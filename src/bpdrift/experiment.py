@@ -57,6 +57,29 @@ MONO = {"aft_hier_mono"}
 def chash(d):
     return hashlib.sha1(json.dumps(d, sort_keys=True, default=str).encode()).hexdigest()[:10]
 
+# A7/V1: corrected binary truth (default). BPDRIFT_TRUTH=v2 reproduces records made before amendment A7.
+TRUTH_VERSION = os.environ.get("BPDRIFT_TRUTH", "v7")
+
+def _second_component(m):
+    try:
+        parts = str(m).replace(",", ".").split("/")
+        return (float(parts[0].lstrip("<>=")), float(parts[1])) if len(parts) == 2 else (None, None)
+    except ValueError:
+        return (None, None)
+
+def qc_exclude(rows, drug, std, for_ea=False):
+    """A7/V1 data QC. Amoxicillin-clavulanate read with fixed 2 mg/L clavulanate ("x/2", EUCAST method) is excluded from
+    CLSI categorical truth and from EA; trimethoprim-sulfamethoxazole strings whose component ratio is not 1:19 (19 +- 1)
+    are excluded from all metrics. Returns a boolean mask (True = exclude)."""
+    n = len(rows)
+    if TRUTH_VERSION == "v2" or "measurement" not in getattr(rows, "columns", []): return np.zeros(n, bool)
+    comp = [_second_component(m) for m in rows.measurement.values]
+    if drug == "amoxicillin-clavulanic acid" and (for_ea or str(std).upper().startswith("CLSI")):
+        return np.array([b is not None and abs(b - 2.0) < 1e-9 for a, b in comp])
+    if drug == "trimethoprim-sulfamethoxazole":
+        return np.array([b is not None and a not in (None, 0) and abs(b / a - 19.0) > 1.0 for a, b in comp])
+    return np.zeros(n, bool)
+
 def truth_ns(rows, species, drug, edition):
     bp = lookup(species, drug, edition)
     if bp is None: return np.full(len(rows), np.nan), None
@@ -64,12 +87,13 @@ def truth_ns(rows, species, drug, edition):
     if std.upper().startswith("EUCAST"):
         # A2: EUCAST 'I' = susceptible, increased exposure -> negative class; positive class = R (MIC > R breakpoint)
         c = np.array([categorise(l, h, bp["R"], bp["R"], std) for l, h in zip(rows.lo, rows.hi)])
+    elif TRUTH_VERSION == "v2":
+        c = np.array([categorise(l, h, bp["S"], bp["R"], std) for l, h in zip(rows.lo, rows.hi)])
     else:
-        # A7: binary CLSI label from the S breakpoint only (NS iff the whole interval is > S); a censored reading spanning
-        # I and R (e.g. '> 8' with S <= 8, R >= 32) is non-susceptible, not indeterminate. 'EUCAST' mode with bS = bR = S
-        # gives S iff x <= S and 'R' iff x > S.
-        c = np.array([categorise(l, h, bp["S"], bp["S"], "EUCAST") for l, h in zip(rows.lo, rows.hi)])
+        # A7/V1: binary S vs NS -- a reading is NS when its whole interval lies above S (e.g. '>8' with S <= 8, R >= 32)
+        c = np.array([categorise(l, h, bp["S"], bp["S"], std) for l, h in zip(rows.lo, rows.hi)])
     y = np.where(c == "S", 0.0, np.where(np.isin(c, ["I", "R"]), 1.0, np.nan))
+    y[qc_exclude(rows, drug, std)] = np.nan
     return y, bp
 
 def deposited_ns(rows):
@@ -121,7 +145,9 @@ def evaluate(pb, rte, species, drug, editions=EVAL_EDITIONS):
         out[ed] = bm
     if pb.step is not None and not np.all(np.isnan(np.asarray(pb.step, float))):
         from .mic import step_interval
-        s = np.array([step_interval(l, h) for l, h in zip(rte.lo, rte.hi)])
+        s = np.array([step_interval(l, h) for l, h in zip(rte.lo, rte.hi)]).astype(float)
+        bad = qc_exclude(rte, drug, "any", for_ea=True)
+        if bad.any(): s[bad] = np.nan     # A7/V1: excluded readings do not enter EA
         ea_all, n_all = essential_agreement(pb.step, s[:, 0], s[:, 1]); ea_ex, n_ex = essential_agreement(pb.step, s[:, 0], s[:, 1], exact_only=True)
         out["EA"] = dict(ea_interval=ea_all, n=n_all, ea_exact=ea_ex, n_exact=n_ex)
     return out

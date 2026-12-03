@@ -1,1 +1,0 @@
-Escherichia_coli__gentamicin logistic_hier seed=8 seconds=1.0 tuning_seconds=26.8

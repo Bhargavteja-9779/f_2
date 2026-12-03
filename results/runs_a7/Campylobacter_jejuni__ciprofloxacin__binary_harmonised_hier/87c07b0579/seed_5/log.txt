@@ -1,0 +1,1 @@
+Campylobacter_jejuni__ciprofloxacin binary_harmonised_hier seed=5 seconds=0.5 tuning_seconds=6.8

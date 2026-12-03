@@ -1,0 +1,67 @@
+{
+ "by_split": {
+  "external_temporal": {
+   "n": 16306,
+   "share_automated": 0.5342818594382436,
+   "share_eucast_standard": 0.6624555378388324
+  },
+  "locked_test": {
+   "n": 51434,
+   "share_automated": 0.03678500602714158,
+   "share_eucast_standard": 0.05531360578605592
+  },
+  "train": {
+   "n": 139272,
+   "share_automated": 0.34034838302027687,
+   "share_eucast_standard": 0.07369751278074559
+  }
+ },
+ "submitters_by_genus": {
+  "external_temporal@Acinetobacter": 3,
+  "external_temporal@Campylobacter": 1,
+  "external_temporal@Escherichia": 12,
+  "external_temporal@Klebsiella": 9,
+  "external_temporal@Salmonella": 1,
+  "external_temporal@Staphylococcus": 3,
+  "locked_test@Acinetobacter": 9,
+  "locked_test@Campylobacter": 9,
+  "locked_test@Escherichia": 18,
+  "locked_test@Klebsiella": 16,
+  "locked_test@Salmonella": 9,
+  "locked_test@Staphylococcus": 1
+ },
+ "eucast_share_by_genus_external": {
+  "Acinetobacter": 0.9692737430167597,
+  "Campylobacter": 0.0,
+  "Escherichia": 0.7119904790241,
+  "Klebsiella": 0.7781472684085511,
+  "Salmonella": 0.0,
+  "Staphylococcus": 0.0
+ },
+ "nucleotide_only": {
+  "Acinetobacter baumannii@external_temporal": 0.020833333333333332,
+  "Acinetobacter baumannii@locked_test": 0.00904977375565611,
+  "Acinetobacter baumannii@train": 0.05090909090909091,
+  "Campylobacter coli@external_temporal": 0.0,
+  "Campylobacter coli@locked_test": 0.010526315789473684,
+  "Campylobacter coli@train": 0.027450980392156862,
+  "Campylobacter jejuni@external_temporal": 0.0,
+  "Campylobacter jejuni@locked_test": 0.0016233766233766235,
+  "Campylobacter jejuni@train": 0.011116725618999495,
+  "Escherichia coli@external_temporal": 0.09910529938059189,
+  "Escherichia coli@locked_test": 0.1460559796437659,
+  "Escherichia coli@train": 0.34321394263757377,
+  "Klebsiella pneumoniae@external_temporal": 0.5990453460620525,
+  "Klebsiella pneumoniae@locked_test": 0.0049382716049382715,
+  "Klebsiella pneumoniae@train": 0.176,
+  "Pseudomonas aeruginosa@external_temporal": 0.013157894736842105,
+  "Pseudomonas aeruginosa@locked_test": 0.6524822695035462,
+  "Pseudomonas aeruginosa@train": 0.6882793017456359,
+  "Salmonella enterica@external_temporal": 0.7837837837837838,
+  "Salmonella enterica@locked_test": 0.032766065532131065,
+  "Salmonella enterica@train": 0.011934778954446125,
+  "Staphylococcus aureus@external_temporal": 0.004201680672268907,
+  "Staphylococcus aureus@locked_test": 0.003816793893129771,
+  "Staphylococcus aureus@train": 0.2594670406732118
+ }
+}

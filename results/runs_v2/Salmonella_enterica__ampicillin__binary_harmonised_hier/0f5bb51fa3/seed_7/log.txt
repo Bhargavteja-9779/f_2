@@ -1,1 +1,1 @@
-Salmonella_enterica__ampicillin binary_harmonised_hier seed=7 seconds=0.9 tuning_seconds=32.7
+Salmonella_enterica__ampicillin binary_harmonised_hier seed=7 seconds=1.0 tuning_seconds=32.7

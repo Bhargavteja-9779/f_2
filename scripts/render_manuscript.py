@@ -32,3 +32,11 @@ left = re.findall(r"\{\{[^}]+\}\}", out); print(f"rendered {len(used)} placehold
 # abstract for the DOCX builder (manuscript/build/abstract.txt) = rendered '## Abstract' section
 ab = re.search(r"## Abstract\n(.*?)\n\*\*Keywords", out, re.S); open("manuscript/build/abstract.txt", "w", encoding="utf-8").write(ab.group(1).strip() + "\n")
 print("abstract words:", len(ab.group(1).split()))
+
+# Supplementary Methods and Results (manuscript/source/supplementary.md): same placeholder rendering, own outputs for check_numbers.py and the DOCX builder
+used = {}
+ssrc = open("manuscript/source/supplementary.md", encoding="utf-8").read()
+sout = re.sub(r"\{\{([^}]+)\}\}", rep, ssrc)
+open("manuscript/rendered/supplementary_marked.md", "w", encoding="utf-8").write(re.sub(r"\{\{([^}]+)\}\}", lambda m: "⟦" + rep(m) + "⟧", ssrc))
+open("manuscript/rendered/supplementary.md", "w", encoding="utf-8").write(sout)
+print(f"supplementary: rendered {len(used)} placeholders; unresolved {len(re.findall(r'{{[^}]+}}', sout))}")

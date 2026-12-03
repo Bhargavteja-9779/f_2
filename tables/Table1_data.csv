@@ -1,4 +1,4 @@
-species,isolates,mic_records,drugs,submitter_groups,censored,train,locked_test,external_temporal,tasks,A1_tasks
+species,isolates,mic_records,drugs,submitter_groups,censored,train,locked_test,external,tasks,A1_tasks
 Acinetobacter baumannii,1140,17112,59,20,0.7997311827956989,824,221,95,5,1
 Campylobacter coli,1426,12623,12,11,0.12358393408856849,1020,380,26,3,0
 Campylobacter jejuni,2995,26181,12,12,0.14105649134868797,1979,616,400,2,0

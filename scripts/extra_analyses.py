@@ -36,7 +36,7 @@ def part_ci(methods=("aft_xgb", "aft_hier", "binary_harmonised_hier", "reg_exact
             for s in ["locked_test", "external_temporal"]:
                 x = P[P.set == s]
                 if len(x) < 30: continue
-                c = np.array([categorise(l, h, bp["S"], bp["S"], "EUCAST") for l, h in zip(x.lo, x.hi)])  # A7: binary NS from S only
+                c = np.array([categorise(l, h, bp["S"], bp["R"], "CLSI") for l, h in zip(x.lo, x.hi)])
                 y = np.where(c == "S", 0, np.where(np.isin(c, ["I", "R"]), 1, -1)); k = y >= 0; y = y[k]; p = x["p_ns_CLSI_2026"].values[k]
                 if len(np.unique(y)) < 2: continue
                 est = binary_metrics(y, p)["bacc"]; bs = []
@@ -53,7 +53,7 @@ def part_errors(method="aft_xgb"):
         tn = task_name(r.species, r.drug); bp = lookup(r.species, r.drug, "CLSI 2026"); P = load_preds(tn, method)
         if P is None: continue
         x = P[P.set == "locked_test"].merge(d[d.drug == r.drug], on="biosample", how="left")
-        c = np.array([categorise(l, h, bp["S"], bp["S"], "EUCAST") for l, h in zip(x.lo, x.hi)])  # A7: binary NS from S only
+        c = np.array([categorise(l, h, bp["S"], bp["R"], "CLSI") for l, h in zip(x.lo, x.hi)])
         y = np.where(c == "S", 0, np.where(np.isin(c, ["I", "R"]), 1, -1)); x = x[y >= 0].copy(); x["y"] = y[y >= 0]
         x["pred"] = (x.p_ns_CLSI_2026 >= 0.5).astype(int)
         rule = ClassRule(drug=r.drug).predict_rows(x).p_ns_fixed; x["rule_hit"] = rule.astype(int)
@@ -143,7 +143,7 @@ def part_subgroups(methods=("aft_xgb", "aft_hier", "reg_exact_xgb", "linear_inte
             P = load_preds(tn, m)
             if P is None: continue
             x = P[P.set == "locked_test"]
-            c = np.array([categorise(l, h, bp["S"], bp["S"], "EUCAST") for l, h in zip(x.lo, x.hi)])  # A7: binary NS from S only
+            c = np.array([categorise(l, h, bp["S"], bp["R"], "CLSI") for l, h in zip(x.lo, x.hi)])
             y = np.where(c == "S", 0, np.where(np.isin(c, ["I", "R"]), 1, -1)); x = x[y >= 0].assign(y=y[y >= 0])
             for name, g in [("all", x), ("human", x[x.biosample.isin(human)]), ("non_human", x[~x.biosample.isin(human)])]:
                 if len(g) >= 30 and g.y.nunique() == 2:

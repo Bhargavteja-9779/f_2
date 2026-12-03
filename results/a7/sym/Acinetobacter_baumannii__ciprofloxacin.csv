@@ -1,0 +1,15 @@
+task,species,drug,fold,arm,n_fit,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,0,interval,83,0.9900066511473229,0.01131557889939606,0.9818688981868898,0.5909090909090909,22,717
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,0,collapse,83,0.9357249750581975,0.12140259774800655,0.9874476987447699,0.9545454545454546,22,717
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,1,interval,740,1.0,6.592580092921555e-06,1.0,1.0,1,60
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,1,collapse,740,1.0,0.2453100384732992,0.016666666666666666,1.0,1,60
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,1,exact_only,22,0.5338983050847458,0.7133139601640576,0.0,0.0,1,60
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,2,interval,787,,,1.0,,0,13
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,2,collapse,787,,,1.0,,0,13
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,2,exact_only,23,,,0.0,,0,13
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,3,interval,795,,,1.0,,0,5
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,3,collapse,795,,,1.0,,0,5
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,3,exact_only,23,,,0.8,,0,5
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,4,interval,795,,,1.0,,0,5
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,4,collapse,795,,,1.0,,0,5
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,4,exact_only,23,,,0.6,,0,5

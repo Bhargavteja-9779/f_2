@@ -1,12 +1,12 @@
 {
  "best": {
   "colsample": 0.8,
-  "eta": 0.1,
-  "max_depth": 4,
+  "eta": 0.03,
+  "max_depth": 3,
   "min_child_weight": 1,
   "n_estimators": 600,
   "reg_lambda": 1,
-  "subsample": 0.9
+  "subsample": 0.7
  },
  "history": [
   {
@@ -19,7 +19,7 @@
     "reg_lambda": 1,
     "subsample": 0.7
    },
-   "inner_bacc": 0.7130467338531157,
+   "inner_bacc": 0.7460671043026034,
    "n_folds": 5
   },
   {
@@ -32,7 +32,7 @@
     "reg_lambda": 1,
     "subsample": 0.7
    },
-   "inner_bacc": 0.7692698107366382,
+   "inner_bacc": 0.8344025726038776,
    "n_folds": 5
   },
   {
@@ -45,7 +45,7 @@
     "reg_lambda": 1,
     "subsample": 0.9
    },
-   "inner_bacc": 0.7706849598772185,
+   "inner_bacc": 0.8127582726345108,
    "n_folds": 5
   },
   {
@@ -58,7 +58,7 @@
     "reg_lambda": 10,
     "subsample": 0.7
    },
-   "inner_bacc": 0.760282041190253,
+   "inner_bacc": 0.7926338044959006,
    "n_folds": 5
   },
   {
@@ -71,7 +71,7 @@
     "reg_lambda": 10,
     "subsample": 0.9
    },
-   "inner_bacc": 0.7594089856276959,
+   "inner_bacc": 0.7978374589827416,
    "n_folds": 5
   },
   {
@@ -84,7 +84,7 @@
     "reg_lambda": 10,
     "subsample": 0.7
    },
-   "inner_bacc": 0.7685566536307709,
+   "inner_bacc": 0.8108596263125196,
    "n_folds": 5
   },
   {
@@ -97,7 +97,7 @@
     "reg_lambda": 0.1,
     "subsample": 0.7
    },
-   "inner_bacc": 0.7594666949265758,
+   "inner_bacc": 0.7932341642019513,
    "n_folds": 5
   },
   {
@@ -110,7 +110,7 @@
     "reg_lambda": 10,
     "subsample": 0.7
    },
-   "inner_bacc": 0.6044757798075314,
+   "inner_bacc": 0.6980798474452229,
    "n_folds": 5
   },
   {
@@ -123,7 +123,7 @@
     "reg_lambda": 1,
     "subsample": 0.7
    },
-   "inner_bacc": 0.7355589602468049,
+   "inner_bacc": 0.7747186157427327,
    "n_folds": 5
   },
   {
@@ -136,7 +136,7 @@
     "reg_lambda": 0.1,
     "subsample": 0.9
    },
-   "inner_bacc": 0.760413389918441,
+   "inner_bacc": 0.7896179954792034,
    "n_folds": 5
   },
   {
@@ -149,7 +149,7 @@
     "reg_lambda": 10,
     "subsample": 0.9
    },
-   "inner_bacc": 0.7639999569765565,
+   "inner_bacc": 0.8096663411743688,
    "n_folds": 5
   },
   {
@@ -162,11 +162,11 @@
     "reg_lambda": 0.1,
     "subsample": 0.7
    },
-   "inner_bacc": 0.755842516452248,
+   "inner_bacc": 0.7803384601013554,
    "n_folds": 5
   }
  ],
  "n_configs": 12,
  "n_folds": 5,
- "seconds": 36.7
+ "seconds": 39.1
 }

@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__cefepime,Klebsiella pneumoniae,cefepime,0,interval,272,0.8413959085439229,0.056772322853189554,0.636986301369863,0.3333333333333333,21,292
+Klebsiella_pneumoniae__cefepime,Klebsiella pneumoniae,cefepime,0,collapse,272,0.7945848375451263,0.025951964945813946,0.5136986301369864,0.7142857142857143,21,292
+Klebsiella_pneumoniae__cefepime,Klebsiella pneumoniae,cefepime,0,exact_only,121,0.5962695547533092,0.2082752729242513,0.10616438356164383,0.47619047619047616,21,292
+Klebsiella_pneumoniae__cefepime,Klebsiella pneumoniae,cefepime,1,interval,387,0.5399004085801838,0.4557312106947162,0.3672316384180791,0.16822429906542055,107,177
+Klebsiella_pneumoniae__cefepime,Klebsiella pneumoniae,cefepime,1,collapse,387,0.5230464759959141,0.45744197219766314,0.3898305084745763,0.19626168224299065,107,177
+Klebsiella_pneumoniae__cefepime,Klebsiella pneumoniae,cefepime,1,exact_only,35,0.4778472931562819,0.4066243226045715,0.2824858757062147,0.3644859813084112,107,177
+Klebsiella_pneumoniae__cefepime,Klebsiella pneumoniae,cefepime,2,interval,502,0.6961038961038961,0.09922447092760257,0.7741935483870968,0.4,10,62
+Klebsiella_pneumoniae__cefepime,Klebsiella pneumoniae,cefepime,2,collapse,502,0.6428571428571428,0.07672677822156755,0.7741935483870968,0.5,10,62
+Klebsiella_pneumoniae__cefepime,Klebsiella pneumoniae,cefepime,2,exact_only,132,0.3441558441558441,0.40206808425502377,0.1774193548387097,0.7,10,62
+Klebsiella_pneumoniae__cefepime,Klebsiella pneumoniae,cefepime,3,interval,541,0.7103174603174603,0.2709429959585049,0.6086956521739131,0.3333333333333333,3,23
+Klebsiella_pneumoniae__cefepime,Klebsiella pneumoniae,cefepime,3,collapse,541,0.6746031746031746,0.3380150831581825,0.5652173913043478,0.3333333333333333,3,23
+Klebsiella_pneumoniae__cefepime,Klebsiella pneumoniae,cefepime,3,exact_only,139,0.7857142857142857,0.2659639305471223,0.5217391304347826,0.6666666666666666,3,23
+Klebsiella_pneumoniae__cefepime,Klebsiella pneumoniae,cefepime,4,interval,554,0.8,0.2551087735369293,0.7,0.0,1,10
+Klebsiella_pneumoniae__cefepime,Klebsiella pneumoniae,cefepime,4,collapse,554,0.8,0.25387167131303734,0.7,0.0,1,10
+Klebsiella_pneumoniae__cefepime,Klebsiella pneumoniae,cefepime,4,exact_only,141,0.8,0.3491385941408006,0.4,1.0,1,10

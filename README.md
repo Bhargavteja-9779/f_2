@@ -24,6 +24,6 @@ python3 run_all.py --mode full --release --taskset fresh --reason "<why>" --work
 Runs are resumable (DONE markers). Hyperparameter sampling is seeded deterministically (CRC32 of method, species and drug).
 
 ## History
-The pre-registered v1 analysis and amendment A1 (`results/runs/`, `results/statistics.json`, `results/statistics_A1.json`) contained errors found in independent review (`REVIEW/`); amendment A2 in `experiments/PREREGISTRATION.md` lists the corrections. v1 outputs are kept unchanged for transparency.
+The pre-registered v1 analysis and amendment A1 (`results/runs/`, `results/statistics.json`, `results/statistics_A1.json`) contained errors found in AI-generated review cycles run within this project (`REVIEW/`; not independent peer review); amendment A2 in `experiments/PREREGISTRATION.md` lists the corrections. v1 outputs are kept unchanged for transparency.
 
 Full protocol: `experiments/PREREGISTRATION.md`. Data: `data/DATASETS.md`, `data/LEAKAGE_AUDIT.md`, `data/QC_V2.md`. Project state and resume protocol: `CLAUDE.md`, `STATE/`.

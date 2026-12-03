@@ -12,7 +12,7 @@ from bpdrift import experiment as E, models as M
 from bpdrift.mic import step_interval
 
 DATA = "data/frozen/mic_long_v2.parquet"; SPLITS = "data/splits/isolate_splits.csv"; TASKS = "data/splits/task_selection.csv"
-OUT = "results/a3"
+OUT = os.environ.get("BPD_A3_OUT", "results/a3")   # A7/W4: S2 recompute under v7 truth writes to results/a7/w4_e1
 FRACS = [0.1, 0.25, 0.4]; SIDES = ["right", "left", "both"]; SCALES = [0.25, 0.5, 1.0, 1.5, 2.0]
 
 def tname(sp, dr): return f"{sp.replace(' ', '_')}__{dr.replace(' ', '_')}"

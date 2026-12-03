@@ -9,14 +9,14 @@ A5-H2: cells with share < 1%: per-task mean difference; equivalent iff 90% speci
 A5-H3: all cells: Spearman rho(share, difference); species-cluster bootstrap 95% CI of rho (> 0 iff CI excludes 0 above).
 Inputs: results/a5/folds/*.csv, results/a5/cells.csv. Outputs: results/a5/statistics_a5.json, results/a5/cell_level.csv,
 results/a5/task_standard_descriptive.csv."""
-import glob, json, sys
+import glob, json, os, sys
 sys.path.insert(0, "scripts")
 import numpy as np, pandas as pd
 from scipy.stats import spearmanr
 
 src = open("scripts/a4_statistics.py").read().split("tasks = pd.read_csv")[0]   # reuse compare/species_level/both
 ns = {"__name__": "a4_funcs"}; exec(compile(src, "a4_statistics_funcs", "exec"), ns)
-SEED = 20261203; NB = 10000; OUT = "results/a5"
+SEED = 20261203; NB = 10000; OUT = os.environ.get("A5_OUT", "results/a5")
 # the A3 helpers read SEED from the namespace in which cluster_boot was defined: set the A5 seed there
 ns["compare"].__globals__["SEED"] = SEED
 both = ns["both"]; species_level = ns["species_level"]

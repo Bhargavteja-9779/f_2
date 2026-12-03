@@ -1,203 +1,234 @@
-# Review R32: statistician
+# Review R32 — Statistician
 
-**Manuscript:** "Censored MICs inform susceptibility calls and determinant effects but not exact-MIC prediction from public genomes" (v3), Frontiers in Microbiology, Antimicrobials, Resistance and Chemotherapy.
+Manuscript: "Censored MICs inform susceptibility calls and determinant effects but not exact-MIC prediction from public genomes" (REVIEW/kit/manuscript.md, v3), Frontiers in Microbiology, Antimicrobials, Resistance and Chemotherapy.
 
-**Scope:** I followed REVIEW/kit/README.md. I read the manuscript, the tables, experiments/PREREGISTRATION.md (protocol, D1–D14, A1–A6) and the relevant scripts. I recomputed key numbers from results/statistics_v2.json, results/a3/statistics_a3.json, results/a4/statistics_a4.json, results/a5/statistics_a5.json, results/a6/statistics_a6.json, results/a3/rescore_task_level.csv, results/a4/rescore_task_level.csv, results/a3/e1/*.csv and results/raw_results_v2.csv. I ran no release evaluation and touched no test set beyond the stored, committed results. My recomputation scripts are in the scratchpad and are not part of the submission.
+Reviewer role: statistician (units of analysis, clustering, seeds, CIs, test choice, multiplicity, effect sizes, power, forking paths, consistency with experiments/PREREGISTRATION.md). I followed REVIEW/kit/README.md access rules. I did not read STATE/, benchmark/, NEGATIVE_RESULTS.md, earlier reviews, responses or issue files. All numbers below were checked against committed results files or recomputed by me from them; scratch scripts are in /tmp/claude-0/r32/. I ran no test-set evaluation and wrote nothing to results/.
 
-## Summary assessment
+## 1. Summary of claims
 
-The registered core finding holds up under every check I ran. Discarding censored training records costs about 0.19 balanced accuracy (bAcc). The species-level t-interval is wide but excludes zero (0.033 to 0.254), and the effect survives the twin, independent-isolate, novel-genotype and broth-microdilution subsets. Most numbers in the text match the results files exactly: E2, S1, S1b, S2, S3, S4, E5, E9, A5 and A6 all match to the reported precision.
+1. Public NCBI genome–MIC data are mostly censored (58% of 417,895 records) and deposited categories disagree with 2026 re-interpretation in 2.8% of calls.
+2. Discarding censored training records lowers locked-test bAcc by 0.187 (species-cluster CI 0.113–0.245). The authors say this also holds on external and "independent" isolates. In training CV, sample size explains 26% of the loss, laboratory mix explains none, and the rest comes from within-laboratory selection.
+3. On real data an interval-censored likelihood does not change bAcc relative to collapse (+0.019, CI −0.002 to +0.043). Under synthetic re-censoring it helps only when censored readings straddle the breakpoint (+0.143). A registered test on real editions "confirmed equivalence elsewhere" but could not test the gain.
+4. The likelihood lowers exact essential agreement, and no MIC model reliably beats the training mode on exact MICs.
+5. In simulations, collapse understates determinant shifts by about two dilutions. The interval likelihood is more accurate there but biased under misspecification, and its advantage is not shown on re-censored real MICs.
+6. No learner beats a corrected AMRFinderPlus rule, and the rule is better on "fully independent" isolates (−0.056).
 
-The problems are in the inference built around that finding. First, the main mechanistic headline (+0.143 when censored readings straddle the breakpoint) is largely built in by the synthetic design. Second, primary and secondary inference are switched selectively from claim to claim. Third, the species-cluster machinery with 4–7 clusters is miscalibrated in both directions. Fourth, the six amendments produced several hundred contrasts with no multiplicity control, from which the text quotes selected positives. None of these is fatal to the registered result, but the abstract and conclusion currently say more than the statistics support.
+The registered hypotheses RQ2 (bAcc) and RQ3 failed. The paper is open that the analyses carrying the title (A3–A6) were added afterwards. Its transparency is above average and the bookkeeping is good: every number I spot-checked matched the JSON/CSV outputs, and the test-access log totals 2,730 rows as stated. The problems are in the inference, not the bookkeeping.
 
-## Major issues
+## 2. Verification performed
 
-### R32-1 (MAJOR). The straddling-breakpoint gain is mostly a design artefact
-- **Location:** Abstract ("+0.143; species-level p 0.062"), Section 3.3, Figure 3A, Conclusion, A4/S2.
-- **Evidence:** In E1, a fold is "indeterminate" when the synthetic right limit U lies below the susceptible breakpoint. The training data are then all exact values ≤ U plus ">U" readings. The collapse maps ">U" to 2U ≤ S, so every collapsed training label is susceptible. The collapse model has no non-susceptible example and must behave as a constant predictor. The same holds mirror-wise for left censoring. I recomputed this from results/a3/e1/*.csv using the kS/U/L logic of scripts/a4_statistics.py:
-  - In the 325 indeterminate fold-scenarios, collapse bAcc had a median of 0.500 and an interquartile range of 0.500–0.500.
-  - 61% of these folds were exactly 0.5, and 69% were ≤ 0.52.
-  - Discarding censored records and censored-as-exact regression were also at 0.500.
-  - The interval model reached a median of 0.614.
+- Abstract and Results numbers against results/statistics_v2.json, results/a3/statistics_a3.json, results/a4/statistics_a4.json, results/a5/statistics_a5.json and results/a6/statistics_a6.json. All quoted values matched: 0.187 [0.113, 0.245]; +0.019 [−0.002, 0.043]; +0.143 [0.065, 0.243] with p 0.0625; −0.001 [−0.011, 0.011]; 0.155 [0.109, 0.197]; −2.78 [−4.52, −2.13]; T1 +0.24/+0.61; T2 −0.68/−1.41; A5 +0.002 (90% CI −0.006 to 0.007); −0.056 [−0.097, −0.012]; and others.
+- results/test_access_log.csv: 2,730 rows, and the reason counts match Section 2.11.
+- Code read: scripts/a3_statistics.py (cluster_boot, compare), scripts/a4_statistics.py (species_level, S2), scripts/a3_traincv.py (E1/E2/E5 configuration reuse), src/bpdrift/experiment.py (inner_folds, tune).
+- My own analyses: species means and weighting sensitivity (cov.py, indep.py); a coverage simulation of the two-stage percentile bootstrap with the real task-per-species structure (cov2.py); per-species test-submitter composition from data/splits/isolate_splits.csv and results/per_submitter_v2.csv; counts of contrasts across all statistics files.
 
-  The +0.143 is therefore the interval model against a degenerate classifier, which the design guarantees. It does not show that the likelihood "helps" in any setting found in real data. In real data the median indeterminate share is 0.015% (S4 median 0.00015), and A5 could not test the gain at all.
+## 3. Issues
 
-  The claim that the gain occurs "only when" readings straddle is a comparison between strata. The strata also differ in tasks (25 vs 32) and in scenarios, and no interaction test is reported. Under the authors' own S5 rule the indeterminate gain is "supported at task level only" (sign-flip p 0.0625; species t-CI −0.009 to +0.321).
-- **Why it matters:** This is the result that the title-level message and the practical recommendation rest on. Presented as an empirical discovery, it overstates what was learned.
-- **Fix:**
-  - Report collapse bAcc and majority-predictor bAcc in both strata (Table 4 and Figure 3A).
-  - State plainly that in indeterminate folds the collapse has no positive training labels by construction.
-  - Recast the S2 result as a demonstration of a known mechanical property, not evidence of a benefit.
-  - Report the within-task stratum interaction (indeterminate − determinate) with species-level inference.
-  - Remove "+0.143" from the Abstract or attach its CI and the "task level only" label.
-- **New experiment:** No (re-analysis of committed E1 output).
+### R32-1 (MAJOR) — The held-out-submitter design is weaker than described, and inference ignores test-submitter clustering
+**Location:** 2.2, 2.5, 2.10, 3.2–3.5, Abstract ("testing on held-out submitters").
+**Evidence:**
+- **Name normalisation is incomplete.** In data/splits/isolate_splits.csv, the K. pneumoniae locked test contains 93 isolates from "j craig venter institute" while "jcvi" (the same institution) is a K. pneumoniae training group. The same pattern holds for FDA centres: Salmonella test is 2,655/3,937 FDA-CVM, with FDA-CFSAN and "FDA (unspecified centre)" in training; C. coli test is 182 "FDA (unspecified centre)" plus 32 FDA-CFSAN, with FDA-CVM in training. NARMS groups also fall on both sides. The authors' own alias rule (S7) merges these, so they know. Yet every primary analysis still uses the un-merged split and calls it "held-out submitters".
+- **Some species have one test laboratory.** The locked test of S. aureus is a single submitter (Queensland Health, 262/262). A. baumannii is 85% JCVI (188/221). Across all tasks only 18 test submitters are scorable (results/per_submitter_v2.csv), and CDC and FDA-CFSAN contribute test isolates to 3–4 species each.
+- **Clustering is crossed, not nested.** Submitter and species are crossed. The species-cluster bootstrap (scripts/a3_statistics.py `cluster_boot`) treats tasks within a species as exchangeable, and treats species as independent although they share test laboratories. Laboratory variance is large: the median within-task range of AFT bAcc across test submitters is 0.114, with a maximum of 0.519 (recomputed). The paper itself says it is larger than the method differences, but none of it enters the CIs.
 
-### R32-2 (MAJOR). Primary and secondary inference are used selectively
-- **Location:** Sections 3.3, 3.5 and 3.7, the Discussion, the Conclusion, and Tables 3, 5 and S6.
-- **Evidence:** Section 2.10 says a difference is "supported only when [the species-cluster] interval excludes zero" and that Wilcoxon/Holm results are secondary and anti-conservative. The text does not apply this rule consistently:
-  - **AFT vs deposited-label classifier.** Section 3.5 says the AFT model "was better than ... the classifier trained on deposited labels (+0.020, Holm p = 0.023)". The species-cluster CI is −0.005 to +0.050 (Table 5), so this is not supported.
-  - **VME vs rule.** "its per-task VME exceeded the rule's by 0.052 (Holm p = 0.002)". The species-cluster CI is −0.009 to +0.110 (Table S6) and −0.010 to +0.111 (E4). The Discussion's "the learners' VME excess over the rule was no longer shown" implies the excess was shown at 0.5. Under the primary rule it never was.
-  - **Exact EA on the locked test.** "with exact EA the difference was −0.146 (8/44 tasks; Holm p < 0.001)". The species-cluster CI is −0.252 to +0.006, and also −0.255 to +0.012 against the exactified AFT (Table 3). Yet the interval-EA gain (+0.030, CI −0.004 to +0.057) is set aside in the next sentence precisely because "the cluster interval ... includes zero". Same rule, opposite treatment.
-  - **Hierarchical features.** Section 3.7 is headed "helped every learner", although all four locked-test species-cluster CIs include zero.
-  - **"No learner beat the rule."** The Conclusion and Abstract say "No learner was shown to beat a corrected AMRFinderPlus rule". At the training-prevalence threshold the hierarchical binary classifier beat the rule: +0.028, CI +0.006 to +0.056, sign-flip p 0.047, labelled "supported" by S5 in statistics_a4.json. The Discussion reports this result, so the Conclusion contradicts the paper's own Results.
-- **Why it matters:** Readers cannot tell which claims meet the paper's own evidential standard, and the switching runs in the direction of the narrative.
-- **Fix:**
-  - Apply one rule throughout. Call a difference "supported" only under the primary (cluster) inference, and report the Wilcoxon results in tables only.
-  - Rewrite the sentences listed above. Where locked-test evidence for the exact-EA loss is weak, rely on the external-set and training-CV evidence (CI −0.285 to −0.057; S4 −0.154).
-  - Qualify the Conclusion's statement about the rule.
-- **New experiment:** No.
+**Why it matters:** The "held-out laboratory" generalisation claim has an effective sample size of a few laboratories per species, and in at least one species the "held-out" laboratory is the same institution as a training laboratory. The CIs are too narrow for any claim about new laboratories.
 
-### R32-3 (MAJOR). Species-level inference with 4–7 clusters is miscalibrated in both directions
-- **Location:** Section 2.10, every species-cluster CI, S5, Table 4.
-- **Evidence:**
-  1. **The bootstrap under-covers.** The percentile two-stage bootstrap with 7 clusters, two of which have only 2 tasks, is known to under-cover. A4 conceded this, but the bootstrap stayed primary. I simulated the actual cluster sizes (5, 3, 2, 20, 15, 6, 2 tasks), using normal species and task effects and 600 replicates of 2,000 resamples. Nominal 95% coverage was 0.977, 0.958, 0.922 and 0.892 as the ratio of between-species SD to within-species SD rose from 0 to 1. The species t-interval held 0.95–0.96. Observed ratios are in that range: discard penalty 0.12/0.14, reg-exact-minus-majority EA 0.13/0.22.
-  2. **Several "supported" claims lose support under species t-intervals.** I recomputed these from the task-level CSVs:
+**Fix:**
+1. Fit a crossed random-effects model (task-level difference ~ 1 + (1|species) + (1|test submitter)), or use a two-way cluster bootstrap over species and test submitters, for the primary contrasts.
+2. Make the alias-merged "independent" subset the primary generalisation analysis.
+3. Report the number of independent test laboratories per species in Table 1.
+4. Stop describing the locked test as held-out laboratories for species with one test submitter.
 
-     | Contrast | Bootstrap CI | Species t-CI |
-     |---|---|---|
-     | Hierarchical classifier − rule, training-prevalence threshold | +0.005 to +0.056 | −0.003 to +0.044 |
-     | Hierarchical AFT − hierarchical classifier, training-prevalence threshold | −0.049 to −0.001 | −0.040 to +0.006 |
-     | AFT − constant, exact EA, external set (text: "fell short of") | excludes 0 | −0.346 to +0.009 |
-     | AFT − multiclass, bAcc | +0.003 to +0.068 | −0.038 to +0.125 (driven by S. aureus, 2 tasks, +0.24) |
-     | E6 CLSI 2020, 4 species | supported | not reported |
-     | S1b collapse attenuation | −4.52 to −2.13 | −5.95 to −0.74 |
-     | A6 T2 collapse bias | −3.16 to −0.65 | −3.62 to +0.16 |
+**New experiment:** yes. At minimum a logged re-scoring by test submitter. A properly normalised re-split would be a new test evaluation and must be labelled as such.
 
-     For E6, with 4 species, a valid 95% interval cannot rest on a percentile bootstrap.
-  3. **The sign-flip test has hard floors.** The exact sign-flip over k species means has a minimum two-sided p of 2/2^k: 0.0156 for 7 species, 0.031 for 6, 0.0625 for 5 and 0.125 for 4. With ≤5 species the S5 "supported" criterion cannot be met at all: the E7 multi-submitter analysis, the broth-microdilution subsets, E6 and A5. Reported values such as "p 0.031" and "p 0.016" simply mean that every species had the same sign. A species whose difference is exactly 0 (C. jejuni in several contrasts, apparently identical predictions) changes p without carrying any information. C. coli and C. jejuni share submitters (NARMS) and drug panels, so treating them as independent clusters is generous.
-  4. **Some bounds sit within Monte Carlo error.** Several "supported" bounds lie within ±0.003 of zero: E3 reg-exact-hier lower bound 0.000; reg-exact lower bound 0.003; −0.001 upper bounds. My re-run with a different seed moved the reg-exact lower bound from 0.003 to 0.001.
-- **Why it matters:** The verdict labels that structure the whole Results section are unreliable near the decision boundary. Most of the claims affected are secondary, but several feature in the Discussion.
-- **Fix:**
-  - Use species-level t-intervals, a wild cluster bootstrap, or a linear mixed model (species and task random effects, task-level SEs from the registered isolate bootstrap) as the primary inference.
-  - State the sign-flip floors explicitly.
-  - Report the Monte Carlo SE of the CI bounds and treat bounds within it as inconclusive.
-  - Merge or justify the separate Campylobacter clusters.
-  - Do not label 4–5-species contrasts as "supported".
-- **New experiment:** No.
+### R32-2 (MAJOR) — No multiplicity control in the primary inference; headline secondary claims are selected from many tests
+**Location:** 2.10, 2.12, 3.5, Discussion para 4, Conclusion.
+**Evidence:**
+- The registered protocol (Section 9) set α = 0.05 after Holm. Amendment A3, written after the v2 results, made unadjusted species-cluster CIs the primary inference. No family-wise or FDR control applies to them.
+- I counted 435 cluster-bootstrap contrasts in statistics_a3.json, 235 in statistics_a4.json, 34 in statistics_a6.json and 3 in A5, plus 148 v2 comparisons.
+- In S7 there are 80 learner-versus-rule bAcc contrasts (4 learners × 5 subsets × 2 test sets × 2 thresholds). Exactly 5 are "supported": the 4 "rule better" contrasts, all in locked_test|independent, and binary_harmonised_hier at tprev on locked_test|all.
+- Both "findings" that the paper builds on ("rule better on fully independent isolates", Section 3.5 heading and Conclusion; "hierarchical classifier beat the rule at the training-prevalence threshold", Discussion) are drawn from this family. Neither replicates on the external set (independent: −0.003; tprev: +0.030, inconclusive).
+- With 80 tests at a nominal 5%, and CIs that undercover (R32-8), about 4–6 "supported" results are expected under the global null.
 
-### R32-4 (MAJOR). Multiplicity and forking paths across amendments A1–A6 and D1–D14
-- **Location:** Sections 2.10–2.12, 3.3–3.6, the Discussion, Table 4.
-- **Evidence:**
-  - **Volume of contrasts.** I counted 707 species-cluster contrasts with verdicts in the A3–A6 statistics files, 279 of them "supported". E1 alone has 243. This is on top of the v2 Holm families. About 300 test-set contrasts came from the re-scorings E3/E4/E6/E7/S7 (5 subsets × 2 thresholds × 7 contrasts × 2 sets for S7 alone).
-  - **No multiplicity control.** The primary inference has no family-wise or false-discovery control. The Holm families apply only to the secondary Wilcoxon tests.
-  - **How the amendments arose.** Section 2.11 states that A1, A3, A4 and A5 were triggered by failed internal novelty gates after RQ2b and RQ3 failed. A3 also replaced the registered primary inference (median, Wilcoxon/Holm) after the v2 test results were known.
-  - **Positives quoted.** The text features selected positives from the large contrast sets:
-    - the E1 best scenario (+0.109, two-sided 40%);
-    - the hierarchical classifier at the training-prevalence threshold (+0.028), which the Discussion turns into "the operating point mattered as much as the learner";
-    - E6 CLSI 2020 (+0.042, 4 species);
-    - the independent-subset reversal.
+**Why it matters:** These are textbook forking-path selections. They are presented as conclusions, one of them in a section heading and in the Conclusion.
 
-    The many null or opposite contrasts beside them get far less space.
-  - **Only one Abstract claim is confirmatory.** It is the RQ2 discard comparison. Everything else in the Abstract is post hoc relative to the original protocol.
-- **Why it matters:** With this many correlated contrasts and data-dependent amendment choices, isolated "supported" results are expected by chance, and the reader cannot recover how many were looked at.
-- **Fix:**
-  - Add a contrast ledger to the Supplement: the number of contrasts per amendment, the number supported, and the number expected under the null.
-  - Declare a short list of confirmatory claims and apply Holm or Benjamini–Hochberg control to the primary inference within each amendment family.
-  - Label every Abstract sentence as registered/confirmatory or post hoc/exploratory.
-  - Move operating-point and subset "wins" to descriptive status unless they survive adjustment.
-- **New experiment:** No.
+**Fix:** Pre-specify families: RQ2/RQ4 on the main test sets, then each S7 subset family. Apply Holm or Benjamini–Hochberg to the cluster-bootstrap p-values (or Bonferroni-adjusted CIs) within each family. State how many contrasts were run and how many passed. Downgrade both claims to "exploratory, not replicated on the external set" and remove the rule claim from the Conclusion.
+**New experiment:** no.
 
-## Moderate issues
+### R32-3 (MAJOR) — The inferential rule is applied selectively, depending on which result it gives
+**Location:** Abstract; 3.3 para 4; 3.5 para 1; 3.8 para 3.
+**Evidence:**
+- **Exact EA, locked test.** AFT − censored-as-exact is −0.146, with species-cluster 95% CI **−0.252 to +0.006** (results/statistics_v2.json RQ2EA_locked_test). By the paper's own primary rule this is not supported. The text gives it only as "8/44 tasks; Holm p < 0.001" and builds on it ("the same model is less accurate on exactly measured MICs ... on held-out laboratories", Discussion). Two lines earlier, the interval-EA gain (+0.030, CI −0.004 to +0.057, Holm p = 0.002) is discounted *because* its cluster CI includes zero.
+- **Deposited-label classifier.** AFT is "better" (+0.020, Holm p = 0.023), but its cluster CI is −0.005 to +0.050.
+- **Abstract, "also on isolates independent of training in laboratory, project and lineage".** The S5 verdict for that contrast is "supported at task level only" (sign-flip p 0.0625; statistics_a4.json S7 locked_test|independent). The same holds for the external set (0.178, p 0.0625), human-only (p 0.0625) and broth-microdilution-only (5 species, p 0.0625). A4/S5 states that the text calls a contrast "supported" only if both criteria hold, for every Abstract contrast.
 
-### R32-5 (MODERATE). The Abstract misstates nulls and equivalence
-- **"Did not change balanced accuracy."** The Abstract says the likelihood "did not change balanced accuracy relative to collapsing (+0.019, CI −0.002 to +0.043)". The 90% CI is +0.001 to +0.039, so equivalence within ±0.02 is not shown, and the Discussion itself says "a difference neither shown nor excluded".
-- **"Confirmed equivalence elsewhere."** The A5 equivalence (A5-H2) rests on 22 tasks in 3 species. Under the broader D14 eligibility (37 tasks, 5 species) the same comparison was inconclusive: 90% CI +0.0004 to +0.0216 (statistics_a5.json). The species-level t-interval with 3 species does fall within the margin, but the generalisation is fragile.
-- **"Also on isolates independent of training."** The independent-isolate discard result (0.175) and the external-set discard result (0.178) are both "supported at task level only" under S5 (sign-flip p 0.0625). The Abstract does not say so.
-- **The +0.143.** It appears without its CI and without the task-level-only label.
-- **Fix:** Reword these sentences to match the registered labels. No new experiment.
+**Why it matters:** A pre-declared decision rule is valuable only if it is applied the same way in both directions.
 
-### R32-6 (MODERATE). The registered effect size was replaced, and the registered decision rule inflates α
-- **Effect size.** The protocol (§9) registered the median paired difference with a bootstrap CI plus a rank-biserial correlation. The text reports means. For the central RQ2b comparisons the medians are +0.002 and 0.000, against means of +0.019 and +0.012 (Tables 3 and 5), so a few tasks drive the mean (A. baumannii species mean +0.062).
-- **Decision rule.** The registered RQ2 rule counts support on either bAcc or interval-aware EA. That doubles the chance of a false "met" without adjustment. Moreover, the interval-EA "Holm" family in statistics_v2.json has 6 members, not the registered 3.
-- **Fix:** Report medians (or Hodges–Lehmann estimates) next to means in the text. State that the "formally met" verdict comes from an α-inflated rule. No new experiment.
+**Fix:** Use the cluster CI (and S5 where declared) for every claim, in both directions. Rewrite the exact-EA locked-test statement as "lower in 44/52 tasks; species-cluster CI −0.252 to +0.006, not supported; supported on the external set". Drop "better" for the deposited classifier. Qualify the "independent isolates" clause in the Abstract as "task level only".
+**New experiment:** no.
 
-### R32-7 (MODERATE). Hyperparameter-search variance is not propagated
-- **Evidence:**
-  - Seeds 0–9 vary only the refit. The median per-task seed SD of bAcc is 0.003–0.008 (raw_results_v2.csv), and the linear models and the rule have zero seed variance.
-  - The 12-configuration random search is drawn once per method and task, seeded by name, and is never replicated.
-  - S4 shows that the configuration choice alone moves the interval-minus-collapse contrast from +0.028 (AFT configuration) to +0.001 (collapse configuration). That swing exceeds the RQ2b effect.
-  - All training-CV experiments (E1–E9, S1–S4, A5, A6) use seed 0 only.
-- **Fix:** Repeat tuning with several search seeds on training CV for the RQ2b contrast and E1/S2. Report the between-search-seed variance and include it in the CIs. Do not re-evaluate on the test sets.
-- **New experiment:** Yes (training data only).
+### R32-4 (MAJOR) — Training-CV experiments reuse configurations tuned on the same folds (winner's curse), which favours the arms that carry the claims
+**Location:** 2.12 (E1, E2, E5, S3, S4); 3.2; 3.3.
+**Evidence:**
+- scripts/a3_traincv.py sets `pa = best(task, "aft_xgb")` for every arm of E1, E2 and E5. That configuration is the best of 12, selected by mean bAcc on `E.inner_folds(tr, 5)`, which is the same deterministic GroupKFold used again to evaluate E2/E5 (src/bpdrift/experiment.py lines 140–156).
+- **E2/S3:** the "all records" arm is scored on the folds that selected its configuration, so it carries selection optimism. The exact-only and subsample arms run with a configuration tuned for a different n and composition. This inflates the 0.209 penalty and biases the 26% / 74% split.
+- **S4 makes the size of this bias visible.** With the configuration tuned for the interval arm, interval − collapse = +0.028 (CI 0.006–0.049). With the configuration tuned for the collapse arm, it is +0.001. The sign of the "pattern consistent with" the mechanism is what selection optimism predicts. The config-swap swing (0.027) is as large as most method differences in the paper.
+- **E5:** "NLL-selected − bAcc-tuned scale" on bAcc (−0.032) compares against a scale chosen *by bAcc on the same folds*. A difference in favour of the tuned scale is guaranteed, not a finding.
+- **E1:** both treatments use the interval-tuned configuration, including σ, which E5 shows drives exact EA and bAcc.
 
-### R32-8 (MODERATE). Unit of analysis and weighting
-- **Unequal precision.** Tasks enter with equal weight despite very different precision. In the locked-test independent subset, tasks have 11–256 categorised isolates; 9 tasks have fewer than 10 non-susceptible and 6 fewer than 10 susceptible isolates.
-- **Shared isolates.** Tasks within a species share isolates: the same E. coli isolate appears in up to 20 tasks.
-- **Unit inconsistency.** E9 and S1 use the determinant family as the unit (155 and 221 families; Wilcoxon and win counts over families), which contradicts "the task was the unit of analysis" (Section 2.10). A6 does use tasks.
-- **Estimand.** The point estimate is a task-weighted mean, with E. coli plus K. pneumoniae carrying 66% of the weight. The S5 analysis estimates a species-weighted mean. Examples: AFT − multiclass 0.027 vs 0.044; A6 T1 0.94 vs 0.84.
-- **Fix:** Declare the estimand. Fit a hierarchical model with known within-task variances (the per-task isolate-bootstrap SEs already exist; Table S2). Aggregate E9 and S1 to the task level. No new experiment.
+**Why it matters:** The decomposition (Abstract, Discussion, Conclusion) and the mechanism experiments are presented as clean controlled comparisons. They are not.
 
-### R32-9 (MODERATE). No precision or power planning, and the margins are unjustified
-- **Margins.** The ±0.02 bAcc and ±0.05 EA equivalence margins, and the 0.25-dilution margin in the A6 JSON, were fixed in A3, after the v2 results were seen. None is linked to clinical consequences (for example, extra VMEs per 1,000 isolates).
-- **Precision.** The achievable species-level 95% half-width for bAcc contrasts is about 0.02–0.03, so "inconclusive" was the expected outcome for most contrasts. The observed RQ2b mean (+0.019) sits at the margin.
-- **A5 feasibility.** A5's registered eligibility rule left 0 of 9 straddling cells testable. Those per-fold class counts are training-only and could have been checked before registration.
-- **Fix:** Add a precision analysis (minimum detectable effect at the species level), justify the margins in clinical terms, and report the A5 feasibility failure as a design error, not only as a limitation. No new experiment.
+**Fix:** Nested tuning: tune each arm (all, exact-only, each subsample type, interval, collapse) inside each outer fold, on inner folds that exclude the outer validation fold. Report the S4-style symmetric estimate (mean over both configurations) as the main real-data interval-vs-collapse effect. Remove the E5 bAcc contrast or recompute it in nested CV.
+**New experiment:** yes (training data only).
 
-### R32-10 (MODERATE). Test-set access accounting
-- **Mixed units.** "2,730 task–method accesses" matches the 2,730 rows of results/test_access_log.csv, but the units are mixed. The 3 "A3 re-scoring" and 2 "A4 re-scoring" rows each cover all 53 tasks × 12–21 methods × both test sets.
-- **Unlogged analyses.** Analyses of stored test predictions before A4 were not logged: the error analysis that motivated A1, the subgroup and per-submitter analyses, PH1/PH2.
-- **Late subset definition.** The "independent" subset relies on an alias rule written during review after results were known.
-- **Fix:** Report accesses in one unit (task × method × set evaluations), list each analysis that touched test predictions together with the decision it preceded, and report the number of test-set contrasts examined (about 300 or more). No new experiment.
+### R32-5 (MAJOR) — A5: "equivalence confirmed" rests on 3 species, and the sensitivity analysis that contradicts it is not reported
+**Location:** Abstract ("confirmed equivalence elsewhere"); 3.3 para 3; Conclusion ("the null side was confirmed"); Supplementary.
+**Evidence** (results/a5/statistics_a5.json):
+- **The registered H2 is fragile.** The eligibility rule left 22 tasks from 3 species (E. coli, K. pneumoniae, Salmonella), 40 cells. A percentile bootstrap that resamples 3 clusters has only 10 distinct species compositions; its 90% CI is not meaningful as an equivalence test.
+- **The relaxation contradicts it.** Under the exploratory relaxation (D14), which has 37 tasks and 5 species and was added by the authors, H2 is **not** equivalent: mean +0.0086, 90% CI **+0.0004 to +0.0216** (upper bound beyond the ±0.02 margin, lower bound above 0). H3 becomes supported: ρ = 0.33, CI 0.07–0.75.
+- **Selective reporting.** The manuscript reports only the relaxation's straddling-cell result (+0.087, 3 E. coli tasks). The Supplement reproduces D14 but not these two results.
+- **Foreseeable power failure.** The design required ≥10 validation records per class in *every* submitter-grouped fold. With laboratory-grouped folds and minority shares near 5%, this should have been checked on cell counts before registration. No power or feasibility analysis was registered.
+- The Discussion says the test "failed for lack of eligible cells rather than because the effect was absent". Untestable does not support presence any more than absence.
 
-## Minor issues
+**Fix:**
+1. Report the D14 H2 and H3 results next to the +0.087.
+2. Replace "confirmed equivalence elsewhere" with "equivalent within ±0.02 in 22 tasks from 3 species; not equivalent when eligibility was relaxed (37 tasks, 5 species)".
+3. Use a species-level t-interval or a random-effects TOST for 3–5 clusters.
+4. Drop the "rather than because the effect was absent" clause.
 
-- **R32-11.** The registered E1-H1 ("advantage grows with f") has no stated verdict. The registered dose-response analysis in scripts/a3_statistics.py uses exact EA and has the opposite sign (ρ −0.24 to −0.30; the authors' own A3_DECISION calls it "SPLIT"). The text instead cites the best bAcc scenario (+0.109). State the E1-H1 and E1-H2 verdicts.
-- **R32-12.** The claim that learner-versus-rule depends on leakage is argued from separate significance tests in the full and independent subsets. I computed the interaction on the same tasks (independent minus full, AFT − rule):
-  - Locked test: −0.036 (cluster CI −0.058 to −0.015; species t −0.058 to −0.013). The claim holds here.
-  - External set: −0.005 (−0.018 to +0.003).
+**New experiment:** no.
 
-  Report the interaction directly.
-- **R32-13.** The RQ1 audit CI (2.7%–2.8%) resamples records and is, by the authors' own D9, invalid for clustered data. Cluster by submitter or drop the CI.
-- **R32-14.** Counts are inconsistent:
-  - Locked-test isolates: 7,924 in the text vs 7,926 in a3/a4 rescore_subsets.json, which is also the denominator of the 1,031 twins.
-  - External isolates: 3,126 vs 3,135.
-  - The "3,334 of the 7,924 ... and 3,126" denominators therefore do not match the code.
+### R32-6 (MODERATE) — The outcome of registered hypothesis E1-H1 is not reported
+**Location:** 2.12 E1; 3.3.
+**Evidence:**
+- A3 registered E1-H1: "the interval likelihood's advantage over (b) grows with f and is larger for right than left censoring". The registered metrics include exact EA, MAE and bAcc.
+- The registered dose-response analysis implemented in scripts/a3_statistics.py (Spearman of the exact-EA gain against realised censored fraction) went the **opposite** way on all sides: ρ = −0.24 (both), −0.30 (left), −0.29 (right), all p < 0.02 (statistics_a3.json E1.dose_response).
+- results/A3_DECISION.md calls the outcome "SPLIT". The manuscript never names E1-H1 or its verdict; it presents only the favourable bAcc pieces.
 
-  In addition, ρ = 0.41 (S4) and ρ = −0.42 (E9) are given with task- or family-level p-values and no cluster-aware CI.
-- **R32-15.** The Section 3.7 heading "helped every learner" should read "numerically improved every learner (not supported at species level)".
+**Fix:** State E1-H1 and its split verdict explicitly in 3.3 and Table 4, including the registered dose-response statistic.
+**New experiment:** no.
 
-## Recomputation log (agreement with text)
-- Discard penalty 0.187, CI 0.113–0.245, Holm p < 0.001, 46/53 tasks: matches statistics_v2.json. My bootstrap gave 0.111–0.244; the species t-interval is 0.033–0.254.
-- AFT − collapse regression +0.019 (−0.002, +0.043), Holm 0.19: matches. Median +0.0016.
-- E2 shares 26% (14–36%): matches. The size component is S5 "task level only" (sign-flip p 0.0625).
-- S3 composition −0.001 (−0.011, +0.011), within-submitter 0.155, 0.094: match.
-- S2 +0.143 (0.065, 0.243), p 0.0625; determinate −0.001; exact EA −0.075: match.
-- S4 +0.028 / +0.001; −0.154 / −0.182; ρ 0.41: match.
-- E5 −0.101 and −0.032, 24/53 tasks: match.
-- E3 locked AFT −0.048; collapse regression +0.098 (0.003, 0.223); external −0.158 (−0.328, −0.020): match.
-- E9/S1/S1b: all reported values match.
-- A6 T1: +0.24 (0.11, 0.43), +0.61 (0.17, 1.22), gains 1.34/0.91, p 0.031: match. T2 −0.68, −1.41, +0.14: match.
-- A5: 127 cells, 9 straddling, 0 eligible; H2 +0.002 (90% CI −0.006, +0.007); ρ 0.25 (−0.16, 0.72); D14 +0.087: match.
-- Independent subset AFT − rule −0.056 (−0.097, −0.012), p 0.031; classifier − rule −0.073: match.
-- Test accesses: 2,730 = log rows; the component sum matches.
+### R32-7 (MAJOR) — The breakpoint-straddling "mechanism" is post hoc, partly tautological, below the paper's own evidence bar and unconfirmed, yet it heads Section 3.3 and drives a recommendation
+**Location:** 3.3 heading and paras 2–3; Discussion para 2; practical recommendation 2; Abstract.
+**Evidence:**
+- **Post hoc.** S2 was registered in A4, after E1 had been run and inspected; A5's "Why" calls the mechanism "found post hoc on synthetic censoring".
+- **Below the paper's own evidence bar.** The indeterminate-stratum gain is +0.143 (CI 0.065–0.243), but the species-level t-interval is −0.009 to +0.321 and the sign-flip p is 0.0625 (6 species; statistics_a4.json S2.indeterminate). By S5 this is "supported at task level only".
+- **Different task sets in the two strata.** The strata contain different tasks (25 indeterminate vs 32 determinate) and different mixes of scenarios. Which tasks fall into the indeterminate stratum depends on where each task's resistant tail sits relative to the breakpoint, so task characteristics are confounded with the stratum.
+- **Partly tautological.** With collapse coded as ">x → 2x" and 2x ≤ breakpoint, the collapse arm is *given* wrong susceptible labels for every such record by construction. The comparison shows that this specific coding mislabels, not that a censored likelihood is needed; ">x → a value above the breakpoint" or a simple indeterminate-exclusion rule would avoid the error.
+- **Unconfirmed.** A5 could not test it (R32-5).
 
-## Check against real_reviewer_patterns.md (statistical items)
-- **C3 (uncertainty):** CIs are reported everywhere, but they are miscalibrated (R32-3) and omit tuning variance (R32-7).
-- **C4 (CV and tuning procedure):** documented. The amendment-driven changes to the primary inference raise a forking-paths concern (R32-4).
-- **C6 (multiple testing):** not addressed for the primary inference (R32-4).
-- **C2 / A2 (VME/ME and imbalance):** reported, but the VME claim against the rule rests on the secondary test (R32-2).
-- **D2 (null model):** addressed (majority and constant predictors). This is a strength.
-- **B1/B3 (leakage and site):** addressed through the independent, twin and per-submitter analyses. The interaction should be tested formally (R32-12).
-- **G1–G3 (reproducibility):** good. Per-seed results, scripts and logs are committed, and every number I checked is reproducible.
+**Fix:**
+1. Retitle 3.3 to describe the comparison rather than assert a mechanism.
+2. Label S2 as exploratory throughout.
+3. Add a "collapse with indeterminate records excluded" or "collapse above breakpoint" comparator in E1, so that the benefit attributable to the likelihood, as opposed to the coding, can be seen.
+4. Make recommendation 2 conditional on future confirmation.
 
-## Why there is no FATAL issue
-The registered, confirmatory comparison (discarding censored records) is large, consistent across subsets and test sets, and survives species-level t-intervals. The manuscript is also unusually candid about its own history. The four major issues concern how the post hoc results are presented and inferred. They can be fixed by re-analysis and rewriting, and the training-only tuning replication (R32-7) is cheap.
+**New experiment:** optional, training data only (the additional comparator).
 
-## Scores (1–10)
+### R32-8 (MODERATE) — The species-level inference tools are poorly calibrated for 7 unbalanced clusters
+**Location:** 2.10; S5 rule; scripts/a3_statistics.py `cluster_boot`; scripts/a4_statistics.py `species_level`.
+**Evidence:**
+- **Bootstrap undercoverage.** Tasks per species are 20, 15, 6, 5, 3, 2, 2. I simulated the two-stage percentile bootstrap with this structure under a true null, using between-species SD 0.02–0.10 and within SD 0.03–0.14. Coverage of the nominal 95% interval was 0.90–0.92 (/tmp/claude-0/r32/cov2.py; 500 replicates each). A4 itself lists "species-cluster percentile bootstrap with 4–7 clusters may under-cover" as a reason for the amendment, but the fix (S5) is applied only to Abstract/Conclusion contrasts.
+- **Discrete sign-flip p.** The exact sign-flip test has a floor of 2/2^k: 0.0156 for 7 species, 0.031 for 6, **0.0625 for 5**, 0.125 for 4. Any contrast over 5 or fewer species (bmd_only, multi-submitter E7, E6 with 4 species) can never be "supported", whatever the data.
+- **Zero-effect species cost resolution.** A species with an exactly zero difference halves the resolution. C. jejuni has drop-censored difference 0.000 (Campylobacter is rarely censored), which is why several drop-censored contrasts stop at p = 0.0625.
+- **Verdicts contradict the reported t-intervals.** Several "supported" verdicts conflict with the species-level t-interval printed beside them. For example, S7 E4all locked tprev aft_xgb − linear_interval_hier is "supported" with t-CI −0.105 to +0.004, and S2 indeterminate with t-CI −0.009 to +0.321.
+
+**Fix:** Use a random-effects meta-analysis over species with a Hartung–Knapp–Sidik–Jonkman or small-sample t correction (or a wild cluster bootstrap) as the primary inference. Report the species-weighted estimate next to the task-weighted one. State which contrasts are structurally untestable by the sign-flip rule.
+**New experiment:** no.
+
+### R32-9 (MODERATE) — The estimand was changed after results and is dominated by two species and by tiny tasks
+**Location:** 2.10; 3.2; 3.5.
+**Evidence:**
+- **Registered effect size.** Section 9 registered the median paired difference. A3, written after the v1/v2 results, switched to the mean. For RQ2 the median is +0.0016 against a mean of +0.019; for the drop penalty the median is 0.154 against a mean of 0.187.
+- **Two species dominate.** E. coli and K. pneumoniae supply 35 of 53 tasks. The mean of species means for the drop penalty is ≈0.144, against the task-weighted 0.187. Per-species values: A. baumannii 0.324, C. coli 0.022, C. jejuni 0.000, E. coli 0.187, K. pneumoniae 0.211, Salmonella 0.206, S. aureus 0.058.
+- **Small tasks drive the rule result.** On the locked "independent" subset, 14 of 47 tasks have fewer than 10 isolates of one class (median 76 categorised isolates). The rule advantage is −0.056 unweighted, −0.033 weighted by categorised isolates, and −0.044 after excluding the 14 sparse tasks; the median is −0.016 (/tmp/claude-0/r32/indep.py).
+
+**Fix:** Declare the estimand: a task-weighted population of species–drug pairs, or a species-weighted one. Report both, plus the registered median. For subset analyses, use isolate-weighted or precision-weighted estimates, or a minimum per-class count.
+**New experiment:** no.
+
+### R32-10 (MODERATE) — The determinant-shift inference uses the wrong unit and leans on simulations whose truth comes from the estimator under test
+**Location:** 3.4; Abstract; Conclusion.
+**Evidence:**
+- **Wrong unit.** E9/S1b contrasts use determinant family as the unit (n = 155 real, 221 simulated) in a species-then-family bootstrap, which ignores that families in a task share isolates and submitters. A6 registered the *task* as the unit for the same contrasts. The two parts of Section 3.4 therefore use different units.
+- **Uncertainty not carried over.** The per-family submitter bootstrap (200 resamples) is not propagated into the across-family CI.
+- **Mean dominated by unidentified estimates.** The real-data mean (−2.78) depends on 31 interval estimates above 8 dilutions (maximum 18.7); the CI is very asymmetric (−4.52 to −2.13).
+- **Circular truth.** "About two dilutions" comes from S1/T1, where β_true is itself a (ridge) interval-model fit with modal panel limits. The only design-agnostic check, T2 on re-censored real exact MICs, gives a collapse bias of −1.41 whose species-level t-interval includes 0 (−3.62 to +0.16, statistics_a6.json T2/right25/rc_ge_50), and no interval advantage (+0.14, CI −0.48 to +0.76).
+
+**Fix:** Use the task as the unit throughout 3.4. Report medians as primary for the real-data contrast. Give the T2 result equal standing with S1/T1 in the Abstract ("≈1.4 dilutions on re-censored real MICs; not shown at species level").
+**New experiment:** no.
+
+### R32-11 (MODERATE) — A cascade of forking paths: the title rests on post hoc analyses
+**Location:** Title, Abstract, 2.11, Conclusion; PREREGISTRATION.md A1–A6.
+**Evidence:**
+- **Six amendments.** A1, A3, A4 and A5 were triggered at least partly by a failed internal "benchmark gate" on novelty (PREREGISTRATION.md A3/A4/A5 "Why"), after RQ2 (bAcc) and RQ3 failed. Each added analyses conditional on earlier results.
+- **What remains confirmatory.** Of the three title claims, only "susceptibility calls" (the drop penalty) is a registered RQ2 ablation. "Determinant effects" (A3/E9, A4/S1, A6) and "not exact-MIC prediction" (A3/E3) are post hoc. The test sets were evaluated 2,730 times.
+- **Disclosure.** The paper discloses all this, to its credit, but the title and Abstract still state the post hoc results as established findings.
+
+**Fix:** Retitle to signal a corrected exploratory re-analysis. Put a one-line "registered vs post hoc" label on every Abstract sentence. Report the A3–A6 results as hypothesis-generating.
+**New experiment:** no. Confirmation would need a fresh data source.
+
+### R32-12 (MODERATE) — The discard-penalty decomposition is over-interpreted
+**Location:** 3.2 para 2; Discussion para 1 ("74% came from losing, within each laboratory, the isolates whose MICs lay beyond the panel"); Conclusion ("laboratory mix for none").
+**Evidence:**
+- **Order dependence.** The S3 decomposition (size 0.055, composition −0.001, within-submitter 0.155; statistics_a4.json S3) is sequential. Size is removed first and then composition. No alternative order or Shapley-type average is reported.
+- **The remainder is not one mechanism.** The within-submitter remainder still contains class balance: 0.094 remains after per-submitter class matching, so about 0.06 of the 0.155 is class ratio. It also contains the change of label type from interval to exact. Attributing all of it to "isolates whose MICs lay beyond the panel" is an interpretation, not a measured quantity.
+- **"Laboratory mix none" holds only for bAcc.** On interval EA, the composition term is −0.0104 (CI −0.024 to −0.001, sign-flip p 0.016), which is "supported".
+- **The size share is weaker than its wording.** The size component itself (0.055) is "supported at task level only" (p 0.0625).
+
+**Fix:** Report the decomposition under both orders. State the class-balance part separately. Restrict "laboratory mix none" to bAcc. Qualify the size share as task-level.
+**New experiment:** no (all subsample arms exist; a second ordering needs a composition-first subsample, training data only).
+
+### R32-13 (MINOR) — The RQ1 audit CI is reported despite D9
+3.1 reports "2.8% (95% CI 2.7%–2.8%, records resampled; Deviation D9)". D9 admits this understates uncertainty. Replace it with an isolate- or submitter-cluster bootstrap (training/descriptive data, no test access), or drop the CI. No experiment.
+
+### R32-14 (MINOR) — The independent-subset counts are ambiguous
+"3,334 of the 7,924 locked-test and 3,126 external isolates" (3.5). results/a4/rescore_subsets.json gives 3,334 pooled over both sets, against denominators of 7,926 and 3,135 (pre-QC). Report the per-set counts, the per-task class counts, and use consistent denominators. No experiment.
+
+### R32-15 (MINOR) — Wording error
+3.3 para 2 says "Averaged over scenarios", but +0.109, +0.063 and +0.002 are single-scenario estimates (both 40%, right 25%, left 25%; results/a3/e1_contrasts.csv). No experiment.
+
+### R32-16 (MINOR) — The non-inferiority estimand changed without a deviation entry
+The protocol registered a one-sided 97.5% bootstrap CI of the *median*, Holm-adjusted. The manuscript uses a species-cluster CI of the *mean* (−0.002 to +0.032). Non-inferiority also fails at the training-prevalence threshold (−0.032, CI −0.085 to +0.001). The registered median version (lower bound 0.000) should be reported, and the operating point named as part of the claim. No experiment.
+
+### R32-17 (MINOR) — Smaller points
+- The RQ4 Holm family includes the trivially significant majority comparator, which slightly relaxes the adjustment for the others.
+- SHAP summaries come from seed 0 only; stability across seeds is not shown (real_reviewer_patterns C3).
+- There is no head-to-head comparison with externally published tools or models on these data (pattern D3); all comparators are the authors' reimplementations.
+- Seed-to-seed SD of task bAcc is small (median 0.004 for aft_xgb), so seeds are not a concern, but tuning-sample variance is (see R32-4) and is not quantified.
+
+No experiment.
+
+## 4. Check against real_reviewer_patterns.md (statistical items)
+
+| Pattern | Verdict | Notes |
+|---|---|---|
+| A1 (censoring and breakpoints) | Addressed | |
+| B1 (lineage leakage) | Partly | Main split leaks institutions via name variants (R32-1) |
+| C1 (external validation) | Partly | Few independent test labs per species (R32-1) |
+| C2 (metrics) | Adequate | VME/ME, ECE, bAcc |
+| C3 (uncertainty) | CIs present but undercover | Laboratory variance not propagated (R32-1, R32-8) |
+| C4 (CV/tuning) | Specified | Tuning reuse biases the training-CV experiments (R32-4) |
+| C6 (multiple testing) | Not addressed | For the primary inference or the 155-family determinant analysis (R32-2) |
+| D1 (rule baseline) | Present | Test-informed rule coding is disclosed |
+| D2 (null model) | Present (E3) | |
+| D3 (published tools) | Missing | R32-17 |
+| H (claims) | Overstated | Title and Abstract overstate post hoc results (R32-11) |
+
+## 5. Why the count of MAJOR+MODERATE issues is high
+
+There are 6 MAJOR and 6 MODERATE issues. Most do not change the direction of the one robust result: discarding censored records hurts. That result is, as the authors note, not new (Hammel et al., 2003). What these issues show is that almost every *novel* claim (the straddling mechanism, the 26/74 decomposition, A5 equivalence, the rule's advantage on independent isolates, the two-dilution bias) is either post hoc, biased by configuration reuse, below the paper's own species-level bar, or selected from many uncorrected tests.
+
+## 6. Scores (1–10)
+
 | Criterion | Score |
 |---|---|
 | Novelty | 4 |
 | Rigour | 4 |
 | Statistics | 3 |
-| Reproducibility | 8 |
-| Clarity | 4 |
+| Reproducibility | 7 (code, seeds, logs and per-seed results are committed and numbers match) |
+| Clarity | 4 (dense, heavily caveated, hard to tell registered from post hoc results) |
 | Journal fit | 6 |
 
-## Recommendation
-**Major revision.** This is close to a reject in the current form. The registered discard-censoring result is sound and publishable. The paper should be rebuilt around it, with these changes:
-- The straddling "mechanism" recast as a design property (R32-1).
-- One inference rule applied consistently (R32-2), using species-level methods that are valid for 4–7 clusters (R32-3).
-- Multiplicity accounted for across the amendments (R32-4).
-- The Abstract and Conclusion restricted to claims that meet those standards (R32-5).
+## 7. Recommendation
 
-**Issue counts:** FATAL 0, MAJOR 4, MODERATE 6, MINOR 5.
+**Reject** (resubmission possible as a clearly exploratory re-analysis). The robust result is not new. The new results do not survive the authors' own inferential rules once those rules are applied consistently, with multiplicity control, nested tuning and test-laboratory clustering. Fixing R32-1 and R32-4 needs new computation, and R32-1 may need a re-split that would be another test-set evaluation.

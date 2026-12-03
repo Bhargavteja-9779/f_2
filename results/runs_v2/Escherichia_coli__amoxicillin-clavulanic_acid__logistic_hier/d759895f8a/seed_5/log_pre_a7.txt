@@ -1,1 +1,0 @@
-Escherichia_coli__amoxicillin-clavulanic_acid logistic_hier seed=5 seconds=2.2 tuning_seconds=35.7

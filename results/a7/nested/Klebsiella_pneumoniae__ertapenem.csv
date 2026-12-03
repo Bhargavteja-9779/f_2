@@ -1,0 +1,15 @@
+task,species,drug,fold,arm,n_fit,chosen,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,0,interval,252,1,0.7925133689839572,0.1492696689588609,0.6527777777777778,0.16666666666666666,30,288
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,0,collapse,252,0,0.6885918003565062,0.09551043838340324,0.3333333333333333,0.5333333333333333,30,288
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,1,interval,403,0,0.813953488372093,0.33156192521568717,0.8613138686131386,1.0,2,137
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,1,collapse,403,1,0.8604651162790697,0.33028713381868907,0.781021897810219,0.5,2,137
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,1,exact_only,39,1,0.33139534883720934,0.6689564327781441,0.4306569343065693,0.0,2,137
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,2,interval,481,0,0.8637931034482759,0.11593085308839178,0.7457627118644068,0.0,5,59
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,2,collapse,481,1,0.8120689655172414,0.18137916148682476,0.711864406779661,0.4,5,59
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,2,exact_only,36,1,0.4701149425287356,0.26988777798756025,0.288135593220339,0.2,5,59
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,3,interval,510,0,,,0.8333333333333334,0.0,2,30
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,3,collapse,510,1,,,0.9,1.0,2,30
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,3,exact_only,39,2,,,0.06666666666666667,1.0,2,30
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,4,interval,514,1,0.8666666666666667,0.12035657472671038,0.8076923076923077,0.0,2,26
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,4,collapse,514,1,0.9,0.28183321532283795,0.5769230769230769,0.0,2,26
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,4,exact_only,39,2,0.5,0.5134764187342897,0.038461538461538464,0.5,2,26

@@ -1,0 +1,100 @@
+task,species,drug,standard,n_editions,n_breakpoint_pairs,revised_in,min_share,max_share,any_ge5
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,CLSI,15,2,CLSI 2026,0.0,0.1003134796238244,True
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,amikacin,EUCAST,9,1,,0.0,0.0,False
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,ampicillin-sulbactam,CLSI,15,1,,0.0,0.0,False
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,CLSI,15,1,,0.0,0.0,False
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,ciprofloxacin,EUCAST,16,3,EUCAST 2019;EUCAST 2020,0.0,0.0,False
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,CLSI,15,2,CLSI 2026,0.0,0.0508940852819807,True
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,EUCAST,9,1,,0.0,0.0,False
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,CLSI,15,2,CLSI 2014,0.0,0.0,False
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,EUCAST,16,2,EUCAST 2019,0.0,0.0462585034013605,False
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,CLSI,16,1,,0.0,0.0,False
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,ciprofloxacin,EUCAST,14,2,EUCAST 2021,0.0,0.0,False
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,CLSI,16,1,,0.0,0.0,False
+Campylobacter_coli__erythromycin,Campylobacter coli,erythromycin,EUCAST,14,1,,0.0,0.0,False
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,CLSI,16,1,,0.0,0.0,False
+Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,EUCAST,14,1,,0.0,0.0,False
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,CLSI,16,1,,0.0,0.0,False
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,ciprofloxacin,EUCAST,14,2,EUCAST 2021,0.0,0.0,False
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,CLSI,16,1,,0.0,0.0,False
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,EUCAST,14,1,,0.0,0.0,False
+Escherichia_coli__amikacin,Escherichia coli,amikacin,CLSI,7,2,CLSI 2023,0.0007869884575026,0.5587618048268626,True
+Escherichia_coli__amikacin,Escherichia coli,amikacin,EUCAST,7,1,,0.0007869884575026,0.0007869884575026,False
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,CLSI,7,1,,0.4620176238225463,0.4620176238225463,True
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,EUCAST,14,1,,0.0051656031601336,0.0051656031601336,False
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,CLSI,7,1,,0.0048015816975003,0.0048015816975003,False
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,EUCAST,14,1,,0.0048015816975003,0.0048015816975003,False
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,CLSI,7,1,,0.0,0.0,False
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,EUCAST,14,1,,0.0,0.0,False
+Escherichia_coli__cefazolin,Escherichia coli,cefazolin,CLSI,8,1,,0.003088326127239,0.003088326127239,False
+Escherichia_coli__cefepime,Escherichia coli,cefepime,CLSI,7,1,,0.0006487187804086,0.0006487187804086,False
+Escherichia_coli__cefepime,Escherichia coli,cefepime,EUCAST,14,1,,0.0,0.0,False
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,CLSI,7,1,,0.0,0.0,False
+Escherichia_coli__cefotaxime,Escherichia coli,cefotaxime,EUCAST,14,1,,0.0,0.0,False
+Escherichia_coli__cefoxitin,Escherichia coli,cefoxitin,CLSI,7,1,,0.0002373042240151,0.0002373042240151,False
+Escherichia_coli__cefoxitin,Escherichia coli,cefoxitin,EUCAST,1,1,,0.0002373042240151,0.0002373042240151,False
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,CLSI,7,1,,0.0,0.0,False
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,CLSI,7,1,,0.0,0.0,False
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,EUCAST,14,1,,0.0,0.0,False
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,CLSI,7,1,,0.0,0.0,False
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,EUCAST,9,1,,0.0,0.0,False
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,CLSI,7,1,,0.0,0.0,False
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,EUCAST,10,1,,0.0,0.0,False
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,CLSI,7,1,,0.2555486089402938,0.2555486089402938,True
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,EUCAST,14,2,EUCAST 2017,0.0,0.0050015629884338,False
+Escherichia_coli__doxycycline,Escherichia coli,doxycycline,CLSI,7,1,,0.0,0.0,False
+Escherichia_coli__gentamicin,Escherichia coli,gentamicin,CLSI,7,2,CLSI 2023,0.0001409641950944,0.0004228925852833,False
+Escherichia_coli__gentamicin,Escherichia coli,gentamicin,EUCAST,7,1,,0.0004228925852833,0.0004228925852833,False
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,CLSI,7,1,,0.6660384470410856,0.6660384470410856,True
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,EUCAST,14,2,EUCAST 2017,0.0018846588767433,0.0018846588767433,False
+Escherichia_coli__piperacillin-tazobactam,Escherichia coli,piperacillin-tazobactam,CLSI,7,2,CLSI 2022,0.0,0.0175810851773264,False
+Escherichia_coli__piperacillin-tazobactam,Escherichia coli,piperacillin-tazobactam,EUCAST,14,2,EUCAST 2021,0.0,0.0175810851773264,False
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,CLSI,7,1,,0.0,0.0,False
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,CLSI,7,2,CLSI 2023,0.0011123470522803,0.0018539117538005,False
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,EUCAST,7,1,,0.0011123470522803,0.0011123470522803,False
+Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,CLSI,7,1,,0.0003052503052503,0.0003052503052503,False
+Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,EUCAST,14,2,EUCAST 2026,0.0282356532356532,0.0717338217338217,True
+Klebsiella_pneumoniae__amikacin,Klebsiella pneumoniae,amikacin,CLSI,7,2,CLSI 2023,0.0,0.0247074122236671,False
+Klebsiella_pneumoniae__amikacin,Klebsiella pneumoniae,amikacin,EUCAST,7,1,,0.0,0.0,False
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,CLSI,7,1,,0.3702479338842975,0.3702479338842975,True
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,EUCAST,14,1,,0.0,0.0,False
+Klebsiella_pneumoniae__cefepime,Klebsiella pneumoniae,cefepime,CLSI,7,1,,0.0,0.0,False
+Klebsiella_pneumoniae__cefepime,Klebsiella pneumoniae,cefepime,EUCAST,14,1,,0.0,0.0,False
+Klebsiella_pneumoniae__ceftazidime,Klebsiella pneumoniae,ceftazidime,CLSI,7,1,,0.0009578544061302,0.0009578544061302,False
+Klebsiella_pneumoniae__ceftazidime,Klebsiella pneumoniae,ceftazidime,EUCAST,14,1,,0.0009578544061302,0.0009578544061302,False
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,CLSI,7,1,,0.0328820116054158,0.0328820116054158,False
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,ceftriaxone,EUCAST,9,1,,0.0,0.0,False
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,CLSI,7,1,,0.0075414781297134,0.0075414781297134,False
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,ciprofloxacin,EUCAST,14,2,EUCAST 2017,0.0,0.004524886877828,False
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,CLSI,7,1,,0.0037037037037037,0.0037037037037037,False
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,EUCAST,14,2,EUCAST 2019,0.0037037037037037,0.0185185185185185,False
+Klebsiella_pneumoniae__gentamicin,Klebsiella pneumoniae,gentamicin,CLSI,7,2,CLSI 2023,0.0025188916876574,0.0113350125944584,False
+Klebsiella_pneumoniae__gentamicin,Klebsiella pneumoniae,gentamicin,EUCAST,7,1,,0.0025188916876574,0.0025188916876574,False
+Klebsiella_pneumoniae__imipenem,Klebsiella pneumoniae,imipenem,CLSI,7,1,,0.0,0.0,False
+Klebsiella_pneumoniae__imipenem,Klebsiella pneumoniae,imipenem,EUCAST,14,2,EUCAST 2019,0.0432098765432098,0.0432098765432098,False
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,CLSI,7,1,,0.0055555555555555,0.0055555555555555,False
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,levofloxacin,EUCAST,14,2,EUCAST 2017,0.0037037037037037,0.0037037037037037,False
+Klebsiella_pneumoniae__meropenem,Klebsiella pneumoniae,meropenem,CLSI,7,1,,0.0041666666666666,0.0041666666666666,False
+Klebsiella_pneumoniae__meropenem,Klebsiella pneumoniae,meropenem,EUCAST,14,1,,0.025,0.025,False
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,CLSI,7,2,CLSI 2022,0.0,0.0009910802775024,False
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,EUCAST,14,2,EUCAST 2021,0.0,0.0009910802775024,False
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,tetracycline,CLSI,7,1,,0.0,0.0,False
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,CLSI,7,2,CLSI 2023,0.0,0.0032679738562091,False
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,EUCAST,7,1,,0.0,0.0,False
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,CLSI,7,1,,0.0117647058823529,0.0117647058823529,False
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,EUCAST,14,2,EUCAST 2026,0.0336134453781512,0.1563025210084033,True
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,CLSI,7,1,,0.0094033168062916,0.0094033168062916,False
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,EUCAST,14,1,,0.000170969396478,0.000170969396478,False
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,CLSI,7,1,,0.0001683501683501,0.0001683501683501,False
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,EUCAST,14,1,,0.0001683501683501,0.0001683501683501,False
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,CLSI,7,1,,0.0,0.0,False
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,EUCAST,1,1,,0.0,0.0,False
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,CLSI,7,1,,0.0,0.0,False
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,EUCAST,9,1,,0.0,0.0,False
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,CLSI,7,2,CLSI 2023,0.0,0.0,False
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,EUCAST,7,1,,0.0,0.0,False
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,CLSI,7,1,,0.0121477982115741,0.0121477982115741,False
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,CLSI,15,1,,0.0,0.0,False
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,clindamycin,EUCAST,16,2,EUCAST 2022,0.0,0.3041749502982107,True
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,CLSI,15,1,,0.0100401606425702,0.0100401606425702,False
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,EUCAST,9,1,,0.2991967871485944,0.2991967871485944,True

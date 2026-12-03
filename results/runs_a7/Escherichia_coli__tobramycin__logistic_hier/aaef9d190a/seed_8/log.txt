@@ -1,1 +1,0 @@
-Escherichia_coli__tobramycin logistic_hier seed=8 seconds=0.9 tuning_seconds=11.8

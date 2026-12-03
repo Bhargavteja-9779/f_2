@@ -1,1 +1,0 @@
-Salmonella_enterica__amoxicillin-clavulanic_acid binary_harmonised_hier seed=2 seconds=1.1 tuning_seconds=37.5

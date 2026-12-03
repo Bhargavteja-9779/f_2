@@ -1,0 +1,18 @@
+commit: 5fa1699414dfca3e28e8146b6173ac03780ffb39
+config_hash: 994522f3f7
+data: data/frozen/mic_long_v2.parquet
+drug: tobramycin
+method: binary_harmonised
+mode: full
+params:
+  colsample: 0.5
+  eta: 0.3
+  max_depth: 2
+  min_child_weight: 1
+  n_estimators: 300
+  reg_lambda: 10
+  subsample: 0.7
+release: true
+seed: 6
+species: Escherichia coli
+splits: data/splits/isolate_splits.csv

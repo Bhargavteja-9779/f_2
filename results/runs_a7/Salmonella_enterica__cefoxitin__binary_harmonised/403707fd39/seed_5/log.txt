@@ -1,0 +1,1 @@
+Salmonella_enterica__cefoxitin binary_harmonised seed=5 seconds=3.8 tuning_seconds=21.1

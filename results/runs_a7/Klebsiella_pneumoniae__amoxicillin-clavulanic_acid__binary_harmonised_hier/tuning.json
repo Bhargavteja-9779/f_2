@@ -1,11 +1,11 @@
 {
  "best": {
-  "colsample": 0.5,
+  "colsample": 0.8,
   "eta": 0.1,
   "max_depth": 6,
-  "min_child_weight": 3,
-  "n_estimators": 600,
-  "reg_lambda": 10,
+  "min_child_weight": 1,
+  "n_estimators": 100,
+  "reg_lambda": 0.1,
   "subsample": 0.7
  },
  "history": [
@@ -19,8 +19,8 @@
     "reg_lambda": 10,
     "subsample": 0.7
    },
-   "inner_bacc": 0.6739762083718779,
-   "n_folds": 4
+   "inner_bacc": 0.67375,
+   "n_folds": 2
   },
   {
    "config": {
@@ -32,8 +32,8 @@
     "reg_lambda": 10,
     "subsample": 0.9
    },
-   "inner_bacc": 0.6175631648936171,
-   "n_folds": 4
+   "inner_bacc": 0.5,
+   "n_folds": 2
   },
   {
    "config": {
@@ -45,8 +45,8 @@
     "reg_lambda": 1,
     "subsample": 0.9
    },
-   "inner_bacc": 0.6427416898622307,
-   "n_folds": 4
+   "inner_bacc": 0.62375,
+   "n_folds": 2
   },
   {
    "config": {
@@ -58,8 +58,8 @@
     "reg_lambda": 0.1,
     "subsample": 0.9
    },
-   "inner_bacc": 0.6656730034607505,
-   "n_folds": 4
+   "inner_bacc": 0.685,
+   "n_folds": 2
   },
   {
    "config": {
@@ -71,8 +71,8 @@
     "reg_lambda": 10,
     "subsample": 0.9
    },
-   "inner_bacc": 0.6609407883325624,
-   "n_folds": 4
+   "inner_bacc": 0.801499515503876,
+   "n_folds": 2
   },
   {
    "config": {
@@ -84,8 +84,8 @@
     "reg_lambda": 1,
     "subsample": 0.7
    },
-   "inner_bacc": 0.6210538667074137,
-   "n_folds": 4
+   "inner_bacc": 0.5,
+   "n_folds": 2
   },
   {
    "config": {
@@ -97,8 +97,8 @@
     "reg_lambda": 0.1,
     "subsample": 0.7
    },
-   "inner_bacc": 0.6161625623595877,
-   "n_folds": 4
+   "inner_bacc": 0.5,
+   "n_folds": 2
   },
   {
    "config": {
@@ -110,8 +110,8 @@
     "reg_lambda": 10,
     "subsample": 0.7
    },
-   "inner_bacc": 0.622602779750892,
-   "n_folds": 4
+   "inner_bacc": 0.5,
+   "n_folds": 2
   },
   {
    "config": {
@@ -123,8 +123,8 @@
     "reg_lambda": 10,
     "subsample": 0.7
    },
-   "inner_bacc": 0.653354749653099,
-   "n_folds": 4
+   "inner_bacc": 0.6125,
+   "n_folds": 2
   },
   {
    "config": {
@@ -136,8 +136,8 @@
     "reg_lambda": 1,
     "subsample": 0.7
    },
-   "inner_bacc": 0.622945298045791,
-   "n_folds": 4
+   "inner_bacc": 0.61,
+   "n_folds": 2
   },
   {
    "config": {
@@ -149,8 +149,8 @@
     "reg_lambda": 1,
     "subsample": 0.9
    },
-   "inner_bacc": 0.6477603925763182,
-   "n_folds": 4
+   "inner_bacc": 0.61875,
+   "n_folds": 2
   },
   {
    "config": {
@@ -162,11 +162,11 @@
     "reg_lambda": 0.1,
     "subsample": 0.7
    },
-   "inner_bacc": 0.6613535644079556,
-   "n_folds": 4
+   "inner_bacc": 0.811998546511628,
+   "n_folds": 2
   }
  ],
  "n_configs": 12,
  "n_folds": 5,
- "seconds": 9.4
+ "seconds": 13.3
 }

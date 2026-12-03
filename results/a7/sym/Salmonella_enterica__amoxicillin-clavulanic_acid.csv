@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,0,interval,3130,0.8847249296279993,0.04324195208848679,0.8792020687107499,0.5704225352112676,710,2719
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,0,collapse,3130,0.8394841482676096,0.07028996889191498,0.9789434798670115,0.9492957746478873,710,2719
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,0,exact_only,612,0.8782684603974862,0.05892401239378669,0.8570373106760251,0.9507042253521126,710,2719
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,1,interval,3657,0.9314356895948193,0.042390692173769125,0.9020239190432383,0.541371158392435,423,2192
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,1,collapse,3657,0.9246644460488318,0.08293630699167315,0.9825206991720331,0.950354609929078,423,2192
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,1,exact_only,892,0.9379498665441499,0.06251395270522528,0.8831646734130635,0.9550827423167849,423,2192
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,2,interval,5240,0.9100580270793037,0.04567710134595205,0.9681742043551089,0.76,75,609
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,2,collapse,5240,0.9430206318504191,0.07817369607238192,0.9932998324958124,0.96,75,609
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,2,exact_only,1246,0.8912798194713087,0.06266470012703802,0.8894472361809045,1.0,75,609
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,3,interval,5650,0.9727272727272727,0.041339406349384905,0.9242424242424242,0.53125,32,199
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,3,collapse,5650,0.9787878787878788,0.08578490818394705,1.0,1.0,32,199
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,3,exact_only,1300,0.9666666666666667,0.0658193262668444,0.8686868686868687,1.0,32,199
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,4,interval,5719,0.859006734006734,0.05019219606844248,0.7310924369747899,0.3,40,130
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,4,collapse,5719,0.8089225589225589,0.07695715289466416,0.957983193277311,1.0,40,130
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,4,exact_only,1282,0.8543771043771045,0.06809955453862834,0.7226890756302521,0.975,40,130

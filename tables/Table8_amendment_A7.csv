@@ -1,0 +1,9 @@
+family,data,contrast,metric,tasks,mean_of_genus_means,genus_t_ci95,signflip_p,wild_cluster_bootstrap_p,holm_p,verdict
+F1,locked test,AFT all records − AFT exact records only (discard penalty),bAcc,53 (6 genera),0.17048910594065392,"[+0.056, +0.285]",0.031,0.015,0.087,not established
+F2,external,AFT all records − AFT exact records only (discard penalty),bAcc,49 (6 genera),0.15339335895144768,"[+0.035, +0.272]",0.062,0.023,0.125,not established
+F3,locked test,AFT − AMRFinderPlus rule,bAcc,53 (6 genera),-0.0019190722570942044,"[-0.030, +0.026]",0.844,0.840,0.867,not established
+F4,locked test,AFT − binary classifier,bAcc,53 (6 genera),0.020395778618838917,"[-0.004, +0.045]",0.125,0.083,0.346,not established
+F5,"train CV, own-tuned arms",interval likelihood − collapse,bAcc,53 (6 genera),0.014833772516420651,"[-0.008, +0.038]",0.062,0.069,0.477,not established
+F6,locked test,interval likelihood − collapse,exact EA,52 (6 genera),-0.08342299480425898,"[-0.228, +0.061]",0.188,0.163,0.477,not established
+F7,"simulation W3, ≥50% carriers right-censored",abs(collapse error) − abs(interval error),absolute error (dilutions),50 (6 genera),1.4580565417081097,"[+0.883, +2.033]",0.031,0.008,0.010,"simulation property, not a real-data finding"
+F8,external,AFT − constant (training modal dilution),exact EA,49 (6 genera),-0.24323921225633108,"[-0.446, -0.040]",0.062,0.032,0.138,not established

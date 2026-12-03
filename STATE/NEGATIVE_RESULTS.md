@@ -25,3 +25,10 @@ Registered H1 (interval > collapse in straddling cells) not testable: all 9 stra
 
 ## 2026-12-03 — Amendment A6 T2 (real exact-MIC re-censoring)
 The interval likelihood's advantage for determinant-shift estimation was not shown on real exactly measured MICs censored synthetically (all three scenarios inconclusive); both estimators understated shifts. Under misspecified simulated residuals the interval estimator was more accurate but biased upward (+0.24 to +0.61). "Unbiased" claim withdrawn. results/A6_DECISION.md.
+
+## 2026-12-03 A7
+- Under genus-level inference with Holm over 8 contrasts, the discard penalty (0.170 locked, 0.153 external) is not established (Holm p 0.087/0.125) despite CIs excluding 0: six genera give little power.
+- The proposed mechanism 'exact-only sets lose resistant isolates selectively' is wrong for most tasks: 50% of the penalty comes from tasks whose exact-only sets lose susceptible readings, 26% from near single-class sets.
+- Interval vs collapse with own-tuned configurations: +0.015 bAcc, n.s.; the S4 +0.028 depended on the shared configuration.
+- A5 under the corrected truth: still untestable (1 eligible straddling cell).
+- Registered E1-H1 dose-response (A3) reversed (rho -0.24 to -0.30).

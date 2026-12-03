@@ -1,0 +1,105 @@
+id,claimed_status,verdict,new_status,evidence,note
+R30-1,open,OPEN,open,manuscript/build/matter.json front/back,"Confirmed open: Author, affiliation, CRediT, Funding, URL, DOI placeholders remain"
+R30-2,open,OPEN,open,manuscript/build/matter.json back['Generative AI Statement'],"Confirmed open: Model/version, end date placeholders; 'no human verification has taken place'"
+R30-3,fixed,VERIFIED,closed,"manuscript/rendered/manuscript.md:1,4,93,97; statistics_a7.json W3.rc>=0.5, F.F7 holm_p 0.010","Title 'exploratory re-analysis'; Abstract says post hoc; W3 truth not from a fit (scripts/a7_e9_sim.py:3-8,44-50); T2 null stated in Abstract and 3.4; numbers match JSON (-2.44, +0.10 [-0.54,0.75], 1.46 [0.88,2.03])"
+R30-4,limitation,ACCEPTED_LIMITATION,limitation,"manuscript/rendered/manuscript.md:53,136","Registration in project repository, not external registry; all seven amendments within five days; stated in 2.11 and Limitations"
+R30-5,limitation,ACCEPTED_LIMITATION,limitation,"manuscript/rendered/manuscript.md:53,136; results/test_access_log.csv (2,838 rows)","Corrected re-analysis not untouched confirmation; locked test resembles internal validation; 2,838 accesses (matches log) and unlogged pre-A4 re-scoring disclosed"
+R30-6,open,OPEN,open,"README.md:27; PREREGISTRATION.md:87,130,139","Confirmed open: README still 'independent review'; protocol cites R07, R22-2, Verifier D and R-ids in A7"
+R30-7,open,OPEN,open,"tables/Table4_amendment_A3.md; manuscript/rendered/manuscript.md:86,95,97",Confirmed open: Table 4 species-cluster 'supported' verdicts; species sign-flip p still quoted
+R30-8,limitation,ACCEPTED_LIMITATION,limitation,"manuscript/rendered/manuscript.md:81,128,130","Manuscript concedes discard bias 'not new' (Hammel), likelihood null on real data, censored models already in use; contribution framed as error estimate"
+R30-9,open,OPEN,open,manuscript/rendered/manuscript.md:55-66,Confirmed open: A6 (line 62) still described before A5 (line 66); bookkeeping labels remain; Table 4 unchanged
+R30-10,open,OPEN,open,"manuscript/rendered/manuscript.md:14,128; AUTHOR_VERIFICATION_CHECKLIST.md",Confirmed open: No longer frames Discussion; human reading still unticked
+R30-11,open,OPEN,open,figures/*.tiff (mode RGBA); build_docx.js,Confirmed open: TIFFs exist but RGBA; no counts/line numbers
+R30-12,open,OPEN,open,manuscript/references/references.md,Confirmed open: No dataset entries in reference list
+R30-13,open,OPEN,open,manuscript/rendered/manuscript.md:29,Confirmed open: '>=' and '<' coding not described
+R30-14,open,OPEN,open,manuscript/source/manuscript.md,Confirmed open: No italics markup for binomials/genes
+R30-15,open,OPEN,open,manuscript/rendered/manuscript.md:97,Confirmed open: T2 '+0.14' sign convention undefined
+R31-1,fixed,VERIFIED,closed,"manuscript/rendered/manuscript.md:14,130; references.md:41",Kulkarni 2026 cited and distinguished (one organism/one plate) in Intro and Discussion
+R31-2,open,OPEN,open,manuscript/references/references.md,Confirmed open: Lubin 2004 / Svensson 2025 not cited
+R31-3,open,OPEN,open,manuscript/rendered/manuscript.md:76,Confirmed open: breakpoint-drift tool not cited; 2.8% vs 19% not discussed
+R31-4,open,OPEN,open,"manuscript/rendered/manuscript.md:18,105",Confirmed open: RQ3 prior-art positioning not added
+R31-5,fixed,VERIFIED,closed,manuscript/rendered/manuscript.md:130,"Discussion: censored models already used (CRyPTIC, Toussaint, Lipworth, Kulkarni); 'what this study adds is an estimate of the error'; real-data size 'unknown'"
+R31-6,open,OPEN,open,references.md,Confirmed open: Grazian 2023 not cited
+R32-1,limitation,ACCEPTED_LIMITATION,limitation,"manuscript/rendered/manuscript.md:35,79,136; statistics_a7.json V3_labboot","Non-independence, alias merging, 66% from training institution, one-submitter locked tests and lab-clustered bootstrap disclosed"
+R32-2,fixed,PARTIAL,open,"manuscript/rendered/manuscript.md:4,50,86; PREREGISTRATION.md:147 (W0)","Holm over F1-F8 added; rule-better-on-independent and hier>rule withdrawn. But W0 says F covers all Abstract/Conclusion claims, yet Abstract still states uncorrected claims outside F (gain 'confined to readings straddling the breakpoint' = A4/S2, not established; W1 'loss came mostly from ... lost one category')"
+R32-3,open,OPEN,open,"manuscript/rendered/manuscript.md:90,100",Confirmed open: -0.146 Holm p<0.001 and RQ4 'better than' still from task-level Wilcoxon
+R32-4,open,OPEN,open,"statistics_a7.json W2_nested (10 tasks, 2 genera)",Confirmed open: Nested tuning incomplete and not reported; E1/S3/E5 not re-run with own tuning
+R32-5,open,OPEN,open,manuscript/rendered/manuscript.md:86; a7/a5/statistics_a5.json D14,Confirmed open: D14 H3 now reported; relaxed H2 (90% CI +0.0002 to +0.0099) not reported; 3-cluster bootstrap; no power
+R32-6,fixed,VERIFIED,closed,manuscript/rendered/manuscript.md:86; results/a3/statistics_a3.json E1.dose_response,"E1-H1 reported as contradicted; rho -0.29/-0.30/-0.24, p 0.003-0.020 match JSON"
+R32-7,open,OPEN,open,"manuscript/rendered/manuscript.md:4,83",Confirmed open: Straddling still in 3.3 heading and Abstract
+R32-8,open,OPEN,open,tables/Table4_amendment_A3.md,Confirmed open: Table 4 species verdicts remain
+R32-9,fixed,PARTIAL,open,"manuscript/rendered/manuscript.md:50,79; PREREGISTRATION.md:42 (registered median)","Genus-equal mean with median for F contrasts; discard 0.170 vs task mean 0.187/0.189, median 0.165. But the switch from the registered median effect size is never disclosed as a deviation in the text, and many effects still lack medians (E1 +0.109/+0.063, S2 +0.143, RQ4, E6, independent external) despite A7 W4 'every effect gives mean and median'; text cites Table 3 task mean 0.187 while v7 JSON gives 0.189"
+R32-10,open,OPEN,open,manuscript/rendered/manuscript.md:95,Confirmed open: Family-level S1b means and 'about two dilutions' remain in 3.4 para 2
+R32-11,fixed,VERIFIED,closed,"manuscript/rendered/manuscript.md:1,4,18,53,141",Title/Abstract/Conclusion exploratory; internal novelty benchmark motivation and post hoc origin disclosed in 2.11
+R32-12,open,OPEN,open,manuscript/rendered/manuscript.md:81,Confirmed open: '74%' gone; order dependence and interval-EA composition not stated
+R32-13,open,OPEN,open,manuscript/rendered/manuscript.md:76,Confirmed open: Record-resampled 95% CI still printed
+R32-14,open,OPEN,open,manuscript/rendered/manuscript.md:35; V1_subsets,Confirmed open: Per-set counts given; per-task counts absent
+R32-15,open,OPEN,open,manuscript/rendered/manuscript.md:86,Confirmed open: 'Averaged over scenarios' still present for single-scenario values
+R32-16,open,OPEN,open,manuscript/rendered/manuscript.md:100,Confirmed open: NI still species-cluster interval of mean; no deviation entry
+R32-17,open,OPEN,open,"manuscript/rendered/manuscript.md:58,100",Confirmed open: RQ4 family unchanged; SHAP seed 0; no external tool
+R33-1,fixed,VERIFIED,closed,"manuscript/rendered/manuscript.md:4,81,126,141; statistics_a7.json W1","Mechanism restated as category imbalance; 24 tasks 50%, 8 tasks 26%, 21 tasks 25%, rho 0.42 vs 0.19 match W1"
+R33-2,limitation,ACCEPTED_LIMITATION,limitation,"manuscript/rendered/manuscript.md:35,100,136; statistics_a7.json V1_subsets","Split not rebuilt; aliases merged; 66% locked from training institution; 948/2,290 independent per set; disclosed in 2.5 and Limitations"
+R33-3,fixed,PARTIAL,open,"manuscript/rendered/manuscript.md:100,117,136; statistics_a7.json V1 locked_test|independent|aft_rule|t05|v7","3.5 withdraws claim ('not established'), but Limitations still says independent restriction 'reversed the learner-versus-rule comparison' (line 136), and 3.8 says 'not beyond what the uncertainty allows' although the genus-level CI on 948 independent locked isolates excludes zero (-0.046, -0.080 to -0.011, t p 0.02): internally inconsistent"
+R33-4,fixed,PARTIAL,open,"manuscript/rendered/manuscript.md:26,136; src/bpdrift/experiment.py:70-81","Fixed-clavulanate and non-1:19 SXT readings excluded from metrics (code verified), re-scored. Not addressed: platform/standard confounded with split (Phoenix/Vitek/EUCAST-tested shares train vs external) is neither analysed nor disclosed; only 'method was not modelled'. AFT models were not refitted without the excluded readings"
+R33-5,fixed,PARTIAL,open,"manuscript/rendered/manuscript.md:32,86; src/bpdrift/experiment.py:83-99; results/a4/task_indeterminate_share.csv; results/a4/statistics_a4.json S2","truth_ns fixed and 378/325/31 disclosed; V1 re-scoring and A5 re-run done. But A4/S2 (straddling +0.143, determinate split) and the 'median task 0.1% indeterminate' figure still come from pre-fix A4 outputs; A7 W4 promised S2 recomputation under V1, and no S2 result exists in results/a7"
+R33-6,limitation,ACCEPTED_LIMITATION,limitation,"manuscript/rendered/manuscript.md:26,136",Six DB versions differing by split and possible shift in determinant count disclosed in 2.2 and Limitations
+R33-7,fixed,VERIFIED,closed,manuscript/rendered/manuscript.md:128,Unfamiliar-panel claim removed from Discussion; contradiction no longer present
+R33-8,limitation,PARTIAL,open,manuscript/rendered/manuscript.md:136; statistics_a7.json V3_labboot.external_temporal.n_labs,"Disclosed: mostly collected earlier, mixes labs/countries/AMRFinderPlus versions. Not disclosed: Campylobacter and Salmonella external sets are one submitter each (n_labs=1), ~50% EUCAST-tested; limitation only partly stated"
+R33-9,open,OPEN,open,"manuscript/rendered/manuscript.md:26,136",Confirmed open: USA share stated; no geography/source table
+R33-10,fixed,VERIFIED,closed,"manuscript/rendered/manuscript.md:4,79; statistics_a7.json F.F1,F.F2",Headline discard now genus-equal (0.170/0.153) with task mean and median given; per-species Table S4 cited. Minor: text cites Table 3 task mean 0.187 vs v7 JSON 0.189
+R33-11,open,OPEN,open,statistics_a7.json V1 bmd_only,Confirmed open: Only BMD-only subset; no per-platform stratification
+R33-12,open,OPEN,open,manuscript/rendered/manuscript.md:41,Confirmed open: No ResFinder/PointFinder comparison
+R33-13,open,OPEN,open,matter.json back,Confirmed open: Placeholders remain
+R34-1,fixed,VERIFIED,closed,"manuscript/rendered/manuscript.md:4,64,93,97; scripts/a7_e9_sim.py:3-8,44-50","W3 truth drawn from Uniform{0..10}, sub-additive, empirical residuals, no clipping; oracle = complete-data additive fit; T2 null reported in Abstract. Residual: 3.4 para 2 still reports circular S1 'recovered shifts without bias' (labelled as favouring interval in para 3)"
+R34-2,limitation,ACCEPTED_LIMITATION,limitation,manuscript/rendered/manuscript.md:86; results/a7/a5/statistics_a5.json,Text states the explanation rests on synthetic re-censoring; A5-H1 untestable (1 eligible cell); D14 4 E. coli cells now consistent with JSON. Note Intro line 18 still says the experiment 'shows when' the likelihood matters
+R34-3,fixed,PARTIAL,open,"manuscript/rendered/manuscript.md:50,86,95,97","Genus t-interval, Holm and sign-flip floor stated in 2.10. But species-level sign-flip p at the floor are still cited as support: +0.143 'p 0.062' (5-species floor), real-data E9 'p 0.016', A6 'smaller absolute error ... species-level sign-flip p 0.031' (6-species floor) used to back a claim"
+R34-4,fixed,VERIFIED,closed,"manuscript/rendered/manuscript.md:81,126; results/a7/w1_discard_direction.csv; statistics_a7.json W1",Penalty attributed to category imbalance/near-single-class tasks (W1); 'comparator that matters' is classifier on all isolates
+R34-5,fixed,VERIFIED,closed,"manuscript/rendered/manuscript.md:100,102,132","'No learner was shown to differ'; rule test-informed; hier classifier +0.024 [-0.002,0.050] not treated as finding; operating-point dependence stated"
+R34-6,fixed,PARTIAL,open,"manuscript/rendered/manuscript.md:18,86; figures/Figure3_censoring_mechanism.png (last commit pre-A7)",'Partly true by construction' and realised 22%/58% stated in text. But Figure 3A still uses nominal fractions and uncertainty-free straddle triangles; Intro still says the experiment 'shows when the censored likelihood changes susceptibility calls'; S2 not recomputed under corrected truth
+R34-7,limitation,ACCEPTED_LIMITATION,limitation,"manuscript/rendered/manuscript.md:53,136","Post hoc motivation (failed RQs, simulated reviews, internal benchmark), prior test evaluation and unlogged pre-A4 analyses disclosed"
+R34-8,fixed,PARTIAL,open,manuscript/rendered/manuscript.md:95; matter.json captions Figure 3,"Text explains 31/155 >8 dilutions and 'at least several dilutions'. But the -2.78 (CI, species sign-flip p 0.016) real-data mean is still reported as a magnitude, and Figure 3C (unidentified estimates; title gives circular S1 mean) is unchanged"
+R35-1,open,OPEN,open,matter.json,Confirmed open: Placeholders; no human verification
+R35-2,open,OPEN,open,"manuscript/rendered/manuscript.md:99,112",Confirmed open: Some headings softened; 3.5/3.8 still declarative
+R35-3,fixed,VERIFIED,closed,manuscript/rendered/manuscript.md:86; results/a3/statistics_a3.json E1.dose_response,E1-H1 reported as contradicted with correct values
+R35-4,fixed,PARTIAL,open,"manuscript/rendered/manuscript.md:4,86,128; statistics_a7.json F.F5","By-construction caveat, A5-H1 untestable, S4 no longer 'confirmed' (+0.028/+0.001) all present. But Abstract still states the straddling confinement as a result without caveat, species-level p 0.062 still quoted, and the genus-level 'not established' statement has no S2 genus computation behind it (S2 not in statistics_a7.json)"
+R35-5,fixed,VERIFIED,closed,"manuscript/rendered/manuscript.md:1,126,138",Title neutral; Discussion names classifier on all isolates as the comparator that matters (+0.020)
+R35-6,fixed,PARTIAL,open,"manuscript/rendered/manuscript.md:50,90,105; tables/Table4_amendment_A3.md","Genera (Campylobacter merged), t-interval and Holm F1-F8 adopted. But 'supported' still applied inconsistently: Table 4 retains species-cluster 'supported' verdicts, 3.6 says AFT 'beat' CLSI 2020 classifier (+0.042, 4 species, species-cluster CI), 3.3 'fell short of' constant on external from species-cluster CI"
+R35-7,open,OPEN,open,figures/Figure3_censoring_mechanism.png,Confirmed open: Figure 3C unchanged; 0% right-censored discrepancies unexplained; D6 not done
+R35-8,limitation,ACCEPTED_LIMITATION,limitation,"manuscript/rendered/manuscript.md:102,115,132,136","VME 7.7% vs 3.6%, 5/53 vs 8/53 acceptance, lab spread 0.11/0.52, ECOFF caveat all disclosed"
+R35-9,open,OPEN,open,"manuscript/rendered/manuscript.md:4,90,141",Confirmed open: Abstract/Conclusion 'no MIC model reliably beat' vs collapsed +0.098 CI excludes 0
+R35-10,open,OPEN,open,results/a7/rescore_task_level.csv; results/a7/ecoli_cefotaxime_diag.json (untracked),Confirmed open: Not explained in manuscript
+R35-11,open,OPEN,open,data/splits/task_selection.csv,Confirmed open: Excluded cases not discussed
+R35-12,open,OPEN,open,manuscript/rendered/manuscript.md:76,Confirmed open: EUCAST semantics partly explained; audit not recomputed; drug names not normalised
+R35-13,open,OPEN,open,manuscript/rendered/manuscript.md:52-66,Confirmed open: Methods still amendment log
+R35-14,fixed,PARTIAL,open,"manuscript/rendered/manuscript.md:4,81","No longer mixes 0.187 with '26% of 0.209'. But Abstract still attributes the locked-test loss (0.170) to the W1 decomposition, which is computed on training CV (results/a3/e2), without saying so"
+R35-15,open,OPEN,open,manuscript/rendered/manuscript.md:26,Confirmed open: No platform stratification
+R35-16,open,OPEN,open,manuscript/rendered/manuscript.md:102,Confirmed open: Acceptance counts point estimates only
+R35-17,open,OPEN,open,figures/Figure3_censoring_mechanism.png,Confirmed open: Not regenerated (last commit pre-A7)
+R35-18,open,OPEN,open,"manuscript/rendered/manuscript.md:53,58,102",Confirmed open: D5/D6/D11 disclosed not run; note D11 label used for two different deviations (lines 53 and 102)
+R35-19,open,OPEN,open,manuscript/rendered/manuscript.md:35,Confirmed open: Per-set given; per-species missing
+R36-1,open,OPEN,open,matter.json,Confirmed open: Placeholders remain
+R36-2,fixed,VERIFIED,closed,"manuscript/rendered/manuscript.md:1,4,18,141",Exploratory framing; discard penalty not established after Holm (p 0.087) and attributed to category imbalance; Hammel 'not new'
+R36-3,fixed,PARTIAL,open,"manuscript/rendered/manuscript.md:105,90,81",Genus + Holm primary; hier>rule withdrawn. Remaining: E6 '+0.042 ... beat' on 11 tasks/4 species with species-cluster CI (smallest sign-flip p 0.125); AFT vs constant external 'fell short' from species-cluster CI; size share 26% from species-cluster CI
+R36-4,open,OPEN,open,statistics_a7.json W2_nested,Confirmed open: E1 not re-tuned; nested 10 tasks/2 genera not in Results
+R36-5,open,OPEN,open,statistics_a7.json V1 aft_rule tprev v7,Confirmed open: AFT-rule at tprev (-0.027) not reported; fixed-sigma ECE caveat absent
+R36-6,open,OPEN,open,manuscript/rendered/manuscript.md:47; src/bpdrift/experiment.py:144,Confirmed open: ME definition now matches code (S->I counted); minor errors still not reported; acceptance limits still use this ME
+R36-7,open,OPEN,open,manuscript/rendered/manuscript.md:35,Confirmed open: Per-set counts given; minority counts/weighting unchanged
+R36-8,fixed,VERIFIED,closed,"manuscript/rendered/manuscript.md:1,93,95,130,138",Title claim removed; lower-bound wording; W3 added; T2 null and 'size on real data unknown' stated; recommendation softened to 'more defensible' with caveat
+R36-9,open,OPEN,open,manuscript/rendered/manuscript.md,Confirmed open: Salmonella gentamicin/cefoxitin not discussed
+R36-10,open,OPEN,open,manuscript/rendered/manuscript.md:41,Confirmed open: No Tobit/offset/missing-indeterminate comparators
+R36-11,open,OPEN,open,manuscript/rendered/manuscript.md:26,Confirmed open: QC description unchanged
+R36-12,fixed,VERIFIED,closed,"manuscript/rendered/manuscript.md:26,136; statistics_a7.json desc",Six DB versions differing by split disclosed as potential feature shift (per-split shares not given)
+R36-13,open,OPEN,open,src/bpdrift/breakpoints.py,"Confirmed open: Lookup order unchanged, not quantified"
+R36-14,open,OPEN,open,data/splits/isolate_splits.csv,Confirmed open: Counts/platform variants not reconciled
+R36-15,open,OPEN,open,figures/Figure3_censoring_mechanism.png,Confirmed open: Figure unchanged
+R36-16,open,OPEN,open,manuscript/rendered/manuscript.md:52-66,Confirmed open: Still amendment log; no glossary
+R37-1,fixed,VERIFIED,closed,"manuscript/rendered/manuscript.md:1,4,18,141",Explicitly an exploratory re-analysis after failed registered hypotheses
+R37-2,limitation,ACCEPTED_LIMITATION,limitation,"manuscript/rendered/manuscript.md:38,53,100,132,134","Test-informed rule and hierarchical features, and prior test-set evaluation, disclosed repeatedly"
+R37-3,open,OPEN,open,matter.json back,Confirmed open: Placeholders remain
+R37-4,fixed,VERIFIED,closed,manuscript/rendered/manuscript.md:86,"+0.143 qualified (species p 0.062, by construction, not established, A5-H1 untestable, A5-H3 rho 0.27 n.s.); not in Abstract"
+R37-5,open,OPEN,open,tables/TableS2_per_task_bacc_locked_test.md,Confirmed open: No per-task class-count table
+R37-6,limitation,PARTIAL,open,"manuscript/rendered/manuscript.md:14,128; references.md:59; AUTHOR_VERIFICATION_CHECKLIST.md","Labelled 'non-peer-reviewed deposit' and no longer frames Discussion, but the manuscript does not disclose that its content/independence from the authors could not be verified; not stated as a limitation"
+R37-7,open,OPEN,open,manuscript/rendered/manuscript.md:86; a7/a5/statistics_a5.json D14,Confirmed open: Author note stale: text now reports D14 rho 0.34 (0.05-0.75) and 4 E. coli cells; relaxed H2 still omitted; status kept open per protocol
+R37-8,open,OPEN,open,"manuscript/rendered/manuscript.md:23,26",Confirmed open: Catalogue version in text; tool versions and DB range absent
+R37-9,fixed,PARTIAL,open,"manuscript/rendered/manuscript.md:4,35,136; tables/Table2_methods.md:18-26; tables/Table1_data.md:1","Text softened ('external set', Discussion explains mixture). But tables still label the set 'external_temporal', so framing is not consistent across the submission"
+R37-10,open,OPEN,open,manuscript/rendered/manuscript.md:52-66,Confirmed open: No timeline/glossary

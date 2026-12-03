@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,chosen,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,0,interval,84,0,0.8352283146891619,0.10089856726285029,0.8786936236391913,0.6190476190476191,21,643
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,0,collapse,84,2,0.5,0.1807014638967393,0.5800933125972006,0.9523809523809523,21,643
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,0,exact_only,21,0,0.36333211076471666,0.34331419204579505,0.432348367029549,0.9047619047619048,21,643
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,1,interval,667,1,0.625,0.049249529041062036,0.7666666666666667,0.06666666666666667,15,60
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,1,collapse,667,0,0.5,0.09238560158656373,0.9,0.6,15,60
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,1,exact_only,27,0,0.5,0.3089619403901321,0.18333333333333332,0.7333333333333333,15,60
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,2,interval,714,0,0.5,0.46528996997119676,0.3076923076923077,0.25,4,13
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,2,collapse,714,0,0.5,0.3682884405284557,0.38461538461538464,0.5,4,13
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,2,exact_only,38,0,0.5,0.2518080750122276,0.38461538461538464,1.0,4,13
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,3,interval,721,0,,,0.5,0.0,2,6
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,3,collapse,721,0,,,0.5,0.5,2,6
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,3,exact_only,40,0,,,0.5,0.5,2,6
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,4,interval,722,0,,,1.0,,0,5
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,4,collapse,722,0,,,1.0,,0,5
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,gentamicin,4,exact_only,42,2,,,0.8,,0,5

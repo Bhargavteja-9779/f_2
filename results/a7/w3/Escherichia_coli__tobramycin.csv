@@ -1,0 +1,21 @@
+task,species,drug,family,rep,beta_generating,n_carriers,share_carriers_right_censored,share_carriers_exact,est_oracle,est_interval,est_collapse,est_exact_only
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,0,2.0,162,0.9753086419753086,0.018518518518518517,2.05374477489469,1.9781436768838994,0.5800109050484423,0.5744552121990004
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,1,7.0,162,1.0,0.0,6.990167908628835,5.378867190383311,1.81485475197742,0.0
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,2,4.0,162,1.0,0.0,4.034769040960697,4.668894605157034,0.5847183370549167,0.0
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,3,2.0,162,0.9876543209876543,0.006172839506172839,1.97395105198956,1.7606795975489244,0.4692154304236419,0.2729734338950485
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,4,10.0,162,1.0,0.0,0.002709035813024656,4.8150205648739846,0.716324338082785,0.0
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,5,2.0,162,0.9814814814814815,0.012345679012345678,1.9953875102449465,1.758337330917603,0.5448197082458568,0.20253213381407176
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,6,6.0,162,1.0,0.0,5.987637289194449,5.061892058361948,1.0121338546642347,0.0
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,7,4.0,162,0.9938271604938271,0.0,4.076186849162144,3.5274747056598996,1.346276752253073,0.0
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,8,3.0,162,0.9753086419753086,0.012345679012345678,3.0034589996592413,2.551721149122394,1.5034406759278258,0.8812138225174537
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,9,1.0,162,0.8765432098765432,0.1111111111111111,1.071682634092348,1.3199120474211867,0.760495211748969,0.1535172624855161
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,10,9.0,162,1.0,0.0,8.819760042866747,6.6450829152961655,0.564164206992695,0.0
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,11,7.0,162,1.0,0.0,6.906515698869277,6.24092780662633,0.34640265347809895,0.0
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,12,5.0,162,1.0,0.0,5.064681719278432,3.3211904055810324,0.9019492068077081,0.0
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,13,9.0,162,1.0,0.0,0.05371318556891686,4.173965223758949,0.10037390700116654,0.0
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,14,9.0,162,1.0,0.0,9.021243939604782,9.473975437132799,0.932442161138915,0.0
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,15,5.0,162,1.0,0.0,5.0358245227945,5.718451598933079,1.3369158198234363,0.0
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,16,7.0,162,1.0,0.0,7.1652909630485775,2.9852640037251668,0.4687536096689149,0.0
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,17,6.0,162,1.0,0.0,5.9725409165177,5.2537951443739095,0.4735170859176496,0.0
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,18,7.0,162,1.0,0.0,7.006248876103447,6.408866083029323,0.7056211145199276,0.0
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,aac(6')-Ib-cr,19,9.0,162,1.0,0.0,8.989755065442928,5.825121181509147,0.7033889061506932,0.0

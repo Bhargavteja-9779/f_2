@@ -1,11 +1,11 @@
 task,species,drug,edition,standard,S,R,n_train,indeterminate_share,ns_share
-Escherichia_coli__gentamicin,Escherichia coli,gentamicin,CLSI 2020,CLSI,4.0,16.0,7094,0.00042289258528333803,0.15244676350303202
-Escherichia_coli__gentamicin,Escherichia coli,gentamicin,CLSI 2021,CLSI,4.0,16.0,7094,0.00042289258528333803,0.15244676350303202
-Escherichia_coli__gentamicin,Escherichia coli,gentamicin,CLSI 2022,CLSI,4.0,16.0,7094,0.00042289258528333803,0.15244676350303202
-Escherichia_coli__gentamicin,Escherichia coli,gentamicin,CLSI 2023,CLSI,2.0,8.0,7094,0.000140964195094446,0.1576201889186522
-Escherichia_coli__gentamicin,Escherichia coli,gentamicin,CLSI 2024,CLSI,2.0,8.0,7094,0.000140964195094446,0.1576201889186522
-Escherichia_coli__gentamicin,Escherichia coli,gentamicin,CLSI 2025,CLSI,2.0,8.0,7094,0.000140964195094446,0.1576201889186522
-Escherichia_coli__gentamicin,Escherichia coli,gentamicin,CLSI 2026,CLSI,2.0,8.0,7094,0.000140964195094446,0.1576201889186522
+Escherichia_coli__gentamicin,Escherichia coli,gentamicin,CLSI 2020,CLSI,4.0,16.0,7094,0.0008457851705666761,0.1520880361173815
+Escherichia_coli__gentamicin,Escherichia coli,gentamicin,CLSI 2021,CLSI,4.0,16.0,7094,0.0008457851705666761,0.1520880361173815
+Escherichia_coli__gentamicin,Escherichia coli,gentamicin,CLSI 2022,CLSI,4.0,16.0,7094,0.0008457851705666761,0.1520880361173815
+Escherichia_coli__gentamicin,Escherichia coli,gentamicin,CLSI 2023,CLSI,2.0,8.0,7094,0.00042289258528333803,0.15738259765900436
+Escherichia_coli__gentamicin,Escherichia coli,gentamicin,CLSI 2024,CLSI,2.0,8.0,7094,0.00042289258528333803,0.15738259765900436
+Escherichia_coli__gentamicin,Escherichia coli,gentamicin,CLSI 2025,CLSI,2.0,8.0,7094,0.00042289258528333803,0.15738259765900436
+Escherichia_coli__gentamicin,Escherichia coli,gentamicin,CLSI 2026,CLSI,2.0,8.0,7094,0.00042289258528333803,0.15738259765900436
 Escherichia_coli__gentamicin,Escherichia coli,gentamicin,EUCAST 2013,EUCAST,2.0,4.0,7094,0.00042289258528333803,0.15244676350303202
 Escherichia_coli__gentamicin,Escherichia coli,gentamicin,EUCAST 2014,EUCAST,2.0,4.0,7094,0.00042289258528333803,0.15244676350303202
 Escherichia_coli__gentamicin,Escherichia coli,gentamicin,EUCAST 2015,EUCAST,2.0,4.0,7094,0.00042289258528333803,0.15244676350303202
@@ -13,13 +13,13 @@ Escherichia_coli__gentamicin,Escherichia coli,gentamicin,EUCAST 2016,EUCAST,2.0,
 Escherichia_coli__gentamicin,Escherichia coli,gentamicin,EUCAST 2017,EUCAST,2.0,4.0,7094,0.00042289258528333803,0.15244676350303202
 Escherichia_coli__gentamicin,Escherichia coli,gentamicin,EUCAST 2018,EUCAST,2.0,4.0,7094,0.00042289258528333803,0.15244676350303202
 Escherichia_coli__gentamicin,Escherichia coli,gentamicin,EUCAST 2019,EUCAST,2.0,4.0,7094,0.00042289258528333803,0.15244676350303202
-Escherichia_coli__ampicillin,Escherichia coli,ampicillin,CLSI 2020,CLSI,8.0,32.0,7081,0.004801581697500353,0.4462892010784731
-Escherichia_coli__ampicillin,Escherichia coli,ampicillin,CLSI 2021,CLSI,8.0,32.0,7081,0.004801581697500353,0.4462892010784731
-Escherichia_coli__ampicillin,Escherichia coli,ampicillin,CLSI 2022,CLSI,8.0,32.0,7081,0.004801581697500353,0.4462892010784731
-Escherichia_coli__ampicillin,Escherichia coli,ampicillin,CLSI 2023,CLSI,8.0,32.0,7081,0.004801581697500353,0.4462892010784731
-Escherichia_coli__ampicillin,Escherichia coli,ampicillin,CLSI 2024,CLSI,8.0,32.0,7081,0.004801581697500353,0.4462892010784731
-Escherichia_coli__ampicillin,Escherichia coli,ampicillin,CLSI 2025,CLSI,8.0,32.0,7081,0.004801581697500353,0.4462892010784731
-Escherichia_coli__ampicillin,Escherichia coli,ampicillin,CLSI 2026,CLSI,8.0,32.0,7081,0.004801581697500353,0.4462892010784731
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,CLSI 2020,CLSI,8.0,32.0,7081,0.0314927270159582,0.4310294546515019
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,CLSI 2021,CLSI,8.0,32.0,7081,0.0314927270159582,0.4310294546515019
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,CLSI 2022,CLSI,8.0,32.0,7081,0.0314927270159582,0.4310294546515019
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,CLSI 2023,CLSI,8.0,32.0,7081,0.0314927270159582,0.4310294546515019
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,CLSI 2024,CLSI,8.0,32.0,7081,0.0314927270159582,0.4310294546515019
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,CLSI 2025,CLSI,8.0,32.0,7081,0.0314927270159582,0.4310294546515019
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,CLSI 2026,CLSI,8.0,32.0,7081,0.0314927270159582,0.4310294546515019
 Escherichia_coli__ampicillin,Escherichia coli,ampicillin,EUCAST 2013,EUCAST,8.0,8.0,7081,0.004801581697500353,0.4462892010784731
 Escherichia_coli__ampicillin,Escherichia coli,ampicillin,EUCAST 2014,EUCAST,8.0,8.0,7081,0.004801581697500353,0.4462892010784731
 Escherichia_coli__ampicillin,Escherichia coli,ampicillin,EUCAST 2015,EUCAST,8.0,8.0,7081,0.004801581697500353,0.4462892010784731
@@ -62,13 +62,13 @@ Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-su
 Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,EUCAST 2024,EUCAST,2.0,4.0,6552,0.07158119658119658,0.09205983889528194
 Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,EUCAST 2025,EUCAST,2.0,4.0,6552,0.07158119658119658,0.09205983889528194
 Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,EUCAST 2026,EUCAST,0.5,0.5,6552,0.028235653235653236,0.17088110570127218
-Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,CLSI 2020,CLSI,8.0,32.0,6582,0.005165603160133698,0.18845448992058644
-Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,CLSI 2021,CLSI,8.0,32.0,6582,0.005165603160133698,0.18845448992058644
-Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,CLSI 2022,CLSI,8.0,32.0,6582,0.005165603160133698,0.18845448992058644
-Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,CLSI 2023,CLSI,8.0,32.0,6582,0.005165603160133698,0.18845448992058644
-Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,CLSI 2024,CLSI,8.0,32.0,6582,0.005165603160133698,0.18845448992058644
-Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,CLSI 2025,CLSI,8.0,32.0,6582,0.005165603160133698,0.18845448992058644
-Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,CLSI 2026,CLSI,8.0,32.0,6582,0.005165603160133698,0.18845448992058644
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,CLSI 2020,CLSI,8.0,32.0,6582,0.022941355211182013,0.1736899393562432
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,CLSI 2021,CLSI,8.0,32.0,6582,0.022941355211182013,0.1736899393562432
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,CLSI 2022,CLSI,8.0,32.0,6582,0.022941355211182013,0.1736899393562432
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,CLSI 2023,CLSI,8.0,32.0,6582,0.022941355211182013,0.1736899393562432
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,CLSI 2024,CLSI,8.0,32.0,6582,0.022941355211182013,0.1736899393562432
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,CLSI 2025,CLSI,8.0,32.0,6582,0.022941355211182013,0.1736899393562432
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,CLSI 2026,CLSI,8.0,32.0,6582,0.022941355211182013,0.1736899393562432
 Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,EUCAST 2013,EUCAST,8.0,8.0,6582,0.005165603160133698,0.18845448992058644
 Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,EUCAST 2014,EUCAST,8.0,8.0,6582,0.005165603160133698,0.18845448992058644
 Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,EUCAST 2015,EUCAST,8.0,8.0,6582,0.005165603160133698,0.18845448992058644
@@ -120,13 +120,13 @@ Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,EUCAST 2023,EUCAST,1.
 Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,EUCAST 2024,EUCAST,1.0,2.0,6037,0.0,0.20109325824084812
 Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,EUCAST 2025,EUCAST,1.0,2.0,6037,0.0,0.20109325824084812
 Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,EUCAST 2026,EUCAST,1.0,2.0,6037,0.0,0.20109325824084812
-Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,CLSI 2020,CLSI,8.0,32.0,5940,0.00016835016835016836,0.2822023909749116
-Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,CLSI 2021,CLSI,8.0,32.0,5940,0.00016835016835016836,0.2822023909749116
-Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,CLSI 2022,CLSI,8.0,32.0,5940,0.00016835016835016836,0.2822023909749116
-Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,CLSI 2023,CLSI,8.0,32.0,5940,0.00016835016835016836,0.2822023909749116
-Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,CLSI 2024,CLSI,8.0,32.0,5940,0.00016835016835016836,0.2822023909749116
-Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,CLSI 2025,CLSI,8.0,32.0,5940,0.00016835016835016836,0.2822023909749116
-Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,CLSI 2026,CLSI,8.0,32.0,5940,0.00016835016835016836,0.2822023909749116
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,CLSI 2020,CLSI,8.0,32.0,5940,0.000505050505050505,0.28196058615462355
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,CLSI 2021,CLSI,8.0,32.0,5940,0.000505050505050505,0.28196058615462355
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,CLSI 2022,CLSI,8.0,32.0,5940,0.000505050505050505,0.28196058615462355
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,CLSI 2023,CLSI,8.0,32.0,5940,0.000505050505050505,0.28196058615462355
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,CLSI 2024,CLSI,8.0,32.0,5940,0.000505050505050505,0.28196058615462355
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,CLSI 2025,CLSI,8.0,32.0,5940,0.000505050505050505,0.28196058615462355
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,CLSI 2026,CLSI,8.0,32.0,5940,0.000505050505050505,0.28196058615462355
 Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,EUCAST 2013,EUCAST,8.0,8.0,5940,0.00016835016835016836,0.2822023909749116
 Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,EUCAST 2014,EUCAST,8.0,8.0,5940,0.00016835016835016836,0.2822023909749116
 Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,EUCAST 2015,EUCAST,8.0,8.0,5940,0.00016835016835016836,0.2822023909749116
@@ -162,13 +162,13 @@ Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,CLSI 2023,CLS
 Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,CLSI 2024,CLSI,4.0,16.0,5927,0.012147798211574152,0.5154568744662682
 Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,CLSI 2025,CLSI,4.0,16.0,5927,0.012147798211574152,0.5154568744662682
 Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,CLSI 2026,CLSI,4.0,16.0,5927,0.012147798211574152,0.5154568744662682
-Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,CLSI 2020,CLSI,8.0,32.0,5849,0.00017096939647803043,0.19733242134062928
-Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,CLSI 2021,CLSI,8.0,32.0,5849,0.00017096939647803043,0.19733242134062928
-Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,CLSI 2022,CLSI,8.0,32.0,5849,0.00017096939647803043,0.19733242134062928
-Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,CLSI 2023,CLSI,8.0,32.0,5849,0.00017096939647803043,0.19733242134062928
-Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,CLSI 2024,CLSI,8.0,32.0,5849,0.00017096939647803043,0.19733242134062928
-Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,CLSI 2025,CLSI,8.0,32.0,5849,0.00017096939647803043,0.19733242134062928
-Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,CLSI 2026,CLSI,8.0,32.0,5849,0.00017096939647803043,0.19733242134062928
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,CLSI 2020,CLSI,8.0,32.0,5849,0.00034193879295606086,0.19719514280827774
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,CLSI 2021,CLSI,8.0,32.0,5849,0.00034193879295606086,0.19719514280827774
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,CLSI 2022,CLSI,8.0,32.0,5849,0.00034193879295606086,0.19719514280827774
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,CLSI 2023,CLSI,8.0,32.0,5849,0.00034193879295606086,0.19719514280827774
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,CLSI 2024,CLSI,8.0,32.0,5849,0.00034193879295606086,0.19719514280827774
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,CLSI 2025,CLSI,8.0,32.0,5849,0.00034193879295606086,0.19719514280827774
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,CLSI 2026,CLSI,8.0,32.0,5849,0.00034193879295606086,0.19719514280827774
 Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,EUCAST 2013,EUCAST,8.0,8.0,5849,0.00017096939647803043,0.19733242134062928
 Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,EUCAST 2014,EUCAST,8.0,8.0,5849,0.00017096939647803043,0.19733242134062928
 Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,EUCAST 2015,EUCAST,8.0,8.0,5849,0.00017096939647803043,0.19733242134062928
@@ -317,13 +317,13 @@ Escherichia_coli__cefepime,Escherichia coli,cefepime,EUCAST 2023,EUCAST,1.0,4.0,
 Escherichia_coli__cefepime,Escherichia coli,cefepime,EUCAST 2024,EUCAST,1.0,4.0,3083,0.0,0.16088225754135582
 Escherichia_coli__cefepime,Escherichia coli,cefepime,EUCAST 2025,EUCAST,1.0,4.0,3083,0.0,0.16088225754135582
 Escherichia_coli__cefepime,Escherichia coli,cefepime,EUCAST 2026,EUCAST,1.0,4.0,3083,0.0,0.16088225754135582
-Escherichia_coli__tobramycin,Escherichia coli,tobramycin,CLSI 2020,CLSI,4.0,16.0,2697,0.0011123470522803114,0.1228656273199703
-Escherichia_coli__tobramycin,Escherichia coli,tobramycin,CLSI 2021,CLSI,4.0,16.0,2697,0.0011123470522803114,0.1228656273199703
-Escherichia_coli__tobramycin,Escherichia coli,tobramycin,CLSI 2022,CLSI,4.0,16.0,2697,0.0011123470522803114,0.1228656273199703
-Escherichia_coli__tobramycin,Escherichia coli,tobramycin,CLSI 2023,CLSI,2.0,8.0,2697,0.0018539117538005192,0.12852897473997027
-Escherichia_coli__tobramycin,Escherichia coli,tobramycin,CLSI 2024,CLSI,2.0,8.0,2697,0.0018539117538005192,0.12852897473997027
-Escherichia_coli__tobramycin,Escherichia coli,tobramycin,CLSI 2025,CLSI,2.0,8.0,2697,0.0018539117538005192,0.12852897473997027
-Escherichia_coli__tobramycin,Escherichia coli,tobramycin,CLSI 2026,CLSI,2.0,8.0,2697,0.0018539117538005192,0.12852897473997027
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,CLSI 2020,CLSI,4.0,16.0,2697,0.0014831294030404152,0.12253991830672113
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,CLSI 2021,CLSI,4.0,16.0,2697,0.0014831294030404152,0.12253991830672113
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,CLSI 2022,CLSI,4.0,16.0,2697,0.0014831294030404152,0.12253991830672113
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,CLSI 2023,CLSI,2.0,8.0,2697,0.002224694104560623,0.1282051282051282
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,CLSI 2024,CLSI,2.0,8.0,2697,0.002224694104560623,0.1282051282051282
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,CLSI 2025,CLSI,2.0,8.0,2697,0.002224694104560623,0.1282051282051282
+Escherichia_coli__tobramycin,Escherichia coli,tobramycin,CLSI 2026,CLSI,2.0,8.0,2697,0.002224694104560623,0.1282051282051282
 Escherichia_coli__tobramycin,Escherichia coli,tobramycin,EUCAST 2013,EUCAST,2.0,4.0,2697,0.0011123470522803114,0.1228656273199703
 Escherichia_coli__tobramycin,Escherichia coli,tobramycin,EUCAST 2014,EUCAST,2.0,4.0,2697,0.0011123470522803114,0.1228656273199703
 Escherichia_coli__tobramycin,Escherichia coli,tobramycin,EUCAST 2015,EUCAST,2.0,4.0,2697,0.0011123470522803114,0.1228656273199703
@@ -331,13 +331,13 @@ Escherichia_coli__tobramycin,Escherichia coli,tobramycin,EUCAST 2016,EUCAST,2.0,
 Escherichia_coli__tobramycin,Escherichia coli,tobramycin,EUCAST 2017,EUCAST,2.0,4.0,2697,0.0011123470522803114,0.1228656273199703
 Escherichia_coli__tobramycin,Escherichia coli,tobramycin,EUCAST 2018,EUCAST,2.0,4.0,2697,0.0011123470522803114,0.1228656273199703
 Escherichia_coli__tobramycin,Escherichia coli,tobramycin,EUCAST 2019,EUCAST,2.0,4.0,2697,0.0011123470522803114,0.1228656273199703
-Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,CLSI 2020,CLSI,0.5,2.0,2653,0.6660384470410856,0.8939051918735892
-Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,CLSI 2021,CLSI,0.5,2.0,2653,0.6660384470410856,0.8939051918735892
-Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,CLSI 2022,CLSI,0.5,2.0,2653,0.6660384470410856,0.8939051918735892
-Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,CLSI 2023,CLSI,0.5,2.0,2653,0.6660384470410856,0.8939051918735892
-Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,CLSI 2024,CLSI,0.5,2.0,2653,0.6660384470410856,0.8939051918735892
-Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,CLSI 2025,CLSI,0.5,2.0,2653,0.6660384470410856,0.8939051918735892
-Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,CLSI 2026,CLSI,0.5,2.0,2653,0.6660384470410856,0.8939051918735892
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,CLSI 2020,CLSI,0.5,2.0,2653,0.6664153788164342,0.8937853107344633
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,CLSI 2021,CLSI,0.5,2.0,2653,0.6664153788164342,0.8937853107344633
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,CLSI 2022,CLSI,0.5,2.0,2653,0.6664153788164342,0.8937853107344633
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,CLSI 2023,CLSI,0.5,2.0,2653,0.6664153788164342,0.8937853107344633
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,CLSI 2024,CLSI,0.5,2.0,2653,0.6664153788164342,0.8937853107344633
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,CLSI 2025,CLSI,0.5,2.0,2653,0.6664153788164342,0.8937853107344633
+Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,CLSI 2026,CLSI,0.5,2.0,2653,0.6664153788164342,0.8937853107344633
 Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,EUCAST 2013,EUCAST,1.0,2.0,2653,0.0018846588767433095,0.2639728096676737
 Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,EUCAST 2014,EUCAST,1.0,2.0,2653,0.0018846588767433095,0.2639728096676737
 Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,EUCAST 2015,EUCAST,1.0,2.0,2653,0.0018846588767433095,0.2639728096676737
@@ -352,13 +352,13 @@ Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,EUCAST 2023,EUCAST,
 Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,EUCAST 2024,EUCAST,0.5,1.0,2653,0.0018846588767433095,0.2681268882175227
 Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,EUCAST 2025,EUCAST,0.5,1.0,2653,0.0018846588767433095,0.2681268882175227
 Escherichia_coli__levofloxacin,Escherichia coli,levofloxacin,EUCAST 2026,EUCAST,0.5,1.0,2653,0.0018846588767433095,0.2681268882175227
-Escherichia_coli__aztreonam,Escherichia coli,aztreonam,CLSI 2020,CLSI,4.0,16.0,2278,0.0,0.10842844600526778
-Escherichia_coli__aztreonam,Escherichia coli,aztreonam,CLSI 2021,CLSI,4.0,16.0,2278,0.0,0.10842844600526778
-Escherichia_coli__aztreonam,Escherichia coli,aztreonam,CLSI 2022,CLSI,4.0,16.0,2278,0.0,0.10842844600526778
-Escherichia_coli__aztreonam,Escherichia coli,aztreonam,CLSI 2023,CLSI,4.0,16.0,2278,0.0,0.10842844600526778
-Escherichia_coli__aztreonam,Escherichia coli,aztreonam,CLSI 2024,CLSI,4.0,16.0,2278,0.0,0.10842844600526778
-Escherichia_coli__aztreonam,Escherichia coli,aztreonam,CLSI 2025,CLSI,4.0,16.0,2278,0.0,0.10842844600526778
-Escherichia_coli__aztreonam,Escherichia coli,aztreonam,CLSI 2026,CLSI,4.0,16.0,2278,0.0,0.10842844600526778
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,CLSI 2020,CLSI,4.0,16.0,2278,0.0004389815627743635,0.1080368906455863
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,CLSI 2021,CLSI,4.0,16.0,2278,0.0004389815627743635,0.1080368906455863
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,CLSI 2022,CLSI,4.0,16.0,2278,0.0004389815627743635,0.1080368906455863
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,CLSI 2023,CLSI,4.0,16.0,2278,0.0004389815627743635,0.1080368906455863
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,CLSI 2024,CLSI,4.0,16.0,2278,0.0004389815627743635,0.1080368906455863
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,CLSI 2025,CLSI,4.0,16.0,2278,0.0004389815627743635,0.1080368906455863
+Escherichia_coli__aztreonam,Escherichia coli,aztreonam,CLSI 2026,CLSI,4.0,16.0,2278,0.0004389815627743635,0.1080368906455863
 Escherichia_coli__aztreonam,Escherichia coli,aztreonam,EUCAST 2013,EUCAST,1.0,4.0,2278,0.0,0.10842844600526778
 Escherichia_coli__aztreonam,Escherichia coli,aztreonam,EUCAST 2014,EUCAST,1.0,4.0,2278,0.0,0.10842844600526778
 Escherichia_coli__aztreonam,Escherichia coli,aztreonam,EUCAST 2015,EUCAST,1.0,4.0,2278,0.0,0.10842844600526778
@@ -562,11 +562,11 @@ Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,EUCAST 2025,EUC
 Campylobacter_coli__tetracycline,Campylobacter coli,tetracycline,EUCAST 2026,EUCAST,2.0,2.0,1020,0.0,0.49607843137254903
 Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,CLSI 2020,CLSI,16.0,128.0,1009,0.0009910802775024777,0.5367063492063492
 Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,CLSI 2021,CLSI,16.0,128.0,1009,0.0009910802775024777,0.5367063492063492
-Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,CLSI 2022,CLSI,8.0,32.0,1009,0.0,0.6362735381565907
-Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,CLSI 2023,CLSI,8.0,32.0,1009,0.0,0.6362735381565907
-Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,CLSI 2024,CLSI,8.0,32.0,1009,0.0,0.6362735381565907
-Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,CLSI 2025,CLSI,8.0,32.0,1009,0.0,0.6362735381565907
-Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,CLSI 2026,CLSI,8.0,32.0,1009,0.0,0.6362735381565907
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,CLSI 2022,CLSI,8.0,32.0,1009,0.0009910802775024777,0.6359126984126984
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,CLSI 2023,CLSI,8.0,32.0,1009,0.0009910802775024777,0.6359126984126984
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,CLSI 2024,CLSI,8.0,32.0,1009,0.0009910802775024777,0.6359126984126984
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,CLSI 2025,CLSI,8.0,32.0,1009,0.0009910802775024777,0.6359126984126984
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,CLSI 2026,CLSI,8.0,32.0,1009,0.0009910802775024777,0.6359126984126984
 Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,EUCAST 2013,EUCAST,8.0,16.0,1009,0.0009910802775024777,0.5367063492063492
 Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,EUCAST 2014,EUCAST,8.0,16.0,1009,0.0009910802775024777,0.5367063492063492
 Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,piperacillin-tazobactam,EUCAST 2015,EUCAST,8.0,16.0,1009,0.0009910802775024777,0.5367063492063492
@@ -668,8 +668,8 @@ Escherichia_coli__doxycycline,Escherichia coli,doxycycline,CLSI 2023,CLSI,4.0,16
 Escherichia_coli__doxycycline,Escherichia coli,doxycycline,CLSI 2024,CLSI,4.0,16.0,747,0.0,0.18607764390896922
 Escherichia_coli__doxycycline,Escherichia coli,doxycycline,CLSI 2025,CLSI,4.0,16.0,747,0.0,0.18607764390896922
 Escherichia_coli__doxycycline,Escherichia coli,doxycycline,CLSI 2026,CLSI,4.0,16.0,747,0.0,0.18607764390896922
-Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,CLSI 2012,CLSI,4.0,16.0,735,0.0,0.2816326530612245
-Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,CLSI 2013,CLSI,4.0,16.0,735,0.0,0.2816326530612245
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,CLSI 2012,CLSI,4.0,16.0,735,0.04625850340136054,0.24679029957203993
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,CLSI 2013,CLSI,4.0,16.0,735,0.04625850340136054,0.24679029957203993
 Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,CLSI 2014,CLSI,2.0,8.0,735,0.0,0.3224489795918367
 Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,CLSI 2015,CLSI,2.0,8.0,735,0.0,0.3224489795918367
 Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,CLSI 2016,CLSI,2.0,8.0,735,0.0,0.3224489795918367
@@ -811,13 +811,13 @@ Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trime
 Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,EUCAST 2024,EUCAST,2.0,4.0,595,0.025210084033613446,0.7189655172413794
 Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,EUCAST 2025,EUCAST,2.0,4.0,595,0.025210084033613446,0.7189655172413794
 Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,trimethoprim-sulfamethoxazole,EUCAST 2026,EUCAST,0.5,0.5,595,0.15294117647058825,0.9107142857142857
-Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,CLSI 2020,CLSI,0.5,2.0,540,0.003703703703703704,0.6078066914498141
-Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,CLSI 2021,CLSI,0.5,2.0,540,0.003703703703703704,0.6078066914498141
-Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,CLSI 2022,CLSI,0.5,2.0,540,0.003703703703703704,0.6078066914498141
-Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,CLSI 2023,CLSI,0.5,2.0,540,0.003703703703703704,0.6078066914498141
-Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,CLSI 2024,CLSI,0.5,2.0,540,0.003703703703703704,0.6078066914498141
-Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,CLSI 2025,CLSI,0.5,2.0,540,0.003703703703703704,0.6078066914498141
-Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,CLSI 2026,CLSI,0.5,2.0,540,0.003703703703703704,0.6078066914498141
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,CLSI 2020,CLSI,0.5,2.0,540,0.020370370370370372,0.6011342155009451
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,CLSI 2021,CLSI,0.5,2.0,540,0.020370370370370372,0.6011342155009451
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,CLSI 2022,CLSI,0.5,2.0,540,0.020370370370370372,0.6011342155009451
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,CLSI 2023,CLSI,0.5,2.0,540,0.020370370370370372,0.6011342155009451
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,CLSI 2024,CLSI,0.5,2.0,540,0.020370370370370372,0.6011342155009451
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,CLSI 2025,CLSI,0.5,2.0,540,0.020370370370370372,0.6011342155009451
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,CLSI 2026,CLSI,0.5,2.0,540,0.020370370370370372,0.6011342155009451
 Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,EUCAST 2013,EUCAST,0.5,1.0,540,0.018518518518518517,0.5886792452830188
 Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,EUCAST 2014,EUCAST,0.5,1.0,540,0.018518518518518517,0.5886792452830188
 Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,ertapenem,EUCAST 2015,EUCAST,0.5,1.0,540,0.018518518518518517,0.5886792452830188
@@ -846,13 +846,13 @@ Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,EUCAST 2016,E
 Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,EUCAST 2017,EUCAST,2.0,4.0,612,0.0,0.7107843137254902
 Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,EUCAST 2018,EUCAST,2.0,4.0,612,0.0,0.7107843137254902
 Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,tobramycin,EUCAST 2019,EUCAST,2.0,4.0,612,0.0,0.7107843137254902
-Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,CLSI 2020,CLSI,8.0,32.0,605,0.0,0.6
-Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,CLSI 2021,CLSI,8.0,32.0,605,0.0,0.6
-Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,CLSI 2022,CLSI,8.0,32.0,605,0.0,0.6
-Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,CLSI 2023,CLSI,8.0,32.0,605,0.0,0.6
-Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,CLSI 2024,CLSI,8.0,32.0,605,0.0,0.6
-Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,CLSI 2025,CLSI,8.0,32.0,605,0.0,0.6
-Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,CLSI 2026,CLSI,8.0,32.0,605,0.0,0.6
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,CLSI 2020,CLSI,8.0,32.0,605,0.001652892561983471,0.5993377483443708
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,CLSI 2021,CLSI,8.0,32.0,605,0.001652892561983471,0.5993377483443708
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,CLSI 2022,CLSI,8.0,32.0,605,0.001652892561983471,0.5993377483443708
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,CLSI 2023,CLSI,8.0,32.0,605,0.001652892561983471,0.5993377483443708
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,CLSI 2024,CLSI,8.0,32.0,605,0.001652892561983471,0.5993377483443708
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,CLSI 2025,CLSI,8.0,32.0,605,0.001652892561983471,0.5993377483443708
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,CLSI 2026,CLSI,8.0,32.0,605,0.001652892561983471,0.5993377483443708
 Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,EUCAST 2013,EUCAST,8.0,8.0,605,0.0,0.6
 Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,EUCAST 2014,EUCAST,8.0,8.0,605,0.0,0.6
 Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,amoxicillin-clavulanic acid,EUCAST 2015,EUCAST,8.0,8.0,605,0.0,0.6

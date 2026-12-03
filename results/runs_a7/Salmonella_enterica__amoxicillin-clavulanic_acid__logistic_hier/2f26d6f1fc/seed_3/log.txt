@@ -1,1 +1,0 @@
-Salmonella_enterica__amoxicillin-clavulanic_acid logistic_hier seed=3 seconds=0.8 tuning_seconds=10.8

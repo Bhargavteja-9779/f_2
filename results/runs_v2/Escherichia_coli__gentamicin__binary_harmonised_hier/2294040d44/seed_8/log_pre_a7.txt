@@ -1,1 +1,0 @@
-Escherichia_coli__gentamicin binary_harmonised_hier seed=8 seconds=4.9 tuning_seconds=69.8

@@ -1,0 +1,15 @@
+task,species,drug,fold,arm,n_fit,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,0,interval,538,0.8734213547646383,0.05039442661592563,0.9190751445086706,0.6,5,173
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,0,collapse,538,0.902793723689246,0.03566790796247155,0.9421965317919075,0.8,5,173
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,0,exact_only,20,0.5256410256410257,0.06955578512345538,0.7861271676300579,0.6,5,173
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,1,interval,560,0.9772727272727273,0.012921383838100032,0.9801324503311258,0.75,4,151
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,1,collapse,560,0.9506694855532065,0.028978086287494962,0.9735099337748344,1.0,4,151
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,1,exact_only,21,0.5909090909090909,0.13835102742748354,0.8741721854304636,1.0,4,151
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,2,interval,576,0.8861161524500907,0.028968954263818247,0.9185185185185185,0.5,10,135
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,2,collapse,576,0.8861161524500907,0.02459021272575811,0.8518518518518519,0.9,10,135
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,3,interval,576,0.9121665582303188,0.04463320436475193,0.9259259259259259,0.6666666666666666,3,135
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,3,collapse,576,0.9168835393623942,0.03995257058509644,0.9185185185185185,0.6666666666666666,3,135
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,3,exact_only,22,0.5344827586206896,0.1279234950702588,0.8,0.6666666666666666,3,135
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,4,interval,594,0.8753469010175763,0.07888298890622387,0.9145299145299145,1.0,3,117
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,4,collapse,594,0.8806660499537465,0.05059581236104467,0.9230769230769231,1.0,3,117
+Escherichia_coli__cefpodoxime,Escherichia coli,cefpodoxime,4,exact_only,22,0.7631822386679001,0.23556297468126475,0.6581196581196581,1.0,3,117

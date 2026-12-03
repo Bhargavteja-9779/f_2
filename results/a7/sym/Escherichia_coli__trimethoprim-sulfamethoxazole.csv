@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,0,interval,4399,0.9586004611914958,0.00615603184717705,0.9400836042731073,0.4666666666666667,195,2153
+Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,0,collapse,4399,0.919608240630464,0.016757585832896858,0.8662331630283325,0.9333333333333333,195,2153
+Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,0,exact_only,197,0.4997592681752528,0.03488374587492754,0.2916860195076637,0.8871794871794871,195,2153
+Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,1,interval,4476,0.929310996754374,0.027503235857142115,0.9585741811175337,0.3888888888888889,18,2076
+Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,1,collapse,4476,0.9071292726227441,0.042807574207639275,0.9532755298651252,0.8333333333333334,18,2076
+Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,1,exact_only,374,0.5152533176651172,0.2015875406867021,0.7957610789980732,0.3888888888888889,18,2076
+Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,2,interval,5420,0.8402815997064759,0.04077824163428943,0.877208480565371,0.5976331360946746,169,1132
+Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,2,collapse,5420,0.807672904054302,0.06590041243622223,0.765017667844523,0.8402366863905325,169,1132
+Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,2,exact_only,223,0.5,0.1623167237248267,0.6342756183745583,0.9230769230769231,169,1132
+Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,3,interval,5951,0.9581256569355441,0.03763509024866478,0.9450915141430949,,0,601
+Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,3,collapse,5951,0.9410368562031668,0.09169485465377832,0.7903494176372712,,0,601
+Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,3,exact_only,392,0.5,0.42610563729405826,0.5657237936772047,,0,601
+Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,4,interval,5962,0.969143161525974,0.0075785202953391785,0.9762308998302207,0.3,10,590
+Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,4,collapse,5962,0.9616730925324675,0.03456126233693842,0.9745331069609507,0.8,10,590
+Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,trimethoprim-sulfamethoxazole,4,exact_only,382,0.5,0.13017559247778587,0.865874363327674,0.5,10,590

@@ -1,9 +1,31 @@
 # HANDOFF
 
+## Session 19 (claude/eloquent-edison-s7km9p) STOPPED at user request
+- C.0: fast-forwarded to fervent-newton (session 18). claude/dreamy-albattani-k2pkrs NOT merged (divergent cycle-3 fork with its own A7; see DECISIONS); author instruction carried over: Funding = none, COI = none, verification sentence stays bracketed for authors (agent must not write the attestation).
+- DONE: safety metrics under v7 (scripts/a7_safety_v7.py, results/a7/safety_v7.json, 1 logged access): pooled VME AFT 0.109 vs rule 0.082; acceptance 4 vs 7; Table 2/Fig 7 v7; D17 updated.
+- Env f_2 now also allows ftp.ebi.ac.uk, www.ebi.ac.uk (EBI AMR Portal releases 2025-11, 2025-12, 2026-07 listed). New account: create env with NCBI hosts + crossref/doi/openalex/zenodo + EBI hosts.
+- NEXT: see state.json next_action.
+
+## Session 15 (claude/eloquent-edison-s7km9p)
+- C.0: fast-forwarded to fervent-newton (session 14; all branches ancestors). Env f_2, data present.
+- Cycle 4: R38-R41 complete; R42-R44 were stubs, R45 missing -> relaunched as fresh agents -> ALL DONE and merged (R38-R45: R38/R41/R42 major, R39 major?, R40/R43/R44/R45 reject).
+- Key cycle-4 findings: R45-1 FATAL unlogged test re-scoring (a7_cefotaxime_diag.py, a7_statistics.py score_preds) contradicts Methods 2.11; R45-2 A5 novelty-gate trigger undisclosed; F7 (only Holm-surviving contrast) is simulation-design-driven (R42-R45); main tables still on uncorrected truth (R44-2); rule beats all learners on 948 independent locked isolates in all 6 genera (-0.046) and at prevalence threshold, unreported (R43, R44); VME 7.7% vs rule 3.6%.
+- Author mode: R45-1 fixed (8662c396d: 6 retro-logged access rows, D16, scripts/access_log.py), R45-2 fixed (A5 novelty trigger disclosed). R44-2 (v7 truth in all main tables/figures) delegated to an agent; if it died, check git diff of scripts/make_tables.py, make_figures.py, manuscript/source/manuscript.md.
+- Author mode cycle 4 DONE: R45-1 (D16), R45-2, R44-2 (v7 truth in main tables/figures, D17), reframing blocks A-G (F7 as simulation property, hypotheses not recommendations, rule vs learners on 948 independent isolates, test-set overlap, inference/power, decomposition caveats). Abstract 348 words; make paper/check_numbers/style_lint/20 tests/verify_state OK. fix_commit set for 28 issues (status open until verifier F).
+- STOPPED at user request (usage limit): responses R38-R45 agents (partial files may exist) -> relaunch.
+- ENV: needs NCBI/crossref hosts (personal env f_2 in old account; create equivalent in new account).
+- NEXT: see state.json next_action.
+
+## Session 13 (claude/brave-planck-bqxtkw)
+- C.0: fast-forwarded to dreamy-albattani (session 12; all branches ancestors); switched to env f_2; setup/get_data/17 tests/verify_state OK.
+- Issues R30, R31, R34, R35, R36 merged into REVIEW/issues.csv.
+- RUNNING: R32 (stats), R33 (data), R37 (integrity) fresh agents -> REVIEW/review_R3x.md + issues_R3x.csv. If session dies, relaunch only those missing Scores/Recommendation.
+- Cycle 3 complete (R30-R37 merged; open F11 M119 Mod163). Amendment A7 registered (PREREGISTRATION.md) and V1 done.
+- A7 DONE (results/A7_DECISION.md, results/a7/statistics_a7.json): only F7 (non-circular simulation) supported after Holm; manuscript v7 built (exploratory), check_numbers 0, style_lint OK.
+- RUNNING: W2 nested sensitivity (python3 scripts/a7_traincv.py --part nested --workers 1; resumable, slow ~15 min/task; report completeness); responses R30-R33 (-> author_claims_E_part1.csv) and R34-R37 (-> author_claims_E_part2.csv) by fresh agents; gate v7 fresh scorer (-> benchmark/our_scores_v7_fresh.csv). If session dies: relaunch only missing outputs.
+- NEXT: concat author_claims_E parts; fresh verifier E -> REVIEW/verifier_E.csv, apply to issues.csv; append v7 row to benchmark/our_scores.csv, python3 scripts/benchmark_compare.py --version v7 --write; review cycle 4 (R38-R45) on rebuilt kit.
+
 ## Session 12 (claude/dreamy-albattani-k2pkrs)
-- STOPPED BY USER (usage limit): verifier E was launched then stopped before writing output; relaunch it first in the next session (brief: check REVIEW/author_claims_E.csv against evidence, write REVIEW/verifier_E.csv, only verifier closes issues). Everything else committed and pushed.
-- LATEST (cycle-3 author mode DONE, commits cffd59d08 + 4e38e95fc): scripts/cycle3_extras.py -> results/cycle3_extras.json, results/cycle3_unified_inference.csv, Tables S10 (one reporting rule, D16) and S11 (DB version). Manuscript restructured (registered discard penalty leads; amendment analyses exploratory; one inference rule; E1-H1, tprev AFT<rule, Salmonella exclusion, split honesty, unreported registered analyses). REVIEW/response_R30_R37.md + REVIEW/author_claims_E.csv (54 fixed / 25 limitation / 21 deferred / 6 author). issues.csv NOT yet updated: verifier E must close. Author instruction (13:22Z): keep author placeholders; Funding none; COI none; authors will verify.
-- LATEST: cycle-3 reviews R30-R37 all in and merged (issues.csv 530 rows). R33-1 verified = real labelling bug (CLSI '>x' spanning I/R dropped as indeterminate). Amendment A7 registered, truth_ns fixed (+test), classifiers refitted (results/runs_a7, 45 units, logged), all 13,310 runs_v2 units re-scored (metrics_pre_a7.json kept; a7_rescore --check reproduces old metrics exactly). A7 chain DONE (CHAIN_EXIT 0): headline changes <= 0.0011, no registered verdict changed, 1/430 amendment verdict flipped (uncited). results/A7_DECISION.md, Supplementary Table S9, D15. Manuscript rebuilt (check_numbers 0). Also fixed: R31-1, R37-5, R36-6, R30-13, R35-4. See state.json next_action for remaining author-mode work.
 - C.0: fast-forwarded to gifted-turing (session 11, all branches ancestors); env f_2; get_data OK, 17 tests, verify_state OK.
 - Verifier D (fresh agent) done: REVIEW/verifier_D.csv (17 closed, 1 limitation, 99 open) applied to issues.csv -> open FATAL 7, MAJOR 89, MODERATE 123. Top open: E9 simulation correctly specified by construction (needs real exact-MIC re-censoring + misspecified errors); test-informed rule not flagged in Abstract; post-hoc status not in Title/Abstract; missing ECOFF/host/EA-variant sensitivities; small inconsistencies (7,924 vs 7,926; Fig 3A nominal fractions).
 - A5 run complete (53 tasks, TRAIN only, ~15 min on 4 CPUs) + scripts/a5_statistics.py: registered H1 NOT TESTABLE (9/127 cells straddle, all excluded by >=10/class/fold rule), H2 equivalent, H3 n.s.; D14 exploratory: 3 E. coli tasks +0.087, no species replication. results/A5_DECISION.md; NEGATIVE_RESULTS updated.
@@ -11,7 +33,7 @@
 - Gate v6 (fresh scorer on v5): 42, FAIL on novelty only (stall_counter 1).
 - Amendment A6 registered then run (T1 misspecified-error simulation; T2 real exact-MIC re-censoring): collapse always understates ~2 dilutions; interval more accurate in simulation but biased under misspecification; T2 inconclusive. 'Unbiased' claim withdrawn. results/A6_DECISION.md.
 - Manuscript v6: A6 in 2.12/3.4/Discussion/Conclusion; Abstract rewritten (316 words, <=350; states post-hoc status and test-informed rule); back matter D1-D14, A1-A6; denominators 7,924/3,126 consistent. make paper OK, check_numbers 0.
-- Cycle 3: R30, R31, R34, R35, R36 complete and committed. R32, R33, R37 were stopped by the usage limit (partials committed) and resumed at 11:45 UTC. If they die again: resend them to finish (or relaunch fresh) — R32/R33 lack review_R3x.md.
+- RUNNING: review cycle 3 R30-R37 (fresh background agents). If the session dies, relaunch only reviews whose review_R3x.md lacks Scores/Recommendation or whose issues_R3x.csv is missing.
 - NEXT: see state.json next_action (review cycle 3 R30-R37).
 
 ## Session 11 (claude/gifted-turing-zoq6eh) — in progress
@@ -89,3 +111,33 @@
 - Interrupted: verifier D (fresh agent) was stopped before finishing; rerun it from scratch (discard any partial REVIEW/verifier_D.csv).
 - Prospective NCBI data: none exists since freeze (0 records); BV-BRC blocked by network policy — recorded in DECISIONS.
 - Next: see state.json next_action. No HUMAN BLOCKER beyond checklist items (authors, AI statement, LICENSE, repo URL/DOI).
+
+## Session 13 end (user ran out of usage; continue in new account)
+- Verifier E done: REVIEW/verifier_E.csv (18 closed, 10 limitation, 15 partial, 61 open); statuses applied to REVIEW/issues.csv; counts in state.json.
+- Since v7: Table 8 (A7 F1-F8, genus-level) added; Table 4 verdicts and Fig 3-6 legends marked superseded; nested tuning complete (53 tasks) and reported in 3.3;
+  E. coli cefotaxime bAcc 0.5 explained (results/a7/ecoli_cefotaxime_diag.json, Section 3.8); README/limitations wording fixed.
+- Next: see state.json next_action (PARTIAL list from verifier_E.csv; S2 recompute under v7; then cycle 4 R38-R45).
+- No background jobs running. HUMAN BLOCKERS unchanged: authors, affiliations, CRediT, funding, repo URL/Zenodo DOI, AI model version, human verification sentence.
+
+## Session 16 (claude/gifted-turing-zoq6eh)
+- C.0: fast-forwarded to eloquent-edison (session 15; all branches ancestors). verify_state OK.
+- RUNNING: responses R38-R41 (-> author_claims_F_part1.csv) and R42-R45 (-> author_claims_F_part2.csv) by fresh agents. If session dies: relaunch only missing outputs.
+- Responses R38-R45 DONE (author_claims_F.csv: 16 fixed, 32 limitation, 55 open). EBI AMR Portal hosts unreachable from this environment (R39-5 blocked by network).
+- RUNNING: verifier F (fresh agent) -> REVIEW/verifier_F.csv (written incrementally). If session dies: relaunch from scratch.
+- Quick fixable items found by responders: 25 vs 32 straddling tasks (Sec 3.3, Fig 3A; results/a7/w4_s2.json says 25); -0.035 vs -0.032 same contrast (Sec 3.2/3.5); Figure 3 layout (R43-15/R44-16); Fig 1 graphic "held-out submitters"; Sec 2.4 "all results corrected truth" vs Table 4 E1 rows; aft_hier_mono accesses + Brier unreported (R45-9/11); LEAKAGE_AUDIT stale.
+- Verifier F applied (36 closed, 12 partial, 55 open). Author-mode fixes committed (5403ae5c6, 9adb306de: D18 aft_hier_mono + Brier reported).
+- Network: env f_2 now allows ftp.ebi.ac.uk and www.ebi.ac.uk (for EBI AMR Portal / CABBAGE independent confirmation, R39-5), but the session's auto-mode safety check refused the download. HUMAN decision: allow EBI download (permission rule) or drop this candidate.
+- RUNNING: gate v8 fresh scorer -> benchmark/our_scores_v8_fresh.csv + justification. Then append row to our_scores.csv, `python3 scripts/benchmark_compare.py --version v8 --write`.
+- Gate v8: 41 FAIL (clarity 2). Clarity restructure v9 committed (d1e48cd8b): main text 8,426 words, abstract 248, history/details in manuscript/source/supplementary.md.
+- RUNNING: review cycle 5, R46-R53 (desk, novelty, stats, data, competitor, AE, rejector, integrity) as fresh agents -> REVIEW/review_R4x/R5x.md + issues_R4x/R5x.csv. If session dies: relaunch only those missing "## Recommendation". Then merge into issues.csv, responses, verifier G, gate v9.
+
+## Session 17 (claude/brave-planck-bqxtkw)
+- C.0: fast-forwarded to claude/gifted-turing-zoq6eh (session 16, most advanced; contains all other active lines except the stale session-12 dreamy-albattani branch). verify_state OK.
+- Cycle 5 reviews had not been written in session 16; kit rebuilt (header v9) and R46-R53 relaunched as fresh agents.
+- RUNNING: R46-R53 -> REVIEW/review_R46..R53.md + issues_R46..R53.csv. If session dies: relaunch only those missing "## Recommendation". Then merge into issues.csv, responses, verifier G, gate v9.
+- Cycle 5 COMPLETE: all 8 reviews R46-R53 received (all reject); 141 issues merged into REVIEW/issues.csv (12 FATAL, 43 MAJOR).
+- Author mode started: F6 exact-EA claim and RQ2 decision-rule statement corrected throughout (commit 8d3200667).
+- IN PROGRESS (stopped at user request): WCB restricted-residual fix (R48-2). genus_inference.py changed and a7_statistics.py rerun (results/a7/statistics_a7.json updated, one access logged).
+  NOT yet rerun: a7_w4_s2.py, a7_main_tables.py, a7_r45_descriptives.py, r45_unreported.py; manuscript not rebuilt since. See state.json next_action.
+- USER INSTRUCTION (session 17): focus on FATAL/MAJOR issues, not MINOR.
+- Session 17 stopped at user request (account limit). No background jobs running.

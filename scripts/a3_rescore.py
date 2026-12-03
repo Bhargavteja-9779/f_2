@@ -18,7 +18,7 @@ key = lambda s, d: f"{s.replace(' ', '_')}__{d.replace(' ', '_')}"
 def log_access():
     c = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
     with open("results/test_access_log.csv", "a") as f:
-        f.write(f"{datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')},{c},all_main_tasks,all_v2_methods,locked_test+external_temporal,\"A7 label correction: A3 re-scoring (stored predictions, no refit)\"\n")
+        f.write(f"{datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')},{c},all_main_tasks,all_v2_methods,locked_test+external_temporal,\"A3 re-scoring (stored predictions, no refit)\"\n")
 
 def twins(d, sp):
     d = d.merge(sp[["biosample", "split"]], on="biosample")
@@ -40,7 +40,7 @@ def metrics(P, rows_tr, species, drug, ed):
     bp = E.lookup(species, drug, ed); col = f"p_ns_{ed.replace(' ', '_')}"
     if bp is None or col not in P: return {}
     std = ed.split()[0]; eu = std.upper().startswith("EUCAST")
-    def cat(lo, hi): return np.array([categorise(l, h, bp["R"] if eu else bp["S"], bp["R"] if eu else bp["S"], "EUCAST") for l, h in zip(lo, hi)])  # A7: binary NS from S only (CLSI)
+    def cat(lo, hi): return np.array([categorise(l, h, bp["R"] if eu else bp["S"], bp["R"], std) for l, h in zip(lo, hi)])
     c = cat(P.lo, P.hi); y = np.where(c == "S", 0.0, np.where(np.isin(c, ["I", "R"]), 1.0, np.nan)); keep = ~np.isnan(y)
     ytr, _ = E.truth_ns(rows_tr, species, drug, ed); prev = float(np.nanmean(ytr))
     o = {}

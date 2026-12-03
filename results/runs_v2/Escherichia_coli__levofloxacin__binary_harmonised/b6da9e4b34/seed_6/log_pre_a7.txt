@@ -1,1 +1,0 @@
-Escherichia_coli__levofloxacin binary_harmonised seed=6 seconds=0.3 tuning_seconds=5.3

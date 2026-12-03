@@ -1,157 +1,311 @@
-# Review R33 — Data and generalisation
+# Review R33: data and generalisation
 
-**Manuscript:** "Censored MICs inform susceptibility calls and determinant effects but not exact-MIC prediction from public genomes"
-**Venue:** Frontiers in Microbiology (Antimicrobials, Resistance and Chemotherapy)
-**Reviewer focus:** dataset validity, label/MIC quality, panel/platform limits, leakage re-audit, subgroup performance, domain shift, external validity.
+**Manuscript:** "Censored MICs inform susceptibility calls and determinant effects but not exact-MIC prediction from public genomes" (Frontiers in Microbiology, Antimicrobials, Resistance and Chemotherapy), kit v3.
+**Reviewer role:** data and generalisation (dataset validity, MIC and label quality, leakage, subgroup performance, domain shift).
+**Materials used:** REVIEW/kit/manuscript.md and tables, data/frozen/mic_long_v2.parquet, data/splits/*.csv, stored per-seed predictions in results/runs_v2/*/seed_*/predictions.parquet, results/a3, results/a4, src/bpdrift. All analyses below re-score stored predictions or read frozen/training data. I ran no release evaluation and wrote nothing outside the two output files. Scratch scripts are in /tmp/claude-0/r33/. Some of them reuse earlier R33 control scripts found in REVIEW/r33_controls/, copied and redirected to /tmp. I re-ran every number quoted here.
 
-## Summary judgement
+## Summary of claims
 
-This is an unusually candid and self-critical manuscript. It reports mostly null or negative registered results, corrects a long list of its own earlier errors, and repeatedly warns the reader about test-informed analyses and non-independent splits. That honesty is genuine and raises the floor on rigour relative to the typical submission in this space. The problem is that the paper's *remaining positive claims* — the ones it leads with in the abstract, title and conclusion — rest on exactly the parts of the data pipeline that my re-audit finds weakest: a mislabelled "held-out-laboratory" design that is really held-out-batch within a few surveillance programmes, an "independent" subset too thin and single-lab to carry the headline rule-beats-learner result, an "external/temporal" set that is neither later in time nor an independent population, a binary truth function that silently discards unambiguously-resistant censored records, and features that partly encode which AMRFinderPlus catalogue version was run on which split.
+1. Of 417,895 linked NCBI MIC records (30,444 isolates), 58% are censored. Deposited calls disagree with 2026 re-interpretation in 2.8% of cases.
+2. Discarding censored training records costs 0.187 bAcc on the locked test (0.178 external). Sample size explains 26% of this loss and laboratory mix none. The rest is attributed to losing "within laboratories, the isolates with MICs beyond the panel", described as "the isolates that define resistance".
+3. An interval likelihood does not change bAcc relative to collapsing censored values (+0.019, CI −0.002 to +0.043). It helps only when censored readings straddle the breakpoint, and that result comes from synthetic re-censoring. It lowers exact EA.
+4. Collapsing censored values understates determinant MIC shifts by about two dilutions in simulations.
+5. No learner beats a corrected AMRFinderPlus rule. The rule is more accurate on "fully independent" isolates (−0.056).
+6. Re-reading MIC predictions under a new breakpoint edition offers no consistent advantage over per-edition classifiers.
 
-None of these individually kills the central *descriptive* contribution (that public genome–MIC data are mostly censored and that discarding censored records hurts). But collectively they mean the paper's generalisation and causal claims are not supported at the strength stated, and several are confounded in ways the current analyses do not resolve. I recommend **major revision**.
+I first reproduced the headline numbers from stored predictions: AFT minus drop-censored +0.187 [0.117, 0.241]; AFT minus rule −0.015; AFT minus censored-as-exact +0.019. These match the manuscript. The data checks also match the text: 39.0% left-censored, 18.9% right-censored, Sensititre 46%, no platform 31%. The pipeline is internally consistent. The problems are in what the data are and what the numbers are taken to mean.
 
-I found **5 MAJOR and 4 MODERATE** issues (plus 3 MINOR), above the threshold in my brief; I did not need to pad.
+My attempt to invalidate the central practical claim, that censored records should be kept, failed. The discard penalty survives every cut I tried:
+- leave-one-species-out (0.174 to 0.198);
+- every AST platform (0.127 to 0.214);
+- every deposited standard;
+- the alias-clean independent subset;
+- corrected truth labels.
 
----
-
-## MAJOR issues
-
-### R33-1 (MAJOR) — Binary truth silently discards certainly-non-susceptible censored records
-**Location:** `src/bpdrift/experiment.py:60-70` (`truth_ns`), `src/bpdrift/interpret.py:46-58` (`categorise`); control `REVIEW/r33_controls/c7_ir_span_exclusion.py`.
-
-`truth_ns` derives the S-vs-NS label by calling the three-category `categorise`, which returns `indeterminate` (→ NaN, dropped) whenever an MIC interval is not *wholly* within a single S/I/R band. But a right-censored reading such as `>8` for E. coli ampicillin (CLSI 2026 S≤8, R≥32) spans the **I and R** bands only: it is unambiguously **non-susceptible** for the binary task, yet it is thrown away. My audit finds this removes certainly-NS records at non-trivial rates:
-
-- E. coli ampicillin locked test: 220 certainly-NS records dropped vs 575 kept (28% of NS lost).
-- E. coli amox-clav locked test: 130 dropped vs 249 kept (34%).
-- K. pneumoniae amox-clav locked test: 26 dropped vs 32 kept (45%).
-- S. aureus gentamicin external: 15 dropped vs 22 kept (41%).
-- Totals: ~378 certainly-NS records dropped from the locked test and ~325 from training under CLSI 2026; the dropped readings are almost all deposited "ND" `>8/4`-type values from Sensititre food-animal panels.
-
-**Why it matters.** These are true positives for the exact binary task the paper scores. Dropping them (a) distorts non-susceptible prevalence used to set the "training-prevalence threshold," (b) removes the hardest resistant isolates from binary classifier training, and (c) makes the very-major-error and balanced-accuracy numbers non-comparable across tasks because the denominator silently changes. It also interacts with the paper's central censoring argument: these are precisely the "resistant isolates beyond the panel" the paper says matter, and the binary truth function discards them.
-
-**Fix.** In `truth_ns`, collapse the interval against the **single S breakpoint** (NS iff `lo > bS`), not the 3-way bands; an interval entirely above S is NS regardless of the I/R boundary. Re-derive all categorical labels and metrics, and report how many records change class. Needs re-computation (no new test access — this is a labelling fix on stored data).
-
-### R33-2 (MAJOR) — The "independent isolates" result rests on a thin, single-lab subset
-**Location:** manuscript Sec 3.5 / Discussion; `results/a4/statistics_a4.json` S7; controls `c2_independent_subset.py`, `c3_independent_power.py`, `c4_independent_sensitivity.py`.
-
-The headline "no learner beat the rule, and the rule was *better on fully independent isolates* (−0.056)" is a load-bearing claim. Re-deriving the independent subset with the paper's own alias (r25 t2) + BioProject + SNP-cluster rule, I get **1044 locked-test isolates (13.2%)** that are leakage-free, and they are dominated by one submitter per species: A. baumannii 89% jcvi, Campylobacter coli/jejuni 100% U. Melbourne, P. aeruginosa 100% CDC, S. aureus 100% Queensland Health, Salmonella 52% CDC. Per task the median minority-class count in the independent locked test is **15**, and **14 of 50 tasks have <10 minority isolates**.
-
-My sensitivity re-analysis on the committed stored scores (`c4`, two-stage species bootstrap):
-- all tasks: −0.056 (CI −0.094, −0.013)
-- tasks with ≥10 minority: −0.044 (CI −0.079, −0.003)
-- tasks with ≥20 minority: **−0.035 (CI −0.090, +0.003)** — no longer excludes zero.
-
-So the "rule wins on independent isolates" conclusion is driven by the smallest, noisiest, most single-lab tasks and is not robust to a minimal power filter. The binary-classifier-beats-rule claim on the same subset (−0.073) attenuates identically.
-
-**Why it matters.** This is the manuscript's main generalisation claim and its main caveat on the learners. It is presented with a CI that excludes zero, implying robustness it does not have.
-
-**Fix.** Re-run the independent-subset contrasts with a pre-specified minimum minority count, report per-species not just pooled, and state plainly that the subset is effectively one laboratory per species (so "independent" means "one unseen lab," not a population). State the attenuated estimate. Needs re-computation on stored predictions (no new test access).
-
-### R33-3 (MAJOR) — "Held-out laboratories" are not independent laboratories
-**Location:** Sec 2.5, Sec 4, `data/LEAKAGE_AUDIT.md`; control `c1_composition.py`.
-
-The split holds out whole submitter groups, but per species the locked test collapses onto one or two submitters: S. aureus locked test **100% one submitter** (Queensland Health), P. aeruginosa **91% CDC**, Salmonella **67% FDA-CVM**, A. baumannii **85% jcvi**, Campylobacter jejuni **77% USDA-FSIS**. Effective number of test laboratories (inverse Simpson) is 1.0–2.1 for five of seven species. Meanwhile 64% of locked-test isolates share a BioProject with training and 52% a SNP cluster (the paper's own numbers; I reproduce 79% BioProject and 51.5% SNP). The submitter-group normalisation itself merges partner labs of the same programme (NARMS, VetLIRN), so "different submitter" ≠ "different laboratory/method/population."
-
-**Why it matters.** The paper's framing throughout ("held out submitters," "multi-laboratory comparison," "later submissions") implies external validity. In reality most species' test sets are a held-out *batch* from the same surveillance programme. This is the single most study-relevant criticism in the reviewer-pattern catalogue (B1/C1/E2) and is under-stated: the Discussion admits it in one sentence but all headline numbers are still pooled across tasks as if labs were independent.
-
-**Fix.** Report the effective number of test laboratories per species (Table), and restrict the primary generalisation claims to the species where ≥2 substantial independent labs exist (effectively E. coli and K. pneumoniae). Re-label "held-out laboratories" as "held-out submitter batches" except where genuinely independent. No new experiment; reporting + re-framing.
-
-### R33-4 (MAJOR) — The "external/temporal" set is not temporal and not an independent population
-**Location:** Sec 2.5, Sec 4; control `c8_temporal.py`.
-
-The external set is defined as submissions ≥2025-01-01, and the paper claims it "combines new laboratories, countries and AMRFinderPlus versions rather than isolating temporal change." My audit shows it is not even later in collection time: **63% of external isolates were collected no later than the training 90th-percentile collection year**; median collection year is 2021 (external) vs 2019 (locked test) — i.e. the external set is on average *contemporaneous or older* in biology, with a median 4-year submission lag. Only 1.1% were collected in 2025+. For Campylobacter coli/jejuni and Salmonella the external set is 100% a single submitter (PHAC / APQA).
-
-**Why it matters.** The paper repeatedly cites external-set agreement as evidence the censoring conclusions hold "on isolates independent of training." But the external set confounds lab, country and catalogue version with a submission-date gate that does not correspond to temporal drift, and for several species is again one lab. It cannot bear the "temporal validity / domain-shift" weight assigned to it, and the manuscript's own hedge (Sec 4) is buried while the abstract and results use it as corroboration.
-
-**Fix.** Either rebuild a genuine temporal split on **collection** year (and report its composition) or rename the set "later-deposited set" and drop all temporal-drift language. Report collection-year distributions per split. No new test-set evaluation needed if renamed.
-
-### R33-5 (MAJOR) — AMRFinderPlus database version is a split-correlated feature confounder
-**Location:** Sec 2.1 / data availability; control `c5_genotype_version_shift.py`.
-
-Features are AMRFinderPlus determinant tokens, but the catalogue/DB version that produced them differs systematically by split. Examples (isolate-level crosstabs): Salmonella locked test is 95% DB `2025-12-03.1` while training is 94% other versions; P. aeruginosa has no `2026-08` isolates in the locked test but 24% in training; E. coli training is 100% `2026-03` while external has `2026-05/08/10`. Crucially, **determinant tokens themselves shift with version**: 30 tokens occur ≥2% in one K. pneumoniae DB version and 0% in another; for P. aeruginosa, `oprD` truncation calls (`oprD_W6Ter`, `oprD_D286Gfs…`) appear at 15–20% under `2026-01` and **0% under `2026-08`**. Mean token count per isolate and the share of PARTIAL/POINT calls also move with version.
-
-**Why it matters.** When the DB version is correlated with the split, a model can exploit version-specific token presence/absence as a proxy for split membership — a subtle form of batch leakage that affects *all* determinant-based methods, including the rule. It also means apparent domain shift between train and test is partly software drift, not biology. The leakage audit (item 8) notes catalogue knowledge is "shared by all methods" but does not check that version is balanced across splits — it is not.
-
-**Fix.** Re-genotype all isolates with a single frozen AMRFinderPlus DB version (the paper already has `2026-10-29.1` for the rule), or at minimum report the version×split crosstab, test token-prevalence homogeneity across versions within a split, and add a sensitivity analysis restricted to one DB version. Needs a (training-side) re-genotype or at least the homogeneity reporting.
+The explanation the paper gives for that penalty does not survive (R33-1). The leakage-robustness framing and the external set are weaker than the paper says (R33-2, R33-3, R33-4, R33-8). The claim that the rule is better on independent isolates is fragile (R33-3).
 
 ---
 
-## MODERATE issues
+## Issues
 
-### R33-6 (MODERATE) — The discard-penalty decomposition is driven by left-censoring and degenerate tasks, not the stated mechanism
-**Location:** Sec 3.2, Discussion; control `c10_discard_direction.py` on `results/a3/e2_task_level.csv`.
+### R33-1 (MAJOR): The mechanism given for the discard penalty points the wrong way for most of the effect
+**Location:** Abstract ("the rest came from losing, within laboratories, the isolates with MICs beyond the panel"); 3.2 ("Discarding right-censored readings removes resistant isolates selectively"); Discussion para 1 ("systematically depleted of the isolates that define resistance"); Recommendations ("because exact-only sets lose resistant isolates selectively"); Conclusion.
 
-The paper's narrative is that discarding censored records "removes, within each laboratory, the isolates with MICs beyond the panel [i.e. resistant]." Classifying the 52 E2 tasks by the direction of prevalence change in the exact-only set:
-- **55%** of the total penalty comes from tasks where the exact-only set is depleted of **susceptible** isolates (left-censored `≤x` lost), the *opposite* of the stated "lose resistant isolates" mechanism;
-- only 32% comes from right-censoring-dominated tasks;
-- **8 near-single-class tasks (minority <5%)** contribute 28% of the penalty with a mean penalty of 0.38, i.e. the exact-only model collapses to the bAcc=0.5 floor — an artefact of losing the only few minority exact records, not an information argument.
+**Evidence.** Script /tmp/claude-0/r33/c10_discard_direction.py on the committed results/a3/e2_task_level.csv. It compares the non-susceptible prevalence of the exact-only training set with that of all training records, per task, in training CV.
+- **Exact-only set depleted of susceptible isolates** (the left-censored "≤x" readings were lost): 24 of 52 tasks, mean penalty 0.250, **55% of the total penalty**. Examples:
+  - S. enterica ceftriaxone: NS prevalence 0.14 among all records, 0.98 among exact-only records;
+  - E. coli levofloxacin: 0.90 to 0.96;
+  - K. pneumoniae tobramycin: 0.72 to 0.95.
+- **Exact-only set depleted of non-susceptible isolates** (right-censored readings lost), which is the case the manuscript describes: 18 tasks, 32% of the penalty.
+- **Exact-only set nearly single-class** (minority share under 5%): 8 tasks carry 28% of the whole penalty (mean 0.381). Examples are E. coli ampicillin (NS prevalence 0.435 to 0.008) and S. enterica ampicillin (0.278 to 0.005). In these tasks the "exact-only model" is a classifier trained on almost no minority-class examples. The task-selection rule requires a 5% minority share in all training records, not in the exact-only set, so this degenerate comparison is built into the design.
+- **Locked test** (script /tmp/claude-0/r33/a2_discard_by_type.py, stored predictions, CLSI 2026):
+  - 64% of the exact-only model's errors fall on left-censored "≤x" test readings. These are clearly susceptible isolates at the bottom of the panel.
+  - Its per-record accuracy on exactly measured test MICs is *higher* than the full AFT model's (0.843 vs 0.825).
+  - The bAcc penalty restricted to exact test records is 0.068 (species-cluster CI 0.006 to 0.128), against 0.187 overall.
+  - The 0.187 therefore mostly measures failure to extrapolate to off-scale readings in a test set that is 62% censored.
 
-**Why it matters.** The "exact-only sets are systematically depleted of the isolates that define resistance" claim (Discussion, Conclusion) is only half-true and is inflated by floor artefacts. The size-vs-information split (26%) is also sensitive to these degenerate tasks.
+**Why it matters.** The Abstract, Discussion, Recommendations and Conclusion all rest on one sentence: exact-only training sets lose the resistant isolates. Across the committed tasks, most of the loss comes from losing *susceptible* isolates or from class collapse. The S3 residual (0.094 after matching S/NS counts within submitter) is real, but it is not evidence about "isolates that define resistance". A reader who designs a training set from this paper would draw the wrong lesson.
 
-**Fix.** Report the decomposition split by censoring direction and excluding near-degenerate tasks; restate the mechanism symmetrically (discarding removes whichever class the panel censors). Uses committed CV results only.
+**Fix.**
+- Report the E2/S3 decomposition stratified by direction of class shift. Report it with and without the 8 tasks whose exact-only set has under 5% minority share.
+- Report the test-set discard penalty separately for exact, left-censored and right-censored test readings.
+- Rewrite the mechanism as "exact-only sets are class-skewed in either direction and cannot score off-scale readings".
+- Remove "isolates that define resistance" and "lose resistant isolates selectively".
 
-### R33-7 (MODERATE) — Panel-limit domain shift between train and test is large and unmodelled
-**Location:** Sec 2.9, 3.3; control `c9_panel_shift.py`.
+**New experiment:** no (training-set results and re-scoring only).
 
-For a paper about censoring, the test panels differ markedly from training: **23/53 tasks have a different modal right-censoring limit in locked test vs training**, and the share of test records whose censoring limit never appears in training reaches 49% (E. coli aztreonam), 61% (E. coli amox-clav external), 82–85% (A. baumannii cipro/imipenem external). Interval-aware EA counts any prediction beyond a censoring limit as agreeing, so where the test panel is narrower or wider than training the EA metric partly measures panel geometry, not predictive skill.
+### R33-2 (MAJOR): The held-out-submitter split is not submitter-disjoint; obvious aliases cross it
+**Location:** Abstract ("testing on held-out submitters"); 2.5; 3.5; 3.8; Limitations.
 
-**Why it matters.** The "interval-aware vs exact EA give opposite rankings" result (Sec 3.3) and the EA comparisons to the constant baseline are confounded by this shift; the interval-aware advantage is partly a reward for predicting past panel limits that differ between splits.
+**Evidence.** Frozen data and data/splits/isolate_splits.csv.
+- **K. pneumoniae:** training contains submitter "jcvi" (15 isolates). The locked test contains "j craig venter institute" (93 isolates, **23% of the K. pneumoniae locked test**). This is the same institute.
+- **E. coli:** training contains "louisiana animal disease diagnostic**s** laboratory" (135 isolates). The locked test contains "louisiana animal disease diagnostic laboratory" (25) and "louisiana state university" (70). This is a spelling variant of the same laboratory.
+- **FDA centres:** if FDA-CVM, FDA-CFSAN, "FDA (unspecified centre)" and "us food and drug administration" are treated as one institution, as the manuscript's own S7 alias rule does, then 3,864 of 7,924 locked-test isolates (**48.8%**) come from an institution present in training for the same species. Examples:
+  - all 2,655 FDA-CVM S. enterica locked isolates, against FDA-CFSAN and FDA-unspecified in training;
+  - 877 E. coli locked isolates;
+  - 214 of 380 C. coli locked isolates.
+- **Independent subset:** applying the alias rule plus BioProject and SNP-cluster disjointness (script c2_independent_subset.py) leaves **1,044 locked-test isolates (13.2%)**. The manuscript's "3,334 of the 7,924 locked-test and 3,126 external isolates" is the pooled total of both sets (1,044 + 2,290; results/a4/rescore_subsets.json). Read naturally, the sentence says 42% of the locked test is independent.
 
-**Fix.** Report panel-limit shift per task, and stratify the EA comparisons by whether the test panel matches the training panel. Uses frozen data only.
+**Why it matters.** The locked test is presented as a held-out-laboratory evaluation, with BioProject and SNP overlap given as the only residual dependence. Simple normalisation errors in the grouping key put the same institutions on both sides. Together with 64% BioProject and 52% SNP-cluster overlap, the locked test is close to an internal validation. That bears directly on the learner-versus-rule claims, which the authors themselves show depend on leakage.
 
-### R33-9 (MODERATE) — Human clinical breakpoints applied to a majority-non-clinical population, then scored as if clinical
-**Location:** Sec 2.4, 3.8, 4.
+**Fix.**
+- Publish the submitter-normalisation table.
+- Merge institution-level aliases: JCVI, LADDL/LSU, FDA centres, PulseNet/CDC.
+- Report how many locked-test isolates are affected.
+- State the per-set independent counts (locked 1,044; external 2,290).
+- Rename the locked test "submitter-name-disjoint". Do not call it held-out laboratories.
 
-Much of the data (Salmonella, Campylobacter, large parts of E. coli) is NARMS/VetLIRN food-animal and veterinary surveillance, yet human systemic CLSI/EUCAST breakpoints are applied throughout and pooled bAcc/VME/ME are reported as if clinically interpretable. The paper notes ECOFFs would be appropriate (Kahlmeter & Turnidge) but only in a limitations sentence. Tellingly, the human-source subgroup performs *worse* (bAcc 0.853 vs 0.930 for animal/food/env), i.e. the headline accuracy is buoyed by easy wild-type food-animal distributions scored against human breakpoints.
+**New experiment:** no for disclosure and re-scoring. A clean re-split would require a new test-set evaluation, which should be declared as such.
 
-**Why it matters.** VME/ME "acceptance limits" (Humphries 2018) are clinical constructs; applying them to food-animal isolates against human breakpoints is a category error, and the pooled error profiles in Fig 7B/Table 2 are not clinically meaningful for the majority population.
+### R33-3 (MAJOR): "The rule was better on fully independent isolates" is fragile and should not be a headline
+**Location:** title of 3.5; 3.5 text (−0.056, CI −0.097 to −0.012, sign-flip p 0.031); Discussion para 4; Conclusion.
 
-**Fix.** Either stratify all categorical metrics by human vs non-human and lead with the human subset for clinical claims, or add ECOFF-based interpretation for surveillance isolates. The data are present (host, isolation_source). No new test access.
+**Evidence.** results/a4/rescore_task_level.csv (scripts c3/c4).
+- The independent locked subset has median 61 isolates per task and median 15 minority-class isolates. 14 of 50 tasks have fewer than 10 minority-class isolates.
+- In three of seven species the independent locked isolates come from a single laboratory: University of Melbourne for both Campylobacter species, Queensland Health for S. aureus.
+- The mean of −0.056 is driven by small tasks:
+  - median task difference −0.016;
+  - minority-weighted mean −0.040;
+  - restricted to tasks with at least 20 minority-class isolates: −0.035, CI −0.090 to +0.003 (16 tasks).
+- On the independent external isolates the difference is −0.003 (CI −0.079 to +0.042).
+- The comparator rule was itself recoded after the first test results were seen (2.11).
 
-### R33-10 (MODERATE) — Confirmatory framing is undermined by pervasive test-informed construction
-**Location:** Sec 2.11, 3.7; abstract/conclusion.
+**Why it matters.** The section title and the Conclusion present a test-informed, small-sample subset contrast as a finding, and the Discussion builds an interpretation on it ("part of the learners' accuracy... rests on shared laboratories").
 
-The paper is admirably explicit that both test sets were evaluated before the corrections (2,730 logged accesses; corrected analysis alone 1,287), that the hierarchical features and the corrected rule were designed after seeing test errors, that the title analyses were added after the registered hypotheses failed, and that the A1 fresh-task confirmation failed in both its untouched and corrected forms. That candour is to the authors' credit — but the abstract and conclusion still present point estimates and CIs (e.g. the −0.056 independent-isolate result, the +0.143 straddling gain) with confirmatory phrasing.
+**Fix.**
+- Report the contrast as inconclusive.
+- Give the median, the minority-weighted mean and a minimum-size sensitivity analysis.
+- Remove it from the section title and the Conclusion.
+- State that the comparator rule is test-informed every time it is mentioned.
 
-**Why it matters.** With this much test reuse and post-hoc selection, the reported CIs are optimistic and the "corrected re-analysis" is not an out-of-sample confirmation. Readers skimming the abstract will over-read the numbers.
+**New experiment:** no.
 
-**Fix.** Mark every test-informed/post-hoc estimate as such in the abstract and conclusion (not only in Methods), and demote CIs on those to descriptive. This is largely editorial.
+### R33-4 (MAJOR): MIC test-method heterogeneity corrupts labels and is confounded with the splits
+**Location:** 2.2 ("the method was not modelled"); 2.4; 3.1 audit; all external-set results; Limitations.
+
+**Evidence.** Frozen data; script /tmp/claude-0/r33/a5_amc_method.py; stored predictions.
+- **Amoxicillin-clavulanate.** CLSI tests a fixed 2:1 ratio; EUCAST uses fixed clavulanate at 2 mg/L. The deposited strings encode which method was used ("64/2", "32/2", "16/2" against "8/4", "16/8").
+  - In the external set, **526 of 612 categorised E. coli isolates (86%) and all 250 K. pneumoniae isolates** were tested with fixed 2 mg/L clavulanate (e.g. University of Liverpool, University of Queensland).
+  - All of them were interpreted with CLSI 2026 2:1-ratio breakpoints.
+  - Their NS prevalence is 0.85 (E. coli) and 0.91 (K. pneumoniae), against 0.22 to 0.26 for 2:1 records.
+  - AFT bAcc is 0.683 on fixed-clavulanate E. coli records against 0.864 on 2:1 records; the rule gives 0.633 against 0.769. K. pneumoniae fixed-clavulanate records give AFT 0.660 and rule 0.672.
+  - Both are main tasks. Their external labels are not comparable with their training labels.
+- **Other combinations.** Ampicillin-sulbactam has 239 external records at fixed 4 mg/L sulbactam (e.g. "2.0/4.0", "32.0/4.0"). Trimethoprim-sulfamethoxazole has 177 records whose component ratio is impossible for a 1:19 combination ("4/1", "0.12/1", "0.5/152"), 166 of them in the E. coli locked test. The QC step, which checks the dilution series, does not catch these.
+- **Platform and standard by split.**
+  - Phoenix: 16.4% of training records, 0.0% of locked-test records, 2.2% of external records.
+  - Vitek: 8.4% train, 5.5% locked, 55.8% external.
+  - Sensititre: 37.7% train, 71.8% locked.
+  - Records deposited under EUCAST: 11.3% train, 8.9% locked, 49.9% external.
+  - Within K. pneumoniae, Sensititre accounts for 1% of training records and 54% of locked-test records.
+
+**Why it matters.** The paper's object is MIC labels pooled across laboratories, and the real-reviewer patterns (A1, A3) single this out. The external set mixes temporal shift with a change of AST method and platform. For at least two main tasks, some external "errors" are artefacts of applying a CLSI ratio breakpoint to EUCAST-method MICs. The 3.1 audit of deposited calls cannot separate breakpoint drift from method either.
+
+**Fix.**
+- Parse the second component of combination agents.
+- Exclude, or map with a stated rule, fixed-inhibitor MICs that are interpreted against ratio breakpoints. Drop impossible ratios in QC.
+- Report the number of records affected.
+- Add a table of platform, method and standard by split and species.
+- Re-score external results with and without the affected records.
+
+**New experiment:** no (QC and re-scoring of stored predictions). A refit is needed only if training labels change.
+
+### R33-5 (MODERATE): Certainly non-susceptible censored readings are excluded from the binary truth
+**Location:** Methods 2.4 ("categorised... when its whole interval lay on one side of the relevant breakpoint"); src/bpdrift/experiment.py `truth_ns()`; 3.3 indeterminate shares.
+
+**Evidence.**
+- **Code path.** `truth_ns()` applies the three-way S/I/R `categorise()` and maps any interval that is not wholly within S, I or R to NaN. A reading like E. coli ampicillin ">8" (CLSI S ≤ 8, R ≥ 32) spans I and R. It is certainly non-susceptible, yet it is excluded from training labels of the binary methods and from every categorical metric.
+- **Counts under CLSI 2026** (script c7_ir_span_exclusion.py): 378 locked, 325 training and 31 external NS records are excluded. Per task:
+  - E. coli ampicillin locked test: 220 records, 28% of its NS records;
+  - E. coli amoxicillin-clavulanate locked: 34%;
+  - K. pneumoniae amoxicillin-clavulanate locked: 45%;
+  - S. aureus gentamicin external: 41%.
+- **Effect** (script a1_truthfix.py). Re-scoring stored predictions with the correct binary truth changes the aggregate contrasts by at most 0.001. Single tasks move a lot: K. pneumoniae amoxicillin-clavulanate AFT goes from 0.777 to 0.850 and the rule from 0.748 to 0.799.
+- **Knock-on.** The same function feeds the "share of indeterminate records" behind the S2/A5 mechanism (median 0.1%, mean 3.4%, up to 67%), so those shares count some determinate records as indeterminate.
+
+**Why it matters.** Code and Methods disagree on the reference standard. The error is small on average but systematic: it removes exactly the off-scale NS readings that the paper is about.
+
+**Fix.** Define the S/NS truth by the S breakpoint alone, as Methods states. Recompute the indeterminate shares and re-score. State the change as a deviation.
+
+**New experiment:** no (re-scoring); training labels of binary methods change for 325 records.
+
+### R33-6 (MODERATE): Genotypes come from six AMRFinderPlus database versions, confounded with split
+**Location:** 2.1 (only the catalogue version used for annotation is named, 2026-10-29.1); 2.6; 3.8 (determinant count among the ten leading features in 45 tasks); external results.
+
+**Evidence.** Frozen `refgene_db_version` (script c5_genotype_version_shift.py and /tmp/claude-0/r33/a6_dbversion.py).
+- Isolates were genotyped with database versions 2025-12-03.1 to 2026-10-29.1.
+- A. baumannii: 196 of 221 locked isolates used 2025-12-03.1, while 731 of 824 training isolates used 2026-08-07.1.
+- E. coli: 28% of external isolates used newer versions, against 0.2% of training isolates.
+- Mean determinants per isolate by version:
+  - E. coli: 8.1 (2026-03-24.1) vs 13.1 to 15.5 (newer);
+  - K. pneumoniae: 13.9 vs 18.9.
+- Some tokens exist only under one version, e.g. aadA6 and rmtE1 at 13 to 15% in one E. coli version and absent in the others, and blaZ=PARTIAL_END_OF_CONTIG at 15% vs 0% in S. aureus.
+- In K. pneumoniae, isolates genotyped with the training-dominant version score about 0.07 bAcc higher than the rest: locked AFT 0.881 vs 0.814; external 0.897 vs 0.825. This is confounded with submitter.
+
+**Why it matters.** The feature space shifts between splits for non-biological reasons. The determinant count, a leading feature, is directly affected. This adds to the domain shift in R33-4 and is an undisclosed reproducibility issue (real-reviewer pattern G2).
+
+**Fix.**
+- Disclose the version mix per split.
+- Re-run AMRFinderPlus with one database version on the assemblies; this is the proper fix.
+- At minimum, stratify the results by version and drop the determinant count as a sensitivity analysis.
+
+**New experiment:** yes (uniform re-genotyping), or at minimum a version-stratified re-scoring.
+
+### R33-7 (MODERATE): The claim that the likelihood matters more for unfamiliar panels fails a natural test in the committed data
+**Location:** Discussion para 2 ("The likelihood would matter more for panels whose range ends below a breakpoint... or for organisms tested on panels designed for other species").
+
+**Evidence.** Scripts c9_panel_shift.py and a4_species.py.
+- **Exposure:** the share of test records whose censoring limit never occurs in training. It is at least 10% in 8 locked and 17 external tasks; examples are E. coli aztreonam locked 49%, E. coli cefotaxime external 85% and A. baumannii imipenem external 83%.
+- **Result:** this share is unrelated to the AFT minus censored-as-exact bAcc gain:
+  - Spearman −0.05 (p 0.71) on the locked test and +0.04 (p 0.76) on the external set;
+  - mean gain in high-shift locked tasks 0.000, against 0.023 elsewhere.
+
+**Why it matters.** This is the real-data panel shift under which the Discussion predicts a benefit, and the benefit is not seen. With the failed A5 test, the breakpoint-straddling mechanism has no real-data support.
+
+**Fix.** Report this analysis and remove or qualify the speculative sentence.
+
+**New experiment:** no.
+
+### R33-8 (MODERATE): The external set is weak as a temporal or independent check
+**Location:** Abstract ("later submissions"); 2.5; external results in 3.2 to 3.5; Discussion.
+
+**Evidence.** Script c8_temporal.py, which uses Pathogen Detection collection dates, and c1_composition.py.
+- **Collection years:**
+  - median collection year is 2017 for training, 2019 for the locked test and 2021 for the external set;
+  - 63% of external isolates were collected no later than the training 90th-percentile year;
+  - 68.5% of external isolates were collected in 2022 or earlier, and 1.1% in 2025 or later;
+  - in S. aureus, training isolates (median 2022) were collected *later* than locked-test isolates (2018).
+- **Submitters:**
+  - the external C. coli (26 isolates), C. jejuni (400) and S. enterica (37) sets each come from one submitter;
+  - the S. aureus locked test is entirely from one submitter.
+- **Testing standard:** half of external records were tested under EUCAST (R33-4).
+
+**Why it matters.** Statements that the external set "led to the same conclusions" give it weight it cannot bear. Species-cluster intervals treat a species represented by one laboratory as an independent cluster.
+
+**Fix.**
+- Describe the external set as a mixed submission-date, laboratory and method shift.
+- Report per species the number of submitters per split and the effective number of laboratories.
+- Restrict claims to E. coli and K. pneumoniae where they rest on those species.
+
+**New experiment:** no.
+
+### R33-9 (MODERATE): Representativeness is not characterised
+**Location:** Table 1; 2.2; Discussion; Conclusion ("public NCBI genome–MIC data").
+
+**Evidence.** From the frozen data:
+- 78.4% of isolates are from the USA, 6.1% from Canada, and no other country exceeds 2.4%;
+- 70.5% come from US federal or surveillance submitters (FDA, CDC, USDA, Vet-LIRN, NARMS, WRAIR);
+- host is missing or "NA" for 55% of isolates.
+
+The manuscript says only that public antibiograms are "dominated by a few surveillance programmes". It gives no geography or source breakdown, and the human subgroup rests on free text.
+
+**Why it matters.** This is real-reviewer pattern E1/E2. Panel design, breakpoint practice (CLSI) and resistance ecology are those of US surveillance. The external set's EUCAST and Vitek records show how much changes outside that frame (R33-4).
+
+**Fix.**
+- Add country, source and host composition per split.
+- Restrict the generalisation language accordingly.
+- Report the main contrasts for non-US isolates.
+
+**New experiment:** no.
+
+### R33-10 (MINOR): Headline effect sizes are task-weighted and dominated by two species
+**Location:** Abstract; 3.2; Table S4.
+
+**Evidence.**
+- E. coli and K. pneumoniae make up 35 of 53 tasks.
+- Species-equal-weight means of the discard penalty are 0.144 (locked) and 0.132 (external), against 0.187 and 0.178 as reported.
+- Campylobacter penalties are about 0 (C. coli 0.022, C. jejuni 0.000) and S. aureus 0.058.
+- Leave-one-species-out keeps the effect (0.174 to 0.198), so the direction is robust but the size is not species-general.
+
+**Fix.** Give the species-weighted mean next to the task mean in the Abstract, or qualify "seven species".
+
+**New experiment:** no.
+
+### R33-11 (MINOR): No platform-stratified results
+**Location:** 3.8; Table S4.
+
+**Evidence.** Script a3_platform.py; stored predictions, locked test.
+- The discard penalty holds per platform: no platform +0.201, Sensititre +0.147, Vitek +0.127. This favours the authors.
+- The AFT minus censored-as-exact gain is confined to records without a platform (+0.025, CI +0.001 to +0.053) and is absent on Sensititre (+0.001).
+- On the external set it is positive only for EUCAST-deposited records (+0.028).
+
+**Fix.** Report platform and standard strata, since these data are available and real reviewers ask for them (pattern A3).
+
+**New experiment:** no.
+
+### R33-12 (MINOR): No external rule-based comparator
+**Location:** 2.7; 3.5.
+
+**Issue.** The only rule is an in-house subclass-to-drug mapping, recoded after test results. No established caller is compared, such as ResFinder/PointFinder phenotype tables or AMRFinderPlus's own subclass output used without modification (pattern D3).
+
+**Fix.** Add an unmodified, externally defined rule.
+
+**New experiment:** no (training data and stored genotypes suffice).
+
+### R33-13 (MINOR): The submission is incomplete
+**Location:** Back matter.
+
+**Issue.** The repository URL and Zenodo DOI are placeholders and the author contributions are blank. The Generative AI statement says "no human verification has taken place". On data availability (pattern G1) the paper cannot currently be assessed as reproducible by readers.
+
+**Fix.** Complete these items before submission.
+
+**New experiment:** no.
 
 ---
 
-## MINOR issues
+## Checks against REVIEW/real_reviewer_patterns.md
+- **A1 (censoring and breakpoint edition):** handled extensively. The truth-coding bug (R33-5) and the ratio/fixed-inhibitor method problem (R33-4) are new.
+- **A2 (imbalance):** VME/ME and bAcc are reported. Degenerate exact-only training sets are not addressed (R33-1).
+- **A3 (method heterogeneity):** not addressed (R33-4, R33-11).
+- **A4 (per-drug counts):** per-task n is in Table S2. Per-task S/NS and censored counts are not in the main text.
+- **B1/B2 (lineage and leakage):** acknowledged. The alias failures and the 13% independent share are not (R33-2).
+- **B3 (site confounding):** partially addressed (Table S7). Platform and DB version are confounded with site and split (R33-4, R33-6).
+- **C1 (external validation):** present but weak (R33-8).
+- **C2/C3 (metrics and uncertainty):** adequate.
+- **D1/D2 (rule and null baselines):** present. D3 (published comparators) is missing (R33-12).
+- **E1 to E3 (representativeness, sampling, temporal):** R33-8 and R33-9.
+- **F1/F3 (lineage features):** the SHAP analysis is honest. The determinant count also carries a DB-version artefact (R33-6).
+- **G1/G2:** R33-6 and R33-13.
+- **H1 (TRIPOD):** not cited; a TRIPOD+AI checklist should be added.
 
-### R33-8 (MINOR) — Combination-agent parsing: verified mostly correct
-`parse_mic` reduces `a/b` to the first component. I checked trimethoprim-sulfamethoxazole specifically (an analysed task): across Sensititre/Vitek/MicroScan the first component is consistently the trimethoprim value (ratios 1:19 to 1:19.8), so the scale is **not** mixed and parsing is correct. Residual concern is only that the 1:19 convention is undocumented in Methods and a handful of off-ratio deposits are unflagged. Lowered to MINOR after verification; no action required beyond a Methods sentence.
-
-### R33-11 (MINOR) — No per-task resistant/susceptible/censored count table in the main text
-Reviewer pattern A4/A2. Several analysed tasks have very small minority classes (E. coli chloramphenicol 0.09, amikacin 0.064, pip-tazo 0.057) and exact-only training sets with <5 NS records (3 tasks). A main-text per-task count table is needed for the reader to judge which per-task CIs and EA values are interpretable.
-
-### R33-12 (MINOR) — Near-duplicate isolates retained
-1,107 near-duplicate isolates (identical genotype+submitter+date, audit item 4) are kept because they stay within one split. They inflate effective n within a submitter and are not down-weighted in task-level or EA metrics; consider collapsing or weighting.
-
----
-
-## Check against the real-reviewer-pattern catalogue
-- **B1 lineage/population leakage, C1 held-out-lab/temporal validation** — the paper engages seriously (SNP-cluster sensitivity, independent subset) but the execution is undercut by R33-2/3/4: the "independent" and "external" sets are thin and single-lab, and the temporal set is not temporal. Partially addressed, over-claimed.
-- **A1 censoring/breakpoint handling** — strong and central, but R33-1 shows a labelling bug and R33-7 an unmodelled panel shift.
-- **A2 class imbalance / minority recall** — VME/ME reported (good), but R33-11 (no count table) and R33-9 (wrong breakpoint reference for majority population) weaken it.
-- **A3 AST-method/lab heterogeneity** — acknowledged but not modelled; R33-5 (DB version) and platform mix (control `c11`) show split-correlated heterogeneity.
-- **E2/E3 surveillance sampling & temporal drift** — R33-4 shows the temporal claim is unsupported.
-- **D1/D2 rule and null baselines** — excellently handled (constant predictor, AMRFinderPlus rule); this is a genuine strength.
-
-## What is solid and should be kept
-The censoring/breakpoint audit (Fig 2), the constant-predictor floor on exact-MIC prediction, the controlled re-censoring experiment on training data, the determinant-shift simulation with misspecification checks, and the general humility of the conclusions are good and above the norm for the field. The negative/null results are credible and worth publishing.
-
----
+## Count
+4 MAJOR, 5 MODERATE, 4 MINOR, 0 FATAL. No issue is FATAL: the central practical recommendation (keep censored records for susceptibility prediction) survived every re-analysis I could run on committed data. Its explanation did not, and the data-quality and leakage framing needs substantial correction.
 
 ## Scores (1–10)
-- **Novelty:** 5 — the censoring-treatment question and the size/lab decomposition are a modest but real contribution; the modelling is standard (XGBoost AFT) and the strongest claims are negative.
-- **Rigour:** 5 — thorough and self-correcting, but the generalisation claims rest on confounded splits (R33-2/3/4/5) and a labelling bug (R33-1).
-- **Statistics:** 5 — species-cluster bootstrap and registered families are appropriate, but CIs on test-informed/thin subsets are over-interpreted (R33-2, R33-10).
-- **Reproducibility:** 8 — frozen data with checksums, pinned versions, per-seed results, test-access log; strong. (Would be 9 with the DB-version and labelling fixes.)
-- **Clarity:** 5 — dense and heavily caveated; the amendment/deviation bookkeeping is hard to follow and the key limitations are buried relative to the headline numbers.
-- **Journal fit:** 7 — appropriate for the section; the descriptive audit and cautionary message suit Frontiers in Microbiology.
+| Criterion | Score |
+|---|---|
+| Novelty | 3 |
+| Rigour | 4 |
+| Statistics | 5 |
+| Reproducibility | 6 |
+| Clarity | 4 |
+| Journal fit | 6 |
 
-## Recommendation: **MAJOR REVISION**
-The descriptive core is publishable, but the generalisation and causal claims require: fixing the binary-truth labelling (R33-1), re-grounding the independent-subset and held-out-lab claims on adequately powered, genuinely multi-lab data with per-species reporting (R33-2/3), re-building or renaming the temporal set (R33-4), controlling AMRFinderPlus DB version across splits (R33-5), and correcting the discard-mechanism and breakpoint-population framing (R33-6/9). None requires new locked/external test evaluation beyond re-scoring stored predictions, so the revisions are feasible without breaking the test lock.
+## Recommendation: Reject (resubmission possible)
+The only robust positive finding is that models trained on exact-only public MICs do badly. That is close to expected, and the paper explains it with a mechanism its own committed training results contradict in most tasks (R33-1). The likelihood comparison is null on real data, and its mechanism is supported only synthetically; it also fails a natural test of panel shift (R33-7).
+
+Several evaluation-side claims are fragile or contaminated:
+- the held-out-submitter split leaks through unmerged aliases (R33-2);
+- the "rule better on independent isolates" claim rests on small tasks and single-laboratory species (R33-3);
+- the external set mixes method, platform and DB-version shifts with label artefacts (R33-4, R33-6, R33-8).
+
+Both test sets have been evaluated repeatedly, and the main analyses were added after the registered hypotheses failed. A resubmission should fix the QC and labels (R33-4, R33-5), re-genotype uniformly (R33-6), rebuild the submitter grouping (R33-2), and reframe the discard result (R33-1) before any claim of generalisation is made.

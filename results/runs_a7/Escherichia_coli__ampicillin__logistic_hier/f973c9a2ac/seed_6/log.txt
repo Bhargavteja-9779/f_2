@@ -1,1 +1,0 @@
-Escherichia_coli__ampicillin logistic_hier seed=6 seconds=1.2 tuning_seconds=24.0

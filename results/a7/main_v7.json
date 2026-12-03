@@ -1,0 +1,5785 @@
+{
+ "label": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+ "note": "R44-2 / Deviation D17: v7 = corrected A7 truth; rows with truth 'v2' could not be moved from stored files.",
+ "comparisons": {
+  "RQ2_locked_test_all_bacc_reg_exact_xgb": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.002424793233730904,
+   "mean_over_tasks": 0.02286797379663394,
+   "genus_means": {
+    "Acinetobacter": 0.06240355228682688,
+    "Campylobacter": 0.007999999999999985,
+    "Escherichia": 0.013794057470644088,
+    "Klebsiella": 0.03222405110250166,
+    "Salmonella": 0.014801123809667027,
+    "Staphylococcus": 0.005968095489527758
+   },
+   "mean_of_genus_means": 0.022865146693194564,
+   "t_ci95": [
+    0.0003344177178929708,
+    0.045395875668496156
+   ],
+   "t_p": 0.0477426184727497,
+   "signflip_p": 0.03125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.0159015901590159,
+   "wins": 29,
+   "losses": 19,
+   "ties": 5,
+   "mean_prop": 0.8782525004879497,
+   "mean_comp": 0.8553845266913156,
+   "id": "RQ2_locked_test_all_bacc_reg_exact_xgb",
+   "where": "Table 3; Figure 4",
+   "question": "RQ2",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "reg_exact_xgb",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.022775372841823575,
+    "t_ci95": [
+     0.00024401389761145517,
+     0.0453067317860357
+    ],
+    "median_over_tasks": 0.002424793233730904,
+    "wins": 29,
+    "losses": 19
+   },
+   "published_v2": {
+    "mean_diff": 0.019444656463641047,
+    "median_diff": 0.0016054536761943572,
+    "species_cluster_ci95": [
+     -0.001975819791277401,
+     0.0427525237362555
+    ],
+    "p_holm": 0.18742971506501474,
+    "wins": 30,
+    "losses": 19,
+    "n_tasks": 53
+   }
+  },
+  "RQ2_locked_test_all_bacc_abl_aft_exactified": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.0008169934640523957,
+   "mean_over_tasks": 0.014491454702486462,
+   "genus_means": {
+    "Acinetobacter": 0.025749938364650272,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.015788640992963288,
+    "Klebsiella": 0.011645507048804833,
+    "Salmonella": 0.02547367430303617,
+    "Staphylococcus": -0.0020000320005120753
+   },
+   "mean_of_genus_means": 0.01277628811815708,
+   "t_ci95": [
+    0.00017025223613582711,
+    0.025382324000178334
+   ],
+   "t_p": 0.04794132582024428,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.0773077307730773,
+   "wins": 28,
+   "losses": 16,
+   "ties": 9,
+   "mean_prop": 0.8782525004879497,
+   "mean_comp": 0.8637610457854632,
+   "id": "RQ2_locked_test_all_bacc_abl_aft_exactified",
+   "where": "Table 3; Figure 4",
+   "question": "RQ2",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_exactified",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.012659605798907764,
+    "t_ci95": [
+     4.8030320784330643e-05,
+     0.025271181277031197
+    ],
+    "median_over_tasks": 0.0002287107358609486,
+    "wins": 27,
+    "losses": 17
+   },
+   "published_v2": {
+    "mean_diff": 0.011852614285850806,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.004018964243504665,
+     0.028627674010234354
+    ],
+    "p_holm": 0.2581493079245404,
+    "wins": 24,
+    "losses": 22,
+    "n_tasks": 53
+   }
+  },
+  "RQ2_locked_test_all_bacc_abl_aft_drop_censored": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.16532258064516137,
+   "mean_over_tasks": 0.18925882001648106,
+   "genus_means": {
+    "Acinetobacter": 0.3235423945517068,
+    "Campylobacter": 0.013098901098901106,
+    "Escherichia": 0.1856707224564889,
+    "Klebsiella": 0.21679342421026748,
+    "Salmonella": 0.20363419592088647,
+    "Staphylococcus": 0.08019499740567282
+   },
+   "mean_of_genus_means": 0.17048910594065392,
+   "t_ci95": [
+    0.055698709709535,
+    0.28527950217177284
+   ],
+   "t_p": 0.012399890845771151,
+   "signflip_p": 0.03125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.015001500150015001,
+   "wins": 46,
+   "losses": 4,
+   "ties": 3,
+   "mean_prop": 0.8782525004879497,
+   "mean_comp": 0.6889936804714688,
+   "id": "RQ2_locked_test_all_bacc_abl_aft_drop_censored",
+   "where": "Table 3; Figure 4",
+   "question": "RQ2",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_drop_censored",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.1701831477167429,
+    "t_ci95": [
+     0.05557019689050073,
+     0.28479609854298504
+    ],
+    "median_over_tasks": 0.16532258064516137,
+    "wins": 46,
+    "losses": 4
+   },
+   "published_v2": {
+    "mean_diff": 0.18741232057248397,
+    "median_diff": 0.15362903225806468,
+    "species_cluster_ci95": [
+     0.1128977696839293,
+     0.24548083648983238
+    ],
+    "p_holm": 1.0709812882021085e-08,
+    "wins": 46,
+    "losses": 4,
+    "n_tasks": 53
+   }
+  },
+  "RQ2_locked_test_all_ea_interval_reg_exact_xgb": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.030456852791878264,
+   "mean_over_tasks": 0.04228603652084573,
+   "genus_means": {
+    "Acinetobacter": 0.12540010795207682,
+    "Campylobacter": -0.009022556390977422,
+    "Escherichia": 0.04994969170621992,
+    "Klebsiella": 0.05033515502652279,
+    "Salmonella": -0.0411567895932482,
+    "Staphylococcus": 0.07609587791828792
+   },
+   "mean_of_genus_means": 0.04193358110314697,
+   "t_ci95": [
+    -0.020627406077709402,
+    0.10449456828400333
+   ],
+   "t_p": 0.14549495571045234,
+   "signflip_p": 0.15625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.1391139113911391,
+   "wins": 36,
+   "losses": 17,
+   "ties": 0,
+   "mean_prop": 0.8291555372404933,
+   "mean_comp": 0.7868695007196476,
+   "id": "RQ2_locked_test_all_ea_interval_reg_exact_xgb",
+   "where": "Table 3; Figure 4",
+   "question": "RQ2",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "reg_exact_xgb",
+   "metric": "ea_interval",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.041916215079113306,
+    "t_ci95": [
+     -0.020837572727546008,
+     0.10467000288577262
+    ],
+    "median_over_tasks": 0.030456852791878264,
+    "wins": 36,
+    "losses": 17
+   },
+   "published_v2": {
+    "mean_diff": 0.030249928117001664,
+    "median_diff": 0.0194059405940592,
+    "species_cluster_ci95": [
+     -0.0040650773048345615,
+     0.05733513187596323
+    ],
+    "p_holm": 0.0019499181699932431,
+    "wins": 36,
+    "losses": 17,
+    "n_tasks": 53
+   }
+  },
+  "RQ2_locked_test_all_ea_interval_abl_aft_exactified": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.018489170628631757,
+   "mean_over_tasks": 0.03664758783029292,
+   "genus_means": {
+    "Acinetobacter": 0.08383169691096337,
+    "Campylobacter": -0.01412850307587148,
+    "Escherichia": 0.05165779988245169,
+    "Klebsiella": 0.047815036762204964,
+    "Salmonella": -0.04042387701412135,
+    "Staphylococcus": 0.042983949416342426
+   },
+   "mean_of_genus_means": 0.028622683813661606,
+   "t_ci95": [
+    -0.020033877859871985,
+    0.0772792454871952
+   ],
+   "t_p": 0.19089594054232653,
+   "signflip_p": 0.21875,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.1926192619261926,
+   "wins": 32,
+   "losses": 18,
+   "ties": 3,
+   "mean_prop": 0.8291555372404933,
+   "mean_comp": 0.7925079494102005,
+   "id": "RQ2_locked_test_all_ea_interval_abl_aft_exactified",
+   "where": "Table 3; Figure 4",
+   "question": "RQ2",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_exactified",
+   "metric": "ea_interval",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.028576892926836902,
+    "t_ci95": [
+     -0.020309569670800835,
+     0.07746335552447464
+    ],
+    "median_over_tasks": 0.018489170628631757,
+    "wins": 32,
+    "losses": 18
+   },
+   "published_v2": {
+    "mean_diff": 0.02749229086046371,
+    "median_diff": 0.01195028680688337,
+    "species_cluster_ci95": [
+     -0.00852723066069483,
+     0.04960144117388501
+    ],
+    "p_holm": 0.0019499181699932431,
+    "wins": 34,
+    "losses": 19,
+    "n_tasks": 53
+   }
+  },
+  "RQ2_locked_test_all_ea_interval_abl_aft_drop_censored": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.2712486883525709,
+   "mean_over_tasks": 0.2762048364106291,
+   "genus_means": {
+    "Acinetobacter": 0.44984938284532416,
+    "Campylobacter": 0.05811004784688998,
+    "Escherichia": 0.25978064092977443,
+    "Klebsiella": 0.35712240960351843,
+    "Salmonella": 0.1671697145973278,
+    "Staphylococcus": 0.27179596303501946
+   },
+   "mean_of_genus_means": 0.26063802647630907,
+   "t_ci95": [
+    0.1159914408885182,
+    0.40528461206409994
+   ],
+   "t_p": 0.005673928566811987,
+   "signflip_p": 0.03125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.010001000100010001,
+   "wins": 46,
+   "losses": 7,
+   "ties": 0,
+   "mean_prop": 0.8291555372404933,
+   "mean_comp": 0.5529507008298642,
+   "id": "RQ2_locked_test_all_ea_interval_abl_aft_drop_censored",
+   "where": "Table 3; Figure 4",
+   "question": "RQ2",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_drop_censored",
+   "metric": "ea_interval",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.2599138058358403,
+    "t_ci95": [
+     0.1155570977010307,
+     0.40427051397064984
+    ],
+    "median_over_tasks": 0.2712486883525709,
+    "wins": 46,
+    "losses": 7
+   },
+   "published_v2": {
+    "mean_diff": 0.2460398949086133,
+    "median_diff": 0.2171052631578948,
+    "species_cluster_ci95": [
+     0.13660547969882292,
+     0.333526118593325
+    ],
+    "p_holm": 2.0623835358161592e-08,
+    "wins": 47,
+    "losses": 6,
+    "n_tasks": 53
+   }
+  },
+  "RQ2_locked_test_all_ea_exact_reg_exact_xgb": {
+   "n_tasks": 52,
+   "n_genera": 6,
+   "median_over_tasks": -0.07977272727272727,
+   "mean_over_tasks": -0.13042690288636127,
+   "genus_means": {
+    "Acinetobacter": 0.14070921985815604,
+    "Campylobacter": -0.027427654103396027,
+    "Escherichia": -0.13178434222371635,
+    "Klebsiella": -0.2416124710271264,
+    "Salmonella": -0.18145547816389374,
+    "Staphylococcus": 0.0
+   },
+   "mean_of_genus_means": -0.07359512094332941,
+   "t_ci95": [
+    -0.21955626417529633,
+    0.07236602228863749
+   ],
+   "t_p": 0.2515351086657316,
+   "signflip_p": 0.25,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.2157215721572157,
+   "wins": 11,
+   "losses": 39,
+   "ties": 2,
+   "mean_prop": 0.5565467605362172,
+   "mean_comp": 0.6869736634225784,
+   "id": "RQ2_locked_test_all_ea_exact_reg_exact_xgb",
+   "where": "Table 3; Figure 4",
+   "question": "RQ2",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "reg_exact_xgb",
+   "metric": "ea_exact",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": -0.07305878398751414,
+    "t_ci95": [
+     -0.2188115498728219,
+     0.07269398189779361
+    ],
+    "median_over_tasks": -0.07977272727272727,
+    "wins": 11,
+    "losses": 39
+   },
+   "published_v2": {
+    "mean_diff": -0.14607172885583736,
+    "median_diff": -0.08816359696641385,
+    "species_cluster_ci95": [
+     -0.2517909161089274,
+     0.005518086330504825
+    ],
+    "p_holm": 1.1940057344063674e-05,
+    "wins": 8,
+    "losses": 44,
+    "n_tasks": 52
+   }
+  },
+  "RQ2_locked_test_all_ea_exact_abl_aft_exactified": {
+   "n_tasks": 52,
+   "n_genera": 6,
+   "median_over_tasks": -0.10126841243862525,
+   "mean_over_tasks": -0.14268348813143977,
+   "genus_means": {
+    "Acinetobacter": 0.11507261060452549,
+    "Campylobacter": -0.032188525555211386,
+    "Escherichia": -0.13879503577127422,
+    "Klebsiella": -0.26558877600382114,
+    "Salmonella": -0.17903824209977262,
+    "Staphylococcus": 0.0
+   },
+   "mean_of_genus_means": -0.08342299480425898,
+   "t_ci95": [
+    -0.22760306460286495,
+    0.060757074994346974
+   ],
+   "t_p": 0.1970798455560498,
+   "signflip_p": 0.1875,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.1625162516251625,
+   "wins": 6,
+   "losses": 44,
+   "ties": 2,
+   "mean_prop": 0.5565467605362172,
+   "mean_comp": 0.6992302486676569,
+   "id": "RQ2_locked_test_all_ea_exact_abl_aft_exactified",
+   "where": "Table 3; Figure 4",
+   "question": "RQ2",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_exactified",
+   "metric": "ea_exact",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": -0.08268257956797874,
+    "t_ci95": [
+     -0.2266974285031269,
+     0.06133226936716944
+    ],
+    "median_over_tasks": -0.10126841243862525,
+    "wins": 6,
+    "losses": 44
+   },
+   "published_v2": {
+    "mean_diff": -0.14684757172578217,
+    "median_diff": -0.10438184663536784,
+    "species_cluster_ci95": [
+     -0.25490440371196527,
+     0.011956751874751162
+    ],
+    "p_holm": 1.0985641128881414e-06,
+    "wins": 4,
+    "losses": 48,
+    "n_tasks": 52
+   }
+  },
+  "RQ2_locked_test_all_ea_exact_abl_aft_drop_censored": {
+   "n_tasks": 52,
+   "n_genera": 6,
+   "median_over_tasks": -0.07034232121922618,
+   "mean_over_tasks": -0.12750814443814693,
+   "genus_means": {
+    "Acinetobacter": 0.030592705167173252,
+    "Campylobacter": -0.033187879992151295,
+    "Escherichia": -0.0956933814232076,
+    "Klebsiella": -0.28841005478928394,
+    "Salmonella": -0.06290486439255642,
+    "Staphylococcus": 0.0
+   },
+   "mean_of_genus_means": -0.07493391257167101,
+   "t_ci95": [
+    -0.19425747349917188,
+    0.04438964835582988
+   ],
+   "t_p": 0.16738326076708473,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.11611161116111611,
+   "wins": 13,
+   "losses": 36,
+   "ties": 3,
+   "mean_prop": 0.5565467605362172,
+   "mean_comp": 0.6840549049743642,
+   "id": "RQ2_locked_test_all_ea_exact_abl_aft_drop_censored",
+   "where": "Table 3; Figure 4",
+   "question": "RQ2",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_drop_censored",
+   "metric": "ea_exact",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": -0.07749055325777619,
+    "t_ci95": [
+     -0.20478219630146416,
+     0.04980108978591179
+    ],
+    "median_over_tasks": -0.06491374979065473,
+    "wins": 13,
+    "losses": 36
+   },
+   "published_v2": {
+    "mean_diff": -0.1418871914768554,
+    "median_diff": -0.08187238318539608,
+    "species_cluster_ci95": [
+     -0.26307453051061214,
+     0.009387789449549237
+    ],
+    "p_holm": 0.00040854712101488354,
+    "wins": 11,
+    "losses": 40,
+    "n_tasks": 52
+   }
+  },
+  "RQ2_locked_test_independent_bacc_reg_exact_xgb": {
+   "n_tasks": 44,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.020751965659792655,
+   "genus_means": {
+    "Acinetobacter": 0.04707854181873265,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.0264709077252264,
+    "Klebsiella": 0.021200351163336666,
+    "Salmonella": -0.016452991452991467,
+    "Staphylococcus": 0.005991935483871003
+   },
+   "mean_of_genus_means": 0.014048124123029212,
+   "t_ci95": [
+    -0.009366562604108073,
+    0.0374628108501665
+   ],
+   "t_p": 0.18364848168795925,
+   "signflip_p": 0.1875,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.15931593159315932,
+   "wins": 15,
+   "losses": 12,
+   "ties": 17,
+   "mean_prop": 0.8347162063930557,
+   "mean_comp": 0.813964240733263,
+   "id": "RQ2_locked_test_independent_bacc_reg_exact_xgb",
+   "where": "Table 3",
+   "question": "RQ2",
+   "eval_set": "locked_test",
+   "subset": "independent",
+   "prop": "aft_xgb",
+   "comparator": "reg_exact_xgb",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.014006128925685528,
+    "t_ci95": [
+     -0.009391847736462108,
+     0.037404105587833164
+    ],
+    "median_over_tasks": 0.0,
+    "wins": 15,
+    "losses": 12
+   }
+  },
+  "RQ2_locked_test_independent_bacc_abl_aft_exactified": {
+   "n_tasks": 44,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.024341632674674814,
+   "genus_means": {
+    "Acinetobacter": 0.02576480836236932,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.041634943945259385,
+    "Klebsiella": 0.018882548484378262,
+    "Salmonella": 0.012820512820512811,
+    "Staphylococcus": -0.0020080645161290045
+   },
+   "mean_of_genus_means": 0.016182458182731795,
+   "t_ci95": [
+    -0.0010679827848722664,
+    0.03343289915033586
+   ],
+   "t_p": 0.060756242232811376,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.0742074207420742,
+   "wins": 20,
+   "losses": 11,
+   "ties": 13,
+   "mean_prop": 0.8347162063930557,
+   "mean_comp": 0.8103745737183807,
+   "id": "RQ2_locked_test_independent_bacc_abl_aft_exactified",
+   "where": "Table 3",
+   "question": "RQ2",
+   "eval_set": "locked_test",
+   "subset": "independent",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_exactified",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.016194546171592005,
+    "t_ci95": [
+     -0.001058423086046114,
+     0.03344751542923012
+    ],
+    "median_over_tasks": 0.0,
+    "wins": 20,
+    "losses": 11
+   }
+  },
+  "RQ2_locked_test_independent_bacc_abl_aft_drop_censored": {
+   "n_tasks": 44,
+   "n_genera": 6,
+   "median_over_tasks": 0.12294271775695925,
+   "mean_over_tasks": 0.17452481618274263,
+   "genus_means": {
+    "Acinetobacter": 0.318001076751055,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.12788321900966046,
+    "Klebsiella": 0.2380961929840849,
+    "Salmonella": 0.1464387464387464,
+    "Staphylococcus": 0.08003955453149014
+   },
+   "mean_of_genus_means": 0.15174313161917283,
+   "t_ci95": [
+    0.033139846711380275,
+    0.2703464165269654
+   ],
+   "t_p": 0.021741138141631266,
+   "signflip_p": 0.0625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.023602360236023603,
+   "wins": 32,
+   "losses": 5,
+   "ties": 7,
+   "mean_prop": 0.8347162063930557,
+   "mean_comp": 0.660191390210313,
+   "id": "RQ2_locked_test_independent_bacc_abl_aft_drop_censored",
+   "where": "Table 3",
+   "question": "RQ2",
+   "eval_set": "locked_test",
+   "subset": "independent",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_drop_censored",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.1512395372498064,
+    "t_ci95": [
+     0.033114720713560766,
+     0.26936435378605206
+    ],
+    "median_over_tasks": 0.11841577540106957,
+    "wins": 32,
+    "losses": 5
+   }
+  },
+  "RQ2_locked_test_independent_ea_interval_reg_exact_xgb": {
+   "n_tasks": 47,
+   "n_genera": 6,
+   "median_over_tasks": 0.032258064516129004,
+   "mean_over_tasks": 0.04413170119547117,
+   "genus_means": {
+    "Acinetobacter": 0.12091735584003624,
+    "Campylobacter": -0.002941176470588225,
+    "Escherichia": -0.002908323610951602,
+    "Klebsiella": 0.0969767720678613,
+    "Salmonella": -0.023255813953488375,
+    "Staphylococcus": 0.07443321078431375
+   },
+   "mean_of_genus_means": 0.043870337442863845,
+   "t_ci95": [
+    -0.02009550987294017,
+    0.10783618475866785
+   ],
+   "t_p": 0.1381867749892251,
+   "signflip_p": 0.25,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.19591959195919592,
+   "wins": 30,
+   "losses": 10,
+   "ties": 7,
+   "mean_prop": 0.7087077821354876,
+   "mean_comp": 0.6645760809400163,
+   "id": "RQ2_locked_test_independent_ea_interval_reg_exact_xgb",
+   "where": "Table 3",
+   "question": "RQ2",
+   "eval_set": "locked_test",
+   "subset": "independent",
+   "prop": "aft_xgb",
+   "comparator": "reg_exact_xgb",
+   "metric": "ea_interval",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.04397384494407761,
+    "t_ci95": [
+     -0.019592500856371604,
+     0.10754019074452684
+    ],
+    "median_over_tasks": 0.032258064516129004,
+    "wins": 30,
+    "losses": 10
+   }
+  },
+  "RQ2_locked_test_independent_ea_interval_abl_aft_exactified": {
+   "n_tasks": 47,
+   "n_genera": 6,
+   "median_over_tasks": 0.03731343283582089,
+   "mean_over_tasks": 0.04057587829436665,
+   "genus_means": {
+    "Acinetobacter": 0.06345115365733926,
+    "Campylobacter": 0.029629629629629627,
+    "Escherichia": -0.011647309273182131,
+    "Klebsiella": 0.10691964470133924,
+    "Salmonella": -0.01550387596899224,
+    "Staphylococcus": 0.04119178921568628
+   },
+   "mean_of_genus_means": 0.03567350532697001,
+   "t_ci95": [
+    -0.013038791804373964,
+    0.08438580245831398
+   ],
+   "t_p": 0.11849324757589134,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.11321132113211321,
+   "wins": 28,
+   "losses": 12,
+   "ties": 7,
+   "mean_prop": 0.7087077821354876,
+   "mean_comp": 0.6681319038411209,
+   "id": "RQ2_locked_test_independent_ea_interval_abl_aft_exactified",
+   "where": "Table 3",
+   "question": "RQ2",
+   "eval_set": "locked_test",
+   "subset": "independent",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_exactified",
+   "metric": "ea_interval",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.035875341245096254,
+    "t_ci95": [
+     -0.012424314083282657,
+     0.08417499657347516
+    ],
+    "median_over_tasks": 0.03731343283582089,
+    "wins": 28,
+    "losses": 12
+   }
+  },
+  "RQ2_locked_test_independent_ea_interval_abl_aft_drop_censored": {
+   "n_tasks": 47,
+   "n_genera": 6,
+   "median_over_tasks": 0.3606557377049181,
+   "mean_over_tasks": 0.303648031379395,
+   "genus_means": {
+    "Acinetobacter": 0.46859989237566557,
+    "Campylobacter": 0.013344226579520679,
+    "Escherichia": 0.2775633846871857,
+    "Klebsiella": 0.4320769445109906,
+    "Salmonella": 0.03875968992248067,
+    "Staphylococcus": 0.27286305147058826
+   },
+   "mean_of_genus_means": 0.2505345315910719,
+   "t_ci95": [
+    0.0498495653115337,
+    0.4512194978706101
+   ],
+   "t_p": 0.023752402465122835,
+   "signflip_p": 0.03125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.012701270127012701,
+   "wins": 37,
+   "losses": 6,
+   "ties": 4,
+   "mean_prop": 0.7087077821354876,
+   "mean_comp": 0.4050597507560924,
+   "id": "RQ2_locked_test_independent_ea_interval_abl_aft_drop_censored",
+   "where": "Table 3",
+   "question": "RQ2",
+   "eval_set": "locked_test",
+   "subset": "independent",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_drop_censored",
+   "metric": "ea_interval",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.24992440630680557,
+    "t_ci95": [
+     0.050230284024975036,
+     0.4496185285886361
+    ],
+    "median_over_tasks": 0.3606557377049181,
+    "wins": 37,
+    "losses": 6
+   }
+  },
+  "RQ2_locked_test_independent_ea_exact_reg_exact_xgb": {
+   "n_tasks": 46,
+   "n_genera": 6,
+   "median_over_tasks": -0.10225718194254443,
+   "mean_over_tasks": -0.153800669666127,
+   "genus_means": {
+    "Acinetobacter": -0.16233766233766236,
+    "Campylobacter": -0.0033613445378151583,
+    "Escherichia": -0.17979269999065603,
+    "Klebsiella": -0.21075785869903518,
+    "Salmonella": -0.009497329979257693,
+    "Staphylococcus": 0.0
+   },
+   "mean_of_genus_means": -0.0942911492574044,
+   "t_ci95": [
+    -0.19908178250623315,
+    0.01049948399142435
+   ],
+   "t_p": 0.06864801266354988,
+   "signflip_p": 0.0625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.014501450145014501,
+   "wins": 8,
+   "losses": 26,
+   "ties": 12,
+   "mean_prop": 0.46740462993838805,
+   "mean_comp": 0.6212052996045151,
+   "id": "RQ2_locked_test_independent_ea_exact_reg_exact_xgb",
+   "where": "Table 3",
+   "question": "RQ2",
+   "eval_set": "locked_test",
+   "subset": "independent",
+   "prop": "aft_xgb",
+   "comparator": "reg_exact_xgb",
+   "metric": "ea_exact",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": -0.09351719116335487,
+    "t_ci95": [
+     -0.19731303570400777,
+     0.010278653377298025
+    ],
+    "median_over_tasks": -0.09674922600619193,
+    "wins": 8,
+    "losses": 26
+   }
+  },
+  "RQ2_locked_test_independent_ea_exact_abl_aft_exactified": {
+   "n_tasks": 46,
+   "n_genera": 6,
+   "median_over_tasks": -0.06218993621545002,
+   "mean_over_tasks": -0.14466827606177518,
+   "genus_means": {
+    "Acinetobacter": -0.20519480519480524,
+    "Campylobacter": 0.02882041705571119,
+    "Escherichia": -0.1859465431968852,
+    "Klebsiella": -0.1739799253034547,
+    "Salmonella": -0.0006928814157730057,
+    "Staphylococcus": 0.0
+   },
+   "mean_of_genus_means": -0.0894989563425345,
+   "t_ci95": [
+    -0.204191044115694,
+    0.025193131430624974
+   ],
+   "t_p": 0.10117044847264234,
+   "signflip_p": 0.1875,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.15001500150015,
+   "wins": 6,
+   "losses": 25,
+   "ties": 15,
+   "mean_prop": 0.46740462993838805,
+   "mean_comp": 0.6120729060001632,
+   "id": "RQ2_locked_test_independent_ea_exact_abl_aft_exactified",
+   "where": "Table 3",
+   "question": "RQ2",
+   "eval_set": "locked_test",
+   "subset": "independent",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_exactified",
+   "metric": "ea_exact",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": -0.09014521545817585,
+    "t_ci95": [
+     -0.20545236190870014,
+     0.02516193099234844
+    ],
+    "median_over_tasks": -0.06218993621545002,
+    "wins": 6,
+    "losses": 25
+   }
+  },
+  "RQ2_locked_test_independent_ea_exact_abl_aft_drop_censored": {
+   "n_tasks": 46,
+   "n_genera": 6,
+   "median_over_tasks": -0.05295601008685902,
+   "mean_over_tasks": -0.1837486687674876,
+   "genus_means": {
+    "Acinetobacter": -0.3216450216450217,
+    "Campylobacter": 0.00927731092436973,
+    "Escherichia": -0.1922634289255356,
+    "Klebsiella": -0.23991985683162156,
+    "Salmonella": -0.0077746884975800805,
+    "Staphylococcus": 0.0
+   },
+   "mean_of_genus_means": -0.12538761416256486,
+   "t_ci95": [
+    -0.2765912067533808,
+    0.025815978428251063
+   ],
+   "t_p": 0.08621948749918718,
+   "signflip_p": 0.1875,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.09570957095709572,
+   "wins": 7,
+   "losses": 25,
+   "ties": 14,
+   "mean_prop": 0.46740462993838805,
+   "mean_comp": 0.6511532987058757,
+   "id": "RQ2_locked_test_independent_ea_exact_abl_aft_drop_censored",
+   "where": "Table 3",
+   "question": "RQ2",
+   "eval_set": "locked_test",
+   "subset": "independent",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_drop_censored",
+   "metric": "ea_exact",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": -0.12492407501373519,
+    "t_ci95": [
+     -0.2758246477363167,
+     0.025976497708846344
+    ],
+    "median_over_tasks": -0.05295601008685902,
+    "wins": 7,
+    "losses": 25
+   }
+  },
+  "RQ4_locked_test_reg_exact_xgb": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.002424793233730904,
+   "mean_over_tasks": 0.02286797379663394,
+   "genus_means": {
+    "Acinetobacter": 0.06240355228682688,
+    "Campylobacter": 0.007999999999999985,
+    "Escherichia": 0.013794057470644088,
+    "Klebsiella": 0.03222405110250166,
+    "Salmonella": 0.014801123809667027,
+    "Staphylococcus": 0.005968095489527758
+   },
+   "mean_of_genus_means": 0.022865146693194564,
+   "t_ci95": [
+    0.0003344177178929708,
+    0.045395875668496156
+   ],
+   "t_p": 0.0477426184727497,
+   "signflip_p": 0.03125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.0159015901590159,
+   "wins": 29,
+   "losses": 19,
+   "ties": 5,
+   "mean_prop": 0.8782525004879497,
+   "mean_comp": 0.8553845266913156,
+   "id": "RQ4_locked_test_reg_exact_xgb",
+   "where": "Table 5; Figure 5B",
+   "question": "RQ4",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "reg_exact_xgb",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.022775372841823575,
+    "t_ci95": [
+     0.00024401389761145517,
+     0.0453067317860357
+    ],
+    "median_over_tasks": 0.002424793233730904,
+    "wins": 29,
+    "losses": 19
+   },
+   "published_v2": {
+    "mean_diff": 0.019444656463641047,
+    "median_diff": 0.0016054536761943572,
+    "species_cluster_ci95": [
+     -0.001975819791277401,
+     0.0427525237362555
+    ],
+    "p_holm": 0.2811445725975221,
+    "wins": 30,
+    "losses": 19,
+    "n_tasks": 53
+   }
+  },
+  "RQ4_locked_test_multiclass_xgb": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.009210536951267834,
+   "mean_over_tasks": 0.03060179089286552,
+   "genus_means": {
+    "Acinetobacter": -2.56358928894862e-05,
+    "Campylobacter": 0.0040000000000000036,
+    "Escherichia": 0.030280286687534425,
+    "Klebsiella": 0.02275960734528539,
+    "Salmonella": 0.021249802077550745,
+    "Staphylococcus": 0.2637622201955231
+   },
+   "mean_of_genus_means": 0.057004380068834036,
+   "t_ci95": [
+    -0.04999273772017083,
+    0.1640014978578389
+   ],
+   "t_p": 0.22914333152121114,
+   "signflip_p": 0.0625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.05130513051305131,
+   "wins": 35,
+   "losses": 13,
+   "ties": 5,
+   "mean_prop": 0.8782525004879497,
+   "mean_comp": 0.8476507095950842,
+   "id": "RQ4_locked_test_multiclass_xgb",
+   "where": "Table 5; Figure 5B",
+   "question": "RQ4",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "multiclass_xgb",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.0568564519125728,
+    "t_ci95": [
+     -0.05020483269353335,
+     0.16391773651867894
+    ],
+    "median_over_tasks": 0.010204081632653073,
+    "wins": 35,
+    "losses": 13
+   },
+   "published_v2": {
+    "mean_diff": 0.027444627735315807,
+    "median_diff": 0.01110003624501632,
+    "species_cluster_ci95": [
+     0.00267873096345927,
+     0.06694421416965404
+    ],
+    "p_holm": 0.017033920075110186,
+    "wins": 35,
+    "losses": 13,
+    "n_tasks": 53
+   }
+  },
+  "RQ4_locked_test_linear_interval": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.0009277136295922084,
+   "mean_over_tasks": 0.010660859227472824,
+   "genus_means": {
+    "Acinetobacter": 0.005807715647640155,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.002949429307782911,
+    "Klebsiella": 0.007258288982434976,
+    "Salmonella": 0.023982361088902688,
+    "Staphylococcus": 0.11211493669612999
+   },
+   "mean_of_genus_means": 0.02535212195381512,
+   "t_ci95": [
+    -0.02011071776383153,
+    0.07081496167146177
+   ],
+   "t_p": 0.21117063417102655,
+   "signflip_p": 0.0625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.05480548054805481,
+   "wins": 28,
+   "losses": 20,
+   "ties": 5,
+   "mean_prop": 0.8782525004879497,
+   "mean_comp": 0.8675916412604768,
+   "id": "RQ4_locked_test_linear_interval",
+   "where": "Table 5; Figure 5B",
+   "question": "RQ4",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "linear_interval",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.025115965363752032,
+    "t_ci95": [
+     -0.020474298132479564,
+     0.07070622885998362
+    ],
+    "median_over_tasks": 0.0006680026720108367,
+    "wins": 27,
+    "losses": 21
+   },
+   "published_v2": {
+    "mean_diff": 0.007858283073473093,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.001634157849416871,
+     0.02629120562122546
+    ],
+    "p_holm": 0.4874833797598739,
+    "wins": 26,
+    "losses": 22,
+    "n_tasks": 53
+   }
+  },
+  "RQ4_locked_test_binary_deposited": {
+   "n_tasks": 52,
+   "n_genera": 6,
+   "median_over_tasks": 0.004719853633536886,
+   "mean_over_tasks": 0.024454731277539013,
+   "genus_means": {
+    "Acinetobacter": -0.0023390936497574844,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.045630233401690416,
+    "Klebsiella": 0.004187140100513324,
+    "Salmonella": 0.011307612137785436,
+    "Staphylococcus": 0.14285714285714285
+   },
+   "mean_of_genus_means": 0.03360717247456243,
+   "t_ci95": [
+    -0.025505954113148786,
+    0.09272029906227364
+   ],
+   "t_p": 0.20374053968018127,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.10961096109610961,
+   "wins": 31,
+   "losses": 14,
+   "ties": 7,
+   "mean_prop": 0.8793742012293789,
+   "mean_comp": 0.85491946995184,
+   "id": "RQ4_locked_test_binary_deposited",
+   "where": "Table 5; Figure 5B",
+   "question": "RQ4",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "binary_deposited",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.03334810931479778,
+    "t_ci95": [
+     -0.025924808717922493,
+     0.09262102734751805
+    ],
+    "median_over_tasks": 0.00456589736339863,
+    "wins": 31,
+    "losses": 14
+   },
+   "published_v2": {
+    "mean_diff": 0.020272390860822075,
+    "median_diff": 0.0032072053991840654,
+    "species_cluster_ci95": [
+     -0.00454664672013391,
+     0.04958061346318213
+    ],
+    "p_holm": 0.022903199494072726,
+    "wins": 33,
+    "losses": 13,
+    "n_tasks": 52
+   }
+  },
+  "RQ4_locked_test_binary_harmonised": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.0018181818181818299,
+   "mean_over_tasks": 0.02075095405906668,
+   "genus_means": {
+    "Acinetobacter": -0.004811878332077168,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.028045292824063334,
+    "Klebsiella": 0.023332904611381763,
+    "Salmonella": 0.015335956479898901,
+    "Staphylococcus": 0.060472396129766626
+   },
+   "mean_of_genus_means": 0.02039577861883891,
+   "t_ci95": [
+    -0.004216978007024568,
+    0.045008535244702386
+   ],
+   "t_p": 0.086387037328012,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.08250825082508251,
+   "wins": 27,
+   "losses": 19,
+   "ties": 7,
+   "mean_prop": 0.8782525004879497,
+   "mean_comp": 0.8575015464288832,
+   "id": "RQ4_locked_test_binary_harmonised",
+   "where": "Table 5; Figure 5B",
+   "question": "RQ4",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "binary_harmonised",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7) + refitted classifier (v2_task_level.csv)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.01880245926604683,
+    "t_ci95": [
+     -0.005559290914917726,
+     0.04316420944701139
+    ],
+    "median_over_tasks": 0.0018181818181818299,
+    "wins": 29,
+    "losses": 16
+   },
+   "published_v2": {
+    "mean_diff": 0.01542244987129069,
+    "median_diff": 0.0020222209086386833,
+    "species_cluster_ci95": [
+     -0.0024303982007987178,
+     0.031941143988088484
+    ],
+    "p_holm": 0.24388626471194766,
+    "wins": 30,
+    "losses": 16,
+    "n_tasks": 53
+   }
+  },
+  "RQ4_locked_test_amrfinder_rule": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": -0.0027472527472528485,
+   "mean_over_tasks": -0.01222173283636712,
+   "genus_means": {
+    "Acinetobacter": -0.013144505134882434,
+    "Campylobacter": 0.0030906690174121064,
+    "Escherichia": -0.03280982499656495,
+    "Klebsiella": -0.014379280638848397,
+    "Salmonella": 0.04573650833832057,
+    "Staphylococcus": -8.000128002116913e-06
+   },
+   "mean_of_genus_means": -0.0019190722570942044,
+   "t_ci95": [
+    -0.02982423412392761,
+    0.0259860896097392
+   ],
+   "t_p": 0.8666173380780972,
+   "signflip_p": 0.84375,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.8402840284028403,
+   "wins": 22,
+   "losses": 30,
+   "ties": 1,
+   "mean_prop": 0.8782525004879497,
+   "mean_comp": 0.8904742333243169,
+   "id": "RQ4_locked_test_amrfinder_rule",
+   "where": "Table 5; Figure 5B",
+   "question": "RQ4",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "amrfinder_rule",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": -0.002037796437918061,
+    "t_ci95": [
+     -0.03154211890516609,
+     0.02746652602932997
+    ],
+    "median_over_tasks": -0.0027472527472528485,
+    "wins": 22,
+    "losses": 30
+   },
+   "published_v2": {
+    "mean_diff": -0.015416401934802548,
+    "median_diff": -0.0065516400563255806,
+    "species_cluster_ci95": [
+     -0.04392904604197548,
+     0.019188771906401215
+    ],
+    "p_holm": 0.4874833797598739,
+    "wins": 22,
+    "losses": 30,
+    "n_tasks": 53
+   }
+  },
+  "RQ4_locked_test_majority": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.41326530612244883,
+   "mean_over_tasks": 0.3782525004879498,
+   "genus_means": {
+    "Acinetobacter": 0.41224526696801433,
+    "Campylobacter": 0.4822843611872195,
+    "Escherichia": 0.3422514659151595,
+    "Klebsiella": 0.3591503322438499,
+    "Salmonella": 0.45924944864499445,
+    "Staphylococcus": 0.29347669562713
+   },
+   "mean_of_genus_means": 0.39144292843106127,
+   "t_ci95": [
+    0.3152700606724328,
+    0.46761579618968974
+   ],
+   "t_p": 4.441233565948175e-05,
+   "signflip_p": 0.03125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.004500450045004501,
+   "wins": 52,
+   "losses": 0,
+   "ties": 1,
+   "mean_prop": 0.8782525004879497,
+   "mean_comp": 0.5,
+   "id": "RQ4_locked_test_majority",
+   "where": "Table 5; Figure 5B",
+   "question": "RQ4",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "majority",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.39029512992067583,
+    "t_ci95": [
+     0.31346618927491243,
+     0.46712407056643923
+    ],
+    "median_over_tasks": 0.41326530612244883,
+    "wins": 52,
+    "losses": 0
+   },
+   "published_v2": {
+    "mean_diff": 0.37403001216684534,
+    "median_diff": 0.4113095238095237,
+    "species_cluster_ci95": [
+     0.3377443796209167,
+     0.4457946281864225
+    ],
+    "p_holm": 2.452705474945784e-09,
+    "wins": 52,
+    "losses": 0,
+    "n_tasks": 53
+   }
+  },
+  "ABL_locked_test_abl_aft_genes_only": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.003875968992248069,
+   "mean_over_tasks": 0.046348964794392176,
+   "genus_means": {
+    "Acinetobacter": 0.0008381680624111043,
+    "Campylobacter": 0.26320471838356524,
+    "Escherichia": 0.02919887809853376,
+    "Klebsiella": 0.023383255367188726,
+    "Salmonella": 0.023347649554729306,
+    "Staphylococcus": 0.030734206033010802
+   },
+   "mean_of_genus_means": 0.06178447924990649,
+   "t_ci95": [
+    -0.042382303941626426,
+    0.1659512624414394
+   ],
+   "t_p": 0.18784845785545815,
+   "signflip_p": 0.03125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.028602860286028604,
+   "wins": 31,
+   "losses": 20,
+   "ties": 2,
+   "mean_prop": 0.8782525004879497,
+   "mean_comp": 0.8319035356935577,
+   "id": "ABL_locked_test_abl_aft_genes_only",
+   "where": "Table 5",
+   "question": "ablation",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_genes_only",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.06262236804248993,
+    "t_ci95": [
+     -0.04259257993419906,
+     0.1678373160191789
+    ],
+    "wins": 32,
+    "losses": 19
+   },
+   "published_v2": {
+    "mean_diff": 0.04542288965508794,
+    "median_diff": 0.003981432252259776,
+    "species_cluster_ci95": [
+     0.013943931592956005,
+     0.1277562166909191
+    ],
+    "p_holm": 0.01735165456015211,
+    "wins": 32,
+    "losses": 19,
+    "n_tasks": 53
+   }
+  },
+  "ABL_locked_test_abl_aft_hier": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.0008973812896482394,
+   "genus_means": {
+    "Acinetobacter": -0.006195108913833703,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.001912435673106555,
+    "Klebsiella": -0.004709151777918249,
+    "Salmonella": -0.0066553257886705075,
+    "Staphylococcus": 0.07542863542959544
+   },
+   "mean_of_genus_means": 0.009963580770379921,
+   "t_ci95": [
+    -0.023887340472392167,
+    0.043814502013152005
+   ],
+   "t_p": 0.4833851503913548,
+   "signflip_p": 0.9375,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.9088908890889089,
+   "wins": 21,
+   "losses": 21,
+   "ties": 11,
+   "mean_prop": 0.9041383874977584,
+   "mean_comp": 0.9032410062081103,
+   "id": "ABL_locked_test_abl_aft_hier",
+   "where": "Table 5",
+   "question": "ablation",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "abl_aft_hier",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.009183210186997122,
+    "t_ci95": [
+     -0.02428091612782894,
+     0.04264733650182319
+    ],
+    "wins": 20,
+    "losses": 26
+   },
+   "published_v2": {
+    "mean_diff": 0.0007832776789508321,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.00968659982256804,
+     0.01548143622544543
+    ],
+    "p_holm": 0.3674058011259165,
+    "wins": 20,
+    "losses": 26,
+    "n_tasks": 53
+   }
+  },
+  "RQ3_locked_test_CLSI2020_to_CLSI2026": {
+   "n_tasks": 11,
+   "n_genera": 4,
+   "median_over_tasks": 0.014705882352941346,
+   "mean_over_tasks": 0.030216416610404254,
+   "genus_means": {
+    "Acinetobacter": 0.004795317609356087,
+    "Escherichia": 0.059799267498773095,
+    "Klebsiella": 0.020731838322082974,
+    "Salmonella": 0.0006655242123103644
+   },
+   "mean_of_genus_means": 0.02149798691063063,
+   "t_ci95": [
+    -0.021401595291387458,
+    0.06439756911264871
+   ],
+   "t_p": 0.20902129840922432,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.125,
+   "wcb_p": 0.10531053105310531,
+   "wins": 8,
+   "losses": 3,
+   "ties": 0,
+   "mean_prop": 0.8630952354671166,
+   "mean_comp": 0.8328788188567123,
+   "id": "RQ3_locked_test_CLSI2020_to_CLSI2026",
+   "where": "Table 6; Figure 6",
+   "question": "RQ3 (stale classifier)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "binary_clsi2020",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": "CLSI 2020 -> CLSI 2026",
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.02140306911640307,
+    "t_ci95": [
+     -0.024367775198441202,
+     0.06717391343124735
+    ],
+    "wins": 7,
+    "losses": 4
+   },
+   "published_v2": {
+    "mean_diff": 0.031281524625097944,
+    "median_diff": 0.01816105082809849,
+    "species_cluster_ci95": [
+     -0.004651688645628054,
+     0.06417425187660464
+    ],
+    "p_holm": 0.294921875,
+    "wins": 7,
+    "losses": 4,
+    "n_tasks": 11
+   }
+  },
+  "RQ3_locked_test_CLSI2026_to_EUCAST2026": {
+   "n_tasks": 33,
+   "n_genera": 6,
+   "median_over_tasks": 0.003581199695752435,
+   "mean_over_tasks": 0.02249801959525288,
+   "genus_means": {
+    "Acinetobacter": -0.0004237288135592876,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.03424998144965135,
+    "Klebsiella": 0.030119492171193515,
+    "Salmonella": 0.008392577932866593,
+    "Staphylococcus": 0.010040160642570295
+   },
+   "mean_of_genus_means": 0.013729747230453742,
+   "t_ci95": [
+    -0.001981177192401302,
+    0.029440671653308784
+   ],
+   "t_p": 0.0746105654592383,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.050905090509050906,
+   "wins": 19,
+   "losses": 8,
+   "ties": 6,
+   "mean_prop": 0.872396256416267,
+   "mean_comp": 0.849898236821014,
+   "id": "RQ3_locked_test_CLSI2026_to_EUCAST2026",
+   "where": "Table 6; Figure 6",
+   "question": "RQ3 (stale classifier)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "binary_harmonised",
+   "metric": "bacc",
+   "truth": "v2",
+   "taskset": "main",
+   "edition": "EUCAST 2026",
+   "scenario": "CLSI 2026 -> EUCAST 2026",
+   "source": "task_level_v2.csv (superseded v2 truth; Deviation D17)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "published_v2": {
+    "mean_diff": 0.022498019595252886,
+    "median_diff": 0.003581199695752324,
+    "species_cluster_ci95": [
+     -0.0018763794115226236,
+     0.04897144852681395
+    ],
+    "p_holm": 0.10349458907131814,
+    "wins": 19,
+    "losses": 8,
+    "n_tasks": 33
+   }
+  },
+  "RQ3_locked_test_EUCAST2026_to_CLSI2026": {
+   "n_tasks": 33,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": -0.00787640783069826,
+   "genus_means": {
+    "Acinetobacter": -0.002691236068895708,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.0020550000022152267,
+    "Klebsiella": -0.032757866009234804,
+    "Salmonella": 0.025738814728144765,
+    "Staphylococcus": 0.005976095617529875
+   },
+   "mean_of_genus_means": -0.0002798652883734404,
+   "t_ci95": [
+    -0.020093220825316192,
+    0.01953349024856931
+   ],
+   "t_p": 0.972440470556441,
+   "signflip_p": 0.9375,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.9550955095509551,
+   "wins": 15,
+   "losses": 12,
+   "ties": 6,
+   "mean_prop": 0.8756185517047135,
+   "mean_comp": 0.8834949595354118,
+   "id": "RQ3_locked_test_EUCAST2026_to_CLSI2026",
+   "where": "Table 6; Figure 6",
+   "question": "RQ3 (stale classifier)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "binary_eucast2026",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": "EUCAST 2026 -> CLSI 2026",
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": -0.0006035051214630735,
+    "t_ci95": [
+     -0.018982569297574383,
+     0.017775559054648237
+    ],
+    "wins": 14,
+    "losses": 13
+   },
+   "published_v2": {
+    "mean_diff": -0.00839227234665407,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.029631309196900626,
+     0.008516040929625029
+    ],
+    "p_holm": 0.866445613400565,
+    "wins": 14,
+    "losses": 13,
+    "n_tasks": 33
+   }
+  },
+  "RQ3ref_locked_test_CLSI2026": {
+   "n_tasks": 11,
+   "n_genera": 4,
+   "median_over_tasks": 0.016129032258064613,
+   "mean_over_tasks": 0.02463030739031833,
+   "genus_means": {
+    "Acinetobacter": 0.013819434975544942,
+    "Escherichia": 0.034290416374300386,
+    "Klebsiella": 0.025920466363263367,
+    "Salmonella": 0.002450980392156743
+   },
+   "mean_of_genus_means": 0.01912032452631636,
+   "t_ci95": [
+    -0.00304932372807553,
+    0.04128997278070825
+   ],
+   "t_p": 0.07105640818744369,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.125,
+   "wcb_p": 0.04750475047504751,
+   "wins": 10,
+   "losses": 1,
+   "ties": 0,
+   "mean_prop": 0.8630952354671166,
+   "mean_comp": 0.8384649280767982,
+   "id": "RQ3ref_locked_test_CLSI2026",
+   "where": "Table 6; Figure 6",
+   "question": "reference (retrained classifier)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "binary_harmonised",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": "CLSI 2026 retrained",
+   "source": "rescore_task_level.csv (v7) + refitted classifier (v2_task_level.csv)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.019141471619319325,
+    "t_ci95": [
+     -0.003050166196790046,
+     0.0413331094354287
+    ],
+    "median_over_tasks": 0.016129032258064613,
+    "wins": 10,
+    "losses": 1
+   },
+   "published_v2": {
+    "mean_diff": 0.02463224098494001,
+    "median_diff": 0.013306451612903447,
+    "species_cluster_ci95": [
+     -0.0014816650706829693,
+     0.047510283790088766
+    ],
+    "p_holm": 0.134765625,
+    "wins": 9,
+    "losses": 2,
+    "n_tasks": 11
+   }
+  },
+  "RQ3ref_locked_test_EUCAST2026": {
+   "n_tasks": 33,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": -0.00439278635696613,
+   "genus_means": {
+    "Acinetobacter": 0.0014492753623188692,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.0014557901734019163,
+    "Klebsiella": -0.020311737365529825,
+    "Salmonella": 0.006498225881677182,
+    "Staphylococcus": 0.04006024096385541
+   },
+   "mean_of_genus_means": 0.004858632502620592,
+   "t_ci95": [
+    -0.015717792003262513,
+    0.025435057008503698
+   ],
+   "t_p": 0.5703677172223081,
+   "signflip_p": 0.5625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.5847584758475848,
+   "wins": 14,
+   "losses": 13,
+   "ties": 6,
+   "mean_prop": 0.872396256416267,
+   "mean_comp": 0.8767890427732331,
+   "id": "RQ3ref_locked_test_EUCAST2026",
+   "where": "Table 6; Figure 6",
+   "question": "reference (retrained classifier)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "binary_eucast2026",
+   "metric": "bacc",
+   "truth": "v2",
+   "taskset": "main",
+   "edition": "EUCAST 2026",
+   "scenario": "EUCAST 2026 retrained",
+   "source": "task_level_v2.csv (superseded v2 truth; Deviation D17)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "published_v2": {
+    "mean_diff": -0.004392786356966137,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.016187263942957497,
+     0.009250449523672767
+    ],
+    "p_holm": 0.8101364618244391,
+    "wins": 14,
+    "losses": 13,
+    "n_tasks": 33
+   }
+  },
+  "A1_main_locked_test_aft_xgb": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.007816980774966398,
+   "mean_over_tasks": 0.025885887009808876,
+   "genus_means": {
+    "Acinetobacter": 0.01834417538086288,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.04103598363744195,
+    "Klebsiella": 0.03955959678876364,
+    "Salmonella": -0.02231374832745627,
+    "Staphylococcus": 0.0
+   },
+   "mean_of_genus_means": 0.012771001246602035,
+   "t_ci95": [
+    -0.013379683922873874,
+    0.03892168641607795
+   ],
+   "t_p": 0.26481705604727573,
+   "signflip_p": 0.375,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.2804280428042804,
+   "wins": 37,
+   "losses": 8,
+   "ties": 8,
+   "mean_prop": 0.9041383874977584,
+   "mean_comp": 0.8782525004879497,
+   "id": "A1_main_locked_test_aft_xgb",
+   "where": "Table 7",
+   "question": "A1 (registered)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "aft_xgb",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.01280877169930119,
+    "t_ci95": [
+     -0.013407560848535467,
+     0.03902510424713784
+    ],
+    "median_over_tasks": 0.008272585015839162,
+    "wins": 36,
+    "losses": 9
+   },
+   "published_v2": {
+    "mean_diff": 0.027319293069156314,
+    "median_diff": 0.013865182436611279,
+    "species_cluster_ci95": [
+     -0.0030579958557202173,
+     0.04652276048338796
+    ],
+    "p_holm": 0.00011722880418620742,
+    "wins": 38,
+    "losses": 10,
+    "n_tasks": 53
+   }
+  },
+  "A1_main_locked_test_reg_exact_hier": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.011380370504349487,
+   "genus_means": {
+    "Acinetobacter": 0.03805032627490963,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.011819685880449765,
+    "Klebsiella": 0.01263620436957235,
+    "Salmonella": -0.004503500278698003,
+    "Staphylococcus": 0.006996111937791039
+   },
+   "mean_of_genus_means": 0.010833138030670797,
+   "t_ci95": [
+    -0.004819234357539783,
+    0.026485510418881378
+   ],
+   "t_p": 0.13534802780788793,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.09940994099409942,
+   "wins": 23,
+   "losses": 19,
+   "ties": 11,
+   "mean_prop": 0.9041383874977584,
+   "mean_comp": 0.8927580169934092,
+   "id": "A1_main_locked_test_reg_exact_hier",
+   "where": "Table 7; Figure 5B",
+   "question": "A1 (registered)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "reg_exact_hier",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.01582143897977226,
+    "t_ci95": [
+     -0.004244384971603808,
+     0.03588726293114833
+    ],
+    "wins": 26,
+    "losses": 19
+   },
+   "published_v2": {
+    "mean_diff": 0.012134969487840833,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.0009934147128154015,
+     0.027871842858787684
+    ],
+    "p_holm": 0.17738115878779548,
+    "wins": 26,
+    "losses": 19,
+    "n_tasks": 53
+   }
+  },
+  "A1_main_locked_test_binary_harmonised_hier": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.01419208343888367,
+   "genus_means": {
+    "Acinetobacter": 0.004054027823452588,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.018569447911297852,
+    "Klebsiella": 0.01458258376174831,
+    "Salmonella": -0.019005873146540397,
+    "Staphylococcus": 0.1279089036853161
+   },
+   "mean_of_genus_means": 0.024351515005879076,
+   "t_ci95": [
+    -0.030657023210154174,
+    0.07936005322191232
+   ],
+   "t_p": 0.306709263321161,
+   "signflip_p": 0.375,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.28982898289828984,
+   "wins": 26,
+   "losses": 17,
+   "ties": 10,
+   "mean_prop": 0.9041383874977584,
+   "mean_comp": 0.8899463040588749,
+   "id": "A1_main_locked_test_binary_harmonised_hier",
+   "where": "Table 7; Figure 5B",
+   "question": "A1 (registered)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "binary_harmonised_hier",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7) + refitted classifier (v2_task_level.csv)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.024675797392825983,
+    "t_ci95": [
+     -0.0303619386770819,
+     0.07971353346273387
+    ],
+    "median_over_tasks": 0.0,
+    "wins": 25,
+    "losses": 18
+   },
+   "published_v2": {
+    "mean_diff": 0.015912997258385894,
+    "median_diff": 0.0004625323261541192,
+    "species_cluster_ci95": [
+     -0.006979506818806966,
+     0.03968577426837069
+    ],
+    "p_holm": 0.1553132140505503,
+    "wins": 29,
+    "losses": 17,
+    "n_tasks": 53
+   }
+  },
+  "A1_main_locked_test_linear_interval_hier": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.0058563518178307485,
+   "genus_means": {
+    "Acinetobacter": 0.0016473946473134049,
+    "Campylobacter": -0.001096995883373597,
+    "Escherichia": -0.013584050753442278,
+    "Klebsiella": 0.016740713202507865,
+    "Salmonella": -0.003489626597375154,
+    "Staphylococcus": 0.17457136457040456
+   },
+   "mean_of_genus_means": 0.0291314665310058,
+   "t_ci95": [
+    -0.0463464952643121,
+    0.10460942832632371
+   ],
+   "t_p": 0.36668375049432167,
+   "signflip_p": 0.5,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.49274927492749276,
+   "wins": 24,
+   "losses": 25,
+   "ties": 4,
+   "mean_prop": 0.9041383874977584,
+   "mean_comp": 0.8982820356799278,
+   "id": "A1_main_locked_test_linear_interval_hier",
+   "where": "Table 7; Figure 5B",
+   "question": "A2 controls (descriptive)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "linear_interval_hier",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.02655575435823358,
+    "t_ci95": [
+     -0.04604657170099817,
+     0.09915808041746534
+    ],
+    "wins": 25,
+    "losses": 26
+   },
+   "published_v2": {
+    "mean_diff": 0.004352593960666352,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.011572456263494686,
+     0.04031175662256425
+    ],
+    "p_holm": 0.8835006475633942,
+    "wins": 25,
+    "losses": 26,
+    "n_tasks": 53
+   }
+  },
+  "A1_main_locked_test_logistic_hier": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.0007214044957442045,
+   "mean_over_tasks": 0.01593955473837482,
+   "genus_means": {
+    "Acinetobacter": 0.00624463148951464,
+    "Campylobacter": 0.00030959752321984,
+    "Escherichia": 0.011100990771581781,
+    "Klebsiella": 0.022950691368293693,
+    "Salmonella": -0.014903667807465604,
+    "Staphylococcus": 0.16758353847947283
+   },
+   "mean_of_genus_means": 0.03221429697076953,
+   "t_ci95": [
+    -0.03860333319229362,
+    0.10303192713383269
+   ],
+   "t_p": 0.2949751187821325,
+   "signflip_p": 0.21875,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.2229222922292229,
+   "wins": 28,
+   "losses": 19,
+   "ties": 6,
+   "mean_prop": 0.9041383874977584,
+   "mean_comp": 0.8881988327593836,
+   "id": "A1_main_locked_test_logistic_hier",
+   "where": "Table 7; Figure 5B",
+   "question": "A2 controls (descriptive)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "logistic_hier",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.02944217351785983,
+    "t_ci95": [
+     -0.038701127335371885,
+     0.09758547437109154
+    ],
+    "wins": 26,
+    "losses": 22
+   },
+   "published_v2": {
+    "mean_diff": 0.014079437816500586,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.004594552240348605,
+     0.040582728111684
+    ],
+    "p_holm": 0.8835006475633942,
+    "wins": 26,
+    "losses": 22,
+    "n_tasks": 53
+   }
+  },
+  "A1_fresh_locked_test_aft_xgb": {
+   "n_tasks": 15,
+   "n_genera": 5,
+   "median_over_tasks": 0.013888888888889062,
+   "mean_over_tasks": 0.013347497623134785,
+   "genus_means": {
+    "Acinetobacter": 0.013888888888889062,
+    "Escherichia": -0.007692307692307776,
+    "Klebsiella": 0.07227051595436318,
+    "Pseudomonas": 0.018057382458002386,
+    "Staphylococcus": -0.06780349180500884
+   },
+   "mean_of_genus_means": 0.005744197560787601,
+   "t_ci95": [
+    -0.05705965304416191,
+    0.06854804816573712
+   ],
+   "t_p": 0.8120606366129209,
+   "signflip_p": 0.6875,
+   "signflip_min_attainable_p": 0.0625,
+   "wcb_p": 0.7049704970497049,
+   "wins": 8,
+   "losses": 6,
+   "ties": 1,
+   "mean_prop": 0.8111848393731951,
+   "mean_comp": 0.7978373417500603,
+   "id": "A1_fresh_locked_test_aft_xgb",
+   "where": "Table 7",
+   "question": "A1 (registered)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "aft_xgb",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "fresh",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions; fresh-task classifier trained on pre-A7 labels)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.006489292904230845,
+    "t_ci95": [
+     -0.055048782620263276,
+     0.06802736842872496
+    ],
+    "wins": 8,
+    "losses": 6
+   },
+   "published_v2": {
+    "mean_diff": 0.01336848942983473,
+    "median_diff": 0.01238143631436317,
+    "species_cluster_ci95": [
+     -0.05502438585952995,
+     0.05871058984472852
+    ],
+    "p_holm": 0.83056640625,
+    "wins": 8,
+    "losses": 6,
+    "n_tasks": 15
+   }
+  },
+  "A1_fresh_locked_test_reg_exact_hier": {
+   "n_tasks": 15,
+   "n_genera": 5,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.005362634646720354,
+   "genus_means": {
+    "Acinetobacter": 0.011009485094851224,
+    "Escherichia": 0.0,
+    "Klebsiella": -0.011011338167672358,
+    "Pseudomonas": 0.028616177766656037,
+    "Staphylococcus": -0.019407226441097564
+   },
+   "mean_of_genus_means": 0.0018414196505474676,
+   "t_ci95": [
+    -0.02156180801433043,
+    0.025244647315425365
+   ],
+   "t_p": 0.8377660367803177,
+   "signflip_p": 1.0,
+   "signflip_min_attainable_p": 0.0625,
+   "wcb_p": 0.8304830483048304,
+   "wins": 7,
+   "losses": 5,
+   "ties": 3,
+   "mean_prop": 0.8111848393731951,
+   "mean_comp": 0.8058222047264746,
+   "id": "A1_fresh_locked_test_reg_exact_hier",
+   "where": "Table 7",
+   "question": "A1 (registered)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "reg_exact_hier",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "fresh",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions; fresh-task classifier trained on pre-A7 labels)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.0004904865933718694,
+    "t_ci95": [
+     -0.02029419014239877,
+     0.02127516332914251
+    ],
+    "wins": 8,
+    "losses": 6
+   },
+   "published_v2": {
+    "mean_diff": 0.0030354247986260035,
+    "median_diff": 0.009214092140921615,
+    "species_cluster_ci95": [
+     -0.023035785548311927,
+     0.025246829816133253
+    ],
+    "p_holm": 0.83056640625,
+    "wins": 8,
+    "losses": 6,
+    "n_tasks": 15
+   }
+  },
+  "A1_fresh_locked_test_binary_harmonised_hier": {
+   "n_tasks": 15,
+   "n_genera": 5,
+   "median_over_tasks": -0.007692307692307776,
+   "mean_over_tasks": -0.031034043923971102,
+   "genus_means": {
+    "Acinetobacter": 0.00694444444444442,
+    "Escherichia": -0.007692307692307776,
+    "Klebsiella": -0.01809963725271732,
+    "Pseudomonas": -0.010457443368080743,
+    "Staphylococcus": -0.10987319546411649
+   },
+   "mean_of_genus_means": -0.02783562786655558,
+   "t_ci95": [
+    -0.08588378525766203,
+    0.030212529524550877
+   ],
+   "t_p": 0.253873413968103,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.0625,
+   "wcb_p": 0.11781178117811782,
+   "wins": 5,
+   "losses": 9,
+   "ties": 1,
+   "mean_prop": 0.8111848393731951,
+   "mean_comp": 0.8422188832971661,
+   "id": "A1_fresh_locked_test_binary_harmonised_hier",
+   "where": "Table 7",
+   "question": "A1 (registered)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "binary_harmonised_hier",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "fresh",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions; fresh-task classifier trained on pre-A7 labels)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": -0.028851568705334053,
+    "t_ci95": [
+     -0.08670542267773046,
+     0.029002285267062358
+    ],
+    "wins": 6,
+    "losses": 9
+   },
+   "published_v2": {
+    "mean_diff": -0.03174918196103584,
+    "median_diff": -0.007692307692307887,
+    "species_cluster_ci95": [
+     -0.10934602403792261,
+     0.004662387780768855
+    ],
+    "p_holm": 0.83056640625,
+    "wins": 6,
+    "losses": 9,
+    "n_tasks": 15
+   }
+  },
+  "A1_fresh_locked_test_linear_interval_hier": {
+   "n_tasks": 15,
+   "n_genera": 5,
+   "median_over_tasks": 0.002660861151427163,
+   "mean_over_tasks": 0.008293698431409369,
+   "genus_means": {
+    "Acinetobacter": 0.027777777777778012,
+    "Escherichia": 0.0,
+    "Klebsiella": -0.019151857882874962,
+    "Pseudomonas": 0.018698776014600238,
+    "Staphylococcus": 0.02034749137908698
+   },
+   "mean_of_genus_means": 0.009534437457718054,
+   "t_ci95": [
+    -0.014086043753709507,
+    0.03315491866914562
+   ],
+   "t_p": 0.32514660125069833,
+   "signflip_p": 0.375,
+   "signflip_min_attainable_p": 0.0625,
+   "wcb_p": 0.29712971297129714,
+   "wins": 8,
+   "losses": 4,
+   "ties": 3,
+   "mean_prop": 0.8111848393731951,
+   "mean_comp": 0.8028911409417855,
+   "id": "A1_fresh_locked_test_linear_interval_hier",
+   "where": "Table 7",
+   "question": "A2 controls (descriptive)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "linear_interval_hier",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "fresh",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions; fresh-task classifier trained on pre-A7 labels)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.008948882622163994,
+    "t_ci95": [
+     -0.015997447806657447,
+     0.03389521305098543
+    ],
+    "wins": 8,
+    "losses": 6
+   },
+   "published_v2": {
+    "mean_diff": 0.007483143796521271,
+    "median_diff": 0.002272727272727093,
+    "species_cluster_ci95": [
+     -0.0552406893009671,
+     0.0739448939900735
+    ],
+    "p_holm": 1.0,
+    "wins": 8,
+    "losses": 6,
+    "n_tasks": 15
+   }
+  },
+  "A1_fresh_locked_test_logistic_hier": {
+   "n_tasks": 15,
+   "n_genera": 5,
+   "median_over_tasks": -0.00406504065040636,
+   "mean_over_tasks": -0.004678067900788137,
+   "genus_means": {
+    "Acinetobacter": -0.00406504065040636,
+    "Escherichia": -0.007692307692307776,
+    "Klebsiella": -0.02856296892685037,
+    "Pseudomonas": 0.002605302028481397,
+    "Staphylococcus": 0.013402131122468389
+   },
+   "mean_of_genus_means": -0.004862576823722944,
+   "t_ci95": [
+    -0.024095555339250292,
+    0.014370401691804403
+   ],
+   "t_p": 0.5214028770368778,
+   "signflip_p": 0.625,
+   "signflip_min_attainable_p": 0.0625,
+   "wcb_p": 0.5972597259725972,
+   "wins": 7,
+   "losses": 8,
+   "ties": 0,
+   "mean_prop": 0.8111848393731951,
+   "mean_comp": 0.815862907273983,
+   "id": "A1_fresh_locked_test_logistic_hier",
+   "where": "Table 7",
+   "question": "A2 controls (descriptive)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "logistic_hier",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "fresh",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions; fresh-task classifier trained on pre-A7 labels)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": -0.005448131659277039,
+    "t_ci95": [
+     -0.025806435437568193,
+     0.014910172119014112
+    ],
+    "wins": 7,
+    "losses": 8
+   },
+   "published_v2": {
+    "mean_diff": -0.005488622535676235,
+    "median_diff": -0.003658536585365746,
+    "species_cluster_ci95": [
+     -0.036969764864135196,
+     0.024652566607163483
+    ],
+    "p_holm": 1.0,
+    "wins": 7,
+    "losses": 8,
+    "n_tasks": 15
+   }
+  },
+  "PH1_locked_test_aft_xgb": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.007816980774966398,
+   "mean_over_tasks": 0.025885887009808876,
+   "genus_means": {
+    "Acinetobacter": 0.01834417538086288,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.04103598363744195,
+    "Klebsiella": 0.03955959678876364,
+    "Salmonella": -0.02231374832745627,
+    "Staphylococcus": 0.0
+   },
+   "mean_of_genus_means": 0.012771001246602035,
+   "t_ci95": [
+    -0.013379683922873874,
+    0.03892168641607795
+   ],
+   "t_p": 0.26481705604727573,
+   "signflip_p": 0.375,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.2804280428042804,
+   "wins": 37,
+   "losses": 8,
+   "ties": 8,
+   "mean_prop": 0.9041383874977584,
+   "mean_comp": 0.8782525004879497,
+   "id": "PH1_locked_test_aft_xgb",
+   "where": "Figure 5A",
+   "question": "PH1 (post hoc)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "aft_xgb",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.01280877169930119,
+    "t_ci95": [
+     -0.013407560848535467,
+     0.03902510424713784
+    ],
+    "median_over_tasks": 0.008272585015839162,
+    "wins": 36,
+    "losses": 9
+   },
+   "published_v2": {
+    "mean_diff": 0.027319293069156314,
+    "median_diff": 0.013865182436611279,
+    "species_cluster_ci95": [
+     -0.0030579958557202173,
+     0.04652276048338796
+    ],
+    "p_holm": 7.815253612413828e-05,
+    "wins": 38,
+    "losses": 10,
+    "n_tasks": 53
+   }
+  },
+  "PH1_locked_test_reg_exact_xgb": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.013257575757575912,
+   "mean_over_tasks": 0.037373490302093325,
+   "genus_means": {
+    "Acinetobacter": 0.04269740139278013,
+    "Campylobacter": 0.007999999999999985,
+    "Escherichia": 0.04301035522763628,
+    "Klebsiella": 0.05914744352169295,
+    "Salmonella": -0.0030091242390912396,
+    "Staphylococcus": -0.0010280164482632803
+   },
+   "mean_of_genus_means": 0.024803009909125803,
+   "t_ci95": [
+    -0.003177214107578239,
+    0.05278323392582984
+   ],
+   "t_p": 0.07165567935487625,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.08450845084508452,
+   "wins": 42,
+   "losses": 6,
+   "ties": 5,
+   "mean_prop": 0.8927580169934092,
+   "mean_comp": 0.8553845266913156,
+   "id": "PH1_locked_test_reg_exact_xgb",
+   "where": "Figure 5A",
+   "question": "PH1 (post hoc)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "reg_exact_hier",
+   "comparator": "reg_exact_xgb",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.013479529774850582,
+    "t_ci95": [
+     -0.0349839654990291,
+     0.06194302504873027
+    ],
+    "wins": 44,
+    "losses": 7
+   },
+   "published_v2": {
+    "mean_diff": 0.03462898004495653,
+    "median_diff": 0.016491804231574037,
+    "species_cluster_ci95": [
+     -0.00394330903562742,
+     0.053306606836808115
+    ],
+    "p_holm": 1.0920224708965403e-05,
+    "wins": 44,
+    "losses": 7,
+    "n_tasks": 53
+   }
+  },
+  "PH1_locked_test_linear_interval": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.013617886178861727,
+   "mean_over_tasks": 0.030690394419450956,
+   "genus_means": {
+    "Acinetobacter": 0.02250449638118963,
+    "Campylobacter": 0.001096995883373597,
+    "Escherichia": 0.057569463698667146,
+    "Klebsiella": 0.03007717256869075,
+    "Salmonella": 0.005158239358821574,
+    "Staphylococcus": -0.06245642787427458
+   },
+   "mean_of_genus_means": 0.008991656669411353,
+   "t_ci95": [
+    -0.03342644542635599,
+    0.0514097587651787
+   ],
+   "t_p": 0.6092338158413569,
+   "signflip_p": 0.59375,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.5844584458445845,
+   "wins": 43,
+   "losses": 6,
+   "ties": 4,
+   "mean_prop": 0.8982820356799278,
+   "mean_comp": 0.8675916412604768,
+   "id": "PH1_locked_test_linear_interval",
+   "where": "Figure 5A",
+   "question": "PH1 (post hoc)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "linear_interval_hier",
+   "comparator": "linear_interval",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.009062847625213926,
+    "t_ci95": [
+     -0.03341952708217374,
+     0.051545222332601594
+    ],
+    "wins": 43,
+    "losses": 6
+   },
+   "published_v2": {
+    "mean_diff": 0.030824982181963053,
+    "median_diff": 0.013617886178861616,
+    "species_cluster_ci95": [
+     -0.004554843644041525,
+     0.053364110694531675
+    ],
+    "p_holm": 1.0920224708965403e-05,
+    "wins": 43,
+    "losses": 6,
+    "n_tasks": 53
+   }
+  },
+  "PH1_locked_test_binary_harmonised": {
+   "n_tasks": 53,
+   "n_genera": 6,
+   "median_over_tasks": 0.018329326923076872,
+   "mean_over_tasks": 0.03244475762999188,
+   "genus_means": {
+    "Acinetobacter": 0.009478269225333125,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.05051182855020744,
+    "Klebsiella": 0.04830991763839709,
+    "Salmonella": 0.012028081298983029,
+    "Staphylococcus": -0.06743650755554947
+   },
+   "mean_of_genus_means": 0.00881526485956187,
+   "t_ci95": [
+    -0.03620352908525404,
+    0.05383405880437778
+   ],
+   "t_p": 0.6361017452800624,
+   "signflip_p": 0.6875,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.6565656565656566,
+   "wins": 40,
+   "losses": 6,
+   "ties": 7,
+   "mean_prop": 0.8899463040588749,
+   "mean_comp": 0.8575015464288832,
+   "id": "PH1_locked_test_binary_harmonised",
+   "where": "Figure 5A",
+   "question": "PH1 (post hoc)",
+   "eval_set": "locked_test",
+   "subset": "all",
+   "prop": "binary_harmonised_hier",
+   "comparator": "binary_harmonised",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7) + refitted classifier (v2_task_level.csv)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.006935433572522037,
+    "t_ci95": [
+     -0.0359157552643812,
+     0.04978662240942527
+    ],
+    "median_over_tasks": 0.013528355777833956,
+    "wins": 38,
+    "losses": 8
+   },
+   "published_v2": {
+    "mean_diff": 0.026828745682061103,
+    "median_diff": 0.013528355777834067,
+    "species_cluster_ci95": [
+     -0.007289562690238305,
+     0.04389415420298894
+    ],
+    "p_holm": 7.815253612413828e-05,
+    "wins": 38,
+    "losses": 10,
+    "n_tasks": 53
+   }
+  },
+  "RQ2_external_temporal_all_bacc_reg_exact_xgb": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.004404679046255728,
+   "genus_means": {
+    "Acinetobacter": 0.07550925925925928,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.0010278804805205432,
+    "Klebsiella": 0.024369451545318367,
+    "Salmonella": -0.07222222222222222,
+    "Staphylococcus": -0.031228566179472506
+   },
+   "mean_of_genus_means": -0.0004240328527660893,
+   "t_ci95": [
+    -0.052868037005756985,
+    0.0520199713002248
+   ],
+   "t_p": 0.984221655632412,
+   "signflip_p": 1.0,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.9793979397939794,
+   "wins": 17,
+   "losses": 19,
+   "ties": 13,
+   "mean_prop": 0.8380443443640488,
+   "mean_comp": 0.8336396653177932,
+   "id": "RQ2_external_temporal_all_bacc_reg_exact_xgb",
+   "where": "Table 3; Figure 4",
+   "question": "RQ2",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "reg_exact_xgb",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.0004463540710053203,
+    "t_ci95": [
+     -0.051773680435000566,
+     0.05266638857701121
+    ],
+    "median_over_tasks": 0.0,
+    "wins": 19,
+    "losses": 18
+   },
+   "published_v2": {
+    "mean_diff": 0.007479850180610901,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.0283902324598067,
+     0.03696406497383034
+    ],
+    "p_holm": 0.6362273792047328,
+    "wins": 21,
+    "losses": 20,
+    "n_tasks": 50
+   }
+  },
+  "RQ2_external_temporal_all_bacc_abl_aft_exactified": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.014648003156659355,
+   "genus_means": {
+    "Acinetobacter": 0.08803030303030301,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.005356468884046006,
+    "Klebsiella": 0.017335671473327614,
+    "Salmonella": 0.029925925925925932,
+    "Staphylococcus": -0.058245896954356224
+   },
+   "mean_of_genus_means": 0.013733745393207722,
+   "t_ci95": [
+    -0.03601216619037313,
+    0.06347965697678858
+   ],
+   "t_p": 0.5096173185804882,
+   "signflip_p": 0.5625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.5396539653965396,
+   "wins": 22,
+   "losses": 14,
+   "ties": 13,
+   "mean_prop": 0.8380443443640488,
+   "mean_comp": 0.8233963412073897,
+   "id": "RQ2_external_temporal_all_bacc_abl_aft_exactified",
+   "where": "Table 3; Figure 4",
+   "question": "RQ2",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_exactified",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.014381445424302345,
+    "t_ci95": [
+     -0.03635048433385473,
+     0.06511337518245942
+    ],
+    "median_over_tasks": 0.0,
+    "wins": 24,
+    "losses": 13
+   },
+   "published_v2": {
+    "mean_diff": 0.01818125001330408,
+    "median_diff": 0.0010679896531290978,
+    "species_cluster_ci95": [
+     -0.0026960037109896437,
+     0.04894716792870844
+    ],
+    "p_holm": 0.03346341234492469,
+    "wins": 26,
+    "losses": 14,
+    "n_tasks": 50
+   }
+  },
+  "RQ2_external_temporal_all_bacc_abl_aft_drop_censored": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.13517699115044257,
+   "mean_over_tasks": 0.1740432613453643,
+   "genus_means": {
+    "Acinetobacter": 0.30943332130832135,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.16951258241633188,
+    "Klebsiella": 0.2327379399278027,
+    "Salmonella": 0.1523963443963444,
+    "Staphylococcus": 0.056279965659885633
+   },
+   "mean_of_genus_means": 0.15339335895144768,
+   "t_ci95": [
+    0.03478819733054375,
+    0.27199852057235163
+   ],
+   "t_p": 0.020903312785418467,
+   "signflip_p": 0.0625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.022602260226022602,
+   "wins": 38,
+   "losses": 5,
+   "ties": 6,
+   "mean_prop": 0.8380443443640488,
+   "mean_comp": 0.6640010830186847,
+   "id": "RQ2_external_temporal_all_bacc_abl_aft_drop_censored",
+   "where": "Table 3; Figure 4",
+   "question": "RQ2",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_drop_censored",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.1537532025060502,
+    "t_ci95": [
+     0.039730046573482836,
+     0.2677763584386176
+    ],
+    "median_over_tasks": 0.13461955147584242,
+    "wins": 40,
+    "losses": 4
+   },
+   "published_v2": {
+    "mean_diff": 0.1777025122615173,
+    "median_diff": 0.13951463620198779,
+    "species_cluster_ci95": [
+     0.08855082346184151,
+     0.23332005055924646
+    ],
+    "p_holm": 1.7516428369011725e-07,
+    "wins": 42,
+    "losses": 3,
+    "n_tasks": 50
+   }
+  },
+  "RQ2_external_temporal_all_ea_interval_reg_exact_xgb": {
+   "n_tasks": 51,
+   "n_genera": 6,
+   "median_over_tasks": 0.030927835051546393,
+   "mean_over_tasks": 0.08131865716610531,
+   "genus_means": {
+    "Acinetobacter": 0.052255122438780666,
+    "Campylobacter": -0.005499999999999994,
+    "Escherichia": 0.10450325711498487,
+    "Klebsiella": 0.1441644657180848,
+    "Salmonella": -0.027402402402402364,
+    "Staphylococcus": 0.010888888888888892
+   },
+   "mean_of_genus_means": 0.04648488862638948,
+   "t_ci95": [
+    -0.023709039731882132,
+    0.1166788169846611
+   ],
+   "t_p": 0.1494273253767366,
+   "signflip_p": 0.1875,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.16541654165416542,
+   "wins": 34,
+   "losses": 10,
+   "ties": 7,
+   "mean_prop": 0.7516964666773416,
+   "mean_comp": 0.670377809511236,
+   "id": "RQ2_external_temporal_all_ea_interval_reg_exact_xgb",
+   "where": "Table 3; Figure 4",
+   "question": "RQ2",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "reg_exact_xgb",
+   "metric": "ea_interval",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.04725319006275133,
+    "t_ci95": [
+     -0.025743290855124834,
+     0.1202496709806275
+    ],
+    "median_over_tasks": 0.033333333333333326,
+    "wins": 36,
+    "losses": 9
+   },
+   "published_v2": {
+    "mean_diff": 0.0661638099083374,
+    "median_diff": 0.024566473988439363,
+    "species_cluster_ci95": [
+     -0.011770627631004331,
+     0.10396907790606062
+    ],
+    "p_holm": 0.000874986136804996,
+    "wins": 32,
+    "losses": 17,
+    "n_tasks": 51
+   }
+  },
+  "RQ2_external_temporal_all_ea_interval_abl_aft_exactified": {
+   "n_tasks": 51,
+   "n_genera": 6,
+   "median_over_tasks": 0.03846153846153866,
+   "mean_over_tasks": 0.08549163155818526,
+   "genus_means": {
+    "Acinetobacter": 0.07896051974012999,
+    "Campylobacter": 0.005192307692307741,
+    "Escherichia": 0.1005247993926381,
+    "Klebsiella": 0.1491682990553722,
+    "Salmonella": -0.01839339339339337,
+    "Staphylococcus": 0.014888888888888896
+   },
+   "mean_of_genus_means": 0.055056903562657265,
+   "t_ci95": [
+    -0.012939012024245265,
+    0.12305281914955979
+   ],
+   "t_p": 0.09189558519923816,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.10601060106010601,
+   "wins": 34,
+   "losses": 11,
+   "ties": 6,
+   "mean_prop": 0.7516964666773416,
+   "mean_comp": 0.6662048351191563,
+   "id": "RQ2_external_temporal_all_ea_interval_abl_aft_exactified",
+   "where": "Table 3; Figure 4",
+   "question": "RQ2",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_exactified",
+   "metric": "ea_interval",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.056060200044720225,
+    "t_ci95": [
+     -0.014977735867613813,
+     0.12709813595705427
+    ],
+    "median_over_tasks": 0.046242774566473965,
+    "wins": 36,
+    "losses": 10
+   },
+   "published_v2": {
+    "mean_diff": 0.07157374785396994,
+    "median_diff": 0.03076923076923066,
+    "species_cluster_ci95": [
+     -0.004544041078153715,
+     0.1085473242583848
+    ],
+    "p_holm": 8.44618365972345e-05,
+    "wins": 39,
+    "losses": 12,
+    "n_tasks": 51
+   }
+  },
+  "RQ2_external_temporal_all_ea_interval_abl_aft_drop_censored": {
+   "n_tasks": 51,
+   "n_genera": 6,
+   "median_over_tasks": 0.3658088235294118,
+   "mean_over_tasks": 0.31719140650349487,
+   "genus_means": {
+    "Acinetobacter": 0.44168540729635186,
+    "Campylobacter": -0.0008076923076923093,
+    "Escherichia": 0.3481366190209586,
+    "Klebsiella": 0.4649059672121056,
+    "Salmonella": 0.13951451451451455,
+    "Staphylococcus": 0.05277777777777776
+   },
+   "mean_of_genus_means": 0.241035432252336,
+   "t_ci95": [
+    0.027979510449952366,
+    0.4540913540547197
+   ],
+   "t_p": 0.03347116165072757,
+   "signflip_p": 0.0625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.016301630163016303,
+   "wins": 41,
+   "losses": 7,
+   "ties": 3,
+   "mean_prop": 0.7516964666773416,
+   "mean_comp": 0.4345050601738465,
+   "id": "RQ2_external_temporal_all_ea_interval_abl_aft_drop_censored",
+   "where": "Table 3; Figure 4",
+   "question": "RQ2",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_drop_censored",
+   "metric": "ea_interval",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.24809183696146817,
+    "t_ci95": [
+     0.02394346589993787,
+     0.4722402080229985
+    ],
+    "median_over_tasks": 0.3672727272727272,
+    "wins": 43,
+    "losses": 6
+   },
+   "published_v2": {
+    "mean_diff": 0.3096316504334542,
+    "median_diff": 0.3447610294117648,
+    "species_cluster_ci95": [
+     0.10213536485155932,
+     0.4103973457587213
+    ],
+    "p_holm": 2.407556379103194e-08,
+    "wins": 44,
+    "losses": 6,
+    "n_tasks": 51
+   }
+  },
+  "RQ2_external_temporal_all_ea_exact_reg_exact_xgb": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": -0.12121212121212122,
+   "mean_over_tasks": -0.157751679885181,
+   "genus_means": {
+    "Acinetobacter": -0.38125,
+    "Campylobacter": -0.025583178184207633,
+    "Escherichia": -0.07959872139672686,
+    "Klebsiella": -0.22117124013519043,
+    "Salmonella": -0.2482625482625483,
+    "Staphylococcus": -0.18420156622403816
+   },
+   "mean_of_genus_means": -0.1900112090337852,
+   "t_ci95": [
+    -0.3229193951648193,
+    -0.0571030229027511
+   ],
+   "t_p": 0.014368062652284908,
+   "signflip_p": 0.03125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.013501350135013501,
+   "wins": 7,
+   "losses": 34,
+   "ties": 8,
+   "mean_prop": 0.4447102974106282,
+   "mean_comp": 0.6024619772958091,
+   "id": "RQ2_external_temporal_all_ea_exact_reg_exact_xgb",
+   "where": "Table 3; Figure 4",
+   "question": "RQ2",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "reg_exact_xgb",
+   "metric": "ea_exact",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": -0.18948282699163269,
+    "t_ci95": [
+     -0.3237641852968405,
+     -0.055201468686424865
+    ],
+    "median_over_tasks": -0.10869950389794475,
+    "wins": 7,
+    "losses": 35
+   },
+   "published_v2": {
+    "mean_diff": -0.15210618694775094,
+    "median_diff": -0.10073874296435267,
+    "species_cluster_ci95": [
+     -0.28490706702898067,
+     -0.05748704674199925
+    ],
+    "p_holm": 0.0001429820061238896,
+    "wins": 11,
+    "losses": 37,
+    "n_tasks": 50
+   }
+  },
+  "RQ2_external_temporal_all_ea_exact_abl_aft_exactified": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": -0.12121212121212122,
+   "mean_over_tasks": -0.13913997202434691,
+   "genus_means": {
+    "Acinetobacter": -0.334375,
+    "Campylobacter": -0.0031772575250835545,
+    "Escherichia": -0.06005609488270738,
+    "Klebsiella": -0.20585434463576732,
+    "Salmonella": -0.2482625482625483,
+    "Staphylococcus": -0.17296561116785836
+   },
+   "mean_of_genus_means": -0.17078180941232748,
+   "t_ci95": [
+    -0.2987547248917244,
+    -0.04280889393293055
+   ],
+   "t_p": 0.01862587182546665,
+   "signflip_p": 0.03125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.0196019601960196,
+   "wins": 6,
+   "losses": 36,
+   "ties": 7,
+   "mean_prop": 0.4447102974106282,
+   "mean_comp": 0.583850269434975,
+   "id": "RQ2_external_temporal_all_ea_exact_abl_aft_exactified",
+   "where": "Table 3; Figure 4",
+   "question": "RQ2",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_exactified",
+   "metric": "ea_exact",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": -0.16994272776123234,
+    "t_ci95": [
+     -0.299191588646047,
+     -0.040693866876417684
+    ],
+    "median_over_tasks": -0.11188811188811193,
+    "wins": 6,
+    "losses": 37
+   },
+   "published_v2": {
+    "mean_diff": -0.13411757660596627,
+    "median_diff": -0.0924768518518519,
+    "species_cluster_ci95": [
+     -0.2688306493296935,
+     -0.04108643623579375
+    ],
+    "p_holm": 0.00046122660572193725,
+    "wins": 15,
+    "losses": 34,
+    "n_tasks": 50
+   }
+  },
+  "RQ2_external_temporal_all_ea_exact_abl_aft_drop_censored": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": -0.09090909090909094,
+   "mean_over_tasks": -0.14353325494720748,
+   "genus_means": {
+    "Acinetobacter": -0.290625,
+    "Campylobacter": -0.05528638703318369,
+    "Escherichia": -0.03917084703068247,
+    "Klebsiella": -0.240664283593576,
+    "Salmonella": -0.24136599653841034,
+    "Staphylococcus": -0.2376574736125298
+   },
+   "mean_of_genus_means": -0.18412833130139705,
+   "t_ci95": [
+    -0.29744045393324536,
+    -0.07081620866954876
+   ],
+   "t_p": 0.008679178837089806,
+   "signflip_p": 0.03125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.0054005400540054005,
+   "wins": 11,
+   "losses": 33,
+   "ties": 5,
+   "mean_prop": 0.4447102974106282,
+   "mean_comp": 0.5882435523578355,
+   "id": "RQ2_external_temporal_all_ea_exact_abl_aft_drop_censored",
+   "where": "Table 3; Figure 4",
+   "question": "RQ2",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_drop_censored",
+   "metric": "ea_exact",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": -0.18649288921807328,
+    "t_ci95": [
+     -0.3020146972698934,
+     -0.07097108116625314
+    ],
+    "median_over_tasks": -0.09406565656565657,
+    "wins": 11,
+    "losses": 34
+   },
+   "published_v2": {
+    "mean_diff": -0.1432208245388331,
+    "median_diff": -0.09338235294117636,
+    "species_cluster_ci95": [
+     -0.2962601038733769,
+     -0.032303824196198885
+    ],
+    "p_holm": 0.000874986136804996,
+    "wins": 12,
+    "losses": 36,
+    "n_tasks": 50
+   }
+  },
+  "RQ2_external_temporal_independent_bacc_reg_exact_xgb": {
+   "n_tasks": 48,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.0022403700947280247,
+   "genus_means": {
+    "Acinetobacter": 0.0799015799015799,
+    "Campylobacter": 0.0,
+    "Escherichia": -0.0009063845247113622,
+    "Klebsiella": 0.023776843442405313,
+    "Salmonella": -0.10980392156862746,
+    "Staphylococcus": 0.04597977852672108
+   },
+   "mean_of_genus_means": 0.006491315962894577,
+   "t_ci95": [
+    -0.06130684051016099,
+    0.07428947243595015
+   ],
+   "t_p": 0.8153739943658643,
+   "signflip_p": 0.875,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.8041804180418042,
+   "wins": 18,
+   "losses": 16,
+   "ties": 14,
+   "mean_prop": 0.8427022574725725,
+   "mean_comp": 0.8404618873778444,
+   "id": "RQ2_external_temporal_independent_bacc_reg_exact_xgb",
+   "where": "Table 3",
+   "question": "RQ2",
+   "eval_set": "external_temporal",
+   "subset": "independent",
+   "prop": "aft_xgb",
+   "comparator": "reg_exact_xgb",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.0072800715516989035,
+    "t_ci95": [
+     -0.060375205845003714,
+     0.07493534894840152
+    ],
+    "median_over_tasks": 0.0,
+    "wins": 20,
+    "losses": 15
+   }
+  },
+  "RQ2_external_temporal_independent_bacc_abl_aft_exactified": {
+   "n_tasks": 48,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.01639008862846147,
+   "genus_means": {
+    "Acinetobacter": 0.09414983164983165,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.002792205118173302,
+    "Klebsiella": 0.017202150323153934,
+    "Salmonella": 0.028104575163398683,
+    "Staphylococcus": -0.009870004814636513
+   },
+   "mean_of_genus_means": 0.022063126239986842,
+   "t_ci95": [
+    -0.017578590970805674,
+    0.061704843450779354
+   ],
+   "t_p": 0.2119233726614721,
+   "signflip_p": 0.1875,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.1623162316231623,
+   "wins": 20,
+   "losses": 14,
+   "ties": 14,
+   "mean_prop": 0.8427022574725725,
+   "mean_comp": 0.8263121688441112,
+   "id": "RQ2_external_temporal_independent_bacc_abl_aft_exactified",
+   "where": "Table 3",
+   "question": "RQ2",
+   "eval_set": "external_temporal",
+   "subset": "independent",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_exactified",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.023567827771193928,
+    "t_ci95": [
+     -0.015380728779745487,
+     0.06251638432213334
+    ],
+    "median_over_tasks": 0.0,
+    "wins": 22,
+    "losses": 13
+   }
+  },
+  "RQ2_external_temporal_independent_bacc_abl_aft_drop_censored": {
+   "n_tasks": 48,
+   "n_genera": 6,
+   "median_over_tasks": 0.1418718070724468,
+   "mean_over_tasks": 0.1732065156510262,
+   "genus_means": {
+    "Acinetobacter": 0.3041261580708302,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.16534085383074845,
+    "Klebsiella": 0.22724576028460464,
+    "Salmonella": 0.0970336852689794,
+    "Staphylococcus": 0.35122773230621085
+   },
+   "mean_of_genus_means": 0.1908290316268956,
+   "t_ci95": [
+    0.05339455102866644,
+    0.32826351222512473
+   ],
+   "t_p": 0.01605598390325165,
+   "signflip_p": 0.0625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.0174017401740174,
+   "wins": 38,
+   "losses": 4,
+   "ties": 6,
+   "mean_prop": 0.8427022574725725,
+   "mean_comp": 0.6694957418215464,
+   "id": "RQ2_external_temporal_independent_bacc_abl_aft_drop_censored",
+   "where": "Table 3",
+   "question": "RQ2",
+   "eval_set": "external_temporal",
+   "subset": "independent",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_drop_censored",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.18929805506191832,
+    "t_ci95": [
+     0.05277372207175102,
+     0.32582238805208563
+    ],
+    "median_over_tasks": 0.1271929824561403,
+    "wins": 40,
+    "losses": 3
+   }
+  },
+  "RQ2_external_temporal_independent_ea_interval_reg_exact_xgb": {
+   "n_tasks": 50,
+   "n_genera": 6,
+   "median_over_tasks": 0.04430893109957529,
+   "mean_over_tasks": 0.09001462039947414,
+   "genus_means": {
+    "Acinetobacter": 0.07357859531772575,
+    "Campylobacter": 0.006465402083889904,
+    "Escherichia": 0.10869467605390311,
+    "Klebsiella": 0.1460679537114669,
+    "Salmonella": -0.025641025641025644,
+    "Staphylococcus": 0.10909090909090902
+   },
+   "mean_of_genus_means": 0.06970941843614484,
+   "t_ci95": [
+    8.529705452746394e-05,
+    0.1393335398177622
+   ],
+   "t_p": 0.049809317261929324,
+   "signflip_p": 0.09375,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.07630763076307631,
+   "wins": 35,
+   "losses": 7,
+   "ties": 8,
+   "mean_prop": 0.7429258880494364,
+   "mean_comp": 0.6529112676499622,
+   "id": "RQ2_external_temporal_independent_ea_interval_reg_exact_xgb",
+   "where": "Table 3",
+   "question": "RQ2",
+   "eval_set": "external_temporal",
+   "subset": "independent",
+   "prop": "aft_xgb",
+   "comparator": "reg_exact_xgb",
+   "metric": "ea_interval",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.07118179816908794,
+    "t_ci95": [
+     0.00011519308918954418,
+     0.14224840324898635
+    ],
+    "median_over_tasks": 0.04915232793522273,
+    "wins": 37,
+    "losses": 6
+   }
+  },
+  "RQ2_external_temporal_independent_ea_interval_abl_aft_exactified": {
+   "n_tasks": 50,
+   "n_genera": 6,
+   "median_over_tasks": 0.05164258685930512,
+   "mean_over_tasks": 0.09385512411993313,
+   "genus_means": {
+    "Acinetobacter": 0.11298773690078039,
+    "Campylobacter": 0.007480630510285846,
+    "Escherichia": 0.10436591046284764,
+    "Klebsiella": 0.1521811507883834,
+    "Salmonella": -0.0256410256410257,
+    "Staphylococcus": 0.1393939393939394
+   },
+   "mean_of_genus_means": 0.08179472373586849,
+   "t_ci95": [
+    0.004935607861428354,
+    0.15865383961030863
+   ],
+   "t_p": 0.04100339742407353,
+   "signflip_p": 0.09375,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.0738073807380738,
+   "wins": 33,
+   "losses": 11,
+   "ties": 6,
+   "mean_prop": 0.7429258880494364,
+   "mean_comp": 0.6490707639295031,
+   "id": "RQ2_external_temporal_independent_ea_interval_abl_aft_exactified",
+   "where": "Table 3",
+   "question": "RQ2",
+   "eval_set": "external_temporal",
+   "subset": "independent",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_exactified",
+   "metric": "ea_interval",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.0833334307252797,
+    "t_ci95": [
+     0.005380119691514598,
+     0.16128674175904478
+    ],
+    "median_over_tasks": 0.05177033492822969,
+    "wins": 35,
+    "losses": 10
+   }
+  },
+  "RQ2_external_temporal_independent_ea_interval_abl_aft_drop_censored": {
+   "n_tasks": 50,
+   "n_genera": 6,
+   "median_over_tasks": 0.34526478546579054,
+   "mean_over_tasks": 0.3140509408312603,
+   "genus_means": {
+    "Acinetobacter": 0.36850613154960987,
+    "Campylobacter": 0.0003740315255142734,
+    "Escherichia": 0.34822610464907566,
+    "Klebsiella": 0.4468954185115059,
+    "Salmonella": 0.12820512820512817,
+    "Staphylococcus": 0.23636363636363633
+   },
+   "mean_of_genus_means": 0.254761741800745,
+   "t_ci95": [
+    0.07937288349382579,
+    0.43015060010766426
+   ],
+   "t_p": 0.013516295690080884,
+   "signflip_p": 0.03125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.0165016501650165,
+   "wins": 42,
+   "losses": 5,
+   "ties": 3,
+   "mean_prop": 0.7429258880494364,
+   "mean_comp": 0.4288749472181761,
+   "id": "RQ2_external_temporal_independent_ea_interval_abl_aft_drop_censored",
+   "where": "Table 3",
+   "question": "RQ2",
+   "eval_set": "external_temporal",
+   "subset": "independent",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_drop_censored",
+   "metric": "ea_interval",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.2617016641632026,
+    "t_ci95": [
+     0.07660007245407877,
+     0.4468032558723265
+    ],
+    "median_over_tasks": 0.35434243176178665,
+    "wins": 44,
+    "losses": 4
+   }
+  },
+  "RQ2_external_temporal_independent_ea_exact_reg_exact_xgb": {
+   "n_tasks": 47,
+   "n_genera": 6,
+   "median_over_tasks": -0.14999999999999997,
+   "mean_over_tasks": -0.18850905301030352,
+   "genus_means": {
+    "Acinetobacter": -0.4288461538461539,
+    "Campylobacter": -0.010333142420771302,
+    "Escherichia": -0.07717660073803038,
+    "Klebsiella": -0.2523163369234167,
+    "Salmonella": -0.3173076923076923,
+    "Staphylococcus": -1.0
+   },
+   "mean_of_genus_means": -0.3476633210393441,
+   "t_ci95": [
+    -0.7199101461510709,
+    0.02458350407238269
+   ],
+   "t_p": 0.06155848203347537,
+   "signflip_p": 0.03125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.0319031903190319,
+   "wins": 7,
+   "losses": 34,
+   "ties": 6,
+   "mean_prop": 0.4234988142651971,
+   "mean_comp": 0.6120078672755006,
+   "id": "RQ2_external_temporal_independent_ea_exact_reg_exact_xgb",
+   "where": "Table 3",
+   "question": "RQ2",
+   "eval_set": "external_temporal",
+   "subset": "independent",
+   "prop": "aft_xgb",
+   "comparator": "reg_exact_xgb",
+   "metric": "ea_exact",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": -0.3449488453077479,
+    "t_ci95": [
+     -0.7184479504796573,
+     0.02855025986416143
+    ],
+    "median_over_tasks": -0.13148148148148148,
+    "wins": 7,
+    "losses": 35
+   }
+  },
+  "RQ2_external_temporal_independent_ea_exact_abl_aft_exactified": {
+   "n_tasks": 47,
+   "n_genera": 6,
+   "median_over_tasks": -0.12903225806451613,
+   "mean_over_tasks": -0.1725535789674365,
+   "genus_means": {
+    "Acinetobacter": -0.34935897435897434,
+    "Campylobacter": -0.00593034705894171,
+    "Escherichia": -0.05862534585711878,
+    "Klebsiella": -0.2493225301819819,
+    "Salmonella": -0.3173076923076923,
+    "Staphylococcus": -1.0
+   },
+   "mean_of_genus_means": -0.33009081496078485,
+   "t_ci95": [
+    -0.703963956131584,
+    0.043782326210014266
+   ],
+   "t_p": 0.0724792242751175,
+   "signflip_p": 0.03125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.040104010401040106,
+   "wins": 7,
+   "losses": 36,
+   "ties": 4,
+   "mean_prop": 0.4234988142651971,
+   "mean_comp": 0.5960523932326335,
+   "id": "RQ2_external_temporal_independent_ea_exact_abl_aft_exactified",
+   "where": "Table 3",
+   "question": "RQ2",
+   "eval_set": "external_temporal",
+   "subset": "independent",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_exactified",
+   "metric": "ea_exact",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": -0.3271831719504435,
+    "t_ci95": [
+     -0.7020786342461682,
+     0.04771229034528124
+    ],
+    "median_over_tasks": -0.12891006842619745,
+    "wins": 7,
+    "losses": 37
+   }
+  },
+  "RQ2_external_temporal_independent_ea_exact_abl_aft_drop_censored": {
+   "n_tasks": 47,
+   "n_genera": 6,
+   "median_over_tasks": -0.10344827586206895,
+   "mean_over_tasks": -0.15199324436859915,
+   "genus_means": {
+    "Acinetobacter": -0.32724358974358975,
+    "Campylobacter": -0.07304314623902253,
+    "Escherichia": -0.04296230972894921,
+    "Klebsiella": -0.2610497700224848,
+    "Salmonella": -0.3041497975708502,
+    "Staphylococcus": 0.0
+   },
+   "mean_of_genus_means": -0.1680747688841494,
+   "t_ci95": [
+    -0.32046261133217335,
+    -0.015686926436125487
+   ],
+   "t_p": 0.03645134369646353,
+   "signflip_p": 0.0625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.0153015301530153,
+   "wins": 11,
+   "losses": 30,
+   "ties": 6,
+   "mean_prop": 0.4234988142651971,
+   "mean_comp": 0.575492058633796,
+   "id": "RQ2_external_temporal_independent_ea_exact_abl_aft_drop_censored",
+   "where": "Table 3",
+   "question": "RQ2",
+   "eval_set": "external_temporal",
+   "subset": "independent",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_drop_censored",
+   "metric": "ea_exact",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "EA",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": -0.16809810013778048,
+    "t_ci95": [
+     -0.3212970497216164,
+     -0.014899150553944585
+    ],
+    "median_over_tasks": -0.10475444096133751,
+    "wins": 11,
+    "losses": 31
+   }
+  },
+  "RQ4_external_temporal_reg_exact_xgb": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.004404679046255728,
+   "genus_means": {
+    "Acinetobacter": 0.07550925925925928,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.0010278804805205432,
+    "Klebsiella": 0.024369451545318367,
+    "Salmonella": -0.07222222222222222,
+    "Staphylococcus": -0.031228566179472506
+   },
+   "mean_of_genus_means": -0.0004240328527660893,
+   "t_ci95": [
+    -0.052868037005756985,
+    0.0520199713002248
+   ],
+   "t_p": 0.984221655632412,
+   "signflip_p": 1.0,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.9793979397939794,
+   "wins": 17,
+   "losses": 19,
+   "ties": 13,
+   "mean_prop": 0.8380443443640488,
+   "mean_comp": 0.8336396653177932,
+   "id": "RQ4_external_temporal_reg_exact_xgb",
+   "where": "Table 5; Figure 5B",
+   "question": "RQ4",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "reg_exact_xgb",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.0004463540710053203,
+    "t_ci95": [
+     -0.051773680435000566,
+     0.05266638857701121
+    ],
+    "median_over_tasks": 0.0,
+    "wins": 19,
+    "losses": 18
+   },
+   "published_v2": {
+    "mean_diff": 0.007479850180610901,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.0283902324598067,
+     0.03696406497383034
+    ],
+    "p_holm": 1.0,
+    "wins": 21,
+    "losses": 20,
+    "n_tasks": 50
+   }
+  },
+  "RQ4_external_temporal_multiclass_xgb": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.00454545454545463,
+   "mean_over_tasks": 0.013996176828684384,
+   "genus_means": {
+    "Acinetobacter": 0.06046296296296297,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.0037457256242592273,
+    "Klebsiella": 0.01042981125494923,
+    "Salmonella": 0.0037037037037036978,
+    "Staphylococcus": 0.10747011771781995
+   },
+   "mean_of_genus_means": 0.030968720210615846,
+   "t_ci95": [
+    -0.014985909842936806,
+    0.0769233502641685
+   ],
+   "t_p": 0.1437629175370687,
+   "signflip_p": 0.0625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.048004800480048,
+   "wins": 25,
+   "losses": 13,
+   "ties": 11,
+   "mean_prop": 0.8380443443640488,
+   "mean_comp": 0.8240481675353646,
+   "id": "RQ4_external_temporal_multiclass_xgb",
+   "where": "Table 5; Figure 5B",
+   "question": "RQ4",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "multiclass_xgb",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.032086084685669945,
+    "t_ci95": [
+     -0.013466507371766072,
+     0.07763867674310596
+    ],
+    "median_over_tasks": 0.005920063268594955,
+    "wins": 26,
+    "losses": 13
+   },
+   "published_v2": {
+    "mean_diff": 0.014942320382509597,
+    "median_diff": 0.0063955957086391235,
+    "species_cluster_ci95": [
+     0.0017840493113511124,
+     0.03958637240002527
+    ],
+    "p_holm": 0.15755451102538992,
+    "wins": 27,
+    "losses": 14,
+    "n_tasks": 50
+   }
+  },
+  "RQ4_external_temporal_linear_interval": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": -0.008556040722270232,
+   "genus_means": {
+    "Acinetobacter": 0.024583333333333346,
+    "Campylobacter": 0.0,
+    "Escherichia": -0.009366680519688902,
+    "Klebsiella": -0.018572992376709174,
+    "Salmonella": -0.018074074074074065,
+    "Staphylococcus": 0.0007867764683964218
+   },
+   "mean_of_genus_means": -0.0034406061947903958,
+   "t_ci95": [
+    -0.020318556445271425,
+    0.013437344055690635
+   ],
+   "t_p": 0.6226557372893481,
+   "signflip_p": 0.625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.6091609160916092,
+   "wins": 14,
+   "losses": 24,
+   "ties": 11,
+   "mean_prop": 0.8380443443640488,
+   "mean_comp": 0.8466003850863192,
+   "id": "RQ4_external_temporal_linear_interval",
+   "where": "Table 5; Figure 5B",
+   "question": "RQ4",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "linear_interval",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": -0.0038589420877235647,
+    "t_ci95": [
+     -0.02096621901313832,
+     0.013248334837691191
+    ],
+    "median_over_tasks": 0.0,
+    "wins": 15,
+    "losses": 24
+   },
+   "published_v2": {
+    "mean_diff": -0.008296356603701543,
+    "median_diff": -0.0030421580385137648,
+    "species_cluster_ci95": [
+     -0.021626094153773315,
+     0.008049405983775538
+    ],
+    "p_holm": 0.1999269190568762,
+    "wins": 15,
+    "losses": 26,
+    "n_tasks": 50
+   }
+  },
+  "RQ4_external_temporal_binary_deposited": {
+   "n_tasks": 48,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.008223742684323222,
+   "genus_means": {
+    "Acinetobacter": 0.005293209876543248,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.04299553698563841,
+    "Klebsiella": -0.0005582540472424466,
+    "Salmonella": -0.08762962962962964,
+    "Staphylococcus": 0.0010285286882559252
+   },
+   "mean_of_genus_means": -0.0064784346877390835,
+   "t_ci95": [
+    -0.05175069187549554,
+    0.038793822500017366
+   ],
+   "t_p": 0.7280443876466535,
+   "signflip_p": 0.9375,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.8034803480348035,
+   "wins": 22,
+   "losses": 16,
+   "ties": 10,
+   "mean_prop": 0.8403126293160778,
+   "mean_comp": 0.8320888866317545,
+   "id": "RQ4_external_temporal_binary_deposited",
+   "where": "Table 5; Figure 5B",
+   "question": "RQ4",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "binary_deposited",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": -0.0047502801935452345,
+    "t_ci95": [
+     -0.05076423087579629,
+     0.041263670488705814
+    ],
+    "median_over_tasks": 0.0,
+    "wins": 23,
+    "losses": 16
+   },
+   "published_v2": {
+    "mean_diff": 0.009722674782627066,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.04232694296444297,
+     0.03785145309867833
+    ],
+    "p_holm": 1.0,
+    "wins": 23,
+    "losses": 18,
+    "n_tasks": 49
+   }
+  },
+  "RQ4_external_temporal_binary_harmonised": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.004262378551888901,
+   "genus_means": {
+    "Acinetobacter": 0.04449074074074075,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.005503973829399161,
+    "Klebsiella": 0.01654718884582241,
+    "Salmonella": -0.08915824915824914,
+    "Staphylococcus": 0.07574595014358215
+   },
+   "mean_of_genus_means": 0.008854934066882555,
+   "t_ci95": [
+    -0.04957462743863379,
+    0.0672844955723989
+   ],
+   "t_p": 0.7128959125480517,
+   "signflip_p": 0.6875,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.7033703370337033,
+   "wins": 17,
+   "losses": 19,
+   "ties": 13,
+   "mean_prop": 0.8380443443640488,
+   "mean_comp": 0.8337819658121599,
+   "id": "RQ4_external_temporal_binary_harmonised",
+   "where": "Table 5; Figure 5B",
+   "question": "RQ4",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "binary_harmonised",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7) + refitted classifier (v2_task_level.csv)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.009963478595582961,
+    "t_ci95": [
+     -0.0488261479277388,
+     0.06875310511890473
+    ],
+    "median_over_tasks": 0.0,
+    "wins": 19,
+    "losses": 17
+   },
+   "published_v2": {
+    "mean_diff": 0.004336557506785901,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.03552868116662077,
+     0.032424934430628764
+    ],
+    "p_holm": 1.0,
+    "wins": 21,
+    "losses": 19,
+    "n_tasks": 50
+   }
+  },
+  "RQ4_external_temporal_amrfinder_rule": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": -0.0033074549302063347,
+   "genus_means": {
+    "Acinetobacter": -0.041414141414141376,
+    "Campylobacter": 0.02765586903517936,
+    "Escherichia": 0.04119394066673246,
+    "Klebsiella": -0.008626746151279393,
+    "Salmonella": -0.09985666185666184,
+    "Staphylococcus": -0.17356793759207478
+   },
+   "mean_of_genus_means": -0.04243594621870759,
+   "t_ci95": [
+    -0.12839191888741977,
+    0.0435200264500046
+   ],
+   "t_p": 0.26027865167087777,
+   "signflip_p": 0.28125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.2828282828282828,
+   "wins": 24,
+   "losses": 19,
+   "ties": 6,
+   "mean_prop": 0.8380443443640488,
+   "mean_comp": 0.8413517992942553,
+   "id": "RQ4_external_temporal_amrfinder_rule",
+   "where": "Table 5; Figure 5B",
+   "question": "RQ4",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "amrfinder_rule",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": -0.041194785399448285,
+    "t_ci95": [
+     -0.1253170156165293,
+     0.04292744481763273
+    ],
+    "median_over_tasks": 0.0009578544061302208,
+    "wins": 25,
+    "losses": 19
+   },
+   "published_v2": {
+    "mean_diff": -0.003388135334489335,
+    "median_diff": 0.0009578544061302208,
+    "species_cluster_ci95": [
+     -0.085624888073055,
+     0.041934972251263684
+    ],
+    "p_holm": 1.0,
+    "wins": 25,
+    "losses": 20,
+    "n_tasks": 50
+   }
+  },
+  "RQ4_external_temporal_majority": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.373259948037741,
+   "mean_over_tasks": 0.33804434436404884,
+   "genus_means": {
+    "Acinetobacter": 0.3448169191919192,
+    "Campylobacter": 0.4679883865328181,
+    "Escherichia": 0.326873748923666,
+    "Klebsiella": 0.33782740115329574,
+    "Salmonella": 0.28893602693602694,
+    "Staphylococcus": 0.2355259681301658
+   },
+   "mean_of_genus_means": 0.3336614084779819,
+   "t_ci95": [
+    0.2525589273530665,
+    0.41476388960289734
+   ],
+   "t_p": 0.0001306344618981486,
+   "signflip_p": 0.03125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.006400640064006401,
+   "wins": 47,
+   "losses": 0,
+   "ties": 2,
+   "mean_prop": 0.8380443443640488,
+   "mean_comp": 0.5,
+   "id": "RQ4_external_temporal_majority",
+   "where": "Table 5; Figure 5B",
+   "question": "RQ4",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "majority",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.32987154557335974,
+    "t_ci95": [
+     0.24574909979747384,
+     0.41399399134924564
+    ],
+    "median_over_tasks": 0.37141545256672526,
+    "wins": 48,
+    "losses": 0
+   },
+   "published_v2": {
+    "mean_diff": 0.33389434293511655,
+    "median_diff": 0.3716828986672768,
+    "species_cluster_ci95": [
+     0.28963244875876076,
+     0.39099809059443397
+    ],
+    "p_holm": 1.1414269001271216e-08,
+    "wins": 48,
+    "losses": 0,
+    "n_tasks": 50
+   }
+  },
+  "ABL_external_temporal_abl_aft_genes_only": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.026869288545706856,
+   "genus_means": {
+    "Acinetobacter": 0.003209876543209894,
+    "Campylobacter": 0.23187429366851342,
+    "Escherichia": 0.009074802467956906,
+    "Klebsiella": 0.0019600224170027115,
+    "Salmonella": 0.007407407407407418,
+    "Staphylococcus": -0.04981460679649058
+   },
+   "mean_of_genus_means": 0.03395196595126663,
+   "t_ci95": [
+    -0.07044671632672864,
+    0.13835064822926188
+   ],
+   "t_p": 0.4412678205825494,
+   "signflip_p": 0.53125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.5783578357835784,
+   "wins": 19,
+   "losses": 21,
+   "ties": 9,
+   "mean_prop": 0.8380443443640488,
+   "mean_comp": 0.8111750558183423,
+   "id": "ABL_external_temporal_abl_aft_genes_only",
+   "where": "Table 5",
+   "question": "ablation",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "abl_aft_genes_only",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.035803894917281275,
+    "t_ci95": [
+     -0.07724123254650661,
+     0.14884902238106917
+    ],
+    "wins": 22,
+    "losses": 23
+   },
+   "published_v2": {
+    "mean_diff": 0.028099793656101255,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.004644075009178315,
+     0.11706498261914
+    ],
+    "p_holm": 0.8365818436753765,
+    "wins": 22,
+    "losses": 23,
+    "n_tasks": 50
+   }
+  },
+  "ABL_external_temporal_abl_aft_hier": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.011863349383690963,
+   "genus_means": {
+    "Acinetobacter": 0.01296296296296287,
+    "Campylobacter": 0.0007194244604316058,
+    "Escherichia": 0.015005668344946637,
+    "Klebsiella": 0.002238263849708224,
+    "Salmonella": 0.0037037037037036978,
+    "Staphylococcus": 0.08906291509159475
+   },
+   "mean_of_genus_means": 0.020615489735557966,
+   "t_ci95": [
+    -0.015110559982372807,
+    0.05634153945348874
+   ],
+   "t_p": 0.19809627116680326,
+   "signflip_p": 0.03125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.0558055805580558,
+   "wins": 21,
+   "losses": 13,
+   "ties": 15,
+   "mean_prop": 0.8820420578345648,
+   "mean_comp": 0.8701787084508739,
+   "id": "ABL_external_temporal_abl_aft_hier",
+   "where": "Table 5",
+   "question": "ablation",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "abl_aft_hier",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.01808631871246326,
+    "t_ci95": [
+     -0.019268004621721603,
+     0.05544064204664812
+    ],
+    "wins": 21,
+    "losses": 18
+   },
+   "published_v2": {
+    "mean_diff": 0.005663758184205232,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.0017620335849898871,
+     0.025803974677362427
+    ],
+    "p_holm": 0.8365818436753765,
+    "wins": 21,
+    "losses": 18,
+    "n_tasks": 50
+   }
+  },
+  "RQ3_external_temporal_CLSI2020_to_CLSI2026": {
+   "n_tasks": 11,
+   "n_genera": 4,
+   "median_over_tasks": 0.009090909090908927,
+   "mean_over_tasks": 0.023229930399427758,
+   "genus_means": {
+    "Acinetobacter": -0.06601851851851853,
+    "Escherichia": 0.0788756858068565,
+    "Klebsiella": 0.018015882050829102,
+    "Salmonella": 0.0
+   },
+   "mean_of_genus_means": 0.007718262334791767,
+   "t_ci95": [
+    -0.0871614534754137,
+    0.10259797814499723
+   ],
+   "t_p": 0.8124707166897259,
+   "signflip_p": 0.75,
+   "signflip_min_attainable_p": 0.125,
+   "wcb_p": 0.690969096909691,
+   "wins": 7,
+   "losses": 3,
+   "ties": 1,
+   "mean_prop": 0.8368227334092382,
+   "mean_comp": 0.8135928030098104,
+   "id": "RQ3_external_temporal_CLSI2020_to_CLSI2026",
+   "where": "Table 6; Figure 6",
+   "question": "RQ3 (stale classifier)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "binary_clsi2020",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": "CLSI 2020 -> CLSI 2026",
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.0138965717511298,
+    "t_ci95": [
+     -0.06002426444678901,
+     0.0878174079490486
+    ],
+    "wins": 6,
+    "losses": 4
+   },
+   "published_v2": {
+    "mean_diff": 0.026891646452821785,
+    "median_diff": 0.000816831683168151,
+    "species_cluster_ci95": [
+     -0.04656864067200956,
+     0.08220295517644567
+    ],
+    "p_holm": 1.0,
+    "wins": 6,
+    "losses": 4,
+    "n_tasks": 11
+   }
+  },
+  "RQ3_external_temporal_CLSI2026_to_EUCAST2026": {
+   "n_tasks": 33,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.0061157390385784376,
+   "genus_means": {
+    "Acinetobacter": -0.0009259259259259967,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.02696079925491819,
+    "Klebsiella": 0.02781894851271536,
+    "Salmonella": -0.15218253968253967,
+    "Staphylococcus": 0.057641633728590325
+   },
+   "mean_of_genus_means": -0.006781180685373631,
+   "t_ci95": [
+    -0.08490292456602336,
+    0.0713405631952761
+   ],
+   "t_p": 0.8322610193610053,
+   "signflip_p": 0.9375,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.9286928692869287,
+   "wins": 16,
+   "losses": 10,
+   "ties": 7,
+   "mean_prop": 0.840843852037648,
+   "mean_comp": 0.8347281129990696,
+   "id": "RQ3_external_temporal_CLSI2026_to_EUCAST2026",
+   "where": "Table 6; Figure 6",
+   "question": "RQ3 (stale classifier)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "binary_harmonised",
+   "metric": "bacc",
+   "truth": "v2",
+   "taskset": "main",
+   "edition": "EUCAST 2026",
+   "scenario": "CLSI 2026 -> EUCAST 2026",
+   "source": "task_level_v2.csv (superseded v2 truth; Deviation D17)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "published_v2": {
+    "mean_diff": 0.006115739038578441,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.05749980209890395,
+     0.03847434207544216
+    ],
+    "p_holm": 0.6260438064399958,
+    "wins": 16,
+    "losses": 10,
+    "n_tasks": 33
+   }
+  },
+  "RQ3_external_temporal_EUCAST2026_to_CLSI2026": {
+   "n_tasks": 32,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": -0.0052530443630972035,
+   "genus_means": {
+    "Acinetobacter": 0.0,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.0025334939394894384,
+    "Klebsiella": 0.011966146758319174,
+    "Salmonella": -0.13625140291806956,
+    "Staphylococcus": 0.09312688821752257
+   },
+   "mean_of_genus_means": -0.004770812333789729,
+   "t_ci95": [
+    -0.08224461993533083,
+    0.07270299526775137
+   ],
+   "t_p": 0.880418538255959,
+   "signflip_p": 1.0,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.84998499849985,
+   "wins": 9,
+   "losses": 15,
+   "ties": 8,
+   "mean_prop": 0.8450607281928908,
+   "mean_comp": 0.850313772555988,
+   "id": "RQ3_external_temporal_EUCAST2026_to_CLSI2026",
+   "where": "Table 6; Figure 6",
+   "question": "RQ3 (stale classifier)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "binary_eucast2026",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": "EUCAST 2026 -> CLSI 2026",
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": -0.0014651529608734962,
+    "t_ci95": [
+     -0.07170368271501254,
+     0.06877337679326556
+    ],
+    "wins": 12,
+    "losses": 15
+   },
+   "published_v2": {
+    "mean_diff": 0.00011025333938976669,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.045041389408771046,
+     0.023469614337956413
+    ],
+    "p_holm": 1.0,
+    "wins": 12,
+    "losses": 15,
+    "n_tasks": 33
+   }
+  },
+  "RQ3ref_external_temporal_CLSI2026": {
+   "n_tasks": 11,
+   "n_genera": 4,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.02802591485336927,
+   "genus_means": {
+    "Acinetobacter": 0.0889814814814815,
+    "Escherichia": 0.03112078532794821,
+    "Klebsiella": 0.0014597397780765353,
+    "Salmonella": 0.0
+   },
+   "mean_of_genus_means": 0.03039050164687656,
+   "t_ci95": [
+    -0.035819219812050655,
+    0.09660022310580377
+   ],
+   "t_p": 0.24021833395608394,
+   "signflip_p": 0.25,
+   "signflip_min_attainable_p": 0.125,
+   "wcb_p": 0.21362136213621363,
+   "wins": 5,
+   "losses": 4,
+   "ties": 2,
+   "mean_prop": 0.8368227334092382,
+   "mean_comp": 0.8087968185558687,
+   "id": "RQ3ref_external_temporal_CLSI2026",
+   "where": "Table 6; Figure 6",
+   "question": "reference (retrained classifier)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "binary_harmonised",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": "CLSI 2026 retrained",
+   "source": "rescore_task_level.csv (v7) + refitted classifier (v2_task_level.csv)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.030674592555967488,
+    "t_ci95": [
+     -0.035551878222675325,
+     0.0969010633346103
+    ],
+    "median_over_tasks": 0.0,
+    "wins": 5,
+    "losses": 4
+   },
+   "published_v2": {
+    "mean_diff": 0.030905926485804824,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.008347493458149526,
+     0.10035942365907931
+    ],
+    "p_holm": 0.6015625,
+    "wins": 5,
+    "losses": 4,
+    "n_tasks": 11
+   }
+  },
+  "RQ3ref_external_temporal_EUCAST2026": {
+   "n_tasks": 33,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": -0.0024725521812371145,
+   "genus_means": {
+    "Acinetobacter": 0.005780022446689181,
+    "Campylobacter": 0.0,
+    "Escherichia": -0.002296189915395627,
+    "Klebsiella": 0.017895658002774647,
+    "Salmonella": -0.11874699374699378,
+    "Staphylococcus": 0.09149256540560902
+   },
+   "mean_of_genus_means": -0.0009791563012194286,
+   "t_ci95": [
+    -0.07188392608937273,
+    0.06992561348693387
+   ],
+   "t_p": 0.9730559779710173,
+   "signflip_p": 0.9375,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.9540954095409541,
+   "wins": 14,
+   "losses": 13,
+   "ties": 6,
+   "mean_prop": 0.840843852037648,
+   "mean_comp": 0.8433164042188851,
+   "id": "RQ3ref_external_temporal_EUCAST2026",
+   "where": "Table 6; Figure 6",
+   "question": "reference (retrained classifier)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_xgb",
+   "comparator": "binary_eucast2026",
+   "metric": "bacc",
+   "truth": "v2",
+   "taskset": "main",
+   "edition": "EUCAST 2026",
+   "scenario": "EUCAST 2026 retrained",
+   "source": "task_level_v2.csv (superseded v2 truth; Deviation D17)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "published_v2": {
+    "mean_diff": -0.002472552181237101,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.045176110613780095,
+     0.021918782115073508
+    ],
+    "p_holm": 0.9616763959455763,
+    "wins": 14,
+    "losses": 13,
+    "n_tasks": 33
+   }
+  },
+  "A1_main_external_temporal_aft_xgb": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.028439306358381433,
+   "mean_over_tasks": 0.04399771347051588,
+   "genus_means": {
+    "Acinetobacter": 0.04414562289562285,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.03415738145598239,
+    "Klebsiella": 0.04756353759709665,
+    "Salmonella": 0.09615295815295814,
+    "Staphylococcus": 0.09853352991304576
+   },
+   "mean_of_genus_means": 0.05342550500245097,
+   "t_ci95": [
+    0.013584545915297452,
+    0.09326646408960448
+   ],
+   "t_p": 0.018295297709062946,
+   "signflip_p": 0.0625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.0222022202220222,
+   "wins": 31,
+   "losses": 10,
+   "ties": 8,
+   "mean_prop": 0.8820420578345648,
+   "mean_comp": 0.8380443443640488,
+   "id": "A1_main_external_temporal_aft_xgb",
+   "where": "Table 7",
+   "question": "A1 (registered)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "aft_xgb",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.04988371745143618,
+    "t_ci95": [
+     0.011498993130440768,
+     0.0882684417724316
+    ],
+    "median_over_tasks": 0.02755298651252397,
+    "wins": 31,
+    "losses": 11
+   },
+   "published_v2": {
+    "mean_diff": 0.039585949251446984,
+    "median_diff": 0.023425360124782024,
+    "species_cluster_ci95": [
+     0.01260835582245085,
+     0.08687496421623726
+    ],
+    "p_holm": 0.00026088233700435567,
+    "wins": 32,
+    "losses": 11,
+    "n_tasks": 50
+   }
+  },
+  "A1_main_external_temporal_reg_exact_hier": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.018422363035981697,
+   "genus_means": {
+    "Acinetobacter": 0.07384259259259254,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.011363067394493043,
+    "Klebsiella": 0.02280658443567968,
+    "Salmonella": 0.0037037037037036978,
+    "Staphylococcus": 0.032529977160258905
+   },
+   "mean_of_genus_means": 0.024040987547787978,
+   "t_ci95": [
+    -0.004530234227125746,
+    0.052612209322701706
+   ],
+   "t_p": 0.08287316012827198,
+   "signflip_p": 0.0625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.039803980398039805,
+   "wins": 21,
+   "losses": 13,
+   "ties": 15,
+   "mean_prop": 0.8820420578345648,
+   "mean_comp": 0.8636196947985831,
+   "id": "A1_main_external_temporal_reg_exact_hier",
+   "where": "Table 7; Figure 5B",
+   "question": "A1 (registered)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "reg_exact_hier",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.02048378150205324,
+    "t_ci95": [
+     -0.004916219127824261,
+     0.04588378213193074
+    ],
+    "wins": 20,
+    "losses": 18
+   },
+   "published_v2": {
+    "mean_diff": 0.017722990351230438,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     0.003690884479452276,
+     0.03966046000483938
+    ],
+    "p_holm": 0.06970273999936659,
+    "wins": 20,
+    "losses": 18,
+    "n_tasks": 50
+   }
+  },
+  "A1_main_external_temporal_binary_harmonised_hier": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.020480184885765917,
+   "genus_means": {
+    "Acinetobacter": 0.05050925925925917,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.013884256060781475,
+    "Klebsiella": 0.01948279941094309,
+    "Salmonella": 0.0037037037037036978,
+    "Staphylococcus": 0.12600599514454247
+   },
+   "mean_of_genus_means": 0.03559766892987165,
+   "t_ci95": [
+    -0.014537687030413332,
+    0.08573302489015663
+   ],
+   "t_p": 0.1275539812197313,
+   "signflip_p": 0.0625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.04960496049604961,
+   "wins": 19,
+   "losses": 15,
+   "ties": 15,
+   "mean_prop": 0.8820420578345648,
+   "mean_comp": 0.8615618729487988,
+   "id": "A1_main_external_temporal_binary_harmonised_hier",
+   "where": "Table 7; Figure 5B",
+   "question": "A1 (registered)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "binary_harmonised_hier",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7) + refitted classifier (v2_task_level.csv)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.03228608983820019,
+    "t_ci95": [
+     -0.01993278885290173,
+     0.0845049685293021
+    ],
+    "median_over_tasks": 0.0,
+    "wins": 18,
+    "losses": 17
+   },
+   "published_v2": {
+    "mean_diff": 0.01761244621718241,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     0.0014791291311601366,
+     0.05154106908851082
+    ],
+    "p_holm": 0.09112075750402694,
+    "wins": 20,
+    "losses": 18,
+    "n_tasks": 50
+   }
+  },
+  "A1_main_external_temporal_linear_interval_hier": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.0,
+   "mean_over_tasks": 0.014764244869885281,
+   "genus_means": {
+    "Acinetobacter": 0.03495370370370368,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.009936764020740247,
+    "Klebsiella": 0.014408631150495168,
+    "Salmonella": -0.0037037037037036978,
+    "Staphylococcus": 0.10805210847842023
+   },
+   "mean_of_genus_means": 0.02727458394160927,
+   "t_ci95": [
+    -0.01663565757854429,
+    0.07118482546176283
+   ],
+   "t_p": 0.17122122067354878,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.0819081908190819,
+   "wins": 19,
+   "losses": 15,
+   "ties": 15,
+   "mean_prop": 0.8820420578345648,
+   "mean_comp": 0.8672778129646795,
+   "id": "A1_main_external_temporal_linear_interval_hier",
+   "where": "Table 7; Figure 5B",
+   "question": "A2 controls (descriptive)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "linear_interval_hier",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.02682582656934464,
+    "t_ci95": [
+     -0.016585309310094564,
+     0.07023696244878384
+    ],
+    "wins": 19,
+    "losses": 20
+   },
+   "published_v2": {
+    "mean_diff": 0.010929110724237126,
+    "median_diff": 0.0,
+    "species_cluster_ci95": [
+     -0.004763638388599705,
+     0.04113314971988773
+    ],
+    "p_holm": 0.24675598028058032,
+    "wins": 19,
+    "losses": 20,
+    "n_tasks": 50
+   }
+  },
+  "A1_main_external_temporal_logistic_hier": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.002049180327868827,
+   "mean_over_tasks": 0.022544653821193753,
+   "genus_means": {
+    "Acinetobacter": 0.07006172839506167,
+    "Campylobacter": 0.0004098360655737654,
+    "Escherichia": 0.007062070371309581,
+    "Klebsiella": 0.030665387397721365,
+    "Salmonella": 0.0037037037037036978,
+    "Staphylococcus": 0.13199099060764524
+   },
+   "mean_of_genus_means": 0.04064895275683589,
+   "t_ci95": [
+    -0.013720255696851882,
+    0.09501816121052366
+   ],
+   "t_p": 0.11265582556558272,
+   "signflip_p": 0.03125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.051105110511051106,
+   "wins": 27,
+   "losses": 11,
+   "ties": 11,
+   "mean_prop": 0.8820420578345648,
+   "mean_comp": 0.859497404013371,
+   "id": "A1_main_external_temporal_logistic_hier",
+   "where": "Table 7; Figure 5B",
+   "question": "A2 controls (descriptive)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "logistic_hier",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.03853755495322456,
+    "t_ci95": [
+     -0.012398181828155469,
+     0.0894732917346046
+    ],
+    "wins": 25,
+    "losses": 14
+   },
+   "published_v2": {
+    "mean_diff": 0.01882459744959939,
+    "median_diff": 0.001024590163934358,
+    "species_cluster_ci95": [
+     0.0001749872190647107,
+     0.05432905096518053
+    ],
+    "p_holm": 0.036260890017337115,
+    "wins": 25,
+    "losses": 14,
+    "n_tasks": 50
+   }
+  },
+  "A1_fresh_external_temporal_aft_xgb": {
+   "n_tasks": 12,
+   "n_genera": 4,
+   "median_over_tasks": 0.006170717150673466,
+   "mean_over_tasks": 0.02270324113999046,
+   "genus_means": {
+    "Acinetobacter": 0.011764705882352788,
+    "Klebsiella": 0.07572345280324903,
+    "Pseudomonas": 0.012000113417415293,
+    "Staphylococcus": -0.008832245899763613
+   },
+   "mean_of_genus_means": 0.022664006550813375,
+   "t_ci95": [
+    -0.03572782814546745,
+    0.0810558412470942
+   ],
+   "t_p": 0.3046638753296447,
+   "signflip_p": 0.25,
+   "signflip_min_attainable_p": 0.125,
+   "wcb_p": 0.2001200120012001,
+   "wins": 7,
+   "losses": 5,
+   "ties": 0,
+   "mean_prop": 0.8376091069491034,
+   "mean_comp": 0.814905865809113,
+   "id": "A1_fresh_external_temporal_aft_xgb",
+   "where": "Table 7",
+   "question": "A1 (registered)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "aft_xgb",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "fresh",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions; fresh-task classifier trained on pre-A7 labels)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.019775792108765417,
+    "t_ci95": [
+     -0.03009936553267459,
+     0.06965094975020543
+    ],
+    "wins": 7,
+    "losses": 5
+   },
+   "published_v2": {
+    "mean_diff": 0.019524407537778028,
+    "median_diff": 0.01054045350815469,
+    "species_cluster_ci95": [
+     -0.010414668060979775,
+     0.06337244442073779
+    ],
+    "p_holm": 0.84765625,
+    "wins": 7,
+    "losses": 5,
+    "n_tasks": 12
+   }
+  },
+  "A1_fresh_external_temporal_reg_exact_hier": {
+   "n_tasks": 12,
+   "n_genera": 4,
+   "median_over_tasks": 0.005776469718777433,
+   "mean_over_tasks": 0.00370920182893845,
+   "genus_means": {
+    "Acinetobacter": 0.0,
+    "Klebsiella": 0.012931688783271555,
+    "Pseudomonas": -0.0007986431885917522,
+    "Staphylococcus": 0.003236190513468499
+   },
+   "mean_of_genus_means": 0.0038423090270370756,
+   "t_ci95": [
+    -0.006191484582816624,
+    0.013876102636890776
+   ],
+   "t_p": 0.3100573942828797,
+   "signflip_p": 0.5,
+   "signflip_min_attainable_p": 0.125,
+   "wcb_p": 0.36303630363036304,
+   "wins": 7,
+   "losses": 4,
+   "ties": 1,
+   "mean_prop": 0.8376091069491034,
+   "mean_comp": 0.8338999051201649,
+   "id": "A1_fresh_external_temporal_reg_exact_hier",
+   "where": "Table 7",
+   "question": "A1 (registered)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "reg_exact_hier",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "fresh",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions; fresh-task classifier trained on pre-A7 labels)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.0023018263990424188,
+    "t_ci95": [
+     -0.001884773641356763,
+     0.0064884264394416006
+    ],
+    "wins": 7,
+    "losses": 4
+   },
+   "published_v2": {
+    "mean_diff": 0.003197357588420713,
+    "median_diff": 0.004501726638864556,
+    "species_cluster_ci95": [
+     -0.015071302990326392,
+     0.02333251234398561
+    ],
+    "p_holm": 0.84765625,
+    "wins": 7,
+    "losses": 4,
+    "n_tasks": 12
+   }
+  },
+  "A1_fresh_external_temporal_binary_harmonised_hier": {
+   "n_tasks": 12,
+   "n_genera": 4,
+   "median_over_tasks": -0.018602045506779963,
+   "mean_over_tasks": -0.022916819589897285,
+   "genus_means": {
+    "Acinetobacter": 0.0,
+    "Klebsiella": -0.04928579513855998,
+    "Pseudomonas": -0.009268550560991583,
+    "Staphylococcus": -0.02693389895270985
+   },
+   "mean_of_genus_means": -0.021372061163065354,
+   "t_ci95": [
+    -0.055910164215103156,
+    0.013166041888972444
+   ],
+   "t_p": 0.14354650887504983,
+   "signflip_p": 0.25,
+   "signflip_min_attainable_p": 0.125,
+   "wcb_p": 0.11021102110211022,
+   "wins": 3,
+   "losses": 8,
+   "ties": 1,
+   "mean_prop": 0.8376091069491034,
+   "mean_comp": 0.8605259265390005,
+   "id": "A1_fresh_external_temporal_binary_harmonised_hier",
+   "where": "Table 7",
+   "question": "A1 (registered)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "binary_harmonised_hier",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "fresh",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions; fresh-task classifier trained on pre-A7 labels)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": -0.02919015596765658,
+    "t_ci95": [
+     -0.07572821784769118,
+     0.017347905912378028
+    ],
+    "wins": 3,
+    "losses": 9
+   },
+   "published_v2": {
+    "mean_diff": -0.03318042465331075,
+    "median_diff": -0.017507469547230536,
+    "species_cluster_ci95": [
+     -0.07779309751571388,
+     -0.006673851007017517
+    ],
+    "p_holm": 0.06298828125,
+    "wins": 3,
+    "losses": 9,
+    "n_tasks": 12
+   }
+  },
+  "A1_fresh_external_temporal_linear_interval_hier": {
+   "n_tasks": 12,
+   "n_genera": 4,
+   "median_over_tasks": 0.007479619421243311,
+   "mean_over_tasks": 0.025852755239508234,
+   "genus_means": {
+    "Acinetobacter": 0.0,
+    "Klebsiella": 0.03603754448406397,
+    "Pseudomonas": 0.017976028854165473,
+    "Staphylococcus": 0.03741342838369318
+   },
+   "mean_of_genus_means": 0.022856750430480653,
+   "t_ci95": [
+    -0.005187967984730726,
+    0.050901468845692036
+   ],
+   "t_p": 0.08081286904685829,
+   "signflip_p": 0.25,
+   "signflip_min_attainable_p": 0.125,
+   "wcb_p": 0.10211021102110211,
+   "wins": 8,
+   "losses": 3,
+   "ties": 1,
+   "mean_prop": 0.8376091069491034,
+   "mean_comp": 0.8117563517095951,
+   "id": "A1_fresh_external_temporal_linear_interval_hier",
+   "where": "Table 7",
+   "question": "A2 controls (descriptive)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "linear_interval_hier",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "fresh",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions; fresh-task classifier trained on pre-A7 labels)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.019252660592126547,
+    "t_ci95": [
+     -0.006610282118724189,
+     0.045115603302977286
+    ],
+    "wins": 7,
+    "losses": 4
+   },
+   "published_v2": {
+    "mean_diff": 0.021461781529299024,
+    "median_diff": 0.008758093151139346,
+    "species_cluster_ci95": [
+     -0.012680140291862468,
+     0.0584707005271528
+    ],
+    "p_holm": 1.0,
+    "wins": 7,
+    "losses": 4,
+    "n_tasks": 12
+   }
+  },
+  "A1_fresh_external_temporal_logistic_hier": {
+   "n_tasks": 12,
+   "n_genera": 4,
+   "median_over_tasks": 0.004854368932038833,
+   "mean_over_tasks": 0.009036979832007769,
+   "genus_means": {
+    "Acinetobacter": 0.04999999999999993,
+    "Klebsiella": 0.04191366761749945,
+    "Pseudomonas": -0.03861134033736278,
+    "Staphylococcus": 0.04191981893946961
+   },
+   "mean_of_genus_means": 0.023805536554901557,
+   "t_ci95": [
+    -0.042684290273388256,
+    0.09029536338319137
+   ],
+   "t_p": 0.337269163661107,
+   "signflip_p": 0.25,
+   "signflip_min_attainable_p": 0.125,
+   "wcb_p": 0.2875287528752875,
+   "wins": 6,
+   "losses": 5,
+   "ties": 1,
+   "mean_prop": 0.8376091069491034,
+   "mean_comp": 0.8285721271170955,
+   "id": "A1_fresh_external_temporal_logistic_hier",
+   "where": "Table 7",
+   "question": "A2 controls (descriptive)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "logistic_hier",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "fresh",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions; fresh-task classifier trained on pre-A7 labels)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.02024457991185455,
+    "t_ci95": [
+     -0.048217145168589215,
+     0.08870630499229831
+    ],
+    "wins": 5,
+    "losses": 6
+   },
+   "published_v2": {
+    "mean_diff": 0.004689139317105656,
+    "median_diff": -0.004687933425797486,
+    "species_cluster_ci95": [
+     -0.03792487495214195,
+     0.05765152423806266
+    ],
+    "p_holm": 1.0,
+    "wins": 5,
+    "losses": 6,
+    "n_tasks": 12
+   }
+  },
+  "PH1_external_temporal_aft_xgb": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.028439306358381433,
+   "mean_over_tasks": 0.04399771347051588,
+   "genus_means": {
+    "Acinetobacter": 0.04414562289562285,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.03415738145598239,
+    "Klebsiella": 0.04756353759709665,
+    "Salmonella": 0.09615295815295814,
+    "Staphylococcus": 0.09853352991304576
+   },
+   "mean_of_genus_means": 0.05342550500245097,
+   "t_ci95": [
+    0.013584545915297452,
+    0.09326646408960448
+   ],
+   "t_p": 0.018295297709062946,
+   "signflip_p": 0.0625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.0222022202220222,
+   "wins": 31,
+   "losses": 10,
+   "ties": 8,
+   "mean_prop": 0.8820420578345648,
+   "mean_comp": 0.8380443443640488,
+   "id": "PH1_external_temporal_aft_xgb",
+   "where": "Figure 5A",
+   "question": "PH1 (post hoc)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "aft_hier",
+   "comparator": "aft_xgb",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.04988371745143618,
+    "t_ci95": [
+     0.011498993130440768,
+     0.0882684417724316
+    ],
+    "median_over_tasks": 0.02755298651252397,
+    "wins": 31,
+    "losses": 11
+   },
+   "published_v2": {
+    "mean_diff": 0.039585949251446984,
+    "median_diff": 0.023425360124782024,
+    "species_cluster_ci95": [
+     0.01260835582245085,
+     0.08687496421623726
+    ],
+    "p_holm": 0.0003478431160058075,
+    "wins": 32,
+    "losses": 11,
+    "n_tasks": 50
+   }
+  },
+  "PH1_external_temporal_reg_exact_xgb": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.011157620256638912,
+   "mean_over_tasks": 0.02998002948078991,
+   "genus_means": {
+    "Acinetobacter": 0.04581228956228958,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.023822194542009893,
+    "Klebsiella": 0.04912640470673534,
+    "Salmonella": 0.02022703222703224,
+    "Staphylococcus": 0.03477498657331435
+   },
+   "mean_of_genus_means": 0.028960484601896902,
+   "t_ci95": [
+    0.009805245474806986,
+    0.048115723728986814
+   ],
+   "t_p": 0.0115666583180764,
+   "signflip_p": 0.0625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.017101710171017102,
+   "wins": 30,
+   "losses": 9,
+   "ties": 10,
+   "mean_prop": 0.8636196947985831,
+   "mean_comp": 0.8336396653177932,
+   "id": "PH1_external_temporal_reg_exact_xgb",
+   "where": "Figure 5A",
+   "question": "PH1 (post hoc)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "reg_exact_hier",
+   "comparator": "reg_exact_xgb",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.03200544911098851,
+    "t_ci95": [
+     0.011796844003452739,
+     0.05221405421852428
+    ],
+    "wins": 32,
+    "losses": 9
+   },
+   "published_v2": {
+    "mean_diff": 0.029342809080827443,
+    "median_diff": 0.011368427703642436,
+    "species_cluster_ci95": [
+     0.003246849255397667,
+     0.057735417792093575
+    ],
+    "p_holm": 0.0012359552457583281,
+    "wins": 32,
+    "losses": 9,
+    "n_tasks": 50
+   }
+  },
+  "PH1_external_temporal_linear_interval": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.005490176416236281,
+   "mean_over_tasks": 0.020677427878360365,
+   "genus_means": {
+    "Acinetobacter": 0.033775252525252514,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.014853936915553246,
+    "Klebsiella": 0.014581914069892314,
+    "Salmonella": 0.08178258778258778,
+    "Staphylococcus": -0.008731802096978047
+   },
+   "mean_of_genus_means": 0.0227103148660513,
+   "t_ci95": [
+    -0.0112762540677771,
+    0.056696883799879694
+   ],
+   "t_p": 0.14649576814112883,
+   "signflip_p": 0.125,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.1003100310031003,
+   "wins": 27,
+   "losses": 15,
+   "ties": 7,
+   "mean_prop": 0.8672778129646795,
+   "mean_comp": 0.8466003850863192,
+   "id": "PH1_external_temporal_linear_interval",
+   "where": "Figure 5A",
+   "question": "PH1 (post hoc)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "linear_interval_hier",
+   "comparator": "linear_interval",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "safety_v7_task_level.csv (v7 re-scoring of stored predictions)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_reference": {
+    "mean_of_genus_means": 0.02053072541574145,
+    "t_ci95": [
+     -0.014240375050741768,
+     0.05530182588222467
+    ],
+    "wins": 28,
+    "losses": 15
+   },
+   "published_v2": {
+    "mean_diff": 0.020360481923508308,
+    "median_diff": 0.005703668089774905,
+    "species_cluster_ci95": [
+     -0.0022294346626284545,
+     0.06038349231366608
+    ],
+    "p_holm": 0.10054990301043217,
+    "wins": 28,
+    "losses": 15,
+    "n_tasks": 50
+   }
+  },
+  "PH1_external_temporal_binary_harmonised": {
+   "n_tasks": 49,
+   "n_genera": 6,
+   "median_over_tasks": 0.01403752712830919,
+   "mean_over_tasks": 0.02777990713663886,
+   "genus_means": {
+    "Acinetobacter": 0.038127104377104426,
+    "Campylobacter": 0.0,
+    "Escherichia": 0.02577709922460008,
+    "Klebsiella": 0.044627927031975975,
+    "Salmonella": 0.0032910052910053,
+    "Staphylococcus": 0.04827348491208544
+   },
+   "mean_of_genus_means": 0.02668277013946187,
+   "t_ci95": [
+    0.004774306075917657,
+    0.04859123420300608
+   ],
+   "t_p": 0.025935049248157444,
+   "signflip_p": 0.0625,
+   "signflip_min_attainable_p": 0.03125,
+   "wcb_p": 0.0144014401440144,
+   "wins": 28,
+   "losses": 11,
+   "ties": 10,
+   "mean_prop": 0.8615618729487988,
+   "mean_comp": 0.8337819658121599,
+   "id": "PH1_external_temporal_binary_harmonised",
+   "where": "Figure 5A",
+   "question": "PH1 (post hoc)",
+   "eval_set": "external_temporal",
+   "subset": "all",
+   "prop": "binary_harmonised_hier",
+   "comparator": "binary_harmonised",
+   "metric": "bacc",
+   "truth": "v7",
+   "taskset": "main",
+   "edition": "CLSI 2026",
+   "scenario": null,
+   "source": "rescore_task_level.csv (v7) + refitted classifier (v2_task_level.csv)",
+   "inference": "genus-level t-interval and sign-flip p, not multiplicity-adjusted, outside the registered family F",
+   "v2_rescore_reference": {
+    "mean_of_genus_means": 0.02756110620881895,
+    "t_ci95": [
+     0.010033356597479403,
+     0.045088855820158494
+    ],
+    "median_over_tasks": 0.011380229398709862,
+    "wins": 29,
+    "losses": 12
+   },
+   "published_v2": {
+    "mean_diff": 0.02631006054105047,
+    "median_diff": 0.01059491216062064,
+    "species_cluster_ci95": [
+     -0.00035518393402073306,
+     0.051176616048589633
+    ],
+    "p_holm": 0.019464923921417517,
+    "wins": 29,
+    "losses": 12,
+    "n_tasks": 50
+   }
+  }
+ },
+ "method_summary": {
+  "locked_test": {
+   "abl_aft_drop_censored": {
+    "n_tasks": 53,
+    "bacc_median": 0.6714792299898683,
+    "bacc_mean": 0.6889936804714688,
+    "ea_interval_median": 0.5796460176991151,
+    "ea_exact_median": 0.7698412698412698,
+    "classifier_refitted": false
+   },
+   "abl_aft_exactified": {
+    "n_tasks": 53,
+    "bacc_median": 0.8901219992129084,
+    "bacc_mean": 0.8637610457854632,
+    "ea_interval_median": 0.8264540337711069,
+    "ea_exact_median": 0.7182539682539683,
+    "classifier_refitted": false
+   },
+   "aft_hier": {
+    "n_tasks": 53,
+    "bacc_median": 0.9413265306122448,
+    "bacc_mean": 0.9041383874977584,
+    "ea_interval_median": 0.8830409356725146,
+    "ea_exact_median": 0.5,
+    "classifier_refitted": false
+   },
+   "aft_xgb": {
+    "n_tasks": 53,
+    "bacc_median": 0.9132653061224488,
+    "bacc_mean": 0.8782525004879497,
+    "ea_interval_median": 0.8658536585365854,
+    "ea_exact_median": 0.5720992622401073,
+    "classifier_refitted": false
+   },
+   "amrfinder_rule": {
+    "n_tasks": 53,
+    "bacc_median": 0.9054005310248268,
+    "bacc_mean": 0.8904742333243169,
+    "ea_interval_median": null,
+    "ea_exact_median": null,
+    "classifier_refitted": false
+   },
+   "binary_deposited": {
+    "n_tasks": 52,
+    "bacc_median": 0.8755093185610707,
+    "bacc_mean": 0.85491946995184,
+    "ea_interval_median": null,
+    "ea_exact_median": null,
+    "classifier_refitted": false
+   },
+   "binary_harmonised": {
+    "n_tasks": 53,
+    "bacc_median": 0.8729849647368828,
+    "bacc_mean": 0.8575015464288832,
+    "ea_interval_median": null,
+    "ea_exact_median": null,
+    "classifier_refitted": true
+   },
+   "binary_harmonised_hier": {
+    "n_tasks": 53,
+    "bacc_median": 0.925047716928498,
+    "bacc_mean": 0.8899463040588749,
+    "ea_interval_median": null,
+    "ea_exact_median": null,
+    "classifier_refitted": true
+   },
+   "linear_interval": {
+    "n_tasks": 53,
+    "bacc_median": 0.8937698597225452,
+    "bacc_mean": 0.8675916412604768,
+    "ea_interval_median": 0.8702928870292888,
+    "ea_exact_median": 0.5053191489361701,
+    "classifier_refitted": false
+   },
+   "majority": {
+    "n_tasks": 53,
+    "bacc_median": 0.5,
+    "bacc_mean": 0.5,
+    "ea_interval_median": 0.4692737430167598,
+    "ea_exact_median": 0.648840885142255,
+    "classifier_refitted": false
+   },
+   "multiclass_xgb": {
+    "n_tasks": 53,
+    "bacc_median": 0.8714166138810968,
+    "bacc_mean": 0.8476507095950842,
+    "ea_interval_median": 0.8348968105065666,
+    "ea_exact_median": 0.6286384976525822,
+    "classifier_refitted": false
+   },
+   "reg_exact_xgb": {
+    "n_tasks": 53,
+    "bacc_median": 0.8783052884615384,
+    "bacc_mean": 0.8553845266913156,
+    "ea_interval_median": 0.824385805277525,
+    "ea_exact_median": 0.7040050062578223,
+    "classifier_refitted": false
+   }
+  },
+  "external_temporal": {
+   "abl_aft_drop_censored": {
+    "n_tasks": 49,
+    "bacc_median": 0.608736559139785,
+    "bacc_mean": 0.6640010830186847,
+    "ea_interval_median": 0.359375,
+    "ea_exact_median": 0.6342592592592593,
+    "classifier_refitted": false
+   },
+   "abl_aft_exactified": {
+    "n_tasks": 49,
+    "bacc_median": 0.8603877887788779,
+    "bacc_mean": 0.8233963412073897,
+    "ea_interval_median": 0.6918429003021148,
+    "ea_exact_median": 0.6136363636363636,
+    "classifier_refitted": false
+   },
+   "aft_hier": {
+    "n_tasks": 49,
+    "bacc_median": 0.9025742574257426,
+    "bacc_mean": 0.8820420578345648,
+    "ea_interval_median": 0.8022140221402214,
+    "ea_exact_median": 0.4146341463414634,
+    "classifier_refitted": false
+   },
+   "aft_xgb": {
+    "n_tasks": 49,
+    "bacc_median": 0.873259948037741,
+    "bacc_mean": 0.8380443443640488,
+    "ea_interval_median": 0.7876344086021505,
+    "ea_exact_median": 0.4651162790697674,
+    "classifier_refitted": false
+   },
+   "amrfinder_rule": {
+    "n_tasks": 49,
+    "bacc_median": 0.8720496894409938,
+    "bacc_mean": 0.8413517992942553,
+    "ea_interval_median": null,
+    "ea_exact_median": null,
+    "classifier_refitted": false
+   },
+   "binary_deposited": {
+    "n_tasks": 48,
+    "bacc_median": 0.871015820711504,
+    "bacc_mean": 0.8320888866317545,
+    "ea_interval_median": null,
+    "ea_exact_median": null,
+    "classifier_refitted": false
+   },
+   "binary_harmonised": {
+    "n_tasks": 49,
+    "bacc_median": 0.8674916814804685,
+    "bacc_mean": 0.8337819658121599,
+    "ea_interval_median": null,
+    "ea_exact_median": null,
+    "classifier_refitted": true
+   },
+   "binary_harmonised_hier": {
+    "n_tasks": 49,
+    "bacc_median": 0.8996273291925465,
+    "bacc_mean": 0.8615618729487988,
+    "ea_interval_median": null,
+    "ea_exact_median": null,
+    "classifier_refitted": true
+   },
+   "linear_interval": {
+    "n_tasks": 49,
+    "bacc_median": 0.875,
+    "bacc_mean": 0.8466003850863192,
+    "ea_interval_median": 0.7941176470588235,
+    "ea_exact_median": 0.5151515151515151,
+    "classifier_refitted": false
+   },
+   "majority": {
+    "n_tasks": 49,
+    "bacc_median": 0.5,
+    "bacc_mean": 0.5,
+    "ea_interval_median": 0.2699386503067484,
+    "ea_exact_median": 0.6666666666666666,
+    "classifier_refitted": false
+   },
+   "multiclass_xgb": {
+    "n_tasks": 49,
+    "bacc_median": 0.855552805280528,
+    "bacc_mean": 0.8240481675353646,
+    "ea_interval_median": 0.75,
+    "ea_exact_median": 0.6153846153846154,
+    "classifier_refitted": false
+   },
+   "reg_exact_xgb": {
+    "n_tasks": 49,
+    "bacc_median": 0.8611716171617162,
+    "bacc_mean": 0.8336396653177932,
+    "ea_interval_median": 0.6715867158671587,
+    "ea_exact_median": 0.625,
+    "classifier_refitted": false
+   }
+  }
+ }
+}

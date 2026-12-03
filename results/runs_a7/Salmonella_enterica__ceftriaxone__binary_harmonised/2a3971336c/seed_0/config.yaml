@@ -1,0 +1,18 @@
+commit: 64b914afc1087ee2fc3c4c9ddae705664b2f38bc
+config_hash: 2a3971336c
+data: data/frozen/mic_long_v2.parquet
+drug: ceftriaxone
+method: binary_harmonised
+mode: full
+params:
+  colsample: 1.0
+  eta: 0.03
+  max_depth: 4
+  min_child_weight: 1
+  n_estimators: 600
+  reg_lambda: 1
+  subsample: 0.9
+release: true
+seed: 0
+species: Salmonella enterica
+splits: data/splits/isolate_splits.csv

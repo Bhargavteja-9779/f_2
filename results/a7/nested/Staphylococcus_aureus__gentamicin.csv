@@ -1,0 +1,13 @@
+task,species,drug,fold,arm,n_fit,chosen,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,0,interval,289,0,0.9333333333333333,0.03254747372149736,0.9665071770334929,0.0,5,209
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,0,collapse,289,0,0.9307560137457045,0.17464987399430615,0.9425837320574163,1.0,5,209
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,1,interval,352,0,,,0.9931506849315068,1.0,5,146
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,1,collapse,352,0,,,0.6986301369863014,1.0,5,146
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,2,interval,372,0,0.7057692307692307,0.09761892340691697,0.7777777777777778,0.2857142857142857,14,126
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,2,collapse,372,0,0.6723076923076923,0.10497243289308382,0.753968253968254,0.35714285714285715,14,126
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,3,interval,489,0,,,1.0,,0,9
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,3,collapse,489,0,,,1.0,,0,9
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,3,exact_only,24,0,,,1.0,,0,9
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,4,interval,490,0,,,1.0,,0,8
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,4,collapse,490,0,,,0.5,,0,8
+Staphylococcus_aureus__gentamicin,Staphylococcus aureus,gentamicin,4,exact_only,24,0,,,1.0,,0,8

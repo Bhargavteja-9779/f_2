@@ -1,0 +1,1 @@
+Acinetobacter_baumannii__amikacin binary_harmonised seed=7 seconds=1.1 tuning_seconds=6.2

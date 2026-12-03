@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,chosen,ea_interval,ea_exact,n_exact,n_val,bacc,ece
+Escherichia_coli__amikacin,Escherichia coli,amikacin,0,interval,1736,0,1.0,,0,2076,,
+Escherichia_coli__amikacin,Escherichia coli,amikacin,0,collapse,1736,2,1.0,,0,2076,,
+Escherichia_coli__amikacin,Escherichia coli,amikacin,0,exact_only,171,3,1.0,,0,2076,,
+Escherichia_coli__amikacin,Escherichia coli,amikacin,1,interval,3301,0,0.8884540117416829,0.5660377358490566,106,511,0.6148637624408549,0.04142660100242435
+Escherichia_coli__amikacin,Escherichia coli,amikacin,1,collapse,3301,0,0.923679060665362,0.9056603773584906,106,511,0.7412302170011421,0.30914602087112447
+Escherichia_coli__amikacin,Escherichia coli,amikacin,1,exact_only,65,0,0.4246575342465753,0.9528301886792453,106,511,0.5761543481807799,0.4493846632026067
+Escherichia_coli__amikacin,Escherichia coli,amikacin,2,interval,3395,0,0.9496402877697842,0.0,21,417,0.49873737373737376,0.03671355053501597
+Escherichia_coli__amikacin,Escherichia coli,amikacin,2,collapse,3395,0,0.9808153477218226,0.6666666666666666,21,417,0.5095598845598845,0.36381212689972764
+Escherichia_coli__amikacin,Escherichia coli,amikacin,2,exact_only,150,0,0.9928057553956835,1.0,21,417,0.5562770562770563,0.47882065996269224
+Escherichia_coli__amikacin,Escherichia coli,amikacin,3,interval,3408,0,0.9678217821782178,0.5555555555555556,27,404,0.704029304029304,0.008418840147340735
+Escherichia_coli__amikacin,Escherichia coli,amikacin,3,collapse,3408,0,0.9900990099009901,0.8888888888888888,27,404,0.626007326007326,0.36685228752654025
+Escherichia_coli__amikacin,Escherichia coli,amikacin,3,exact_only,144,0,0.8663366336633663,0.9259259259259259,27,404,0.508058608058608,0.5085381689137972
+Escherichia_coli__amikacin,Escherichia coli,amikacin,4,interval,3408,0,0.9628712871287128,0.23529411764705882,17,404,0.5558473389355743,0.028925974720570555
+Escherichia_coli__amikacin,Escherichia coli,amikacin,4,collapse,3408,0,0.9752475247524752,0.7058823529411765,17,404,0.7610294117647058,0.3965336039174829
+Escherichia_coli__amikacin,Escherichia coli,amikacin,4,exact_only,154,0,0.9034653465346535,0.9411764705882353,17,404,0.47986694677871145,0.522177047425774
