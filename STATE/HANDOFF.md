@@ -1,5 +1,12 @@
 # HANDOFF (session 6 STOPPED at user request: usage limit; continue in a new account)
 
+## Session 10 STOP (user request: usage limit; continue in new account)
+- DONE this session: R27 AE (reject; 2 FATAL 6 MAJOR), R28 rejector (reject; 1 FATAL 4 MAJOR), responses R14-R17 (author_claims_C_part1.csv, 55 rows) and R18-R21 (author_claims_C_part2.csv, 78 rows) — all committed.
+- PARTIAL at stop (agents killed): R25 data, R26 competitor, R29 integrity. Check line counts; if review lacks Scores/Recommendation or issues CSV is missing, relaunch ONLY those as fresh agents (prompts: same as session 10 — role, kit README rules, outputs review_R2x.md + issues_R2x.csv with header "id","round","severity","summary","needs_experiment","location") and WAIT in-session.
+- NEW findings to address in author mode (verify first): R28-2 re-censoring bAcc gain arises only when synthetic upper limit < CLSI S breakpoint (gain ~0 otherwise); R27-3/R28-3 E9 determinant shifts lack ground truth (31/155 families >8 dilutions) -> simulation with known shifts; R18-1 non-inferiority fails at training-prevalence threshold; code bugs: multiclass ignores EUCAST R breakpoint, AFT preds not clipped before log, '67% within one dilution' counts only 0/+1.
+- NEXT: (1) finish R25/R26/R29; (2) merge issues R22-R29 into REVIEW/issues.csv; concatenate author_claims_C parts; fresh verifier on R14-R21; (3) author mode cycle 2: fix E2 inversion (scripts/a3_statistics.py L87, statistics_a3.json, A3_DECISION, manuscript Abstract/1/2.12/3.2/4/5, Table 4, Fig 3B) as deviation; E.6.5 iteration 3 (register amendment A4 before new runs: E9 simulation, re-censoring stratified by limit vs breakpoint).
+- ENV: switch to personal env f_2 (or create one allowing ftp.ncbi.nlm.nih.gov, eutils.ncbi.nlm.nih.gov, api.crossref.org, doi.org, api.openalex.org, zenodo.org) before scripts/get_data.py.
+
 ## Session 10 (claude/eloquent-edison-s7km9p)
 - C.0: fast-forwarded to fervent-newton (session 9). Switched session to env f_2 (env_01VDp8qLLv4wkA9f2n427CgW); get_data OK, 17 tests, verify_state OK. Kit rebuilt.
 - LAUNCHED (fresh agents, waiting in-session): R25 data, R26 competitor (both restarted from scratch; earlier drafts were 3-5 lines), R27 AE, R28 rejector, R29 integrity; responses R14-R17 (author_claims_C_part1.csv) and R18-R21 (author_claims_C_part2.csv).
