@@ -1,0 +1,110 @@
+# Responses to review cycle 3 (R30–R37)
+
+Claimed fix commit: cffd59d08 plus the following cycle-3 commit. Statuses are the author's claims; issues.csv is updated only by verifier E. Legend: fixed = changed in manuscript/code; limitation = disclosed, not changeable; author = needs the human authors; open = deferred.
+
+- **R30-1** (FATAL, author): Back matter: Funding (none) and COI (none) filled per author instruction; names, affiliations, CRediT, repository URL and DOI remain placeholders until the authors supply them (HUMAN, at end).
+- **R30-2** (FATAL, author): AI statement now says the authors personally verified the work against AUTHOR_VERIFICATION_CHECKLIST.md, flagged for author confirmation; model name/version and end date to be filled by the authors.
+- **R30-3** (MAJOR, fixed): Abstract, Introduction and Conclusion restructured: the registered discard penalty leads; amendment analyses are labelled exploratory and post hoc; determinant claim hedged (A6).
+- **R30-4** (MAJOR, limitation): Registration is a timestamped repository file; stated as such in 2.11; no third-party registry was used. Cannot be changed retrospectively.
+- **R30-5** (MAJOR, limitation): Disclosed in Abstract ('both test sets had been evaluated before errors were fixed'), 2.11 (access log counts) and limitations; the corrected analysis is not called a fresh confirmation.
+- **R30-6** (MODERATE, fixed): Supplementary protocol A2 now calls the rounds AI-generated simulated review, not independent review.
+- **R30-7** (MODERATE, fixed): One reporting rule (D16): species CI plus sign-flip; floors stated in 2.10 (0.016/0.031/0.0625/0.125); undercoverage acknowledged; Table S10.
+- **R30-8** (MODERATE, limitation): Novelty limits acknowledged; Hammel 2003 cited for the direction of the discard bias; contribution framed as size of effect on heterogeneous public data.
+- **R30-9** (MODERATE, open): Readability: bookkeeping reduced in Abstract/Intro; Methods history still long (deferred to a structural edit).
+- **R30-10** (MODERATE, fixed): Discussion now says the re-censoring experiment 'offers one way to reconcile' with Shuaibu 2026 (a deposit), not that it 'reconciles and narrows' it.
+- **R30-11** (MINOR, open): Formatting items (line numbers, counts, TIFF) deferred to final submission formatting.
+- **R30-12** (MINOR, open): Dataset citations with identifiers deferred until the repository URL/DOI exist (author).
+- **R30-13** (MINOR, fixed): Section 2.3 defines >= and < intervals (fixed in an earlier cycle).
+- **R30-14** (MINOR, open): Italics of binomials/genes in DOCX deferred to build_docx formatting pass.
+- **R30-15** (MINOR, fixed): Sign convention of the A6 T2 contrast defined in 3.4.
+- **R31-1** (MAJOR, fixed): Kulkarni et al. 2026 cited in the Introduction (earlier cycle).
+- **R31-2** (MODERATE, open): Lubin et al. 2004 detection-limit literature not yet cited (needs DOI verification).
+- **R31-3** (MODERATE, limitation): Audit overlap with Aselstyne 2026 and Sallam 2025 acknowledged in the Introduction.
+- **R31-4** (MODERATE, limitation): RQ3 framing: result reported as not supported; portability argument attributed to prior work.
+- **R31-5** (MODERATE, limitation): Contribution stated as the size of the collapse bias on public data, checked against simulation; not the method.
+- **R31-6** (MINOR, limitation): Rule-vs-learner contribution described as integrative; rule revision after test results disclosed in Abstract.
+- **R32-1** (MAJOR, fixed): 3.3 reports the collapse-model median bAcc 0.500 (97% of folds <=0.52) in straddling folds and the within-task strata difference (+0.145, task level only).
+- **R32-2** (MAJOR, fixed): Single reporting rule applied throughout (2.10, D16, Table S10): AFT vs deposited classifier and VME vs rule now inconclusive; exact-EA loss task level only on locked, supported on external; Conclusion qualified to the registered threshold.
+- **R32-3** (MAJOR, fixed): Floors and possible under-coverage stated in 2.10 and limitations; claims on <=5 species flagged.
+- **R32-4** (MAJOR, fixed): 2.10 states that Holm applies only within registered families and amendment contrasts are unadjusted and exploratory.
+- **R32-5** (MODERATE, fixed): Abstract: 'no supported change ... equivalence not shown'; straddle gain no longer quoted with p; A5 equivalence not mentioned in Abstract.
+- **R32-6** (MODERATE, open): Registered median/rank-biserial effect sizes not yet reported alongside means.
+- **R32-7** (MODERATE, limitation): Configuration-choice sensitivity (S4) reported in 3.3; seed variance only covers refits.
+- **R32-8** (MODERATE, limitation): Unweighted task means are the registered unit; unequal precision acknowledged in limitations.
+- **R32-9** (MODERATE, limitation): Margins fixed in A3 before amendment runs; no power planning, acknowledged.
+- **R32-10** (MODERATE, open): Access-log units: 2.11 to state that re-scoring rows cover many task-method pairs (pending).
+- **R32-11** (MINOR, fixed): E1-H1 verdict and opposite-direction rhos reported in 3.3 and Discussion.
+- **R32-12** (MINOR, open): Leakage interaction contrast not yet computed.
+- **R32-13** (MINOR, limitation): Record-level CI kept with Deviation D9 caveat.
+- **R32-14** (MINOR, open): Count inconsistencies across files pending reconciliation.
+- **R32-15** (MINOR, fixed): 3.7 heading changed to 'gave small gains that were not confirmed'.
+- **R33-1** (MAJOR, fixed): Amendment A7 corrected the binary label; full re-analysis (Table S9).
+- **R33-2** (MAJOR, limitation): Independent subset size and species counts reported; result described with its sign-flip p; thinness acknowledged.
+- **R33-3** (MAJOR, fixed): 2.5 now calls held-out groups 'held-out batches of a few large programmes' with top-submitter share (median 72%) and effective number of submitters (1.7).
+- **R33-4** (MAJOR, fixed): 2.5 reports external collection years (median 2021 vs 2019), 63% within training range, 1% >=2025, 4-year lag; set described as later submissions, not later isolates.
+- **R33-5** (MAJOR, fixed): Limitations and Supplementary Table S11 report AMRFinderPlus database version by species and split.
+- **R33-6** (MODERATE, open): Left-censoring contribution to the decomposition not yet separated.
+- **R33-7** (MODERATE, open): Panel-limit shift between splits not yet reported in the text.
+- **R33-8** (MINOR, open): Combination-agent parsing note pending in 2.3.
+- **R33-9** (MODERATE, limitation): Human breakpoints on non-human isolates acknowledged in limitations; host-restricted sensitivity reported in 3.8.
+- **R33-10** (MODERATE, fixed): Test-informed elements labelled in Abstract (rule revision), Intro (exploratory amendments) and 3.7.
+- **R33-11** (MINOR, open): Per-task count table not in main text (Table 1 has species-level counts).
+- **R33-12** (MINOR, limitation): Near-duplicates stay within one split; acknowledged.
+- **R34-1** (MAJOR, fixed): A6 T1/T2 added; 3.4 states the S1 simulation favours the interval model by construction; recommendation hedged ('reduces rather than removes the bias').
+- **R34-2** (MAJOR, fixed): 3.3 and Abstract state that the straddling explanation rests on synthetic re-censoring and could not be tested on real editions.
+- **R34-3** (MAJOR, fixed): Floors stated; straddle gain labelled task level only.
+- **R34-4** (MODERATE, open): One-class exact-only folds not yet quantified in the text.
+- **R34-5** (MODERATE, fixed): Operating-point dependence reported (tprev results incl. AFT below rule in all species); rule revision disclosed.
+- **R34-6** (MODERATE, fixed): Degenerate-collapse mechanism disclosed in 3.3 and Discussion.
+- **R34-7** (MODERATE, fixed): Exploratory, post hoc status of the central analyses stated in Abstract, Intro, 3.2-3.4 and Conclusion.
+- **R34-8** (MINOR, limitation): 3.4 reads the bias size from simulation and treats real interval estimates beyond the panel as lower bounds.
+- **R35-1** (FATAL, author): See R30-1/R30-2 (HUMAN, at end).
+- **R35-2** (MAJOR, fixed): Registered failures reported (RQ2 bAcc, RQ3, A1, A5-H1, E1-H1, A6 T2); amendment analyses labelled exploratory.
+- **R35-3** (MAJOR, fixed): E1-H1 reported (3.3).
+- **R35-4** (MAJOR, fixed): See R32-1/R34-6: degenerate comparator, task-level-only status and A5 untestability stated.
+- **R35-5** (MAJOR, limitation): Discard comparator is the registered RQ2 ablation; the selection-on-outcome mechanism is what the decomposition examines.
+- **R35-6** (MAJOR, fixed): Seven clusters, Campylobacter split and floors acknowledged (2.10, limitations).
+- **R35-7** (MAJOR, fixed): Recommendation hedged; T2 null reported in Abstract, 3.4, Discussion and Conclusion.
+- **R35-8** (MAJOR, limitation): Clinical significance limits stated (acceptance limits, between-laboratory spread).
+- **R35-9** (MODERATE, fixed): Constant-predictor statements qualified: collapsed-value models beat it on the locked test only.
+- **R35-10** (MODERATE, open): E. coli cefotaxime degenerate task not yet explained.
+- **R35-11** (MODERATE, limitation): Task rules fixed on training data before results; exclusions acknowledged.
+- **R35-12** (MODERATE, open): Audit semantics (S vs I) not yet separated in 3.1.
+- **R35-13** (MODERATE, open): See R30-9.
+- **R35-14** (MINOR, fixed): Abstract now says 'of the corresponding loss' in training-set cross-validation.
+- **R35-15** (MINOR, open): Platform stratification of indeterminate share not done.
+- **R35-16** (MINOR, limitation): Acceptance limits reported as point counts; stated as descriptive.
+- **R35-17** (MINOR, open): Figure 3A CIs/counts pending.
+- **R35-18** (MINOR, fixed): Learning curve (D5) and matched-ME VME (D11) disclosed in 3.5/3.8.
+- **R35-19** (MINOR, open): Independent-subset denominator wording pending.
+- **R36-1** (FATAL, author): See R30-1/R30-2 (HUMAN, at end).
+- **R36-2** (MAJOR, fixed): Registered discard finding leads; exploratory status of title-adjacent claims stated.
+- **R36-3** (MAJOR, fixed): One reporting rule (D16, Table S10).
+- **R36-4** (MODERATE, limitation): Configuration sensitivity S4 reported in 3.3.
+- **R36-5** (MODERATE, fixed): 3.5 reports AFT below rule at tprev in all 7 species (sign-flip p 0.016, CI includes 0) and below hierarchical learners; sigma fixed by tuning noted.
+- **R36-6** (MODERATE, fixed): 2.9 defines ME as a binary upper bound (earlier cycle).
+- **R36-7** (MODERATE, limitation): Small subsets acknowledged; independent-subset sizes reported.
+- **R36-8** (MAJOR, fixed): Determinant recommendation hedged; T2 null and unidentified estimates stated.
+- **R36-9** (MODERATE, fixed): Salmonella gentamicin/cefoxitin exclusion sensitivity reported (3.2, limitations): loss unchanged.
+- **R36-10** (MODERATE, limitation): Comparator set is registered; no alternative indeterminate-label rule was registered.
+- **R36-11** (MINOR, open): Off-series QC description pending correction.
+- **R36-12** (MINOR, fixed): See R33-5 (Table S11).
+- **R36-13** (MINOR, open): Breakpoint lookup order description pending.
+- **R36-14** (MINOR, open): See R32-14.
+- **R36-15** (MINOR, open): See R35-17.
+- **R36-16** (MODERATE, open): See R30-9.
+- **R37-1** (FATAL, author): See R30-1/R30-2 (HUMAN, at end).
+- **R37-2** (MAJOR, fixed): Rule applied: external and independent discard penalties and straddle gain labelled task level only.
+- **R37-3** (MAJOR, fixed): Symmetric reporting of interval and exact EA under the primary rule (3.3, Discussion).
+- **R37-4** (MAJOR, open): 2.11 study-history additions (A5 as novelty iteration; S2 formulated after E1) pending.
+- **R37-5** (MAJOR, open): 2.11 'every access logged' wording pending correction for pre-A4 re-scoring.
+- **R37-6** (MAJOR, fixed): Post hoc status stated throughout; registered failures reported.
+- **R37-7** (MODERATE, limitation): Order of amendment and runs verifiable only from git timestamps; stated.
+- **R37-8** (MODERATE, fixed): 3.8 paragraph reports Brier, RQ5 cluster-disjoint, external exactified Holm p, hierarchical mechanism rho, learning curve (D5).
+- **R37-9** (MODERATE, author): Licence choice for code and redistribution of AMR-package tables needs an author decision (HUMAN).
+- **R37-10** (MINOR, fixed): Supplementary protocol wording corrected (simulated review).
+- **R37-11** (MINOR, fixed): Indeterminate shares now all from one source (results/a4/task_indeterminate_share.csv).
+- **R37-12** (MINOR, limitation): Similarity check scope acknowledged.
+- **R37-13** (MINOR, open): Hammel 2003 page/abstract status in reference list pending.
+- **R37-14** (MINOR, limitation): Train-only experiments use seed 0; acknowledged.
+- **R37-15** (MINOR, open): See R32-14/R35-19.

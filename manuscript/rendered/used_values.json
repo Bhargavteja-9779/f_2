@@ -222,7 +222,7 @@
 "{{A4::S2::determinate::ea_exact::mean|+.3f}}": "−0.075",
 "{{A4::S2::determinate::ea_exact::lo|.3f}}": "−0.106",
 "{{A4::S2::determinate::ea_exact::hi|.3f}}": "−0.043",
-"{{audit::selected_tasks_median_indeterminate_clsi2026|pct1}}": "0.1%",
+"{{A5::clsi2026_task_share::median|pct2}}": "0.02%",
 "{{A5::clsi2026_task_share::mean|pct1}}": "3.4%",
 "{{A5::clsi2026_task_share::n_ge5}}": "5",
 "{{A5::clsi2026_task_share::n}}": "53",
