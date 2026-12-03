@@ -19,3 +19,6 @@
 - Corrected AMRFinderPlus rule baseline is numerically better than aft_xgb (-0.015, n.s.).
 - 2026-12-02 (A3/E1, E3, E5): The interval likelihood does NOT improve exact-MIC point prediction. Under controlled re-censoring it is worse than collapse-to-exact on exact EA in 8/9 scenarios; on real exact MICs no MIC model reliably beats a training-mode constant, and AFT/linear-interval models are worse than it on the external temporal set (-0.16 exact EA). Partly due to the AFT scale (E5). See results/A3_DECISION.md.
 - 2026-12-02 (A3/E6): Edition-specific tuning does not establish general breakpoint portability: CLSI 2020 -> 2026 gain only on the locked test (11 tasks, 4 species), not confirmed externally; EUCAST scenarios inconclusive.
+
+## 2026-12-03 — Amendment A5 (real breakpoint editions as natural experiment)
+Registered H1 (interval > collapse in straddling cells) not testable: all 9 straddling cells failed the >=10-per-class-per-fold rule. H2 equivalence confirmed; H3 not supported. Exploratory D14 relaxation gives 3 E. coli tasks only (mean +0.087), no species replication. The A4 mechanism stays synthetic-only. See results/A5_DECISION.md.

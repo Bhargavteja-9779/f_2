@@ -23,7 +23,7 @@ both = ns["both"]; species_level = ns["species_level"]
 STRADDLE, DETERMINATE = 0.05, 0.01
 
 
-def cell_table():
+def cell_table(min_folds=5):
     f = pd.concat([pd.read_csv(x) for x in sorted(glob.glob(f"{OUT}/folds/*.csv"))], ignore_index=True)
     c = pd.read_csv(f"{OUT}/cells.csv")
     key = ["task", "species", "drug", "standard", "S", "R"]
@@ -34,12 +34,13 @@ def cell_table():
     fold = g.first().unstack("treatment")
     fold["diff"] = fold["interval"] - fold["collapse"]
     per = fold.reset_index().groupby(key).agg(n_folds=("fold", "nunique"), n_missing=("diff", lambda s: int(s.isna().sum())),
+                                               n_ok=("diff", lambda s: int(s.notna().sum())),
                                                diff=("diff", "mean"), bacc_interval=("interval", "mean"), bacc_collapse=("collapse", "mean"))
     eds = f.groupby(key)["edition"].apply(lambda s: ";".join(sorted(set(s))))
     share = c.groupby(key)["indeterminate_share"].agg(["min", "max"])
     assert (share["max"] - share["min"]).max() < 1e-12
     per = per.join(eds.rename("editions")).join(share["min"].rename("indeterminate_share")).reset_index()
-    per["included"] = (per.n_missing == 0) & (per.n_folds == 5)
+    per["included"] = (per.n_ok >= min_folds) & (per.n_folds == 5)
     per.loc[~per.included, "diff"] = np.nan
     return per, c
 
@@ -62,22 +63,20 @@ def rho_boot(cells):
     return np.array(out)
 
 
-def main():
-    cells, c = cell_table()
-    cells.to_csv(f"{OUT}/cell_level.csv", index=False)
+def analyse(cells, c):
     S = dict(n_tasks_with_folds=int(cells.task.nunique()), n_cells=int(len(cells)), n_cells_included=int(cells.included.sum()),
              n_editions_scored=int(c.edition.nunique()), seed=SEED, n_boot=NB, thresholds=dict(straddle=STRADDLE, determinate=DETERMINATE))
     # H1
     h1 = task_means(cells, cells.indeterminate_share >= STRADDLE)
-    r1 = both(h1["diff"].values, h1.species.values, "bacc")
-    sl = r1["species_level"]
-    r1["registered_verdict"] = ("supported" if r1.get("mean", 0) > 0 and r1.get("ci95", [0, 0])[0] > 0 and sl.get("signflip_p", 1) < 0.05
+    r1 = both(h1["diff"].values, h1.species.values, "bacc") if len(h1) >= 3 else dict(n_tasks=int(len(h1)))
+    sl = r1.get("species_level", {})
+    r1["registered_verdict"] = "not testable (fewer than 3 tasks with an eligible straddling cell)" if len(h1) < 3 else ("supported" if r1.get("mean", 0) > 0 and r1.get("ci95", [0, 0])[0] > 0 and sl.get("signflip_p", 1) < 0.05
                                 else "not supported")
     r1["n_cells"] = int((cells.included & (cells.indeterminate_share >= STRADDLE)).sum())
     S["H1_straddling"] = r1
     # H2
     h2 = task_means(cells, cells.indeterminate_share < DETERMINATE)
-    r2 = both(h2["diff"].values, h2.species.values, "bacc")
+    r2 = both(h2["diff"].values, h2.species.values, "bacc") if len(h2) >= 3 else dict(n_tasks=int(len(h2)))
     r2["registered_verdict"] = "equivalent" if (r2.get("ci90", [-1, 1])[0] > -0.02 and r2.get("ci90", [-1, 1])[1] < 0.02) else "not shown equivalent"
     r2["n_cells"] = int((cells.included & (cells.indeterminate_share < DETERMINATE)).sum())
     S["H2_determinate"] = r2
@@ -106,11 +105,25 @@ def main():
     # within-task contrast: tasks with both a straddling and a determinate cell (same data, same fits; only the scoring differs)
     w = cells[cells.included].assign(band=lambda x: np.where(x.indeterminate_share >= STRADDLE, "s", np.where(x.indeterminate_share < DETERMINATE, "d", "m")))
     p = w[w.band != "m"].groupby(["task", "species", "band"])["diff"].mean().unstack("band").dropna()
-    if len(p) >= 3:
+    if {"s", "d"} <= set(p.columns) and len(p) >= 3:
         r = both((p["s"] - p["d"]).values, p.reset_index().species.values, "bacc"); r["n_tasks"] = int(len(p))
         S["descriptive_within_task_straddling_minus_determinate"] = r
+    return S
+
+
+def main():
+    cells, c = cell_table(5)
+    cells.to_csv(f"{OUT}/cell_level.csv", index=False)
+    S = analyse(cells, c)
+    S["excluded_straddling_cells"] = int((~cells.included & (cells.indeterminate_share >= STRADDLE)).sum())
+    S["n_cells_straddling_any"] = int((cells.indeterminate_share >= STRADDLE).sum())
+    S["n_cells_any"] = int(len(cells))
+    cx, _ = cell_table(3)
+    cx.to_csv(f"{OUT}/cell_level_D14.csv", index=False)
+    S["D14_exploratory_min3folds"] = analyse(cx, c)
     json.dump(S, open(f"{OUT}/statistics_a5.json", "w"), indent=1, default=float)
-    print(json.dumps({k: (v.get("registered_verdict"), v.get("mean", v.get("rho")), v.get("ci95")) for k, v in S.items()
+    for lab, T in (("registered", S), ("D14", S["D14_exploratory_min3folds"])):
+      print(lab, json.dumps({k: (v.get("registered_verdict"), v.get("mean", v.get("rho")), v.get("ci95")) for k, v in T.items()
                       if isinstance(v, dict) and "registered_verdict" in v}, indent=1))
 
 
