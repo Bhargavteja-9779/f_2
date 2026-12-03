@@ -3,18 +3,18 @@ method,tuning_s_median_per_task,fit_eval_s_median,fit_s_median,predict_ms_per_is
 "AFT, censored collapsed to exact",7.0,0.4,,,,
 "AFT, genes only",6.6,0.35,,,,
 "AFT, hierarchical, without rule column",12.1,0.6,,,,
-"AFT, hierarchical features",11.9,0.7,0.4231886863708496,0.0113777278624859,363.795,1.405367
-AFT (interval likelihood),6.3,0.4,0.2294995784759521,0.0076727433638139,337.138,1.396562
-AMRFinderPlus class rule,0.0,0.2,0.0,0.0309597362171519,0.0,0.007649
+"AFT, hierarchical features",11.9,0.7,0.5956211090087891,0.0177011321448858,363.795,1.405367
+AFT (interval likelihood),6.3,0.4,0.3108909130096435,0.011775877092268,337.138,1.397098
+AMRFinderPlus class rule,0.0,0.2,0.0,0.0430497256192294,0.0,0.007649
 "Binary, CLSI 2020 labels",5.0,0.3,,,,
 "Binary, deposited labels",4.25,0.3,,,,
 "Binary, EUCAST 2026 labels",4.3,0.3,,,,
 "Binary, CLSI 2026 labels",5.3,0.4,,,,
-"Binary CLSI 2026, hierarchical",9.4,0.5,0.1871123313903808,0.0047960028743112,135.157,2.614539
+"Binary CLSI 2026, hierarchical",9.4,0.5,0.2804949283599853,0.0073043979030044,135.157,2.615525
 Linear interval regression,9.1,0.7,,,,
-"Linear interval regression, hierarchical",18.8,1.0,0.6165661811828613,0.0021274273212139,3.224,5.466043
-"Logistic regression CLSI 2026, hierarchical",5.1,0.3,0.0659217834472656,0.0020223897653859,2.195,2.729989
+"Linear interval regression, hierarchical",18.8,1.0,0.8218533992767334,0.0029668941364421,3.224,5.465626
+"Logistic regression CLSI 2026, hierarchical",5.1,0.3,0.0929925441741943,0.002468382561957,2.195,2.730631
 Majority,0.0,0.2,,,,
 MIC multiclass,36.3,1.95,,,,
-"Regression (censored as exact), hierarchical",11.3,0.5,0.1840944290161132,0.0047020564805592,538.652,1.90294
+"Regression (censored as exact), hierarchical",11.3,0.5,0.2713513374328613,0.0071315765380859,538.652,1.902892
 "Regression, censored as exact",5.4,0.3,,,,

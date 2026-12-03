@@ -232,3 +232,266 @@ python3 scripts/mechanism_censoring.py
  }
 }
 for p in ci cost subgroups; do python3 scripts/extra_analyses.py --part $p; done
+results/task_ci_v2.csv 989
+                method  fit_eval_s_median  tuning_s_median
+ abl_aft_drop_censored               0.30             4.10
+    abl_aft_exactified               0.50             7.00
+    abl_aft_genes_only               0.40             6.60
+          abl_aft_hier               0.60            12.10
+              aft_hier               0.70            11.90
+               aft_xgb               0.45             6.30
+        amrfinder_rule               0.20             0.00
+       binary_clsi2020               0.30             5.00
+    binary_clsi2020_ed               0.50            15.50
+      binary_deposited               0.30             4.25
+     binary_eucast2026               0.30             4.30
+  binary_eucast2026_ed               0.60             9.20
+     binary_harmonised               0.40             5.30
+binary_harmonised_hier               0.50             9.40
+       linear_interval               0.70             9.10
+  linear_interval_hier               1.00            18.80
+         logistic_hier               0.30             5.10
+              majority               0.20             0.00
+        multiclass_xgb               2.00            36.30
+        reg_exact_hier               0.50            11.30
+         reg_exact_xgb               0.30             5.40
+subgroups written 1537 1843
+for m in aft_xgb aft_hier; do python3 scripts/extra_analyses.py --part errors --method $m; python3 scripts/extra_analyses.py --part shap --method $m; done
+error analysis written for aft_xgb
+results/shap_top10_aft_xgb.csv; share of top-10 determinants whose catalogue subclass covers the drug: 0.356
+error analysis written for aft_hier
+results/shap_top10_aft_hier.csv; share of top-10 determinants whose catalogue subclass covers the drug: 0.392
+python3 scripts/extra_analyses.py --part predcost
+                           fit_s  predict_ms_per_isolate  model_bytes
+method                                                               
+aft_hier                0.595621                0.017701     363795.0
+aft_xgb                 0.310891                0.011776     337138.0
+amrfinder_rule          0.000000                0.043050          0.0
+binary_harmonised_hier  0.280495                0.007304     135157.0
+linear_interval_hier    0.821853                0.002967       3224.0
+logistic_hier           0.092993                0.002468       2195.0
+reg_exact_hier          0.271351                0.007132     538652.0
++ python3 scripts/a3_rescore.py
+Escherichia_coli__gentamicin
+Escherichia_coli__ampicillin
+Escherichia_coli__tetracycline
+Escherichia_coli__trimethoprim-sulfamethoxazole
+Escherichia_coli__amoxicillin-clavulanic_acid
+Escherichia_coli__ciprofloxacin
+Escherichia_coli__ceftriaxone
+Salmonella_enterica__ampicillin
+Salmonella_enterica__gentamicin
+Salmonella_enterica__tetracycline
+Salmonella_enterica__amoxicillin-clavulanic_acid
+Salmonella_enterica__ceftriaxone
+Salmonella_enterica__cefoxitin
+Escherichia_coli__chloramphenicol
+Escherichia_coli__cefoxitin
+Escherichia_coli__amikacin
+Escherichia_coli__ceftazidime
+Escherichia_coli__piperacillin-tazobactam
+Escherichia_coli__cefazolin
+Escherichia_coli__cefepime
+Escherichia_coli__tobramycin
+Escherichia_coli__levofloxacin
+Escherichia_coli__aztreonam
+Campylobacter_jejuni__ciprofloxacin
+Campylobacter_jejuni__tetracycline
+Klebsiella_pneumoniae__ceftriaxone
+Klebsiella_pneumoniae__ceftazidime
+Campylobacter_coli__ciprofloxacin
+Campylobacter_coli__erythromycin
+Campylobacter_coli__tetracycline
+Klebsiella_pneumoniae__piperacillin-tazobactam
+Acinetobacter_baumannii__ciprofloxacin
+Klebsiella_pneumoniae__meropenem
+Klebsiella_pneumoniae__gentamicin
+Klebsiella_pneumoniae__amikacin
+Escherichia_coli__doxycycline
+Acinetobacter_baumannii__imipenem
+Acinetobacter_baumannii__gentamicin
+Escherichia_coli__cefpodoxime
+Klebsiella_pneumoniae__ciprofloxacin
+Acinetobacter_baumannii__ampicillin-sulbactam
+Acinetobacter_baumannii__amikacin
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole
+Klebsiella_pneumoniae__ertapenem
+Klebsiella_pneumoniae__tobramycin
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid
+Klebsiella_pneumoniae__cefepime
+Klebsiella_pneumoniae__tetracycline
+Klebsiella_pneumoniae__levofloxacin
+Klebsiella_pneumoniae__imipenem
+Escherichia_coli__cefotaxime
+Staphylococcus_aureus__clindamycin
+Staphylococcus_aureus__gentamicin
++ python3 scripts/a3_statistics.py
+wrote results/a3/statistics_a3.json ['E1', 'E2', 'E5', 'E9', 'rescore', 'rescore_subsets']
++ python3 scripts/a4_rescore.py
+Escherichia_coli__gentamicin
+Escherichia_coli__ampicillin
+Escherichia_coli__tetracycline
+Escherichia_coli__trimethoprim-sulfamethoxazole
+Escherichia_coli__amoxicillin-clavulanic_acid
+Escherichia_coli__ciprofloxacin
+Escherichia_coli__ceftriaxone
+Salmonella_enterica__ampicillin
+Salmonella_enterica__gentamicin
+Salmonella_enterica__tetracycline
+Salmonella_enterica__amoxicillin-clavulanic_acid
+Salmonella_enterica__ceftriaxone
+Salmonella_enterica__cefoxitin
+Escherichia_coli__chloramphenicol
+Escherichia_coli__cefoxitin
+Escherichia_coli__amikacin
+Escherichia_coli__ceftazidime
+Escherichia_coli__piperacillin-tazobactam
+Escherichia_coli__cefazolin
+Escherichia_coli__cefepime
+Escherichia_coli__tobramycin
+Escherichia_coli__levofloxacin
+Escherichia_coli__aztreonam
+Campylobacter_jejuni__ciprofloxacin
+Campylobacter_jejuni__tetracycline
+Klebsiella_pneumoniae__ceftriaxone
+Klebsiella_pneumoniae__ceftazidime
+Campylobacter_coli__ciprofloxacin
+Campylobacter_coli__erythromycin
+Campylobacter_coli__tetracycline
+Klebsiella_pneumoniae__piperacillin-tazobactam
+Acinetobacter_baumannii__ciprofloxacin
+Klebsiella_pneumoniae__meropenem
+Klebsiella_pneumoniae__gentamicin
+Klebsiella_pneumoniae__amikacin
+Escherichia_coli__doxycycline
+Acinetobacter_baumannii__imipenem
+Acinetobacter_baumannii__gentamicin
+Escherichia_coli__cefpodoxime
+Klebsiella_pneumoniae__ciprofloxacin
+Acinetobacter_baumannii__ampicillin-sulbactam
+Acinetobacter_baumannii__amikacin
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole
+Klebsiella_pneumoniae__ertapenem
+Klebsiella_pneumoniae__tobramycin
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid
+Klebsiella_pneumoniae__cefepime
+Klebsiella_pneumoniae__tetracycline
+Klebsiella_pneumoniae__levofloxacin
+Klebsiella_pneumoniae__imipenem
+Escherichia_coli__cefotaxime
+Staphylococcus_aureus__clindamycin
+Staphylococcus_aureus__gentamicin
+error analysis written for aft_xgb
+error analysis written for aft_hier
++ python3 scripts/a4_statistics.py
+wrote results/a4/statistics_a4.json ['S1', 'S1b', 'S2', 'S4', 'S3', 'S5', 'S6', 'S7']
++ mv results/a5/folds results/a5/folds_pre_a7_tmp
++ mkdir -p results/a5/folds
++ python3 scripts/a5_editions.py --workers 4
+cells written 1014
+results/a5/folds/Escherichia_coli__gentamicin.csv 140
+results/a5/folds/Escherichia_coli__ampicillin.csv 210
+results/a5/folds/Escherichia_coli__tetracycline.csv 70
+results/a5/folds/Escherichia_coli__trimethoprim-sulfamethoxazole.csv 210
+results/a5/folds/Escherichia_coli__amoxicillin-clavulanic_acid.csv 210
+results/a5/folds/Salmonella_enterica__ampicillin.csv 210
+results/a5/folds/Salmonella_enterica__gentamicin.csv 140
+results/a5/folds/Escherichia_coli__ciprofloxacin.csv 210
+results/a5/folds/Escherichia_coli__ceftriaxone.csv 160
+results/a5/folds/Salmonella_enterica__amoxicillin-clavulanic_acid.csv 210
+results/a5/folds/Salmonella_enterica__ceftriaxone.csv 160
+results/a5/folds/Escherichia_coli__chloramphenicol.csv 170
+results/a5/folds/Salmonella_enterica__tetracycline.csv 70
+results/a5/folds/Escherichia_coli__cefoxitin.csv 80
+results/a5/folds/Salmonella_enterica__cefoxitin.csv 80
+results/a5/folds/Escherichia_coli__amikacin.csv 140
+results/a5/folds/Escherichia_coli__ceftazidime.csv 210
+results/a5/folds/Escherichia_coli__piperacillin-tazobactam.csv 210
+results/a5/folds/Escherichia_coli__cefazolin.csv 80
+results/a5/folds/Escherichia_coli__levofloxacin.csv 210
+results/a5/folds/Escherichia_coli__cefepime.csv 210
+results/a5/folds/Escherichia_coli__tobramycin.csv 140
+results/a5/folds/Campylobacter_jejuni__ciprofloxacin.csv 300
+results/a5/folds/Klebsiella_pneumoniae__ceftriaxone.csv 160
+results/a5/folds/Escherichia_coli__aztreonam.csv 210
+results/a5/folds/Campylobacter_jejuni__tetracycline.csv 300
+results/a5/folds/Klebsiella_pneumoniae__ceftazidime.csv 210
+results/a5/folds/Campylobacter_coli__tetracycline.csv 240
+results/a5/folds/Campylobacter_coli__ciprofloxacin.csv 240
+results/a5/folds/Campylobacter_coli__erythromycin.csv 240
+results/a5/folds/Klebsiella_pneumoniae__piperacillin-tazobactam.csv 210
+results/a5/folds/Klebsiella_pneumoniae__gentamicin.csv 140
+results/a5/folds/Klebsiella_pneumoniae__meropenem.csv 210
+results/a5/folds/Acinetobacter_baumannii__ciprofloxacin.csv 310
+results/a5/folds/Escherichia_coli__doxycycline.csv 70
+results/a5/folds/Klebsiella_pneumoniae__amikacin.csv 140
+results/a5/folds/Acinetobacter_baumannii__imipenem.csv 248
+results/a5/folds/Escherichia_coli__cefpodoxime.csv 70
+results/a5/folds/Acinetobacter_baumannii__ampicillin-sulbactam.csv 90
+results/a5/folds/Acinetobacter_baumannii__gentamicin.csv 240
+results/a5/folds/Klebsiella_pneumoniae__ciprofloxacin.csv 210
+results/a5/folds/Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole.csv 210
+results/a5/folds/Acinetobacter_baumannii__amikacin.csv 240
+results/a5/folds/Klebsiella_pneumoniae__ertapenem.csv 210
+results/a5/folds/Klebsiella_pneumoniae__tobramycin.csv 140
+results/a5/folds/Klebsiella_pneumoniae__cefepime.csv 210
+results/a5/folds/Klebsiella_pneumoniae__amoxicillin-clavulanic_acid.csv 210
+results/a5/folds/Klebsiella_pneumoniae__tetracycline.csv 70
+results/a5/folds/Klebsiella_pneumoniae__levofloxacin.csv 210
+results/a5/folds/Escherichia_coli__cefotaxime.csv 210
+results/a5/folds/Klebsiella_pneumoniae__imipenem.csv 210
+results/a5/folds/Staphylococcus_aureus__gentamicin.csv 240
+results/a5/folds/Staphylococcus_aureus__clindamycin.csv 310
++ python3 scripts/a5_statistics.py
+registered {
+ "H1_straddling": [
+  "not testable (fewer than 3 tasks with an eligible straddling cell)",
+  null,
+  null
+ ],
+ "H2_determinate": [
+  "equivalent",
+  0.0021362100725764656,
+  [
+   -0.007155477242107528,
+   0.007997560022411837
+  ]
+ ],
+ "H3_spearman": [
+  "not supported",
+  0.2342564468310369,
+  [
+   -0.2855975605220301,
+   0.7381991301960601
+  ]
+ ]
+}
+D14 {
+ "H1_straddling": [
+  "not supported",
+  0.08705779485178293,
+  [
+   0.0070969792902288165,
+   0.23635927453270264
+  ]
+ ],
+ "H2_determinate": [
+  "not shown equivalent",
+  0.008539907338585648,
+  [
+   -0.00031722645367286413,
+   0.02475813574696267
+  ]
+ ],
+ "H3_spearman": [
+  "supported (rho > 0)",
+  0.3141061838881391,
+  [
+   0.02098655107365246,
+   0.7475467148249761
+  ]
+ ]
+}
++ rm -rf results/a5/folds_pre_a7_tmp
++ echo CHAIN_EXIT 0
+CHAIN_EXIT 0

@@ -16,13 +16,13 @@
    "rule_hit": 0,
    "y": 1,
    "error": "VME",
-   "share": 0.7397129186602871
+   "share": 0.7479376718606783
   },
   {
    "rule_hit": 0,
    "y": 1,
    "error": "correct",
-   "share": 0.2602870813397129
+   "share": 0.2520623281393217
   },
   {
    "rule_hit": 1,
@@ -40,13 +40,13 @@
    "rule_hit": 1,
    "y": 1,
    "error": "correct",
-   "share": 0.9670413251077495
+   "share": 0.9670365803534731
   },
   {
    "rule_hit": 1,
    "y": 1,
    "error": "VME",
-   "share": 0.03295867489225049
+   "share": 0.03296341964652692
   }
  ],
  "by_distance": [
@@ -117,14 +117,14 @@
   },
   {
    "species": "Escherichia coli",
-   "n": 20660.0,
-   "vme_rate": 0.12909124154324375,
+   "n": 21010.0,
+   "vme_rate": 0.1302629317752191,
    "me_rate": 0.021262589691264565
   },
   {
    "species": "Klebsiella pneumoniae",
-   "n": 3080.0,
-   "vme_rate": 0.05934718100890208,
+   "n": 3108.0,
+   "vme_rate": 0.0595446584938704,
    "me_rate": 0.11326164874551971
   },
   {
@@ -140,7 +140,7 @@
    "me_rate": 0.08
   }
  ],
- "vme_without_known_determinant": 0.6646603611349957,
+ "vme_without_known_determinant": 0.6705012325390304,
  "me_with_determinant": 0.7170111287758346,
  "error_at_breakpoint_or_one_above": 0.7188378631677601,
  "error_within_1_dilution_of_breakpoint": 0.7628865979381443

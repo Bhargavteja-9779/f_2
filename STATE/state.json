@@ -1,6 +1,6 @@
 {
  "phase": "P7_review",
- "step": "J.12_A7_label_correction",
+ "step": "J.12_A7_done",
  "status": "in_progress",
  "completed_steps": [
   "C.1",
@@ -59,9 +59,12 @@
   "J.11_cycle3_reviews_R30-R37",
   "A7_registered",
   "A7.refits",
-  "A7.rescore_runs_v2"
+  "A7.rescore_runs_v2",
+  "A7.reanalysis",
+  "A7.decision",
+  "J.12_manuscript_v7_partial"
  ],
- "next_action": "1) If results/a7_chain.log lacks 'CHAIN_EXIT 0': rerun the remaining steps of the chain (A7_ROOT=results/runs_a4 a7_rescore -> a4_s8_summary -> make analysis -> a3_rescore+a3_statistics -> a4_rescore+a4_statistics -> a5_editions (fresh folds) + a5_statistics); a7_rescore is idempotent (keeps metrics_pre_a7.json). 2) Compare pre-A7 (git 572d464) vs A7 headline estimates -> results/A7_DECISION.md + Supplement table; D15 (task selection minority share used the same interpretation; frozen). 3) Author mode for cycle 3 (R30-R37, 106 issues): restructure to registered robust finding (discard penalty) with exploratory mechanism; one inference rule for all claims (species-level t + sign-flip floors stated); R32-1 straddling gain = vs constant collapse model; R36-6 ME definition; R36-9 Salmonella gentamicin/cefoxitin; R37-5 aft_hier_mono 69 accesses disclosure; R31-1 cite Kulkarni 2026; LICENSE (human). Then responses R30-R37 + author_claims_E, verifier E, gate v7, cycle 4.",
+ "next_action": "Author mode for cycle 3 (R30-R37; see REVIEW/issues.csv open rows R30-*..R37-*). Done so far: R33-1 (A7), R31-1 (Kulkarni cited), R37-5 (aft_hier_mono + access-log wording), R36-6 (ME definition), R30-13 (>= / < intervals), R35-4 ('confirmed'). Next: (a) restructure Abstract/Intro/Results/Conclusion so the registered robust finding (discard penalty) leads and every amendment analysis is labelled exploratory; apply ONE inference rule everywhere (species-cluster CI + sign-flip; state sign-flip floors 0.016/0.031/0.0625 for 7/6/5 species) - fixes R32-2/3, R36-3, R37-2/3; (b) R32-1: report collapse-model bAcc in straddling folds (median 0.500) and say the +0.143 is vs a model left without NS labels; (c) R36-5: report tprev AFT < rule; (d) R36-9 Salmonella gentamicin/cefoxitin sensitivity; (e) R35-3: report E1-H1 opposite-direction rho; (f) R37-8 unreported registered analyses; (g) R33-3/4 describe 'held-out batches' and submission-date gate honestly; (h) R33-5 AMRFinderPlus DB version by split. Then responses R30-R37 + author_claims_E, verifier E, gate v7, cycle 4 (R38-R45).",
  "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
  "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
  "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -82,6 +85,6 @@
  "session_seq": 12,
  "working_branch": "claude/dreamy-albattani-k2pkrs",
  "last_commit": "1ac3cbaee",
- "updated_utc": "2026-12-03T12:03:54Z",
- "current_step": "A7_reanalysis_chain"
+ "updated_utc": "2026-12-03T13:04:50Z",
+ "current_step": "J.13_author_mode_cycle3"
 }

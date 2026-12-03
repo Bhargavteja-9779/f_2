@@ -4158,3 +4158,5 @@ timestamp_utc,commit,task,method,sets,reason
 2026-12-03T12:03:45+00:00,05a160ff1252659c8245e0b3caca7e67dc569307,Salmonella_enterica__tetracycline,multiclass_xgb,locked_test+external_temporal,"A7 label correction (re-scoring)"
 2026-12-03T12:03:45+00:00,05a160ff1252659c8245e0b3caca7e67dc569307,Staphylococcus_aureus__clindamycin,multiclass_xgb,locked_test+external_temporal,"A7 label correction (re-scoring)"
 2026-12-03T12:03:45+00:00,05a160ff1252659c8245e0b3caca7e67dc569307,Staphylococcus_aureus__gentamicin,multiclass_xgb,locked_test+external_temporal,"A7 label correction (re-scoring)"
+2026-12-03T12:12:49+00:00,fbff16aa867fd9428f43dcb7a911233bf467fcba,all_main_tasks,all_v2_methods,locked_test+external_temporal,"A7 label correction: A3 re-scoring (stored predictions, no refit)"
+2026-12-03T12:55:51+00:00,fbff16aa867fd9428f43dcb7a911233bf467fcba,all_main_tasks,aft_xgb+abl_aft_drop_censored+abl_aft_exactified+amrfinder_rule+binary_harmonised+binary_deposited+reg_exact_xgb+multiclass_xgb+linear_interval+majority+aft_hier+binary_harmonised_hier,locked_test+external_temporal,"A7 label correction: A4 re-scoring (stored predictions, no refit)"

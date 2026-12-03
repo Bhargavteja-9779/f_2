@@ -1,0 +1,14 @@
+{
+ "n_train": 325,
+ "n_locked": 378,
+ "n_external": 31,
+ "max_headline_delta": 0.0011455613084683791,
+ "n_contrasts": 430,
+ "n_flips": 1,
+ "flipped": [
+  "a3/rescore/external_temporal/E4_bacc_t05/aft_hier - binary_harmonised_hier: supported -> inconclusive (+0.0176 -> +0.0170)"
+ ],
+ "affected_train_tasks_clsi2026": 11,
+ "refit_units": 45,
+ "rescored_seed_units": 13840
+}
