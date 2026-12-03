@@ -1,0 +1,1 @@
+Salmonella_enterica__gentamicin multiclass_xgb seed=4 seconds=9.9 tuning_seconds=128.9

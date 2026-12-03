@@ -22,7 +22,7 @@ Feldgarden, M., Brover, V., Gonzalez-Escalona, N., Frye, J.G., Haendiges, J., Ha
 
 Gerada, A., Zhong, Y., Harper, N., Velluva, A., Reza, N., Dubey, V., et al. (2026). Prediction of antimicrobial minimum inhibitory concentration from bacterial genomes using a scalable and interpretable machine learning approach. npj Antimicrobials and Resistance 4, 51. doi: 10.1038/s44259-026-00217-4
 
-Hammel, J., Bhavnani, S., Ambrose, P., Forrest, A., Jones, R., and Piedmonte, M. (2003). Comparison of censored regression (CR) vs standard regression (SR) analyses for modeling relationships between minimum inhibitory concentrations (MIC) and patient‐ and institution‐specific variables. Clinical Pharmacology &amp; Therapeutics 73. doi: 10.1016/s0009-9236(03)90441-3
+Hammel, J., Bhavnani, S., Ambrose, P., Forrest, A., Jones, R., and Piedmonte, M. (2003). Comparison of censored regression (CR) vs standard regression (SR) analyses for modeling relationships between minimum inhibitory concentrations (MIC) and patient‐ and institution‐specific variables. Clinical Pharmacology & Therapeutics 73. doi: 10.1016/s0009-9236(03)90441-3
 
 Hicks, A.L., Wheeler, N., Sánchez-Busó, L., Rakeman, J.L., Harris, S.R., and Grad, Y.H. (2019). Evaluation of parameters affecting performance and reliability of machine learning-based antibiotic susceptibility testing from whole genome sequencing data. PLOS Computational Biology 15, e1007349. doi: 10.1371/journal.pcbi.1007349
 
@@ -60,7 +60,13 @@ Tamma, P.D., Harris, P.N.A., Mathers, A.J., Wenzler, E., and Humphries, R.M. (20
 
 Tamma, P.D., Harris, P.N.A., Mathers, A.J., Wenzler, E., and Humphries, R.M. (2023). Deconstructing the 2023 Clinical and Laboratory Standards Institute Revised Piperacillin-Tazobactam Breakpoints Against Pseudomonas aeruginosa. Clinical Infectious Diseases 76, 1868-1870. doi: 10.1093/cid/ciad012
 
+The CRyPTIC Consortium (2022). Genome-wide association studies of global Mycobacterium tuberculosis resistance to 13 antimicrobials in 10,228 genomes identify new resistance mechanisms. PLOS Biology 20, e3001755. doi: 10.1371/journal.pbio.3001755
+
 The CRyPTIC consortium (2024). Quantitative drug susceptibility testing for Mycobacterium tuberculosis using unassembled sequencing data and machine learning. PLOS Computational Biology 20, e1012260. doi: 10.1371/journal.pcbi.1012260
+
+The CRyPTIC Consortium, Barilar, I., Battaglia, S., Borroni, E., Brandao, A.P., Brankin, A., et al. (2024). Quantitative measurement of antibiotic resistance in Mycobacterium tuberculosis reveals genetic determinants of resistance and susceptibility in a target gene approach. Nature Communications 15, 488. doi: 10.1038/s41467-023-44325-5
+
+Toussaint, J., Hellewell, J., Mäklin, T., Horsfield, S.T., and Lees, J.A. (2026). Bayesian bacterial GWAS model reveals threshold-dependent genetic changes in antimicrobial resistance phenotypes. bioRxiv. doi: 10.64898/2026.09.24.754083 [Preprint]
 
 van de Kassteele, J., van Santen-Verheuvel, M.G., Koedijk, F.D.H., van Dam, A.P., van der Sande, M.A.B., and de Neeling, A.J. (2012). New Statistical Technique for Analyzing MIC-Based Susceptibility Data. Antimicrobial Agents and Chemotherapy 56, 1557-1563. doi: 10.1128/AAC.05777-11
 

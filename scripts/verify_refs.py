@@ -48,5 +48,6 @@ for line in open("manuscript/references/cited_dois.txt"):
     time.sleep(0.2)
 with open("manuscript/references/verification.csv", "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=["doi", "verified", "source", "title", "year", "first_author", "container", "type", "accessed_utc"]); w.writeheader(); w.writerows(rows)
-open("manuscript/references/references.md", "w").write("\n\n".join(r for _, _, r in sorted(refs, key=lambda x: (x[0].lower(), str(x[1])))) + "\n")
+import html
+open("manuscript/references/references.md", "w").write("\n\n".join(html.unescape(r) for _, _, r in sorted(refs, key=lambda x: (x[0].lower(), str(x[1])))) + "\n")
 print(f"{sum(r['verified'] for r in rows)}/{len(rows)} verified")
