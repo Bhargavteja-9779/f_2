@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,0,aft_cfg,interval,0.9772335355285962,0.008642789789492534,0.9693500738552437,0.8274111675126904,394,2708
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,0,aft_cfg,collapse,0.9772335355285962,0.00850707266931264,0.9671344165435746,0.8248730964467005,394,2708
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,0,exactified_cfg,interval,0.9751668110918544,0.009394801670634122,0.9623338257016248,0.7817258883248731,394,2708
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,0,exactified_cfg,collapse,0.9751668110918544,0.032660287265001926,0.9700886262924667,0.8401015228426396,394,2708
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,1,aft_cfg,interval,0.9827743351095894,0.006899756282824867,0.9708029197080292,0.8450292397660819,342,2192
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,1,aft_cfg,collapse,0.9825050836287061,0.006955351042221239,0.9712591240875912,0.8567251461988304,342,2192
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,1,exactified_cfg,interval,0.9812817977961565,0.00475025782639612,0.9671532846715328,0.8099415204678363,342,2192
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,1,exactified_cfg,collapse,0.9814280777051736,0.036110565166271244,0.9717153284671532,0.8654970760233918,342,2192
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,2,aft_cfg,interval,0.9642857142857143,0.004896957249962948,0.9917898193760263,0.8947368421052632,38,609
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,2,aft_cfg,collapse,0.9642857142857143,0.004856334591417053,0.9917898193760263,0.9210526315789473,38,609
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,2,exactified_cfg,interval,0.9642857142857143,0.004957981346083627,0.9885057471264368,0.8421052631578947,38,609
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,2,exactified_cfg,collapse,0.9642857142857143,0.03602580717893294,0.986863711001642,0.8157894736842105,38,609
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,3,aft_cfg,interval,0.9761904761904762,0.004901820963952511,0.9849246231155779,0.8571428571428571,21,199
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,3,aft_cfg,collapse,0.9761904761904762,0.0044226947776189705,0.9849246231155779,0.8571428571428571,21,199
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,3,exactified_cfg,interval,0.9761904761904762,0.004424681381666651,0.9849246231155779,0.8571428571428571,21,199
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,3,exactified_cfg,collapse,0.9761904761904762,0.03514374125102174,0.9899497487437185,0.9047619047619048,21,199
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,4,aft_cfg,interval,0.9199999999999999,0.035449570750385684,0.9137931034482759,0.7647058823529411,17,116
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,4,aft_cfg,collapse,0.9199999999999999,0.02851139305690877,0.9396551724137931,0.8823529411764706,17,116
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,4,exactified_cfg,interval,0.9199999999999999,0.02611038074870883,0.9310344827586207,0.8235294117647058,17,116
+Salmonella_enterica__ceftriaxone,Salmonella enterica,ceftriaxone,4,exactified_cfg,collapse,0.9199999999999999,0.044130500188389085,0.9310344827586207,0.8235294117647058,17,116

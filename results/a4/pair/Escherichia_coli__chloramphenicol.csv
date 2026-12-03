@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,0,aft_cfg,interval,0.8164381613380362,0.06814962143330425,0.9688806316767301,0.9915632754342432,2015,2153
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,0,aft_cfg,collapse,0.8169217203322334,0.07473394634235178,0.9679516953088714,0.9955334987593052,2015,2153
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,0,exactified_cfg,interval,0.8169217203322334,0.2853193664014172,0.9660938225731538,0.9856079404466501,2015,2153
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,0,exactified_cfg,collapse,0.8166799408351348,0.30526685622321187,0.9660938225731538,0.9955334987593052,2015,2153
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,1,aft_cfg,interval,0.9236111111111112,0.08178166082295478,0.9779151943462897,0.9960668633235005,1017,1132
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,1,aft_cfg,collapse,0.9231394129979036,0.09760660393033131,0.9726148409893993,0.9980334316617503,1017,1132
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,1,exactified_cfg,interval,0.922667714884696,0.2871907871189482,0.965547703180212,0.9773844641101278,1017,1132
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,1,exactified_cfg,collapse,0.9236111111111112,0.3169293909481551,0.9708480565371025,0.9970501474926253,1017,1132
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,2,aft_cfg,interval,0.8797814207650274,0.07268572324245663,0.9720670391061452,0.8793103448275862,58,358
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,2,aft_cfg,collapse,0.8794938165084843,0.057982969661099906,0.9329608938547486,0.9482758620689655,58,358
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,2,exactified_cfg,interval,0.8654371584699454,0.2073674302363246,0.9217877094972067,0.7931034482758621,58,358
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,2,exactified_cfg,collapse,0.8876905378199598,0.23288494824847547,0.9245810055865922,0.9137931034482759,58,358
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,3,aft_cfg,interval,0.7615384615384615,0.03219466997763317,0.9554317548746518,0.9616613418530351,313,359
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,3,aft_cfg,collapse,0.7615384615384615,0.036714863340054346,0.9526462395543176,0.9616613418530351,313,359
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,3,exactified_cfg,interval,0.7598377812663527,0.22411692756285326,0.947075208913649,0.952076677316294,313,359
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,3,exactified_cfg,collapse,0.7658294086865516,0.2471156691855469,0.9554317548746518,0.9648562300319489,313,359
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,4,aft_cfg,interval,0.5849056603773585,0.06480412609121089,0.9302325581395349,0.9395770392749244,331,344
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,4,aft_cfg,collapse,0.5754716981132075,0.04584270543410206,0.936046511627907,0.9516616314199395,331,344
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,4,exactified_cfg,interval,0.5754716981132075,0.1958247040042589,0.9069767441860465,0.9154078549848943,331,344
+Escherichia_coli__chloramphenicol,Escherichia coli,chloramphenicol,4,exactified_cfg,collapse,0.5849056603773585,0.21853328873581063,0.9418604651162791,0.9546827794561934,331,344

@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,0,aft_cfg,interval,0.9705028821307891,0.18021323389035793,0.9502212389380531,0.9471561113352158,2479,2712
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,0,aft_cfg,collapse,0.9707182137414696,0.1900514588326535,0.9642330383480826,0.9624848729326341,2479,2712
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,0,exactified_cfg,interval,0.9705028821307891,0.18144430135734868,0.9494837758112095,0.9463493344090359,2479,2712
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,0,exactified_cfg,collapse,0.9709335453521499,0.1910864325800992,0.9657079646017699,0.9640984267849939,2479,2712
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,1,aft_cfg,interval,0.969248242379646,0.16678648046585154,0.8987226277372263,0.8940946803318692,2049,2192
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,1,aft_cfg,collapse,0.969248242379646,0.18174754948011945,0.9520985401459854,0.9507076622742802,2049,2192
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,1,exactified_cfg,interval,0.969248242379646,0.16719407064940237,0.8909671532846716,0.8857979502196194,2049,2192
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,1,exactified_cfg,collapse,0.969248242379646,0.18221463543250485,0.9543795620437956,0.9531478770131772,2049,2192
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,2,aft_cfg,interval,0.9583333333333333,0.1964391233735648,0.9589490968801314,0.9579124579124579,594,609
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,2,aft_cfg,collapse,0.9583333333333333,0.2008449473239192,0.9638752052545156,0.9629629629629629,594,609
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,2,exactified_cfg,interval,0.9583333333333333,0.19533133790414353,0.9605911330049262,0.9595959595959596,594,609
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,2,exactified_cfg,collapse,0.9583333333333333,0.19921121088554253,0.9671592775041051,0.9663299663299664,594,609
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,3,aft_cfg,interval,0.9166666666666667,0.15562649382016583,0.9396984924623115,0.9329608938547486,179,199
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,3,aft_cfg,collapse,0.9166666666666667,0.16371653517927995,0.9396984924623115,0.9329608938547486,179,199
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,3,exactified_cfg,interval,0.9166666666666667,0.15563792636666798,0.9396984924623115,0.9329608938547486,179,199
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,3,exactified_cfg,collapse,0.9166666666666667,0.16429940564397535,0.9447236180904522,0.9385474860335196,179,199
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,4,aft_cfg,interval,0.9166666666666667,0.18680288014956764,0.9459459459459459,0.9433962264150944,106,111
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,4,aft_cfg,collapse,0.9166666666666667,0.18994449711670816,0.954954954954955,0.9528301886792453,106,111
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,4,exactified_cfg,interval,0.9166666666666667,0.18688170464437526,0.9459459459459459,0.9433962264150944,106,111
+Salmonella_enterica__cefoxitin,Salmonella enterica,cefoxitin,4,exactified_cfg,collapse,0.9166666666666667,0.18968759248815492,0.954954954954955,0.9528301886792453,106,111

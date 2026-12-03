@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,0,aft_cfg,interval,0.884567437707632,0.04255091740036303,0.876425156307466,0.5644937586685159,721,2719
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,0,aft_cfg,collapse,0.8751637337397044,0.17645721168381168,0.9731518940787054,0.9209431345353676,721,2719
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,0,exactified_cfg,interval,0.8460693238173478,0.030254396757870387,0.8911364472232438,0.6185852981969486,721,2719
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,0,exactified_cfg,collapse,0.8392596182769878,0.07012986506992709,0.9768297168076499,0.941747572815534,721,2719
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,1,aft_cfg,interval,0.9315336971586972,0.044503659166575595,0.9005474452554745,0.5487528344671202,441,2192
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,1,aft_cfg,collapse,0.942123613998614,0.19091379551842808,0.978558394160584,0.9342403628117913,441,2192
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,1,exactified_cfg,interval,0.929129851004851,0.028717482494042143,0.9051094890510949,0.5668934240362812,441,2192
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,1,exactified_cfg,collapse,0.9244520963270964,0.08438014632861035,0.9799270072992701,0.9387755102040817,441,2192
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,2,aft_cfg,interval,0.9103535353535354,0.05157083626987332,0.9655172413793104,0.7701149425287356,87,609
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,2,aft_cfg,collapse,0.9199021464646464,0.1877860120020003,0.993431855500821,0.9540229885057471,87,609
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,2,exactified_cfg,interval,0.9432607323232323,0.030342918772143904,0.9655172413793104,0.7701149425287356,87,609
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,2,exactified_cfg,collapse,0.9432607323232323,0.08313515546946387,0.9901477832512315,0.9425287356321839,87,609
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,3,aft_cfg,interval,0.9728002920774006,0.04129131012286512,0.9195979899497487,0.5151515151515151,33,199
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,3,aft_cfg,collapse,0.9818364366557137,0.195623475232891,0.9949748743718593,0.9696969696969697,33,199
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,3,exactified_cfg,interval,0.9728002920774006,0.02353285462963925,0.9195979899497487,0.5151515151515151,33,199
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,3,exactified_cfg,collapse,0.9788243884629426,0.08566604425942406,0.9949748743718593,0.9696969696969697,33,199
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,4,aft_cfg,interval,0.8957983193277311,0.06286832384196446,0.7230769230769231,0.37254901960784315,51,130
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,4,aft_cfg,collapse,0.8415966386554621,0.17669661262246342,0.9384615384615385,0.9411764705882353,51,130
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,4,exactified_cfg,interval,0.7957983193277312,0.02597006924970446,0.7153846153846154,0.35294117647058826,51,130
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,amoxicillin-clavulanic acid,4,exactified_cfg,collapse,0.8415966386554621,0.07650061953359516,0.9384615384615385,0.9411764705882353,51,130

@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,0,aft_cfg,interval,0.9836097248215152,0.013243379633743611,0.9563399907106364,0.2966101694915254,118,2153
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,0,aft_cfg,collapse,0.983033114992722,0.22609356189576468,0.9879238272178356,0.9491525423728814,118,2153
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,0,exactified_cfg,interval,0.9850978200596104,0.013210511885920616,0.9823502090106828,0.7711864406779662,118,2153
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,0,exactified_cfg,collapse,0.9851571705829347,0.07373587522777175,0.990710636321412,0.9576271186440678,118,2153
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,1,aft_cfg,interval,0.9633122725227989,0.00831483625313771,0.9764196342637151,0.0,11,2078
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,1,aft_cfg,collapse,0.9616688136424978,0.30409072486388944,0.9797882579403272,0.9090909090909091,11,2078
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,1,exactified_cfg,interval,0.9643895943238048,0.01243361278986134,0.9788257940327237,0.5454545454545454,11,2078
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,1,exactified_cfg,collapse,0.963377448574817,0.14570065108344388,0.980269489894129,0.9090909090909091,11,2078
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,2,aft_cfg,interval,0.9794820485595183,0.007599450212556073,0.9240282685512368,0.0410958904109589,73,1132
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,2,aft_cfg,collapse,0.9794820485595183,0.22341081707296934,0.9752650176678446,0.9178082191780822,73,1132
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,2,exactified_cfg,interval,0.9794820485595183,0.018029431363244405,0.9531802120141343,0.5616438356164384,73,1132
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,2,exactified_cfg,collapse,0.9786637179539537,0.1104044840645766,0.9752650176678446,0.9041095890410958,73,1132
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,3,aft_cfg,interval,0.9767091986787928,0.009913083500624184,0.9224489795918367,0.061224489795918366,49,735
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,3,aft_cfg,collapse,0.9743111171440206,0.25717284946017077,0.7863945578231293,0.8571428571428571,49,735
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,3,exactified_cfg,interval,0.9755101579114067,0.011621822098771906,0.9551020408163265,0.8367346938775511,49,735
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,3,exactified_cfg,collapse,0.9767091986787928,0.09532812396645418,0.7863945578231293,0.8571428571428571,49,735
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,4,aft_cfg,interval,0.9906015037593985,0.015443777211671865,0.9784366576819407,0.11764705882352941,17,742
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,4,aft_cfg,collapse,0.9906015037593985,0.2858569100476125,0.9150943396226415,0.8823529411764706,17,742
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,4,exactified_cfg,interval,0.9906015037593985,0.006557311435275297,0.9838274932614556,0.5882352941176471,17,742
+Escherichia_coli__tetracycline,Escherichia coli,tetracycline,4,exactified_cfg,collapse,0.9887218045112782,0.1092404362663743,0.8800539083557951,0.9411764705882353,17,742

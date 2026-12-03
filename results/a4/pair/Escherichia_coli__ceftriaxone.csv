@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,0,aft_cfg,interval,0.9566512131569151,0.005671100332056656,0.9914122137404581,0.8243243243243243,74,2096
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,0,aft_cfg,collapse,0.9635545328415283,0.1365567552916137,0.950381679389313,0.9324324324324325,74,2096
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,0,exactified_cfg,interval,0.964781225677642,0.003937247809002,0.9866412213740458,0.8648648648648649,74,2096
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,0,exactified_cfg,collapse,0.964781225677642,0.02209700390892479,0.9379770992366412,0.8783783783783784,74,2096
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,1,aft_cfg,interval,0.940856628074995,0.07647832182507541,0.9590952839268527,0.7,20,2078
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,1,aft_cfg,collapse,0.9007617246731006,0.23091182528079374,0.9153031761308951,0.85,20,2078
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,1,exactified_cfg,interval,0.9182653370676276,0.10597115357322914,0.9355149181905679,0.7,20,2078
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,1,exactified_cfg,collapse,0.901537720534456,0.16929685293729668,0.9104908565928778,0.8,20,2078
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,2,aft_cfg,interval,0.9639298351528567,0.02982338955147782,0.8719081272084805,0.6953488372093023,430,1132
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,2,aft_cfg,collapse,0.9805168452650468,0.06203940685527143,0.8674911660777385,0.786046511627907,430,1132
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,2,exactified_cfg,interval,0.953438647683252,0.03046742452659785,0.877208480565371,0.7441860465116279,430,1132
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,2,exactified_cfg,collapse,0.9803172846338315,0.021116158321859816,0.8939929328621908,0.8511627906976744,430,1132
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,3,aft_cfg,interval,0.709981440668136,0.0939217716963554,0.7892644135188867,0.42391304347826086,92,503
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,3,aft_cfg,collapse,0.712127363414917,0.08223991722656065,0.8330019880715706,0.6195652173913043,92,503
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,3,exactified_cfg,interval,0.712127363414917,0.09441312503660561,0.8111332007952287,0.5,92,503
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,3,exactified_cfg,collapse,0.7142732861616983,0.0893075455214318,0.8369781312127237,0.6195652173913043,92,503
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,4,aft_cfg,interval,0.9746376811594203,0.02739657437869054,0.8464912280701754,0.42857142857142855,49,228
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,4,aft_cfg,collapse,0.959903381642512,0.0471920817245476,0.881578947368421,0.673469387755102,49,228
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,4,exactified_cfg,interval,0.9690821256038648,0.026580318827669307,0.868421052631579,0.5918367346938775,49,228
+Escherichia_coli__ceftriaxone,Escherichia coli,ceftriaxone,4,exactified_cfg,collapse,0.9635265700483091,0.044427166299521335,0.8728070175438597,0.6530612244897959,49,228

@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,0,aft_cfg,interval,0.817217498027527,0.00490240757928653,0.9813931297709924,0.74,100,2096
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,0,aft_cfg,collapse,0.768628912071535,0.010205283996617675,0.366412213740458,0.8,100,2096
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,0,exactified_cfg,interval,0.8834706759007627,0.00749296992979699,0.9460877862595419,0.42,100,2096
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,0,exactified_cfg,collapse,0.8489304812834224,0.029630335245751226,0.5324427480916031,0.74,100,2096
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,1,aft_cfg,interval,,,0.9432146294513956,0.2518518518518518,135,2078
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,1,aft_cfg,collapse,,,0.9566891241578441,0.4666666666666667,135,2078
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,1,exactified_cfg,interval,,,0.9480269489894129,0.35555555555555557,135,2078
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,1,exactified_cfg,collapse,,,0.9345524542829644,0.7185185185185186,135,2078
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,2,aft_cfg,interval,0.9221826456911051,0.033202970711962966,0.9558303886925795,0.6170212765957447,94,1132
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,2,aft_cfg,collapse,0.8581676066092807,0.051713488318615115,0.9187279151943463,0.5638297872340425,94,1132
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,2,exactified_cfg,interval,0.8208667260314633,0.027091501341382343,0.9717314487632509,0.7659574468085106,94,1132
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,2,exactified_cfg,collapse,0.8710794498862175,0.04615600828007826,0.7623674911660777,0.7553191489361702,94,1132
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,3,aft_cfg,interval,0.864448139980478,0.06905750927805927,0.9084249084249084,0.7384615384615385,65,546
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,3,aft_cfg,collapse,0.8758089006181989,0.0628857934860238,0.9157509157509157,0.7076923076923077,65,546
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,3,exactified_cfg,interval,0.8522287697480206,0.07370196561719006,0.8992673992673993,0.6461538461538462,65,546
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,3,exactified_cfg,collapse,0.8619355771664076,0.07417618744728977,0.9010989010989011,0.6615384615384615,65,546
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,4,aft_cfg,interval,0.8438698228602213,0.0911179085477261,0.8443223443223443,0.7101449275362319,207,546
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,4,aft_cfg,collapse,0.8279462559812403,0.09142306235742025,0.8040293040293041,0.8405797101449275,207,546
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,4,exactified_cfg,interval,0.8582960991222233,0.08867255689914315,0.8058608058608059,0.6135265700483091,207,546
+Escherichia_coli__ciprofloxacin,Escherichia coli,ciprofloxacin,4,exactified_cfg,collapse,0.8710270304528314,0.09496178518120629,0.7380952380952381,0.7391304347826086,207,546

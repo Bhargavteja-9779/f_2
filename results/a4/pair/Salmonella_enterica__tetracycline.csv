@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,0,aft_cfg,interval,0.9780593727451756,0.01406688432551351,0.965428466347922,0.3950617283950617,81,2719
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,0,aft_cfg,collapse,0.9652205048636391,0.15937607033946724,0.9742552408973888,0.7530864197530864,81,2719
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,0,exactified_cfg,interval,0.9615493118208401,0.04368432211401377,0.9543949981610886,0.08641975308641975,81,2719
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,0,exactified_cfg,collapse,0.9640185648331498,0.2836217762819495,0.9757263699889666,0.7654320987654321,81,2719
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,1,aft_cfg,interval,0.9866620459981912,0.009218893738690784,0.9780921953445915,0.6142857142857143,70,2191
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,1,aft_cfg,collapse,0.9644591704773093,0.15901393325652532,0.9767229575536285,0.9285714285714286,70,2191
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,1,exactified_cfg,interval,0.9536379311802146,0.023767564662429796,0.9402099497946144,0.12857142857142856,70,2191
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,1,exactified_cfg,collapse,0.9815910032203805,0.28591528362374324,0.9876768598813327,0.9142857142857143,70,2191
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,2,aft_cfg,interval,0.992822966507177,0.019710261677408518,0.9950738916256158,0.9459459459459459,37,609
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,2,aft_cfg,collapse,0.9903229665071771,0.2360675503349152,0.9983579638752053,1.0,37,609
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,2,exactified_cfg,interval,0.9054485645933015,0.01897363014857516,0.9310344827586207,0.08108108108108109,37,609
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,2,exactified_cfg,collapse,0.9890729665071771,0.3557562609985507,0.9983579638752053,1.0,37,609
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,3,aft_cfg,interval,0.9843260188087775,0.011243845639064533,0.9705882352941176,0.42857142857142855,7,204
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,3,aft_cfg,collapse,0.9843260188087775,0.19318790128069174,0.9901960784313726,1.0,7,204
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,3,exactified_cfg,interval,0.9729623824451411,0.031313583448355206,0.9705882352941176,0.42857142857142855,7,204
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,3,exactified_cfg,collapse,0.9843260188087775,0.3195123277706376,0.9901960784313726,1.0,7,204
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,4,aft_cfg,interval,0.9771526980482204,0.015071236241619896,0.9852941176470589,1.0,10,204
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,4,aft_cfg,collapse,0.9696900114810563,0.1733511853102358,0.9852941176470589,1.0,10,204
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,4,exactified_cfg,interval,0.9771526980482204,0.010539077466068768,0.9411764705882353,0.1,10,204
+Salmonella_enterica__tetracycline,Salmonella enterica,tetracycline,4,exactified_cfg,collapse,0.9696900114810563,0.28956281215859664,0.9852941176470589,1.0,10,204

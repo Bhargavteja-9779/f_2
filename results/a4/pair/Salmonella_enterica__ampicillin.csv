@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,0,aft_cfg,interval,0.9832736645360274,0.013650522081273085,0.889092912229159,0.1455223880597015,268,2723
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,0,aft_cfg,collapse,0.9805354389062355,0.02968538713719867,0.9592361366140286,0.9216417910447762,268,2723
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,0,exactified_cfg,interval,0.9799877937802772,0.014644156821271504,0.889092912229159,0.13805970149253732,268,2723
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,0,exactified_cfg,collapse,0.9821783742841107,0.020930892983806668,0.9610723466764598,0.9216417910447762,268,2723
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,1,aft_cfg,interval,0.9729706011408512,0.015003509036481804,0.8900547445255474,0.12663755458515283,229,2192
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,1,aft_cfg,collapse,0.9738011659249044,0.015474956530800232,0.9630474452554745,0.9432314410480349,229,2192
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,1,exactified_cfg,interval,0.9688177772205855,0.018443214715962913,0.8868613138686131,0.1222707423580786,229,2192
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,1,exactified_cfg,collapse,0.9746317307089576,0.010945865647487934,0.9753649635036497,0.9388646288209607,229,2192
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,2,aft_cfg,interval,0.9787234042553192,0.007416341040637766,0.9589490968801314,0.045454545454545456,22,609
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,2,aft_cfg,collapse,0.9680851063829787,0.021021132555062754,0.9802955665024631,0.9090909090909091,22,609
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,2,exactified_cfg,interval,0.9767816566825036,0.006662567394934786,0.9556650246305419,0.13636363636363635,22,609
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,2,exactified_cfg,collapse,0.9787234042553192,0.01601986176288003,0.9852216748768473,0.9090909090909091,22,609
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,3,aft_cfg,interval,1.0,0.0032525139191341866,0.6923076923076923,0.14666666666666667,75,208
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,3,aft_cfg,collapse,1.0,0.023348968773133118,0.9759615384615384,0.9333333333333333,75,208
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,3,exactified_cfg,interval,1.0,0.0015005590531154264,0.6778846153846154,0.10666666666666667,75,208
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,3,exactified_cfg,collapse,1.0,0.0192673681771645,0.9759615384615384,0.9333333333333333,75,208
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,4,aft_cfg,interval,0.9531125299281724,0.025370295990795443,0.8894230769230769,0.5806451612903226,31,208
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,4,aft_cfg,collapse,0.9531125299281724,0.012027429804829688,0.9423076923076923,0.967741935483871,31,208
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,4,exactified_cfg,interval,0.9531125299281724,0.02547396569411807,0.8942307692307693,0.5161290322580645,31,208
+Salmonella_enterica__ampicillin,Salmonella enterica,ampicillin,4,exactified_cfg,collapse,0.9531125299281724,0.013910555940869249,0.9663461538461539,1.0,31,208

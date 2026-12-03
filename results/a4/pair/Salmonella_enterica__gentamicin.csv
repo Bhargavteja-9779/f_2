@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,0,aft_cfg,interval,0.9647504486214163,0.012793733213401572,0.9636430407638634,0.9592391304347826,1472,2723
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,0,aft_cfg,collapse,0.9635849474559152,0.013254000732141214,0.9706206390011017,0.96875,1472,2723
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,0,exactified_cfg,interval,0.9677353306385565,0.05801334047714177,0.9092912229159016,0.8498641304347826,1472,2723
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,0,exactified_cfg,collapse,0.9675173707431772,0.09723720691529486,0.9750275431509364,0.9762228260869565,1472,2723
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,1,aft_cfg,interval,0.973234974410949,0.013377695945638837,0.9648562300319489,0.9580756013745705,1455,2191
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,1,aft_cfg,collapse,0.9567664955572146,0.012289828650672895,0.9748973071656778,0.9731958762886598,1455,2191
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,1,exactified_cfg,interval,0.9713762383514695,0.046836373740154105,0.8329529895025103,0.7601374570446735,1455,2191
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,1,exactified_cfg,collapse,0.9586252316166941,0.0900633169113974,0.9748973071656778,0.9766323024054983,1455,2191
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,2,aft_cfg,interval,0.9844245524296675,0.0023243029362428978,0.9802955665024631,0.9846743295019157,261,609
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,2,aft_cfg,collapse,0.9697186700767264,0.0030891393284845532,0.9819376026272578,0.9885057471264368,261,609
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,2,exactified_cfg,interval,0.9844245524296675,0.08200086209299329,0.9589490968801314,0.9233716475095786,261,609
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,2,exactified_cfg,collapse,0.9844245524296675,0.11660613147045304,0.9852216748768473,0.9885057471264368,261,609
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,3,aft_cfg,interval,0.9791666666666667,0.00612641357761862,0.9759615384615384,0.9829059829059829,117,208
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,3,aft_cfg,collapse,0.9791666666666667,0.005987496005131704,0.9759615384615384,0.9829059829059829,117,208
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,3,exactified_cfg,interval,0.9791666666666667,0.06849285413370995,0.9278846153846154,0.8717948717948718,117,208
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,3,exactified_cfg,collapse,0.9791666666666667,0.10668839282675012,0.9807692307692307,0.9914529914529915,117,208
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,4,aft_cfg,interval,0.9710246360582306,0.008596964447471605,0.9903381642512077,1.0,68,207
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,4,aft_cfg,collapse,0.9710246360582306,0.007301563466869088,0.9903381642512077,1.0,68,207
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,4,exactified_cfg,interval,0.9710246360582306,0.0754356044760626,0.9420289855072463,0.8529411764705882,68,207
+Salmonella_enterica__gentamicin,Salmonella enterica,gentamicin,4,exactified_cfg,collapse,0.9710246360582306,0.10079965982809899,0.9855072463768116,0.9852941176470589,68,207

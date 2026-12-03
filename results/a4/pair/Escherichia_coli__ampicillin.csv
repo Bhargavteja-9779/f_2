@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,0,aft_cfg,interval,0.8897528260996895,0.031061728298969807,0.9075708313980493,0.9563711911357341,1444,2153
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,0,aft_cfg,collapse,0.8890279974228315,0.07219657112451144,0.8365071992568509,0.9799168975069252,1444,2153
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,0,exactified_cfg,interval,0.8889291571487143,0.047415345908674626,0.8987459359033906,0.9577562326869806,1444,2153
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,0,exactified_cfg,collapse,0.8894050547648333,0.045046186501426284,0.8481189038550859,0.9799168975069252,1444,2153
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,1,aft_cfg,interval,0.9246923483447209,0.1056443860504204,0.9225216554379211,0.3333333333333333,12,2078
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,1,aft_cfg,collapse,0.9371871579026839,0.12681692388656057,0.9398460057747835,0.5,12,2078
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,1,exactified_cfg,interval,0.924933939828621,0.08407352440219479,0.9225216554379211,0.4166666666666667,12,2078
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,1,exactified_cfg,collapse,0.9240761013174286,0.0489484627433534,0.9254090471607315,0.5,12,2078
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,2,aft_cfg,interval,0.9619532785323073,0.033770945065245694,0.9187279151943463,0.8941684665226782,463,1132
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,2,aft_cfg,collapse,0.9643059109498948,0.10866379688256553,0.8021201413427562,0.9157667386609071,463,1132
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,2,exactified_cfg,interval,0.963023366982538,0.03017573445707418,0.9098939929328622,0.9114470842332614,463,1132
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,2,exactified_cfg,collapse,0.9386300368360374,0.05699618382013076,0.7756183745583038,0.9352051835853131,463,1132
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,3,aft_cfg,interval,0.9585451259460069,0.029204556897041354,0.9511059371362048,0.9289099526066351,211,859
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,3,aft_cfg,collapse,0.9004254678263488,0.18399094023546309,0.8742724097788126,0.9478672985781991,211,859
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,3,exactified_cfg,interval,0.9563424827742009,0.03295963113620944,0.9545983701979045,0.943127962085308,211,859
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,3,exactified_cfg,collapse,0.9172898075981777,0.1276170489352383,0.889406286379511,0.943127962085308,211,859
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,4,aft_cfg,interval,0.9326020077720207,0.03898072059755443,0.8591385331781141,0.8634920634920635,315,859
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,4,aft_cfg,collapse,0.8908840673575129,0.10371028486793066,0.8230500582072177,0.926984126984127,315,859
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,4,exactified_cfg,interval,0.9338973445595855,0.06644384208302644,0.8707799767171129,0.8761904761904762,315,859
+Escherichia_coli__ampicillin,Escherichia coli,ampicillin,4,exactified_cfg,collapse,0.9154954663212436,0.08760375687706018,0.8346915017462165,0.926984126984127,315,859

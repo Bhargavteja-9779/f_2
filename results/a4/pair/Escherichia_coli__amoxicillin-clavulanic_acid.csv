@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,0,aft_cfg,interval,0.6935831622176591,0.1817580859125233,0.9461216906641895,0.9564375605033882,2066,2153
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,0,aft_cfg,collapse,0.6855587377066897,0.21186763760566618,0.9544821179749187,0.972894482090997,2066,2153
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,0,exactified_cfg,interval,0.6956365503080082,0.18564193147367983,0.9498374361356247,0.9612778315585673,2066,2153
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,0,exactified_cfg,collapse,0.675032421917216,0.21341183087347898,0.9475150952159777,0.9724104549854792,2066,2153
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,1,aft_cfg,interval,0.7889258339342466,0.20675467621896038,0.9547424169475205,0.9178571428571428,840,2077
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,1,aft_cfg,collapse,0.7304693610478403,0.20656663684090032,0.9610014443909485,0.9416666666666667,840,2077
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,1,exactified_cfg,interval,0.7673053517537133,0.20930731533958005,0.9624458353394318,0.9357142857142857,840,2077
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,1,exactified_cfg,collapse,0.7046606079335829,0.20196729897932125,0.9638902262879152,0.9476190476190476,840,2077
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,2,aft_cfg,interval,0.9705749230385223,0.2067714493957843,0.8454063604240283,0.8571428571428571,994,1132
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,2,aft_cfg,collapse,0.9103436225975539,0.23428328915753022,0.8763250883392226,0.9356136820925554,994,1132
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,2,exactified_cfg,interval,0.9444612696563774,0.1944608467447717,0.8171378091872792,0.829979879275654,994,1132
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,2,exactified_cfg,collapse,0.9028155420584075,0.22999212922733664,0.8692579505300353,0.9336016096579477,994,1132
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,3,aft_cfg,interval,0.8615216301783466,0.1866653352865101,0.8768233387358185,0.8872340425531915,470,617
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,3,aft_cfg,collapse,0.8424523573777305,0.20820276022705347,0.9189627228525121,0.9680851063829787,470,617
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,3,exactified_cfg,interval,0.8749434644957033,0.2004733380429711,0.9189627228525121,0.9446808510638298,470,617
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,3,exactified_cfg,collapse,0.8572249318517975,0.2285104941557441,0.9238249594813615,0.9765957446808511,470,617
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,4,aft_cfg,interval,0.7729211087420043,0.24912058800270048,0.9519071310116086,0.9653679653679653,462,603
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,4,aft_cfg,collapse,0.779317697228145,0.263342786303399,0.9618573797678275,0.9783549783549783,462,603
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,4,exactified_cfg,interval,0.7782515991471215,0.24054961629256133,0.9519071310116086,0.9675324675324676,462,603
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,amoxicillin-clavulanic acid,4,exactified_cfg,collapse,0.779317697228145,0.2626483884062208,0.9618573797678275,0.9783549783549783,462,603

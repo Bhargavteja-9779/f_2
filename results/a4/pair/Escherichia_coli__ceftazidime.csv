@@ -1,0 +1,21 @@
+task,species,drug,fold,config,treatment,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,0,aft_cfg,interval,0.8956896551724138,0.07829928957314422,0.9817043813192105,0.8860759493670886,79,2077
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,0,aft_cfg,collapse,0.897916062976915,0.30027995994071377,0.9778526721232547,0.8734177215189873,79,2077
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,0,exactified_cfg,interval,0.8821645899739206,0.06265746703712435,0.974000962927299,0.7215189873417721,79,2077
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,0,exactified_cfg,collapse,0.8752632087317685,0.36918952449095155,0.9610014443909485,0.8227848101265823,79,2077
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,1,aft_cfg,interval,0.6946098641013896,0.16310389508769346,0.6069868995633187,0.7263843648208469,307,458
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,1,aft_cfg,collapse,0.6533058482211025,0.14938463405357327,0.6179039301310044,0.8241042345276873,307,458
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,1,exactified_cfg,interval,0.6907543136356695,0.10119936335409327,0.5458515283842795,0.6123778501628665,307,458
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,1,exactified_cfg,collapse,0.6943426477324782,0.09590820489863469,0.6200873362445415,0.8078175895765473,307,458
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,2,aft_cfg,interval,0.6767910371055608,0.26233584981436353,0.5848101265822785,0.5321637426900585,342,395
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,2,aft_cfg,collapse,0.769285126940076,0.17582385990096708,0.7873417721518987,0.7660818713450293,342,395
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,2,exactified_cfg,interval,0.7224406413814369,0.22927968309435945,0.46835443037974683,0.391812865497076,342,395
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,2,exactified_cfg,collapse,0.8110802754651043,0.2090752101545504,0.8075949367088607,0.7894736842105263,342,395
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,3,aft_cfg,interval,0.9033046396264954,0.04494035657052231,0.8564102564102564,0.6228070175438597,114,390
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,3,aft_cfg,collapse,0.9078640210096294,0.178251810715164,0.8564102564102564,0.6491228070175439,114,390
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,3,exactified_cfg,interval,0.8643857601400642,0.04280645920882973,0.8153846153846154,0.5087719298245614,114,390
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,3,exactified_cfg,collapse,0.8773344032681646,0.22915447075134113,0.8307692307692308,0.5789473684210527,114,390
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,4,aft_cfg,interval,0.947023703439672,0.05017641166432924,0.9211195928753181,0.8333333333333334,18,393
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,4,aft_cfg,collapse,0.9456424879700588,0.2494836475316123,0.9211195928753181,0.8888888888888888,18,393
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,4,exactified_cfg,interval,0.9267510247727677,0.06173859880233955,0.9312977099236641,0.7777777777777778,18,393
+Escherichia_coli__ceftazidime,Escherichia coli,ceftazidime,4,exactified_cfg,collapse,0.9456424879700588,0.3121146146062458,0.9363867684478372,0.8333333333333334,18,393
