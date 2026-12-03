@@ -110,3 +110,4 @@
 - 2026-12-03T11:06:31Z R45-9/11: aft_hier_mono + Brier reported (scripts/r45_unreported.py, 1 logged access, D18); Sec 3.5/3.7/2.11. make paper OK.
 - 2026-12-03T11:15:38Z EBI hosts added to env; download refused by session permission check (HUMAN). Gate v8 scorer launched.
 - 2026-12-03T11:18:02Z gate v8 fresh: 41 (v7 45; clarity 2, interpretability 3, novelty 3) FAIL; stall_counter+1. Next: clarity restructure, A8 independent confirmation (needs EBI permission).
+- 2026-12-03T11:29:15Z clarity restructure (manuscript v9): main text 13,563 -> 8,426 words, abstract 248; history/amendments/accesses/detailed results moved verbatim to manuscript/source/supplementary.md (S1-S4); Fig 3 titles fixed; kit includes supplementary.md. make paper OK, 20 tests, verify_state OK.

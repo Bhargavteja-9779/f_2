@@ -19,6 +19,7 @@ paper:
 	python3 scripts/collect_values.py
 	python3 scripts/render_manuscript.py
 	python3 scripts/check_numbers.py
+	python3 scripts/check_numbers.py manuscript/rendered/supplementary_marked.md manuscript/rendered/supplementary.md
 	python3 scripts/style_lint.py manuscript/rendered/manuscript.md
 	-python3 scripts/similarity_check.py manuscript/rendered/manuscript.md > REVIEW/similarity_report.md
 	node manuscript/build/build_docx.js

@@ -163,20 +163,20 @@ def fig7_a3():
     ax = fig.add_subplot(gs[1, 0]); E2 = A3["E2"]["bacc"]
     items = [("all records − exact only", E2["all - exact_only"]), ("size-matched subsample − exact only", E2["size_matched - exact_only"]),
              ("size- and class-matched − exact only", E2["size_class_matched - exact_only"]),
-             ("size- and submitter-matched − exact only (A4)", json.load(open("results/a4/statistics_a4.json"))["S3"]["bacc"]["within_submitter_selection"]),
+             ("size- and submitter-matched − exact only", json.load(open("results/a4/statistics_a4.json"))["S3"]["bacc"]["within_submitter_selection"]),
              ("all records − size-matched subsample", E2["all - size_matched"])]
     for i, (l, r) in enumerate(items):
         ax.barh(i, r["mean"], color=[PAL[0], PAL[2], PAL[2], PAL[2], PAL[1]][i], height=0.6); ax.plot(r["ci95"], [i, i], color=INK, lw=0.9)
     ax.set_yticks(range(len(items)), [l for l, _ in items]); ax.invert_yaxis(); ax.set_xlabel("Δ balanced accuracy (AFT, real censoring)")
     sh = E2["share_of_penalty_explained_by_size"]
-    ax.set_title(f"B  Discarding censored MICs: size explains about {sh['estimate']:.0%}\n    of the penalty (species-cluster analysis, secondary)", loc="left", fontsize=7, fontweight="bold")
+    ax.set_title("B  Discarding censored MICs", loc="left", fontsize=7, fontweight="bold")   # size share ({sh['estimate']:.0%}) is given in the caption
     ax = fig.add_subplot(gs[1, 1]); W = pd.read_csv("results/a3/e9_family_level.csv")
     ax.scatter(W.rc, W.att_collapse, s=7, color=PAL[1], alpha=0.65, linewidths=0, label="collapse to exact")
     ax.scatter(W.rc, W.att_exact, s=7, color=PAL[6], alpha=0.5, linewidths=0, marker="^", label="exact records only")
     ax.axhline(0, color=GREY, lw=0.6, ls="--"); ax.set_xlabel("Share of determinant carriers right-censored"); ax.xaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0, decimals=0))
-    ax.set_ylabel("Shift minus interval-likelihood shift\n(log2 dilutions)"); ax.legend(loc="lower left")
+    ax.set_ylabel("Shift minus interval shift\n(log2 dilutions)"); ax.legend(loc="lower left")
     e9 = A3["E9"]; sim = json.load(open("results/a7/statistics_a7.json"))["W3"]["rc>=0.5"]["bias_collapse"]["mean_of_genus_means"]
-    ax.set_title(f"C  Determinant MIC shifts ({e9['n_families']} families, {e9['n_tasks']} tasks)\n    interval estimate not identified if most carriers right-censored;\n    non-circular simulation: collapse bias {sim:.1f} at ≥50%".replace(" -", " −"), loc="left", fontsize=6.3, fontweight="bold")
+    ax.set_title("C  Determinant MIC shifts", loc="left", fontsize=7, fontweight="bold")   # families, tasks and simulated collapse bias ({sim:.1f}) are given in the caption
     save(fig, "Figure3_censoring_mechanism")
 
 if __name__ == "__main__":

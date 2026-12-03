@@ -75,9 +75,10 @@
   "J.12b_verifierE_partial_fixes",
   "J.13_review_cycle_4",
   "J.14_responses_R38-R45_verifier_F",
-  "E.6.4_gate_v8"
+  "E.6.4_gate_v8",
+  "E.6.5_clarity_restructure_v9"
  ],
- "next_action": "Gate v8 FAIL (41; v7 45): clarity 2 < median 3, interpretability 3 < 3.5, novelty 3 < q75. NEXT (E.6.5 iteration): (1) CLARITY restructure: single corrected-truth + genus-level main text; move study history/access log/deviations/amendment detail to Supplement; abstract 3-4 numbers; target ~8k words; fix Fig 3B/3C title overlap. (2) NOVELTY: independent non-NCBI confirmation via EBI AMR Portal (env f_2 allows ftp.ebi.ac.uk/www.ebi.ac.uk, but download was refused by the session permission check: HUMAN decision) \u2014 register as A8 before running. Then review cycle 5 (R46-R53). HUMAN BLOCKER: back matter + AI verification + EBI download permission.",
+ "next_action": "Review cycle 5 (R46-R53: desk, novelty, stats, data, competitor, AE, rejector, integrity; fresh agents on rebuilt REVIEW/kit incl. supplementary.md; 'Previous reviewers were too lenient. Find what they missed.'), then gate v9 fresh scorer. Novelty: A8 independent confirmation on EBI AMR Portal (env allows ftp.ebi.ac.uk/www.ebi.ac.uk; download refused by session permission check: HUMAN decision). HUMAN BLOCKER: back matter + AI verification.",
  "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
  "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
  "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -99,5 +100,5 @@
  "working_branch": "claude/gifted-turing-zoq6eh",
  "last_commit": "1ac3cbaee",
  "updated_utc": "2026-12-03T10:46:57Z",
- "current_step": "E.6.4_gate_v8_done"
+ "current_step": "E.6.5_clarity_restructure_done"
 }

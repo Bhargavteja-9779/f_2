@@ -92,7 +92,13 @@ sup.push(new Paragraph({heading:HeadingLevel.HEADING_1,children:[new TextRun("Su
 TABLES.supp.forEach(([p,t,c])=>csvTable(p,t,c).forEach(x=>sup.push(x)));
 sup.push(new Paragraph({heading:HeadingLevel.HEADING_1,pageBreakBefore:true,children:[new TextRun("Supplementary Figure Legends")]}));
 for(const [k,v] of Object.entries(matter.captions)) if(k.startsWith("Figure S")) sup.push(new Paragraph({alignment:AlignmentType.JUSTIFIED,children:[new TextRun(v)]}));
-sup.push(new Paragraph({heading:HeadingLevel.HEADING_1,pageBreakBefore:true,children:[new TextRun("Supplementary Methods: registered protocol, deviations and amendments")]}));
+// Supplementary Methods and Results (study history, access log, amendment experiments, detailed results), rendered from manuscript/source/supplementary.md
+fs.readFileSync(R+"manuscript/rendered/supplementary.md","utf8").split("\n").forEach((ln,i)=>{ if(!ln.trim())return;
+  if(/^#\s/.test(ln)) sup.push(new Paragraph({heading:HeadingLevel.HEADING_1,pageBreakBefore:true,children:runs(ln.replace(/^#+\s*/,""))}));
+  else if(/^##\s/.test(ln)) sup.push(new Paragraph({heading:HeadingLevel.HEADING_2,children:runs(ln.replace(/^#+\s*/,""))}));
+  else if(/^###\s/.test(ln)) sup.push(new Paragraph({heading:HeadingLevel.HEADING_3,children:runs(ln.replace(/^#+\s*/,""))}));
+  else sup.push(new Paragraph({spacing:{after:100},alignment:AlignmentType.JUSTIFIED,children:runs(ln)})); });
+sup.push(new Paragraph({heading:HeadingLevel.HEADING_1,pageBreakBefore:true,children:[new TextRun("Supplementary Methods (continued): registered protocol, deviations D1–D18 and amendments A1–A7")]}));
 sup.push(new Paragraph({children:[new TextRun({text:"Verbatim copy of experiments/PREREGISTRATION.md (Git history of the repository gives the registration timestamps).",italics:true,size:18})]}));
 fs.readFileSync(R+"experiments/PREREGISTRATION.md","utf8").split("\n").forEach(ln=>{ if(!ln.trim())return;
   if(/^#{1,4}\s/.test(ln)) sup.push(new Paragraph({heading:HeadingLevel.HEADING_2,children:runs(ln.replace(/^#+\s*/,""))}));
