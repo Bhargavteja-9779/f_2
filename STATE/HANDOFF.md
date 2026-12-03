@@ -1,5 +1,11 @@
 # HANDOFF
 
+## Session 13 (claude/brave-planck-bqxtkw)
+- C.0: fast-forwarded to dreamy-albattani (session 12; all branches ancestors); switched to env f_2; setup/get_data/17 tests/verify_state OK.
+- Issues R30, R31, R34, R35, R36 merged into REVIEW/issues.csv.
+- RUNNING: R32 (stats), R33 (data), R37 (integrity) fresh agents -> REVIEW/review_R3x.md + issues_R3x.csv. If session dies, relaunch only those missing Scores/Recommendation.
+- NEXT: merge R32/R33/R37; responses R30-R37 + author_claims_E.csv; fresh verifier E; author mode cycle 3.
+
 ## Session 12 (claude/dreamy-albattani-k2pkrs)
 - C.0: fast-forwarded to gifted-turing (session 11, all branches ancestors); env f_2; get_data OK, 17 tests, verify_state OK.
 - Verifier D (fresh agent) done: REVIEW/verifier_D.csv (17 closed, 1 limitation, 99 open) applied to issues.csv -> open FATAL 7, MAJOR 89, MODERATE 123. Top open: E9 simulation correctly specified by construction (needs real exact-MIC re-censoring + misspecified errors); test-informed rule not flagged in Abstract; post-hoc status not in Title/Abstract; missing ECOFF/host/EA-variant sensitivities; small inconsistencies (7,924 vs 7,926; Fig 3A nominal fractions).

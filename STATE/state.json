@@ -1,6 +1,6 @@
 {
  "phase": "P7_review",
- "step": "J.10_manuscript_v6_done",
+ "step": "J.11_review_cycle3",
  "status": "in_progress",
  "completed_steps": [
   "C.1",
@@ -57,7 +57,7 @@
   "A6.statistics",
   "J.10_manuscript_v6"
  ],
- "next_action": "1) Review cycle 3 (R30 desk, R31 novelty, R32 stats, R33 data, R34 competitor, R35 AE, R36 rejector, R37 integrity) as fresh agents on rebuilt kit (python3 scripts/make_review_kit.py); tell each 'Previous reviewers were too lenient. Find what they missed.'; wait in-session, commit as they land; merge issues into REVIEW/issues.csv. 2) Responses R30-R37 + author_claims_E.csv, fresh verifier E. 3) Remaining verifier-D open items: ECOFF re-scoring, host subgroup split, symmetric EA variant, Results readability (move amendment codes to Methods/Supplement), Fig 3A realised fractions. 4) Novelty still 3 (< q75 3.25): consider a second independent data source if reachable (BV-BRC blocked by network policy) - stall rule: stall_counter 1.",
+ "next_action": "1) Collect R32 stats, R33 data, R37 integrity (running as fresh agents, session 13); merge into REVIEW/issues.csv. 2) Responses R30-R37 + author_claims_E.csv, fresh verifier E. 3) Author mode cycle 3 (R36-2/R35/R34: exploratory framing, small-cluster inference; R31 Kulkarni 2026 prior art). 4) Novelty still 3 (< q75 3.25); stall_counter 1.",
  "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
  "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
  "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -67,9 +67,9 @@
   "AMR R package clinical_breakpoints (CLSI/EUCAST 2011-2026)"
  ],
  "review_round": 21,
- "open_fatal": 7,
- "open_major": 89,
- "open_moderate": 123,
+ "open_fatal": 11,
+ "open_major": 106,
+ "open_moderate": 148,
  "novelty_iteration": 4,
  "benchmark_score": 42,
  "benchmark_gate_passed": false,
@@ -78,6 +78,6 @@
  "session_seq": 13,
  "working_branch": "claude/brave-planck-bqxtkw",
  "last_commit": "1ac3cbaee",
- "updated_utc": "2026-12-03T07:26:16Z",
+ "updated_utc": "2026-12-03T07:30:14Z",
  "current_step": "J.11_review_cycle3"
 }
