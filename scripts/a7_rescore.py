@@ -15,7 +15,7 @@ from bpdrift.interpret import categorise
 from bpdrift.metrics import binary_metrics, ece, essential_agreement
 from bpdrift.mic import step_interval
 
-ROOT = "results/runs_v2"; A7 = "results/runs_a7"; SETS = ["locked_test", "external_temporal"]
+ROOT = os.environ.get("A7_ROOT", "results/runs_v2"); A7 = "results/runs_a7"; SETS = ["locked_test", "external_temporal"]
 
 
 def old_truth(rte, species, drug, ed):
