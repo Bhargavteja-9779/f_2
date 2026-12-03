@@ -9,3 +9,6 @@ results/a7/nested/Salmonella_enterica__ampicillin.csv 15 rows
 results/a7/nested/Salmonella_enterica__gentamicin.csv 15 rows
 results/a7/nested/Salmonella_enterica__tetracycline.csv 15 rows
 results/a7/nested/Salmonella_enterica__amoxicillin-clavulanic_acid.csv 15 rows
+results/a7/nested/Salmonella_enterica__ceftriaxone.csv 15 rows
+results/a7/nested/Salmonella_enterica__cefoxitin.csv 15 rows
+results/a7/nested/Escherichia_coli__chloramphenicol.csv 15 rows
