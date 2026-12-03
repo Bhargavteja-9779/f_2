@@ -159,7 +159,7 @@ def fig7_a3():
     ax.set_xticks(range(9), [f"{a}\n{rf[f'{a}{int(b * 100)}']:.0%}" for a in sides for b in fr])
     for x in (2.5, 5.5): ax.axvline(x, color="#dddddd", lw=0.6)
     ax.set_xlabel("Synthetic censoring: side and realised share of training MICs censored"); ax.set_ylabel("Interval likelihood minus\ncollapse-to-exact")
-    ax.legend(loc="lower left", ncol=2, fontsize=5.3); ax.set_title(f"A  Controlled re-censoring ({W4['n_tasks']} tasks, {W4['determinate']['bacc']['n_genera']} genera, training-set CV; genus-level 95% CI)", loc="left", fontsize=7, fontweight="bold")
+    ax.legend(loc="lower left", ncol=2, fontsize=5.3); ax.set_title(f"A  Re-censoring, train CV ({W4['n_tasks']} tasks; straddling {W4['indeterminate']['bacc']['n_tasks']})", loc="left", fontsize=7, fontweight="bold")
     ax = fig.add_subplot(gs[1, 0]); E2 = A3["E2"]["bacc"]
     items = [("all records − exact only", E2["all - exact_only"]), ("size-matched subsample − exact only", E2["size_matched - exact_only"]),
              ("size- and class-matched − exact only", E2["size_class_matched - exact_only"]),
