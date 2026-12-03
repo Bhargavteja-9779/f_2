@@ -2846,3 +2846,5 @@ timestamp_utc,commit,task,method,sets,reason
 2026-12-03T10:28:58+00:00,d383fae52420712404ad2c7020c5dbf34a748fc0,all_main_tasks,aft_xgb+amrfinder_rule,locked_test,"R45 descriptive re-scoring of stored A7 predictions (related vs independent, no refit)"
 2026-12-03T11:04:33+00:00,5403ae5c6e3c9a243c788efeed08484b07f22f45,all_main_and_fresh_tasks,aft_hier_mono+aft_hier+v2_methods,locked_test+external_temporal,"R45 unreported evaluations (stored metrics, no refit)"
 2026-12-03T13:59:48+00:00,8d3200667d7ab43ce006ddbe90fac9ee87589b2d,all_main_tasks,binary_harmonised+binary_harmonised_hier+aft_xgb+amrfinder_rule,locked_test+external_temporal,"A7 statistics V2 re-scoring (stored predictions, no refit)"
+2026-12-03T14:31:32+00:00,b42cf597740d5efcd42d2e975169ea7df02be65a,all_main_tasks,aft_xgb+amrfinder_rule,locked_test,"R45 descriptive re-scoring of stored A7 predictions (related vs independent, no refit)"
+2026-12-03T14:31:34+00:00,b42cf597740d5efcd42d2e975169ea7df02be65a,all_main_and_fresh_tasks,aft_hier_mono+aft_hier+v2_methods,locked_test+external_temporal,"R45 unreported evaluations (stored metrics, no refit)"

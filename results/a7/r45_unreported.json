@@ -20,7 +20,7 @@
    "t_p": 0.6297852994586906,
    "signflip_p": 0.5625,
    "signflip_min_attainable_p": 0.0625,
-   "wcb_p": 0.6012601260126013
+   "wcb_p": 0.6055605560556055
   },
   "locked_test|main": {
    "n_tasks": 53,
@@ -43,7 +43,7 @@
    "t_p": 0.14820956339000074,
    "signflip_p": 0.125,
    "signflip_min_attainable_p": 0.03125,
-   "wcb_p": 0.18341834183418343
+   "wcb_p": 0.12371237123712371
   },
   "external_temporal|fresh": {
    "n_tasks": 12,
@@ -64,7 +64,7 @@
    "t_p": 0.17539663853835832,
    "signflip_p": 0.125,
    "signflip_min_attainable_p": 0.125,
-   "wcb_p": 0.24292429242924293
+   "wcb_p": 0.06090609060906091
   },
   "external_temporal|main": {
    "n_tasks": 50,
@@ -87,7 +87,7 @@
    "t_p": 0.2007399300469113,
    "signflip_p": 0.15625,
    "signflip_min_attainable_p": 0.03125,
-   "wcb_p": 0.2148214821482148
+   "wcb_p": 0.1632163216321632
   }
  },
  "brier": {
