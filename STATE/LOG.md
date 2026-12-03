@@ -79,3 +79,4 @@
 - 2026-12-03T06:51:13Z R35 (AE) received: reject (1 FATAL accountability; 7 MAJOR incl. unreported E1-H1 opposite-direction result, straddling near-tautological, discard comparator straw man vs binary classifier, determinant recommendation overreach).
 - 2026-12-03T06:51:59Z R30 (desk) received: desk reject (2 FATAL back matter/AI statement placeholders; 3 MAJOR post-hoc title claims, self-hosted registration, no untouched test set). Report truncated by safety interruption; hand-back summary appended, CSV complete (15).
 - 2026-12-03T06:54:02Z R31 (novelty) received: major revision (1 MAJOR uncited censor-aware TB MIC CNN Kulkarni 2026 Nat Commun; 4 MODERATE prior-art/framing); no redundancy found.
+- 2026-12-03T06:54:10Z R34 (competitor) received: major revision (3 MAJOR simulation circularity, straddling synthetic-only, sign-flip floor p-values; 4 MODERATE incl. one-class exact-only folds inflate discard penalty); controls in REVIEW/r34_controls.
