@@ -1,4 +1,4 @@
-experiment,data,contrast,metric,tasks,mean_diff,species_cluster_ci95,wins_losses,verdict
+experiment,data,contrast,metric,tasks,mean_diff,species_cluster_ci95,wins_losses,A3_verdict_superseded
 E1 re-censoring,"train CV, right 25%",interval likelihood − collapse to exact,bacc,32 (6 sp.),0.06264176240517413,"[+0.014, +0.124]",15/12,supported
 E1 re-censoring,"train CV, right 25%",interval likelihood − collapse to exact,ea_exact,32 (6 sp.),-0.05349992225835303,"[-0.099, -0.009]",9/22,supported
 E1 re-censoring,"train CV, right 25%",size-matched subsample − drop censored,bacc,32 (6 sp.),0.10224581722976879,"[+0.026, +0.167]",22/8,supported

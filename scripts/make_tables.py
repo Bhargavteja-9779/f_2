@@ -149,7 +149,7 @@ def t7_a3():
     def row(exp, data, contrast, metric, r):
         if r is None or "mean" not in r: return
         rows.append(dict(experiment=exp, data=data, contrast=contrast, metric=metric, tasks=f"{r['n_tasks']} ({r['n_species']} sp.)", mean_diff=r["mean"],
-                         species_cluster_ci95=ci(r["ci95"]), wins_losses=f"{r['wins']}/{r['losses']}", verdict=r["verdict"].split(" (")[0]))
+                         species_cluster_ci95=ci(r["ci95"]), wins_losses=f"{r['wins']}/{r['losses']}", A3_verdict_superseded=r["verdict"].split(" (")[0]))
     for sd in ["right", "left", "both"]:
         for met in ["bacc", "ea_exact"]:
             r = C[(C.side == sd) & (C.frac == 0.25) & (C.contrast == "interval - collapse") & (C.metric == met)].iloc[0].to_dict()
@@ -174,6 +174,25 @@ def t7_a3():
             row("E9 determinant shift", f"train, {l2}", lab, "shift (log2 dilutions)", A["E9"][a][k])
     out(pd.DataFrame(rows), "Table4_amendment_A3")
 
+LAB8 = {"F1_discard_locked": ("bAcc", "locked test", "AFT all records − AFT exact records only (discard penalty)"),
+        "F2_discard_external": ("bAcc", "external", "AFT all records − AFT exact records only (discard penalty)"),
+        "F3_aft_minus_rule_locked": ("bAcc", "locked test", "AFT − AMRFinderPlus rule"),
+        "F4_aft_minus_binary_locked": ("bAcc", "locked test", "AFT − binary classifier"),
+        "F5_interval_minus_collapse_bacc_trainCV": ("bAcc", "train CV, own-tuned arms", "interval likelihood − collapse"),
+        "F6_interval_minus_collapse_exactEA_locked": ("exact EA", "locked test", "interval likelihood − collapse"),
+        "F7_determinant_abs_collapse_minus_abs_interval_rc>=0.5": ("absolute error (dilutions)", "simulation W3, ≥50% carriers right-censored", "abs(collapse error) − abs(interval error)"),
+        "F8_aft_minus_constant_exactEA_external": ("exact EA", "external", "AFT − constant (training modal dilution)")}
+
+def t8_a7():
+    """Amendment A7 registered family F1-F8: genus-level inference under the corrected truth."""
+    F = json.load(open("results/a7/statistics_a7.json"))["F"]; rows = []
+    for k in sorted(F, key=lambda x: int(x[1:x.index("_")])):
+        r = F[k]; m, data, c = LAB8[k]
+        rows.append(dict(family=k.split("_")[0], data=data, contrast=c, metric=m, tasks=f"{r['n_tasks']} ({r['n_genera']} genera)",
+                         mean_of_genus_means=r["mean_of_genus_means"], genus_t_ci95=ci(r["t_ci95"]), signflip_p=fp(r["signflip_p"]),
+                         wild_cluster_bootstrap_p=fp(r["wcb_p"]), holm_p=fp(r["holm_p"]), verdict=r["text_verdict"]))
+    out(pd.DataFrame(rows), "Table8_amendment_A7")
+
 if __name__ == "__main__":
-    for f in (sys.argv[1:] or ["t1_data", "t2_methods", "t3_censoring", "t4_comparators", "t5_portability", "t6_hier", "s1_space", "s2_pertask", "s3_changes", "s4_species", "s5_submitter", "s6_cost", "s7_mechanism", "s8_posthoc", "t7_a3"]):
+    for f in (sys.argv[1:] or ["t1_data", "t2_methods", "t3_censoring", "t4_comparators", "t5_portability", "t6_hier", "s1_space", "s2_pertask", "s3_changes", "s4_species", "s5_submitter", "s6_cost", "s7_mechanism", "s8_posthoc", "t7_a3", "t8_a7"]):
         globals()[f]()
