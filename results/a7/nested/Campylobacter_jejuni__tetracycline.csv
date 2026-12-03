@@ -1,0 +1,16 @@
+task,species,drug,fold,arm,n_fit,chosen,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,0,interval,692,0,0.9942938340673729,0.016725175677030614,0.9027993779160186,0.8861538461538462,975,1286
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,0,collapse,692,0,0.9942938340673729,0.025932039652604245,0.9315707620528771,0.9364102564102564,975,1286
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,0,exact_only,506,0,0.9942938340673729,0.039849537184902514,0.9074650077760498,0.9456410256410256,975,1286
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,1,interval,1610,0,0.9948453608247423,0.013294452882668218,0.8967391304347826,0.8628158844765343,277,368
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,1,collapse,1610,0,0.9948453608247423,0.02354170205341472,0.9456521739130435,0.927797833935018,277,368
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,1,exact_only,1204,0,0.9948453608247423,0.039708625824880064,0.8994565217391305,0.9458483754512635,277,368
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,2,interval,1727,0,0.9963768115942029,0.015174410549590012,0.9163346613545816,0.8813559322033898,177,251
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,2,collapse,1727,0,0.9963768115942029,0.024176967245982083,0.9561752988047809,0.9378531073446328,177,251
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,2,exact_only,1304,0,0.9963768115942029,0.038402381770741165,0.9442231075697212,0.9548022598870056,177,251
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,3,interval,1909,0,1.0,0.021707565297244,0.8840579710144928,0.8431372549019608,51,69
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,3,collapse,1909,0,1.0,0.032853589197929335,0.9130434782608695,0.9019607843137255,51,69
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,3,exact_only,1430,0,1.0,0.04960110409276005,0.8985507246376812,0.9215686274509803,51,69
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,4,interval,1974,0,,,1.0,1.0,1,4
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,4,collapse,1974,0,,,1.0,1.0,1,4
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,tetracycline,4,exact_only,1480,0,,,1.0,1.0,1,4

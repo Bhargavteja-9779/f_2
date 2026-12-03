@@ -19,3 +19,15 @@ results/a7/nested/Escherichia_coli__piperacillin-tazobactam.csv 15 rows
 results/a7/nested/Escherichia_coli__cefazolin.csv 15 rows
 results/a7/nested/Escherichia_coli__cefepime.csv 15 rows
 results/a7/nested/Escherichia_coli__tobramycin.csv 15 rows
+results/a7/nested/Escherichia_coli__levofloxacin.csv 14 rows
+results/a7/nested/Escherichia_coli__aztreonam.csv 15 rows
+results/a7/nested/Campylobacter_jejuni__ciprofloxacin.csv 15 rows
+results/a7/nested/Campylobacter_jejuni__tetracycline.csv 15 rows
+results/a7/nested/Klebsiella_pneumoniae__ceftriaxone.csv 15 rows
+results/a7/nested/Klebsiella_pneumoniae__ceftazidime.csv 15 rows
+results/a7/nested/Campylobacter_coli__ciprofloxacin.csv 12 rows
+results/a7/nested/Campylobacter_coli__erythromycin.csv 12 rows
+results/a7/nested/Campylobacter_coli__tetracycline.csv 12 rows
+results/a7/nested/Klebsiella_pneumoniae__piperacillin-tazobactam.csv 15 rows
+results/a7/nested/Acinetobacter_baumannii__ciprofloxacin.csv 14 rows
+results/a7/nested/Klebsiella_pneumoniae__meropenem.csv 15 rows

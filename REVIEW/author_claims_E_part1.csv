@@ -14,3 +14,26 @@ R30-12,open,Sec 2.1; References,manuscript/references/references.md,Versions in 
 R30-13,open,Sec 2.3,manuscript/source/manuscript.md,'>=' and '<' coding still not described
 R30-14,open,Throughout,manuscript/source/manuscript.md; manuscript/build/build_docx.js,Binomials and gene symbols not italicised
 R30-15,open,Sec 3.4 para 3,manuscript/source/manuscript.md,T2 sign convention still not defined in text
+R31-1,fixed,Sec 1 para 3; Sec 4 para 3; References,manuscript/references/references.md; manuscript/references/verification.csv,Kulkarni et al. 2026 cited and distinguished (one organism/one plate vs mixed public panels); Crossref-verified (de82003d6)
+R31-2,open,Sec 3.4; Sec 1 para 3; Sec 4 para 3,manuscript/references/references.md,Lubin 2004 and Svensson 2025 not cited; Discussion partly repositions contribution but 3.4 not framed as confirmation-at-scale
+R31-3,open,Sec 3.1; Sec 1,manuscript/references/references.md,FerrumSL/breakpoint-drift not cited; 2.8% vs Aselstyne 19% discrepancy not discussed
+R31-4,open,Sec 1; Sec 3.6,manuscript/rendered/manuscript.md,"RQ3 prior-art positioning (Gerada, Batisti Biffignandi, Toussaint) not added"
+R31-5,fixed,Sec 3.4; Sec 4 para 3; Abstract; Sec 5,results/a7/statistics_a7.json (W3; F.F7); scripts/a7_e9_sim.py,"Discussion: censored models already used; 'what this study adds is an estimate of the error'; real-data advantage unknown; headline from non-circular W3 sim (1.46, CI 0.88-2.03, Holm p 0.010)"
+R31-6,open,Sec 3.5; Sec 1,manuscript/references/references.md,Rule test-informed acknowledged and 'no learner shown to differ'; Grazian 2023 not cited
+R32-1,limitation,Sec 2.5; Sec 2.10; Sec 3.2; Sec 3.5; Sec 4 limitations,results/a7/labboot.json; results/a7/statistics_a7.json (V1_subsets; V3_labboot),"Split not rebuilt (would need new test access); genus->test-lab bootstrap added (F1 CI 0.081-0.243); aliases merged for independence; 66% locked from training institution, 948/2,290 independent disclosed"
+R32-2,fixed,Sec 2.10; Abstract; Sec 3.2-3.5; Sec 5,results/a7/statistics_a7.json (F); scripts/a7_statistics.py,Holm over fixed family F1-F8; only F7 supported; rule-better-on-independent and hier-beats-rule claims withdrawn as not established
+R32-3,open,Sec 2.10; Sec 3.3 para 4; Sec 3.5 para 1,results/a7/statistics_a7.json (F.F6); results/statistics_v2.json,"Single verdict rule set and genus-level F6 reported, but -0.146 Holm p<0.001 and RQ4 'better than' deposited-label/multiclass still worded from Holm-Wilcoxon"
+R32-4,open,Sec 2.12; Sec 3.2-3.3,results/a7/sym/; results/a7/nested/; results/a7/statistics_a7.json (W2_sym; W2_nested),"Own-tuned configs done (interval-collapse +0.015, CI -0.008 to +0.038); nested tuning incomplete (10 tasks, 2 genera) and unreported; E1/S3/E5 not re-run"
+R32-5,open,Sec 3.3 para 2; Abstract; Sec 5,results/a7/a5/statistics_a5.json,A5 rerun under corrected truth; 'confirmed equivalence' removed from Abstract/Conclusion; D14 H2/H3 not reported; text says 'three' straddling cells but results give 4 cells/4 tasks; 3-cluster percentile bootstrap; no power
+R32-6,fixed,Sec 3.3 para 2; Sec 4 para 2,results/a3/statistics_a3.json (E1.dose_response),E1-H1 reversal reported (rho -0.29/-0.30/-0.24)
+R32-7,open,Sec 3.3 heading and paras 2-3; Abstract; Sec 4,results/a4/statistics_a4.json (S2); results/a7/a5/statistics_a5.json,"Post hoc, by-construction, genus not established and not confirmed on real editions now stated; recommendation removed; still in 3.3 heading and Abstract"
+R32-8,open,Sec 2.10; Table 4; Sec 3.3-3.7,results/a7/statistics_a7.json; tables/Table4_amendment_A3.md,"Genus t-interval primary, undercoverage and sign-flip floor stated; Table 4 still has species-cluster 'supported' verdicts; species-level sign-flip p still quoted"
+R32-9,fixed,Sec 2.10; Sec 3.2; Sec 3.5,"experiments/PREREGISTRATION.md (A7 W0, W4); results/a7/statistics_a7.json (F.F1)","Genus-equal mean with median always reported; registered in A7; discard 0.170 (genus) vs 0.189 (task mean), median 0.165; independent rule advantage withdrawn"
+R32-10,open,Sec 3.4; Abstract; Sec 5,results/a7/statistics_a7.json (W3; F.F7); results/a4/statistics_a4.json (S1b),Headline now from non-circular W3 sim with task unit; but 3.4 para 2 still has family-level S1b means and 'about two dilutions' from interval-generated S1
+R32-11,fixed,Title; Abstract; Sec 1; Sec 2.11; Sec 5,manuscript/rendered/manuscript.md; experiments/PREREGISTRATION.md,Title/Abstract/Conclusion exploratory; novelty-gate motivation and post hoc origin stated
+R32-12,open,Sec 3.2 para 2,results/a7/w1_discard_direction.csv; results/a4/statistics_a4.json (S3),'74%' removed and class-balance split (W1) reported; order dependence and interval-EA composition effect not stated
+R32-13,open,Sec 3.1 para 2,scripts/audit_rq1.py,Record-resampled 95% CI still printed
+R32-14,open,Sec 2.5; Sec 3.5,results/a7/rescore_subsets.json,"Per-set counts 948/2,290 and denominators 7,924/3,126 now consistent; per-task counts not reported"
+R32-15,open,Sec 3.3 para 2,results/a3/e1_contrasts.csv,'Averaged over scenarios' still present
+R32-16,open,Sec 3.5 para 1,experiments/PREREGISTRATION.md,No deviation entry for NI estimand; species-cluster NI interval still used
+R32-17,open,Sec 2.10; Sec 3.5; Sec 3.8,manuscript/rendered/manuscript.md,RQ4 family unchanged; SHAP seed 0; no external tool comparison
