@@ -1,0 +1,53 @@
+task,species,pen,size_part,prev_all,prev_exact,n_exact,direction,degenerate
+Acinetobacter_baumannii__amikacin,Acinetobacter baumannii,0.390388325847148,0.21549731429453656,0.6338120517464112,0.7707761321881834,43.2,exact set depleted of S (left-censored lost),False
+Acinetobacter_baumannii__ampicillin-sulbactam,Acinetobacter baumannii,0.13775344867495043,0.06984309206152206,0.6643063951420268,0.4113623827909542,164.0,exact set depleted of NS (right-censored lost),False
+Acinetobacter_baumannii__ciprofloxacin,Acinetobacter baumannii,0.4780541730312886,-0.004996674426338554,0.8748619924278133,0.1645256916996046,22.75,exact set depleted of NS (right-censored lost),False
+Acinetobacter_baumannii__gentamicin,Acinetobacter baumannii,0.19317348248670452,0.19317348248670452,0.9096577307045244,0.6956516290726817,33.6,exact set depleted of NS (right-censored lost),False
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,0.19805803433104052,0.035223554564045356,0.4445199181025097,0.4609563527801685,186.0,balanced (|diff|<=0.05),False
+Campylobacter_coli__ciprofloxacin,Campylobacter coli,0.0,2.220446049250313e-16,0.239994914147775,0.2373796883771721,762.0,balanced (|diff|<=0.05),False
+Campylobacter_coli__erythromycin,Campylobacter coli,0.4996418338108882,2.220446049250313e-16,0.0563958571972675,0.006566469195624,730.5,balanced (|diff|<=0.05),True
+Campylobacter_coli__tetracycline,Campylobacter coli,0.0,0.0,0.5241590703304406,0.1687943820107892,440.25,exact set depleted of NS (right-censored lost),False
+Campylobacter_jejuni__ciprofloxacin,Campylobacter jejuni,0.0,0.0,0.2057330006914256,0.2059511064364173,1581.6,balanced (|diff|<=0.05),False
+Campylobacter_jejuni__tetracycline,Campylobacter jejuni,0.0,0.0,0.4426641584667936,0.3345170759664856,1184.8,exact set depleted of NS (right-censored lost),False
+Escherichia_coli__amikacin,Escherichia coli,0.12245763425351719,0.08559184824489952,0.0626924061072748,0.5904010638484323,136.8,exact set depleted of S (left-censored lost),False
+Escherichia_coli__amoxicillin-clavulanic_acid,Escherichia coli,0.07543999759993525,0.009010466236403447,0.1758500791424839,0.1626205110858493,3865.6,balanced (|diff|<=0.05),False
+Escherichia_coli__ampicillin,Escherichia coli,0.361888118285131,0.019422879675420446,0.4346984626060972,0.0083385752149531,1956.0,exact set depleted of NS (right-censored lost),True
+Escherichia_coli__aztreonam,Escherichia coli,0.18384764012932697,0.10759943050100707,0.2023270641183538,0.7339862263968113,143.2,exact set depleted of S (left-censored lost),False
+Escherichia_coli__cefazolin,Escherichia coli,0.09943889746002199,0.026922369227730725,0.3785711302533639,0.2687192293027809,1156.0,exact set depleted of NS (right-censored lost),False
+Escherichia_coli__cefepime,Escherichia coli,0.1954664652939354,0.041633948581358604,0.2157411737925382,0.5105520266103085,557.6,exact set depleted of S (left-censored lost),False
+Escherichia_coli__cefotaxime,Escherichia coli,0.1309309309309309,0.1287987987987988,0.8971809186222639,0.8549145141321628,185.6,balanced (|diff|<=0.05),False
+Escherichia_coli__cefoxitin,Escherichia coli,0.03554052890356174,-0.0036456399711073395,0.2063048810700252,0.1052105412540326,2748.0,exact set depleted of NS (right-censored lost),False
+Escherichia_coli__cefpodoxime,Escherichia coli,0.3808284784463105,0.26114173465764146,0.1855585416923706,0.5059523809523809,21.25,exact set depleted of S (left-censored lost),False
+Escherichia_coli__ceftazidime,Escherichia coli,0.0416537764175412,0.047236019336954316,0.1930508073165316,0.5645531285055305,688.0,exact set depleted of S (left-censored lost),False
+Escherichia_coli__ceftriaxone,Escherichia coli,0.41159513860771335,0.06246448060354792,0.2113712582237256,0.9350239577346416,532.0,exact set depleted of S (left-censored lost),False
+Escherichia_coli__chloramphenicol,Escherichia coli,0.07520154650323918,0.0015190904507071945,0.0942865760783277,0.0507177879440827,2987.2,balanced (|diff|<=0.05),False
+Escherichia_coli__ciprofloxacin,Escherichia coli,-0.004141638954835547,0.027434442930557523,0.2488397177140347,0.5003393055968391,480.8,exact set depleted of S (left-censored lost),False
+Escherichia_coli__doxycycline,Escherichia coli,0.2884367056339108,0.006084236243398045,0.1863228749976453,0.0676052094914613,499.2,exact set depleted of NS (right-censored lost),False
+Escherichia_coli__gentamicin,Escherichia coli,0.15122055712881888,0.005600438402125207,0.1582974236745835,0.0853140024906135,2823.2,exact set depleted of NS (right-censored lost),False
+Escherichia_coli__levofloxacin,Escherichia coli,0.3483982075976457,0.03649344569288382,0.8987704677946423,0.962116403781628,105.75,exact set depleted of S (left-censored lost),True
+Escherichia_coli__piperacillin-tazobactam,Escherichia coli,0.08208862346510337,0.029476539651833833,0.061678718260093,0.3047059830590842,354.4,exact set depleted of S (left-censored lost),False
+Escherichia_coli__tetracycline,Escherichia coli,0.35543322161333213,0.010187807787898406,0.3818328894380067,0.7582020728409361,214.4,exact set depleted of S (left-censored lost),False
+Escherichia_coli__tobramycin,Escherichia coli,0.3242421355855346,0.11101580059520799,0.1508368028268649,0.9173509361592752,155.2,exact set depleted of S (left-censored lost),False
+Escherichia_coli__trimethoprim-sulfamethoxazole,Escherichia coli,0.43109427885337703,0.14181263174687497,0.1593015244511958,0.0084978577814702,313.6,exact set depleted of NS (right-censored lost),True
+Klebsiella_pneumoniae__amikacin,Klebsiella pneumoniae,0.1928986460001234,0.0015788458541613482,0.4339687898058995,0.7028624591917352,208.8,exact set depleted of S (left-censored lost),False
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid,Klebsiella pneumoniae,0.10448014920873527,0.12758070094654417,0.6003578653410865,0.4321188259133522,142.4,exact set depleted of NS (right-censored lost),False
+Klebsiella_pneumoniae__cefepime,Klebsiella pneumoniae,0.0843492562774193,0.03016136189648555,0.7591030562314812,0.5042104303444631,113.6,exact set depleted of NS (right-censored lost),False
+Klebsiella_pneumoniae__ceftazidime,Klebsiella pneumoniae,0.1442827743550531,0.07115263880309608,0.6323205338479012,0.7696213748516655,177.6,exact set depleted of S (left-censored lost),False
+Klebsiella_pneumoniae__ceftriaxone,Klebsiella pneumoniae,0.2952914184631493,0.05399261551348744,0.7113991037745517,0.991185450634992,91.2,exact set depleted of S (left-censored lost),True
+Klebsiella_pneumoniae__ciprofloxacin,Klebsiella pneumoniae,0.2925447868787898,0.06909606812233537,0.8530456774814039,0.9678571372802278,102.4,exact set depleted of S (left-censored lost),True
+Klebsiella_pneumoniae__ertapenem,Klebsiella pneumoniae,0.37481514500772495,0.15032793125026245,0.5741526706522271,0.7382478632478633,38.25,exact set depleted of S (left-censored lost),False
+Klebsiella_pneumoniae__gentamicin,Klebsiella pneumoniae,0.19309056242055567,0.06133918044699471,0.542880996298415,0.6091693742239046,123.2,exact set depleted of S (left-censored lost),False
+Klebsiella_pneumoniae__imipenem,Klebsiella pneumoniae,0.2760756785140661,0.10020177508063888,0.7736829727633209,0.8417658391426286,173.6,exact set depleted of S (left-censored lost),False
+Klebsiella_pneumoniae__levofloxacin,Klebsiella pneumoniae,0.1825369332654101,0.004352521650535013,0.9054454352982064,0.9085159746930428,126.4,balanced (|diff|<=0.05),False
+Klebsiella_pneumoniae__meropenem,Klebsiella pneumoniae,0.17648085805401992,0.042995064812778594,0.6145640447335312,0.718791590428324,134.4,exact set depleted of S (left-censored lost),False
+Klebsiella_pneumoniae__piperacillin-tazobactam,Klebsiella pneumoniae,0.1553540359205149,0.050525338376945395,0.633646554887161,0.6187479843730838,240.0,balanced (|diff|<=0.05),False
+Klebsiella_pneumoniae__tetracycline,Klebsiella pneumoniae,0.2999292374292374,0.06392769730269732,0.6349310455265973,0.5226148885054338,138.4,exact set depleted of NS (right-censored lost),False
+Klebsiella_pneumoniae__tobramycin,Klebsiella pneumoniae,0.3659332638776678,0.05333536969356334,0.719508527119301,0.9493841549404568,84.8,exact set depleted of S (left-censored lost),False
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole,Klebsiella pneumoniae,0.30904099555281517,0.10002375604767022,0.7343576679934939,0.2717332933698,32.8,exact set depleted of NS (right-censored lost),False
+Salmonella_enterica__amoxicillin-clavulanic_acid,Salmonella enterica,0.03194187107909896,0.040329874216011974,0.194179548454241,0.391443545152543,1066.4,exact set depleted of S (left-censored lost),False
+Salmonella_enterica__ampicillin,Salmonella enterica,0.38549207710343036,0.03558332358657801,0.2784894443466715,0.0047215336609541,500.0,exact set depleted of NS (right-censored lost),True
+Salmonella_enterica__cefoxitin,Salmonella enterica,0.0007370064807535881,0.0003311889627534148,0.1326860879830835,0.0678833803987904,4325.6,exact set depleted of NS (right-censored lost),False
+Salmonella_enterica__ceftriaxone,Salmonella enterica,0.4366129215748411,0.029975091836662027,0.1404508130001209,0.9802301867750628,649.6,exact set depleted of S (left-censored lost),True
+Salmonella_enterica__gentamicin,Salmonella enterica,0.044348215409047764,0.0021650488316365957,0.1289382194490977,0.0912595248762656,2698.4,balanced (|diff|<=0.05),False
+Salmonella_enterica__tetracycline,Salmonella enterica,0.3835814183138392,0.08079217763835878,0.5130793052055515,0.9376194414904092,164.0,exact set depleted of S (left-censored lost),False
+Staphylococcus_aureus__clindamycin,Staphylococcus aureus,0.14009283699865394,0.024980736398467873,0.3625095231356224,0.1261649163178508,71.2,exact set depleted of NS (right-censored lost),False
