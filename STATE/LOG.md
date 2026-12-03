@@ -92,3 +92,4 @@
 - 2026-12-03T08:23:39Z session13: nested tuning W2 complete (53 tasks) and reported in 3.3; Table 8 (A7 F1-F8); legends 3-6 superseded note; cefotaxime diag. Verifier E running.
 - 2026-12-03T08:25:38Z session13 end: verifier E applied; handoff written.
 - 2026-12-03T08:32:43Z session 14: C.0 resume; fast-forward claude/fervent-newton-enqf6y to origin/claude/brave-planck-bqxtkw (session 13, 69 steps; all branches ancestors).
+- 2026-12-03T08:34:20Z A7/W4 S2 recompute: E1 re-run under v7 truth (TRAIN only) -> results/a7/w4_e1 (2,004/45,799 exact training labels differ v2 vs v7, mostly QC exclusions).
