@@ -1,5 +1,9 @@
 # HANDOFF
 
+## Session 15 (claude/eloquent-edison-s7km9p)
+- C.0: fast-forwarded to fervent-newton (session 14; all branches ancestors). Env f_2, data present.
+- Cycle 4: R38-R41 complete; R42-R44 were stubs, R45 missing -> relaunched as fresh agents. If session dies, relaunch only reviews lacking Recommendation / issues CSV.
+
 ## Session 13 (claude/brave-planck-bqxtkw)
 - C.0: fast-forwarded to dreamy-albattani (session 12; all branches ancestors); switched to env f_2; setup/get_data/17 tests/verify_state OK.
 - Issues R30, R31, R34, R35, R36 merged into REVIEW/issues.csv.
