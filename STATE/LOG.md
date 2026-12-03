@@ -50,3 +50,4 @@
 - 2026-12-02T20:52:13Z session 9 stopped at user request: cycle-2 R22-R24 complete, R25/R26 partial, R27-R29 and responses R14-R21 not done.
 - 2026-12-03T04:09:03Z session 10: C.0 resume; fast-forward claude/eloquent-edison-s7km9p to origin/claude/fervent-newton-enqf6y (session 9, 33 steps; all branches ancestors).
 - 2026-12-03T04:17:12Z session 10: env f_2, get_data OK, 17 tests, verify_state OK; launched R25-R29 reviewers and R14-R21 response agents (fresh).
+- 2026-12-03T04:22:13Z R28 (rejector) received: reject (1 FATAL E2 inversion, 4 MAJOR incl. re-censoring bAcc gain is breakpoint artefact, E9 tail families).
