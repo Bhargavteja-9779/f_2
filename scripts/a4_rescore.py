@@ -56,23 +56,45 @@ def main():
     c = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
     import datetime
     with open("results/test_access_log.csv", "a") as f:
-        f.write(f"{datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')},{c},all_main_tasks,{'+'.join(METHODS)},locked_test+external_temporal,\"A4 re-scoring (stored predictions, no refit)\"\n")
+        f.write(f"{datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')},{c},all_main_tasks,{'+'.join(METHODS)},locked_test+external_temporal,\"A4 re-scoring (stored predictions, no refit; restarted after a slow first run was stopped)\"\n")
     ts = pd.read_csv("data/splits/task_selection.csv").query("selected"); rows = []
     dd = d.merge(sp[["biosample", "split"]], on="biosample")
+    from bpdrift.interpret import categorise
+    from bpdrift.mic import step_interval
+    from bpdrift.metrics import binary_metrics, essential_agreement
     for r in ts.itertuples():
         task = A3R.key(r.species, r.drug); tr = dd[(dd.species == r.species) & (dd.drug == r.drug) & (dd.split == "train")]
-        dtask = d[(d.species == r.species) & (d.drug == r.drug)]
+        dtask = d[(d.species == r.species) & (d.drug == r.drug)]; bp = E.lookup(r.species, r.drug, ED)
+        if bp is None: continue
+        ytr, _ = E.truth_ns(tr, r.species, r.drug, ED); prev = float(np.nanmean(ytr)); cache = {}
         for m in METHODS:
             for f in sorted(glob.glob(f"results/runs_v2/{task}__{m}/*/seed_*/predictions.parquet")):
                 seed = int(f.split("seed_")[1].split("/")[0]); P0 = pd.read_parquet(f)
                 for evset in ["locked_test", "external_temporal"]:
-                    Pe = P0[P0.set == evset]; bm = bmd_mask(Pe, dtask)
-                    subs = {"all": Pe, "bmd_only": Pe[bm]}
-                    for k, v in SS.items(): subs[k] = Pe[Pe.biosample.isin(v)]
-                    for sub, P in subs.items():
-                        if len(P) < 10: continue
-                        mm = A3R.metrics(P, tr, r.species, r.drug, ED)
-                        if mm: rows.append(dict(task=task, species=r.species, method=m, seed=seed, eval_set=evset, subset=sub, n=len(P), **A3R.ea(P), **mm))
+                    Pe = P0[P0.set == evset].reset_index(drop=True)
+                    ck = (evset, tuple(Pe.biosample))
+                    if ck not in cache:                      # labels depend only on the evaluation rows, not on the method/seed
+                        c = np.array([categorise(l, h, bp["S"], bp["R"], "CLSI") for l, h in zip(Pe.lo, Pe.hi)])
+                        y = np.where(c == "S", 0.0, np.where(np.isin(c, ["I", "R"]), 1.0, np.nan))
+                        st = np.array([step_interval(l, h) for l, h in zip(Pe.lo, Pe.hi)]).reshape(-1, 2)
+                        masks = {"all": np.ones(len(Pe), bool), "bmd_only": bmd_mask(Pe, dtask)}
+                        for k, v in SS.items(): masks[k] = Pe.biosample.isin(v).values
+                        cache[ck] = (c, y, st, masks)
+                    c, y, st, masks = cache[ck]; p = Pe["p_ns_CLSI_2026"].values.astype(float) if "p_ns_CLSI_2026" in Pe else None
+                    for sub, mk in masks.items():
+                        if mk.sum() < 10 or p is None: continue
+                        keep = mk & ~np.isnan(y); o = dict(task=task, species=r.species, method=m, seed=seed, eval_set=evset, subset=sub, n=int(mk.sum()))
+                        if not Pe.pred_step.isna().all():
+                            a, n = essential_agreement(Pe.pred_step.values[mk], st[mk, 0], st[mk, 1]); b, nn = essential_agreement(Pe.pred_step.values[mk], st[mk, 0], st[mk, 1], exact_only=True)
+                            o.update(ea_interval=a, ea_exact=b, n_exact=nn)
+                        if keep.sum() >= 10 and len(np.unique(y[keep])) == 2:
+                            for nm, thr in [("t05", 0.5), ("tprev", prev)]:
+                                bm = binary_metrics(y[keep], p[keep], thr=thr); o[f"bacc_{nm}"] = bm["bacc"]; o[f"sens_{nm}"] = bm["sens"]; o[f"spec_{nm}"] = bm["spec"]
+                                pp = p[mk] >= thr; cc = c[mk]
+                                o[f"vme_std_{nm}"] = float((~pp[cc == "R"]).mean()) if (cc == "R").any() else np.nan
+                                o[f"me_std_{nm}"] = float(pp[cc == "S"].mean()) if (cc == "S").any() else np.nan
+                            o["train_prev"] = prev; o["n_cat"] = int(keep.sum()); o["n_pos"] = int(y[keep].sum())
+                        rows.append(o)
         print(task, flush=True)
     R = pd.DataFrame(rows); num = [c for c in R.columns if c not in ("task", "species", "method", "seed", "eval_set", "subset")]
     R.groupby(["task", "species", "method", "eval_set", "subset"])[num].mean().reset_index().to_csv(f"{OUT}/rescore_task_level.csv", index=False)
