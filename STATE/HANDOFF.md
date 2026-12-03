@@ -1,5 +1,10 @@
 # HANDOFF
 
+## Session 20 (claude/dreamy-albattani-k2pkrs)
+- C.0: adopted eloquent-edison (session 19) tree into this branch (merge commit 3b8f96ae8; cycle-3 dreamy commits kept in history only). Env f_2: EBI hosts added.
+- USER: stop reviews; novelty experiments first, then paper.
+- A8 registered (714aae05d) before download; EBI 2026-07 downloaded (md5 OK, data/ebi/CHECKSUMS), built (scripts/a8_ebi_build.py; results/a8/build_summary.json). RUNNING scripts/a8_ebi_eval.py (resumable; skips existing units; logs access once per unit). Then scripts/a8_statistics.py.
+
 ## Session 19 (claude/eloquent-edison-s7km9p) STOPPED at user request
 - C.0: fast-forwarded to fervent-newton (session 18). claude/dreamy-albattani-k2pkrs NOT merged (divergent cycle-3 fork with its own A7; see DECISIONS); author instruction carried over: Funding = none, COI = none, verification sentence stays bracketed for authors (agent must not write the attestation).
 - DONE: safety metrics under v7 (scripts/a7_safety_v7.py, results/a7/safety_v7.json, 1 logged access): pooled VME AFT 0.109 vs rule 0.082; acceptance 4 vs 7; Table 2/Fig 7 v7; D17 updated.
