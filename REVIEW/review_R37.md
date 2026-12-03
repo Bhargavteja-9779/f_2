@@ -200,4 +200,60 @@ Leakage of information into design choices is disclosed: the A1 features and the
 - **Evidence:**
   - The timing table in Section 2 above shows every amendment committed 15 s to 3.4 min before its first result. No registered text was altered afterwards.
   - However, the A4 draft scripts were committed 3 min 23 s before the A4 registration.
-  - None of the train-only run logs (`a3_e1.log`, `a4/e2s.log`, `
+  - None of the train-only run logs (a3_e1.log, a4/e2s.log, a4/pair.log, a4/e9sim.log, a5/run.log, a6/t1.log) contains a start timestamp, and train-only runs are not entered in the access log.
+  - All commits are authored by the agent; git timestamps are self-asserted and the history is rewritable. No external registry (e.g. OSF) holds the protocol.
+- **Why it matters:** The claim "registered before any experiment was run" for A3–A6 rests only on the agent's own records.
+- **Fix:** Deposit the protocol and amendment history (with commit hashes) in an external timestamped registry; write run-start timestamps and the HEAD hash into every train-only run log; state this limitation in Section 2.11.
+- **New experiment:** no.
+
+### R37-8 — MODERATE — Registered analyses computed but not reported
+- **Location:** Section 2.11; Tables 2, 5, S3, S5; results/learning_curve.csv; results/raw_results_v2.csv; protocol sections 8 and 12 and A1.
+- **Evidence:** learning curve run (212 test accesses) and withheld (D5); Brier score registered and computed but absent, with no deviation; RQ4 on cluster-disjoint subsets (registered RQ5) present in statistics_v2.json but missing from Table 5; A1 promised that all v1 results would be "reported unchanged", but Table S3 shows only 5 contrasts (v1 RQ3 omitted); the external-set Holm p = 0.033 for AFT vs exactified AFT is not mentioned; Table S5 shows a significant hierarchical correlation (rho 0.305, p 0.026) that the text does not mention.
+- **Why it matters:** Readers cannot judge selective reporting unless every registered output is visible. None of these omissions is clearly self-serving.
+- **Fix:** Add a supplementary table of all registered outputs (learning curve with its caveats, Brier, cluster-disjoint RQ4, full v1 results), or add a deviation entry for each omission.
+- **New experiment:** no.
+
+### R37-9 — MODERATE — Licences and data availability unresolved
+- **Location:** Data Availability Statement; data/DATASETS.md; data/SHA256SUMS; repository root.
+- **Evidence:** No LICENSE file. The GPL-2 AMR-package tables, including CLSI and EUCAST breakpoints, are redistributed in data/raw/amr_pkg without a licence notice, and CLSI copyright is not addressed. The Data Availability Statement contains [REPOSITORY URL] and [Zenodo DOI] placeholders. task_selection_fresh.csv is not listed in SHA256SUMS.
+- **Fix:** Add a code licence and third-party notices; confirm redistribution terms for the breakpoint tables, or replace them with a download script; complete the statement; add the missing checksum.
+- **New experiment:** no.
+
+### R37-10 — MINOR — The supplementary protocol calls the AI-generated reviews "independent"
+The A2 heading and rationale say "independent review", which contradicts the main text and the GenAI statement. Add a bracketed clarification in the reproduced protocol.
+
+### R37-11 — MINOR — Indeterminate-share figures mix two definitions
+The median "0.1%" comes from one definition (0.0006 in manuscript_values.json). The mean 3.4%, the 5 tasks at 5% or more, and the maximum of 67% come from results/a4/task_indeterminate_share.csv, whose median is 0.015%. Use a single definition throughout.
+
+### R37-12 — MINOR — The similarity check is weak
+It is an in-house 8-gram comparison against 386 abstracts only. The one flagged sentence is generic and acceptable. Run a standard full-text tool before submission.
+
+### R37-13 — MINOR — One citation is a meeting abstract
+All 40 DOIs resolve and their metadata match, but Hammel et al. (2003) is a one-page meeting abstract (Clin Pharmacol Ther 73, P24). It is cited as primary evidence and listed without a page. Label it as an abstract or replace it with a full paper.
+
+### R37-14 — MINOR — Seed sensitivity of the mechanism experiments
+The release runs are complete for seeds 0–9, but E1, E5, E9, S4 and A5 use seed 0 only. Report a seed-sensitivity check for the headline A3–A6 effects.
+
+### R37-15 — MINOR — Small count and wording inconsistencies
+E7 uses the v1 denominator (1,031 of 7,926), while 7,924 is used elsewhere. The phrase "3,334 of the 7,924 locked-test and 3,126 external isolates" is ambiguous about which set the 3,334 isolates belong to.
+
+## Severity counts
+- FATAL: 1 (R37-1)
+- MAJOR: 5 (R37-2 to R37-6)
+- MODERATE: 3 (R37-7 to R37-9)
+- MINOR: 6 (R37-10 to R37-15)
+
+There are 8 MAJOR plus MODERATE issues, so no written explanation for a shortfall is needed. I deliberately did not escalate R37-4 and R37-5 to FATAL: the relevant facts are disclosed elsewhere in the manuscript or protocol, and no statement is fabricated. The failures are of accuracy and completeness, not misconduct.
+
+## Scores (1–10)
+| Criterion | Score |
+|---|---|
+| Novelty | 4 |
+| Rigour | 4 |
+| Statistics | 5 |
+| Reproducibility | 6 |
+| Clarity | 5 |
+| Journal fit | 6 |
+
+## Recommendation
+**Reject in current form.** The FATAL accountability issue (R37-1) alone rules out acceptance: no human has verified the work or taken responsibility for it. A resubmission could be considered once named human authors have completed and documented verification and the MAJOR issues are addressed. That means applying the registered reporting rules consistently, correcting the study-history and access-log statements, and reframing the paper around the registered outcomes or confirming the post hoc mechanisms on independent data.
