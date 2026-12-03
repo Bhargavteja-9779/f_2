@@ -14827,8 +14827,8 @@
   "external_temporal@no_cluster": 0.5121561100447857
  },
  "access": {
-  "n_lines": 2838,
-  "n_reasons": 14,
+  "n_lines": 2844,
+  "n_reasons": 15,
   "A2 corrected re-analysis": 1287,
   "prereg-v1 release run": 657,
   "amendment A1 confirmation on fresh task set": 260,
@@ -14837,6 +14837,7 @@
   "A7 binary truth fix": 106,
   "A4 multiclass EUCAST fix": 53,
   "A3 edition-specific tuning": 44,
+  "post-A4 re-scoring logged retroactively": 6,
   "A3 re-scoring": 3,
   "A4 re-scoring": 2,
   "A7 truth fix re-scoring": 1,

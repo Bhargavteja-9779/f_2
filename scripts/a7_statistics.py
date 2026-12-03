@@ -88,6 +88,8 @@ F["F6_interval_minus_collapse_exactEA_locked"] = v1.get("locked_test|all|interva
 F["F8_aft_minus_constant_exactEA_external"] = v1.get("external_temporal|all|aft_minus_constant_exactEA|v7", {})
 
 # ---------- V2 binary classifiers refitted with corrected labels ----------
+from access_log import log_access
+log_access("all_main_tasks", "binary_harmonised+binary_harmonised_hier+aft_xgb+amrfinder_rule", "A7 statistics V2 re-scoring (stored predictions, no refit)")
 v2 = {}
 def score_preds(task, method, root):
     fs = sorted(glob.glob(f"{root}/{task}__{method}/*/seed_*/predictions.parquet"))

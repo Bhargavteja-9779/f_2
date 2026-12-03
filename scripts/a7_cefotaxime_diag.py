@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Diagnostic for the E. coli cefotaxime AFT bAcc of 0.500 at threshold 0.5 (A7 response item).
-Reads TRAIN labels and the already-saved A7 isolate predictions (results/a7/isolate_preds.parquet); no new test-set access.
+Reads TRAIN labels and the already-saved A7 isolate predictions (results/a7/isolate_preds.parquet); reads stored test predictions (logged, Deviation D16).
 Output: results/a7/ecoli_cefotaxime_diag.json"""
 import sys, json
 sys.path.insert(0, "src"); sys.path.insert(0, "scripts")
@@ -11,6 +11,8 @@ d = d[(d.species == "Escherichia coli") & (d.drug == "cefotaxime")].merge(sp[["b
 t = d[d.split == "train"]
 out = dict(n_train=int(len(t)), n_train_submitters=int(t.submitter.nunique()),
            train_share_ns=float((t.lo > 1).mean()), train_share_right_censored=float((t.hi == float("inf")).mean()))
+from access_log import log_access
+log_access("Escherichia_coli__cefotaxime", "aft_xgb", "A7 cefotaxime diagnostic (stored predictions, no refit)")
 p = pd.read_parquet("results/a7/isolate_preds.parquet")
 q = p[(p.task == "Escherichia_coli__cefotaxime") & (p.method == "aft_xgb")]
 for es, g in q.groupby("eval_set"):
