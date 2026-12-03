@@ -1,0 +1,13 @@
+task,species,drug,fold,arm,n_fit,chosen,bacc,ece,ea_interval,ea_exact,n_exact,n_val
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,0,interval,66,0,0.6134287661895024,0.4171962740928963,0.5171898355754858,0.6097560975609756,205,669
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,0,collapse,66,0,0.5717109747784594,0.4540143402552182,0.5201793721973094,0.6536585365853659,205,669
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,0,exact_only,43,0,0.5,0.5882500405252165,0.2556053811659193,0.1902439024390244,205,669
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,1,interval,675,0,0.8636363636363636,0.24791413943988788,0.4166666666666667,0.40476190476190477,42,60
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,1,collapse,675,0,0.8818181818181818,0.29281801967877386,0.2,0.2619047619047619,42,60
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,1,exact_only,206,0,0.6181818181818182,0.42300088319642004,0.06666666666666667,0.09523809523809523,42,60
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,2,interval,731,2,,,1.0,,0,4
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,2,collapse,731,1,,,0.75,,0,4
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,2,exact_only,248,1,,,0.0,,0,4
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,3,interval,733,0,,,0.0,0.0,1,2
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,3,collapse,733,1,,,0.0,0.0,1,2
+Acinetobacter_baumannii__imipenem,Acinetobacter baumannii,imipenem,3,exact_only,247,1,,,0.5,1.0,1,2
