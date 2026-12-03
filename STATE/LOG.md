@@ -77,3 +77,4 @@
 - 2026-12-03T06:45:00Z A6 registered and run (T1 106 sims, T2 30 tasks): interval more accurate under misspecified sim (sp p 0.031) but biased +0.24/+0.61; T2 inconclusive. Manuscript v6 (Abstract 316 words, A6 integrated); check_numbers 0, style_lint OK.
 - 2026-12-03T06:45:59Z launched review cycle 3 (R30 desk, R31 novelty, R32 stats, R33 data, R34 competitor, R35 AE, R36 rejector, R37 integrity) as fresh agents on v6 kit.
 - 2026-12-03T06:51:13Z R35 (AE) received: reject (1 FATAL accountability; 7 MAJOR incl. unreported E1-H1 opposite-direction result, straddling near-tautological, discard comparator straw man vs binary classifier, determinant recommendation overreach).
+- 2026-12-03T06:51:59Z R30 (desk) received: desk reject (2 FATAL back matter/AI statement placeholders; 3 MAJOR post-hoc title claims, self-hosted registration, no untouched test set). Report truncated by safety interruption; hand-back summary appended, CSV complete (15).

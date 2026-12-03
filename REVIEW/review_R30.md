@@ -57,3 +57,23 @@ Access: I followed REVIEW/kit/README.md. I read the kit (manuscript.md, both PDF
 ### R30-4 — MAJOR — The "protocol-registered" claim cannot be verified independently
 - **Location:** Section 1, last paragraph ("protocol-registered benchmark"); Section 2.11; Supplementary Methods; Discussion.
 - **Evidence:** The PREREGISTRATION.md header reads: "Registered by Git commit (timestamp = proof) … Tag `prereg-v1` … (tag pushes are blocked by the environment)." Amendments A1 to A6 are dated between 29 November and 3 December 2026. The data were accessed on 29 November and A6 is dated 3 December, the day the PDF was built. Every amendment was written
+---
+[Appended by the orchestrating session, 2026-12-03: the reviewer's output was interrupted while writing R30-4. The text below is the reviewer's own hand-back summary, reproduced verbatim in substance; full issue details are in REVIEW/issues_R30.csv.]
+
+R30-4 MAJOR: "Protocol-registered" is not externally verifiable: registration and amendments A1–A6 are commits in the authors' own Git repository (tag push blocked), all dated 29 Nov–3 Dec 2026.
+R30-5 MAJOR: No untouched held-out evaluation remains (2,730 logged test-set accesses plus unlogged pre-A4 re-scoring; rule and hierarchical features test-informed). A new independent test set is needed (needs experiment).
+R30-6 MODERATE: Simulated LLM peer review is described in Methods as driving the corrections/amendments; the public README calls it "independent review", contradicting the manuscript.
+R30-7 MODERATE: Inference rests on 5–7 species clusters; cluster bootstrap undercovers with so few clusters; exact sign-flip floor p = 0.031 (6 species) / 0.0625 (5); several Campylobacter species means exactly 0.
+R30-8 MODERATE: Limited novelty and partial section fit; the robust finding (discarding censored MICs costs accuracy) is expected.
+R30-9 MODERATE: Readability: amendment/deviation codes (A1–A6, D1–D14, E1–E9, S1–S8, T1–T2) dominate; Table 4 uses code identifiers.
+R30-10 MODERATE: Closest prior work (Shuaibu 2026) is a Zenodo dataset record framing the Discussion; checklist says no human has read it.
+R30-11 MINOR: No word/figure/table counts or line numbers; figures RGBA PNG not TIFF/JPEG; Figure 1 text overflow; section order.
+R30-12 MINOR: Datasets not cited in the reference list.
+R30-13 MINOR: Section 2.3 does not define handling of "≥" and "<" readings (4.5% of records).
+R30-14 MINOR: Species and gene names not italicised.
+R30-15 MINOR: Sign of the T2 contrast not defined.
+
+Compliance checks passed: abstract 316 words (≤ 350); main text ~9,180 words (≤ 12,000); 8 keywords; Ethics and COI present; data checksums verify; headline counts match frozen data (417,895 records, 30,444 isolates, 58.0% censored); similarity check flags one standard phrase (journal should still run iThenticate).
+
+Scores: novelty 4, rigour 5, statistics 5, reproducibility 6, clarity 4, journal fit 6.
+Recommendation: Reject (desk reject; return without review).
