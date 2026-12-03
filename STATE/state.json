@@ -73,9 +73,10 @@
   "J.12_table8_A7",
   "J.3b_verifier_E",
   "J.12b_verifierE_partial_fixes",
-  "J.13_review_cycle_4"
+  "J.13_review_cycle_4",
+  "J.14_responses_R38-R45_verifier_F"
  ],
- "next_action": "Responses R38-R45 were STOPPED at session end (partial files may exist: REVIEW/response_R38..R45.md, author_claims_F_part1/2.csv). Relaunch them as fresh agents (one for R38-R41 -> author_claims_F_part1.csv, one for R42-R45 -> author_claims_F_part2.csv; template REVIEW/response_R10.md; honest fixed|limitation|open) and WAIT in-session. Then concat author_claims_F; fresh verifier F -> REVIEW/verifier_F.csv, apply to issues.csv; gate v8 fresh scorer; E.6.5 novelty iteration (candidate: independent confirmation on EBI AMR Portal/CABBAGE, R39-5; reconcile Shuaibu 2026/Aselstyne 2026, R39-3/4); review cycle 5. HUMAN BLOCKER items: back matter + AI verification.",
+ "next_action": "Fix verifier-F open/partial items (author mode): F7 out of real-data Holm family / not 'supported' in Table 8; Sec 2.4 superseded vs corrected truth labelling (Table 2 VME, Table 6, Fig 6, Abstract VME 7.7/3.6 labelled); Sec 3.2 decomposition self-contradiction; 32->25 straddling tasks; -0.035/-0.032 reconciliation; 'in every genus' (Staph ~0); twins/nested 'no change' wording with intervals; F4 lab-clustered CI from refitted classifier; Staph single-lab degeneracy; aft_hier_mono + Brier reporting (R45-9/11); Fig 3 layout; Fig 1 graphic; LEAKAGE_AUDIT. Then gate v8 fresh scorer; E.6.5 novelty iteration (EBI/CABBAGE unreachable from env: needs network host ebi.ac.uk); review cycle 5. HUMAN BLOCKER: back matter + AI verification.",
  "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
  "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
  "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -85,9 +86,9 @@
   "AMR R package clinical_breakpoints (CLSI/EUCAST 2011-2026)"
  ],
  "review_round": 23,
- "open_fatal": 16,
- "open_major": 139,
- "open_moderate": 191,
+ "open_fatal": 13,
+ "open_major": 123,
+ "open_moderate": 177,
  "novelty_iteration": 5,
  "benchmark_score": 45,
  "benchmark_gate_passed": false,
@@ -97,5 +98,5 @@
  "working_branch": "claude/gifted-turing-zoq6eh",
  "last_commit": "1ac3cbaee",
  "updated_utc": "2026-12-03T10:46:57Z",
- "current_step": "J.11_review_cycle3"
+ "current_step": "J.14_verifier_F_applied"
 }
