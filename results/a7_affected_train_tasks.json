@@ -1,0 +1,27 @@
+{
+ "CLSI 2026": [
+  "Escherichia_coli__gentamicin",
+  "Escherichia_coli__ampicillin",
+  "Escherichia_coli__amoxicillin-clavulanic_acid",
+  "Salmonella_enterica__ampicillin",
+  "Salmonella_enterica__amoxicillin-clavulanic_acid",
+  "Escherichia_coli__tobramycin",
+  "Escherichia_coli__levofloxacin",
+  "Escherichia_coli__aztreonam",
+  "Klebsiella_pneumoniae__piperacillin-tazobactam",
+  "Klebsiella_pneumoniae__ertapenem",
+  "Klebsiella_pneumoniae__amoxicillin-clavulanic_acid"
+ ],
+ "CLSI 2020": [
+  "Escherichia_coli__gentamicin",
+  "Escherichia_coli__ampicillin",
+  "Escherichia_coli__amoxicillin-clavulanic_acid",
+  "Salmonella_enterica__ampicillin",
+  "Salmonella_enterica__amoxicillin-clavulanic_acid",
+  "Escherichia_coli__tobramycin",
+  "Escherichia_coli__levofloxacin",
+  "Escherichia_coli__aztreonam",
+  "Klebsiella_pneumoniae__ertapenem",
+  "Klebsiella_pneumoniae__amoxicillin-clavulanic_acid"
+ ]
+}

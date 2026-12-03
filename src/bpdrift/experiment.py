@@ -65,7 +65,10 @@ def truth_ns(rows, species, drug, edition):
         # A2: EUCAST 'I' = susceptible, increased exposure -> negative class; positive class = R (MIC > R breakpoint)
         c = np.array([categorise(l, h, bp["R"], bp["R"], std) for l, h in zip(rows.lo, rows.hi)])
     else:
-        c = np.array([categorise(l, h, bp["S"], bp["R"], std) for l, h in zip(rows.lo, rows.hi)])
+        # A7: binary CLSI label from the S breakpoint only (NS iff the whole interval is > S); a censored reading spanning
+        # I and R (e.g. '> 8' with S <= 8, R >= 32) is non-susceptible, not indeterminate. 'EUCAST' mode with bS = bR = S
+        # gives S iff x <= S and 'R' iff x > S.
+        c = np.array([categorise(l, h, bp["S"], bp["S"], "EUCAST") for l, h in zip(rows.lo, rows.hi)])
     y = np.where(c == "S", 0.0, np.where(np.isin(c, ["I", "R"]), 1.0, np.nan))
     return y, bp
 
