@@ -98,6 +98,7 @@ def conv4(o):
     if isinstance(o, dict) and "ci95" in o and "mean" in o:
         r = dict(mean=o["mean"], median=o.get("median"), lo=o["ci95"][0], hi=o["ci95"][1], wins=o.get("wins"), losses=o.get("losses"), n=o.get("n_tasks"),
                  nsp=o.get("n_species"), verdict=str(o.get("text_verdict", o.get("verdict", ""))).split(" (")[0])
+        if o.get("ci90"): r.update(lo90=o["ci90"][0], hi90=o["ci90"][1])
         sl = o.get("species_level") or {}
         if "mean_of_species_means" in sl: r.update(sp_mean=sl["mean_of_species_means"], sp_lo=sl["t_ci95"][0], sp_hi=sl["t_ci95"][1], sp_p=sl["signflip_p"])
         return r
@@ -105,6 +106,7 @@ def conv4(o):
     return o
 if os.path.exists("results/a4/statistics_a4.json"): V["A4"] = conv4(json.load(open("results/a4/statistics_a4.json")))
 if os.path.exists("results/a4/s8_multiclass.json"): V["A4"]["S8"] = conv4(json.load(open("results/a4/s8_multiclass.json")))
+if os.path.exists("results/a5/statistics_a5.json"): V["A5"] = conv4(json.load(open("results/a5/statistics_a5.json")))
 # ---- disclosures requested in review cycle 1 (platforms, per-species locked share, first A1 confirmation) ----
 pl = d.laboratory_typing_platform.fillna("unknown").str.lower()
 fam = np.select([pl.str.contains("sensitit"), pl.str.contains("vitek"), pl.str.contains("phoenix"), pl.isin(["unknown", "na", "missing"])], ["sensititre", "vitek", "phoenix", "unknown"], "other")
