@@ -4,7 +4,7 @@ Manuscript version answered: v7 (manuscript/source/manuscript.md; numbers from m
 
 We thank the editor for a thorough desk check. v7 makes the substantive changes asked for. The title and Abstract now present the study as an exploratory re-analysis. Inference uses six genera with Holm correction over a fixed family. AI use is disclosed in Section 2.13 and in the Acknowledgments. Several items are still open. Some need the human authors (by-line, CRediT, Funding, repository/DOI, AI model/version and the verification sentence). Others are format and readability work we have not done (Table 4, italics, line numbers, RGB figures, dataset citations, the ≥/< coding, the T2 sign convention).
 
-Claimed status (for the independent verifier): fixed 2, limitation 3, open 10.
+Claimed status (for the independent verifier): fixed 1, limitation 3, open 11.
 
 ## R30-1 (FATAL)
 
