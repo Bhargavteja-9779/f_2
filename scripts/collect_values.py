@@ -143,6 +143,7 @@ if os.path.exists("results/a7/a5/statistics_a5.json"): V["A7a5"] = conv4(json.lo
 if os.path.exists("results/a7/ecoli_cefotaxime_diag.json"): V["A7cef"] = json.load(open("results/a7/ecoli_cefotaxime_diag.json"))
 if os.path.exists("results/a7/c5_independent_strata.json"): V["C5"] = json.load(open("results/a7/c5_independent_strata.json"))
 if os.path.exists("results/a7/c5_safety_v7.json"): V["C5S"] = json.load(open("results/a7/c5_safety_v7.json"))
+if os.path.exists("results/a7/c5_salmonella_sens.json"): V["C5SAL"] = json.load(open("results/a7/c5_salmonella_sens.json"))
 # ---- disclosures requested in review cycle 1 (platforms, per-species locked share, first A1 confirmation) ----
 pl = d.laboratory_typing_platform.fillna("unknown").str.lower()
 fam = np.select([pl.str.contains("sensitit"), pl.str.contains("vitek"), pl.str.contains("phoenix"), pl.isin(["unknown", "na", "missing"])], ["sensititre", "vitek", "phoenix", "unknown"], "other")
