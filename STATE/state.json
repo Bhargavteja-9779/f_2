@@ -77,9 +77,11 @@
   "J.14_responses_R38-R45_verifier_F",
   "E.6.4_gate_v8",
   "E.6.5_clarity_restructure_v9",
-  "J.15_review_cycle5_R46-R53"
+  "J.15_review_cycle5_R46-R53",
+  "C0_merge_session18_into_session20",
+  "A11_competitor_controls_ported"
  ],
- "next_action": "A10 (X1 repair, X2 reverse transfer/pooling, X3 uncertainty, X4 error structure, X5 prevalence) run and written into Methods 2.12, Results 3.8, Figure 9, abstract, Discussion, Conclusion. make paper clean. Next: optional further experiments if user asks; HUMAN items (authors, DOI, AI verification sentence, first-page counts).",
+ "next_action": "Merged tree = session-20 line (EBI replication A8, A9 diagnostic, A10 experiments) + session-18 ports (independent-subset composition/strata, Salmonella sensitivity, label selection, fold count, A11 competitor controls; all in Supplementary S4.9). USER (session 17/18): focus FATAL/MAJOR; USER (session 20): novelty first. Next: gate v9 fresh scorer on merged manuscript; REVIEW/response_R46-R49.md and author_claims_G_part1.csv were written against the pre-merge text and must be re-checked by the verifier, responses R50-R53 incomplete. HUMAN items unchanged.",
  "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
  "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
  "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -97,8 +99,8 @@
  "benchmark_gate_passed": false,
  "consecutive_minor_only_rounds": 0,
  "stall_counter": 1,
- "session_seq": 20,
- "working_branch": "claude/dreamy-albattani-k2pkrs",
+ "session_seq": 21,
+ "working_branch": "claude/brave-planck-bqxtkw",
  "last_commit": "1ac3cbaee",
  "updated_utc": "2026-12-03T22:18:49Z",
  "current_step": "E.8_A10_done_manuscript_updated"

@@ -1,0 +1,211 @@
+{
+ "indeterminate": {
+  "median": 0.00023730422401518748,
+  "n_ge_30": 4,
+  "n_tasks": 53,
+  "top": [
+   {
+    "task": "Escherichia coli__levofloxacin",
+    "n_train": 2653,
+    "share_uncategorised": 0.6660384470410856,
+    "ns_share_categorised": 0.8939051918735892,
+    "deposited_ns_share_uncategorised": 0.0005659309564233164
+   },
+   {
+    "task": "Escherichia coli__amikacin",
+    "n_train": 3812,
+    "share_uncategorised": 0.5587618048268626,
+    "ns_share_categorised": 0.06302021403091558,
+    "deposited_ns_share_uncategorised": 0.0
+   },
+   {
+    "task": "Escherichia coli__amoxicillin-clavulanic acid",
+    "n_train": 6582,
+    "share_uncategorised": 0.46201762382254635,
+    "ns_share_categorised": 0.3484891273651511,
+    "deposited_ns_share_uncategorised": 0.0
+   },
+   {
+    "task": "Klebsiella pneumoniae__amoxicillin-clavulanic acid",
+    "n_train": 605,
+    "share_uncategorised": 0.3702479338842975,
+    "ns_share_categorised": 0.9002624671916011,
+    "deposited_ns_share_uncategorised": 0.08928571428571429
+   },
+   {
+    "task": "Escherichia coli__ciprofloxacin",
+    "n_train": 6398,
+    "share_uncategorised": 0.25554860894029385,
+    "ns_share_categorised": 0.23367625446147386,
+    "deposited_ns_share_uncategorised": 0.0
+   },
+   {
+    "task": "Acinetobacter baumannii__amikacin",
+    "n_train": 638,
+    "share_uncategorised": 0.10031347962382445,
+    "ns_share_categorised": 0.6167247386759582,
+    "deposited_ns_share_uncategorised": 0.0
+   }
+  ]
+ },
+ "pipeline": {
+  "modal_db": "2026-03-24.1",
+  "by_species": {
+   "Acinetobacter baumannii": {
+    "external_temporal": {
+     "n": 95,
+     "amrfinder_4_2_5": 0.0,
+     "modal_db": 0.0
+    },
+    "locked_test": {
+     "n": 221,
+     "amrfinder_4_2_5": 0.8868778280542986,
+     "modal_db": 0.013574660633484163
+    },
+    "train": {
+     "n": 824,
+     "amrfinder_4_2_5": 0.0983009708737864,
+     "modal_db": 0.009708737864077669
+    }
+   },
+   "Campylobacter coli": {
+    "external_temporal": {
+     "n": 26,
+     "amrfinder_4_2_5": 0.0,
+     "modal_db": 0.0
+    },
+    "locked_test": {
+     "n": 380,
+     "amrfinder_4_2_5": 0.005263157894736842,
+     "modal_db": 0.007894736842105263
+    },
+    "train": {
+     "n": 1020,
+     "amrfinder_4_2_5": 0.0,
+     "modal_db": 0.01568627450980392
+    }
+   },
+   "Campylobacter jejuni": {
+    "external_temporal": {
+     "n": 400,
+     "amrfinder_4_2_5": 0.0,
+     "modal_db": 0.0
+    },
+    "locked_test": {
+     "n": 616,
+     "amrfinder_4_2_5": 0.0,
+     "modal_db": 0.0
+    },
+    "train": {
+     "n": 1979,
+     "amrfinder_4_2_5": 0.0,
+     "modal_db": 0.004547751389590703
+    }
+   },
+   "Escherichia coli": {
+    "external_temporal": {
+     "n": 1451,
+     "amrfinder_4_2_5": 0.0,
+     "modal_db": 0.7139903514817367
+    },
+    "locked_test": {
+     "n": 1964,
+     "amrfinder_4_2_5": 0.0,
+     "modal_db": 0.9704684317718941
+    },
+    "train": {
+     "n": 7267,
+     "amrfinder_4_2_5": 0.0,
+     "modal_db": 0.9980734828677583
+    }
+   },
+   "Klebsiella pneumoniae": {
+    "external_temporal": {
+     "n": 415,
+     "amrfinder_4_2_5": 0.0,
+     "modal_db": 0.0024096385542168677
+    },
+    "locked_test": {
+     "n": 404,
+     "amrfinder_4_2_5": 0.0,
+     "modal_db": 0.0
+    },
+    "train": {
+     "n": 1249,
+     "amrfinder_4_2_5": 0.0,
+     "modal_db": 0.0
+    }
+   },
+   "Pseudomonas aeruginosa": {
+    "external_temporal": {
+     "n": 228,
+     "amrfinder_4_2_5": 0.0,
+     "modal_db": 0.0
+    },
+    "locked_test": {
+     "n": 140,
+     "amrfinder_4_2_5": 0.0,
+     "modal_db": 0.0
+    },
+    "train": {
+     "n": 401,
+     "amrfinder_4_2_5": 0.0,
+     "modal_db": 0.0
+    }
+   },
+   "Salmonella enterica": {
+    "external_temporal": {
+     "n": 37,
+     "amrfinder_4_2_5": 0.7837837837837838,
+     "modal_db": 0.0
+    },
+    "locked_test": {
+     "n": 3937,
+     "amrfinder_4_2_5": 0.9555499110998222,
+     "modal_db": 0.000254000508001016
+    },
+    "train": {
+     "n": 5948,
+     "amrfinder_4_2_5": 0.9382985877605918,
+     "modal_db": 0.0
+    }
+   },
+   "Staphylococcus aureus": {
+    "external_temporal": {
+     "n": 474,
+     "amrfinder_4_2_5": 0.0,
+     "modal_db": 0.004219409282700422
+    },
+    "locked_test": {
+     "n": 262,
+     "amrfinder_4_2_5": 0.0,
+     "modal_db": 0.0
+    },
+    "train": {
+     "n": 706,
+     "amrfinder_4_2_5": 0.00141643059490085,
+     "modal_db": 0.07790368271954674
+    }
+   }
+  },
+  "overall": {
+   "external_temporal": {
+    "amrfinder_4_2_5": 0.009277031349968011,
+    "modal_db": 0.3323736404350608
+   },
+   "locked_test": {
+    "amrfinder_4_2_5": 0.49974760222110043,
+    "modal_db": 0.24141847551741544
+   },
+   "train": {
+    "amrfinder_4_2_5": 0.29199752500773435,
+    "modal_db": 0.3785191296277199
+   }
+  }
+ },
+ "folds": {
+  "n_tasks_lt5_submitters": 5,
+  "min_submitters": 3,
+  "n_tasks": 53
+ }
+}

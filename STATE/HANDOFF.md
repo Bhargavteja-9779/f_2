@@ -160,3 +160,9 @@
   X1-H2 minority repair − exact on EBI 0.132 (Holm p 0.014) — supported; X1-H1 repair − random count-matched −0.017 — not supported.
   X3 calibration/selective prediction nulls. X4 errors peak one dilution above S breakpoint (AFT 63%, rule 44%). X5 35% of NCBI pairs (45% of records) at risk.
 - Manuscript: abstract 341 words; new Results 3.8; Figure 9 + caption.
+
+## Session 21 (claude/brave-planck-bqxtkw) — merge
+- GitHub reconnected; pushed session-18 commits. Found claude/dreamy-albattani-k2pkrs (session 20, most advanced: EBI replication A8, A9, A10) diverged.
+- Merged with tree = session 20 (`git merge -s ours` from session-20 side, history of both kept; tag pre-merge-s18 = old tip).
+- Ported session-18 unique work into Supplementary S4.9 and Results 3.5: independent-subset composition/strata (scripts/c5_independent_strata.py), Salmonella sensitivity, label selection and fold count (scripts/c5_data_audit.py), competitor controls renumbered A11 (scripts/a11_controls.py, results/a11/; registered as A8 at 75a85a664 before running).
+- Responses R46-R49 (pre-merge) exist; R50-R53 incomplete. Next: gate v9 scorer, then verifier.
