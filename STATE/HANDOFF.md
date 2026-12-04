@@ -153,3 +153,10 @@
 - Constants added to collect_values (a8_min_n, a8_min_class, a8_seeds, a9_risk, a9_perm, a8_release). Figure 8 caption in matter.json.
 - `make paper`: 0 unresolved placeholders, 0 non-structural numbers, style_lint OK, abstract 329 words.
 - Remaining HUMAN items: authors/affiliations/CRediT, data DOI, AI statement verification sentence.
+
+### Session 21 — amendment A10
+- Registered A10 (experiments/PREREGISTRATION.md) before fitting. Scripts: a10_fit.py (X1/X2, 50 tasks x 3 seeds), a10_statistics.py, a10_uncertainty.py (X3/X4), a10_prevalence.py (X5), a10_figure.py (Figure 9).
+- Results: X2-H1 discard penalty when trained on EBI, tested NCBI locked 0.109 (Holm p 0.023) — supported; X2-H2 pooling +0.007 n.s.
+  X1-H2 minority repair − exact on EBI 0.132 (Holm p 0.014) — supported; X1-H1 repair − random count-matched −0.017 — not supported.
+  X3 calibration/selective prediction nulls. X4 errors peak one dilution above S breakpoint (AFT 63%, rule 44%). X5 35% of NCBI pairs (45% of records) at risk.
+- Manuscript: abstract 341 words; new Results 3.8; Figure 9 + caption.

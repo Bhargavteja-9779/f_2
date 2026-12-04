@@ -130,3 +130,4 @@
 - 2026-12-03T19:18:38Z session 19 stopped at user request; env f_2 +EBI hosts; next: amendment A8 (EBI AMR Portal independent confirmation).
 - 2026-12-03T22:18:49Z session 20: adopted eloquent-edison lineage; user: stop reviews, novelty first. A8 EBI registered, built (31,072 isolates, 53 tasks, 50 eligible), eval running.
 2026-12-03T22:33:23Z session20: manuscript rewritten around A8/A9; make paper clean
+2026-12-04T05:13:49Z session21: A10 X1-X5 run; manuscript 3.8 + Figure 9; make paper clean

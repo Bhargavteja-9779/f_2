@@ -15399,8 +15399,8 @@
   "external_temporal@no_cluster": 0.5121561100447857
  },
  "access": {
-  "n_lines": 3350,
-  "n_reasons": 20,
+  "n_lines": 3500,
+  "n_reasons": 23,
   "A2 corrected re-analysis": 1287,
   "prereg-v1 release run": 657,
   "A8 EBI external confirmation": 500,
@@ -15409,6 +15409,9 @@
   "prereg \u00a712 learning curve": 212,
   "A7 binary truth fix": 106,
   "A4 multiclass EUCAST fix": 53,
+  "A10 X1 causal repair": 50,
+  "A10 X2 reverse transfer/pooling": 50,
+  "A10 X3/X4 re-score stored EBI predictions": 50,
   "A3 edition-specific tuning": 44,
   "post-A4 re-scoring logged retroactively": 6,
   "A3 re-scoring": 3,
@@ -27196,6 +27199,7 @@
     "sfmin": 0.0625,
     "wcb": 0.7906790679067907,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "ea_exact": {
@@ -27211,6 +27215,7 @@
     "sfmin": 0.0625,
     "wcb": 0.024502450245024503,
     "holm": null,
+    "p1": null,
     "verdict": ""
    }
   },
@@ -27265,6 +27270,7 @@
     "sfmin": 0.0625,
     "wcb": 0.0701070107010701,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "ea_exact": {
@@ -27280,6 +27286,7 @@
     "sfmin": 0.0625,
     "wcb": 0.7116711671167116,
     "holm": null,
+    "p1": null,
     "verdict": ""
    }
   },
@@ -27333,6 +27340,7 @@
     "sfmin": 0.0625,
     "wcb": 0.587958795879588,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "ea_exact": {
@@ -27348,6 +27356,7 @@
     "sfmin": 0.0625,
     "wcb": 0.023602360236023603,
     "holm": null,
+    "p1": null,
     "verdict": ""
    }
   },
@@ -27365,6 +27374,7 @@
     "sfmin": 0.0625,
     "wcb": 0.1116111611161116,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "ea_exact": {
@@ -27380,6 +27390,7 @@
     "sfmin": 0.0625,
     "wcb": 0.07600760076007601,
     "holm": null,
+    "p1": null,
     "verdict": ""
    }
   },
@@ -27397,6 +27408,7 @@
     "sfmin": 0.0625,
     "wcb": 0.037803780378037805,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "ea_exact": {
@@ -27412,6 +27424,7 @@
     "sfmin": 0.0625,
     "wcb": 0.08300830083008301,
     "holm": null,
+    "p1": null,
     "verdict": ""
    }
   },
@@ -27429,6 +27442,7 @@
     "sfmin": 0.0625,
     "wcb": 0.9565956595659566,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "ea_exact": {
@@ -27444,6 +27458,7 @@
     "sfmin": 0.0625,
     "wcb": 0.03650365036503651,
     "holm": null,
+    "p1": null,
     "verdict": ""
    }
   },
@@ -27461,6 +27476,7 @@
     "sfmin": 0.0625,
     "wcb": 0.8895889588958896,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "ea_exact": {
@@ -27476,6 +27492,7 @@
     "sfmin": 0.0625,
     "wcb": 0.07610761076107611,
     "holm": null,
+    "p1": null,
     "verdict": ""
    }
   },
@@ -27493,6 +27510,7 @@
     "sfmin": 0.0625,
     "wcb": 0.8177817781778178,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "ea_exact": {
@@ -27508,6 +27526,7 @@
     "sfmin": 0.0625,
     "wcb": 0.08080808080808081,
     "holm": null,
+    "p1": null,
     "verdict": ""
    }
   },
@@ -27525,6 +27544,7 @@
     "sfmin": 0.0625,
     "wcb": 0.41814181418141816,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "ea_exact": {
@@ -27540,6 +27560,7 @@
     "sfmin": 0.0625,
     "wcb": 0.11731173117311731,
     "holm": null,
+    "p1": null,
     "verdict": ""
    }
   },
@@ -27557,6 +27578,7 @@
     "sfmin": 0.0625,
     "wcb": 0.09000900090009001,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "ea_exact": {
@@ -27572,6 +27594,7 @@
     "sfmin": 0.0625,
     "wcb": 0.07970797079707971,
     "holm": null,
+    "p1": null,
     "verdict": ""
    }
   },
@@ -27589,6 +27612,7 @@
     "sfmin": 0.0625,
     "wcb": 0.19591959195919592,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "ea_exact": {
@@ -27604,6 +27628,7 @@
     "sfmin": 0.0625,
     "wcb": 0.0576057605760576,
     "holm": null,
+    "p1": null,
     "verdict": ""
    }
   }
@@ -27623,6 +27648,7 @@
     "sfmin": 0.0625,
     "wcb": 0.6055605560556055,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_main": {
@@ -27638,6 +27664,7 @@
     "sfmin": 0.03125,
     "wcb": 0.12371237123712371,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_fresh": {
@@ -27653,6 +27680,7 @@
     "sfmin": 0.125,
     "wcb": 0.06090609060906091,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_main": {
@@ -27668,6 +27696,7 @@
     "sfmin": 0.03125,
     "wcb": 0.1632163216321632,
     "holm": null,
+    "p1": null,
     "verdict": ""
    }
   },
@@ -27846,6 +27875,7 @@
     "sfmin": 0.03125,
     "wcb": 0.015001500150015001,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_all_discard_tprev_v2": {
@@ -27861,6 +27891,7 @@
     "sfmin": 0.03125,
     "wcb": 0.041304130413041304,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_all_discard_t05_v7": {
@@ -27876,6 +27907,7 @@
     "sfmin": 0.03125,
     "wcb": 0.015001500150015001,
     "holm": 0.08679923592039807,
+    "p1": null,
     "verdict": "not established"
    },
    "locked_test_all_discard_tprev_v7": {
@@ -27891,6 +27923,7 @@
     "sfmin": 0.03125,
     "wcb": 0.041204120412041204,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_all_aft_rule_t05_v2": {
@@ -27906,6 +27939,7 @@
     "sfmin": 0.03125,
     "wcb": 0.8492849284928493,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_all_aft_rule_tprev_v2": {
@@ -27921,6 +27955,7 @@
     "sfmin": 0.03125,
     "wcb": 0.034103410341034104,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_all_aft_rule_t05_v7": {
@@ -27936,6 +27971,7 @@
     "sfmin": 0.03125,
     "wcb": 0.8402840284028403,
     "holm": 0.8666173380780972,
+    "p1": null,
     "verdict": "not established"
    },
    "locked_test_all_aft_rule_tprev_v7": {
@@ -27951,6 +27987,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0287028702870287,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_all_aft_binary_t05_v2": {
@@ -27966,6 +28003,7 @@
     "sfmin": 0.03125,
     "wcb": 0.08410841084108411,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_all_aft_binary_tprev_v2": {
@@ -27981,6 +28019,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0329032903290329,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_all_aft_binary_t05_v7": {
@@ -27996,6 +28035,7 @@
     "sfmin": 0.03125,
     "wcb": 0.08410841084108411,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_all_aft_binary_tprev_v7": {
@@ -28011,6 +28051,7 @@
     "sfmin": 0.03125,
     "wcb": 0.028102810281028102,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_all_hier_rule_t05_v2": {
@@ -28026,6 +28067,7 @@
     "sfmin": 0.03125,
     "wcb": 0.7465746574657466,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_all_hier_rule_tprev_v2": {
@@ -28041,6 +28083,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0353035303530353,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_all_hier_rule_t05_v7": {
@@ -28056,6 +28099,7 @@
     "sfmin": 0.03125,
     "wcb": 0.7671767176717672,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_all_hier_rule_tprev_v7": {
@@ -28071,6 +28115,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0331033103310331,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_all_interval_minus_collapse_exactEA_v2": {
@@ -28086,6 +28131,7 @@
     "sfmin": 0.03125,
     "wcb": 0.1632163216321632,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_all_aft_minus_constant_exactEA_v2": {
@@ -28101,6 +28147,7 @@
     "sfmin": 0.03125,
     "wcb": 0.5752575257525753,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_all_interval_minus_collapse_intervalEA_v2": {
@@ -28116,6 +28163,7 @@
     "sfmin": 0.03125,
     "wcb": 0.19631963196319632,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_all_interval_minus_collapse_exactEA_v7": {
@@ -28131,6 +28179,7 @@
     "sfmin": 0.03125,
     "wcb": 0.1625162516251625,
     "holm": 0.4768131326317071,
+    "p1": null,
     "verdict": "not established"
    },
    "locked_test_all_aft_minus_constant_exactEA_v7": {
@@ -28146,6 +28195,7 @@
     "sfmin": 0.03125,
     "wcb": 0.5945594559455946,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_all_interval_minus_collapse_intervalEA_v7": {
@@ -28161,6 +28211,7 @@
     "sfmin": 0.03125,
     "wcb": 0.1926192619261926,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_discard_t05_v2": {
@@ -28176,6 +28227,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0242024202420242,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_discard_tprev_v2": {
@@ -28191,6 +28243,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0213021302130213,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_discard_t05_v7": {
@@ -28206,6 +28259,7 @@
     "sfmin": 0.03125,
     "wcb": 0.023602360236023603,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_discard_tprev_v7": {
@@ -28221,6 +28275,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0212021202120212,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_aft_rule_t05_v2": {
@@ -28236,6 +28291,7 @@
     "sfmin": 0.03125,
     "wcb": 0.025802580258025804,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_aft_rule_tprev_v2": {
@@ -28251,6 +28307,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0214021402140214,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_aft_rule_t05_v7": {
@@ -28266,6 +28323,7 @@
     "sfmin": 0.03125,
     "wcb": 0.024602460246024603,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_aft_rule_tprev_v7": {
@@ -28281,6 +28339,7 @@
     "sfmin": 0.03125,
     "wcb": 0.022802280228022803,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_aft_binary_t05_v2": {
@@ -28296,6 +28355,7 @@
     "sfmin": 0.03125,
     "wcb": 0.30763076307630766,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_aft_binary_tprev_v2": {
@@ -28311,6 +28371,7 @@
     "sfmin": 0.03125,
     "wcb": 0.22072207220722073,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_aft_binary_t05_v7": {
@@ -28326,6 +28387,7 @@
     "sfmin": 0.03125,
     "wcb": 0.30973097309730974,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_aft_binary_tprev_v7": {
@@ -28341,6 +28403,7 @@
     "sfmin": 0.03125,
     "wcb": 0.25292529252925294,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_hier_rule_t05_v2": {
@@ -28356,6 +28419,7 @@
     "sfmin": 0.03125,
     "wcb": 0.078007800780078,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_hier_rule_tprev_v2": {
@@ -28371,6 +28435,7 @@
     "sfmin": 0.03125,
     "wcb": 0.11631163116311631,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_hier_rule_t05_v7": {
@@ -28386,6 +28451,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0779077907790779,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_hier_rule_tprev_v7": {
@@ -28401,6 +28467,7 @@
     "sfmin": 0.03125,
     "wcb": 0.12021202120212021,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_interval_minus_collapse_exactEA_v2": {
@@ -28416,6 +28483,7 @@
     "sfmin": 0.03125,
     "wcb": 0.15051505150515052,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_aft_minus_constant_exactEA_v2": {
@@ -28431,6 +28499,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0279027902790279,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_interval_minus_collapse_intervalEA_v2": {
@@ -28446,6 +28515,7 @@
     "sfmin": 0.03125,
     "wcb": 0.1112111211121112,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_interval_minus_collapse_exactEA_v7": {
@@ -28461,6 +28531,7 @@
     "sfmin": 0.03125,
     "wcb": 0.15001500150015,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_aft_minus_constant_exactEA_v7": {
@@ -28476,6 +28547,7 @@
     "sfmin": 0.03125,
     "wcb": 0.027102710271027102,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_independent_interval_minus_collapse_intervalEA_v7": {
@@ -28491,6 +28563,7 @@
     "sfmin": 0.03125,
     "wcb": 0.11321132113211321,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_discard_t05_v2": {
@@ -28506,6 +28579,7 @@
     "sfmin": 0.0625,
     "wcb": 0.0409040904090409,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_discard_tprev_v2": {
@@ -28521,6 +28595,7 @@
     "sfmin": 0.0625,
     "wcb": 0.09450945094509451,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_discard_t05_v7": {
@@ -28536,6 +28611,7 @@
     "sfmin": 0.0625,
     "wcb": 0.0409040904090409,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_discard_tprev_v7": {
@@ -28551,6 +28627,7 @@
     "sfmin": 0.0625,
     "wcb": 0.0932093209320932,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_aft_rule_t05_v2": {
@@ -28566,6 +28643,7 @@
     "sfmin": 0.0625,
     "wcb": 0.7262726272627262,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_aft_rule_tprev_v2": {
@@ -28581,6 +28659,7 @@
     "sfmin": 0.0625,
     "wcb": 0.2514251425142514,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_aft_rule_t05_v7": {
@@ -28596,6 +28675,7 @@
     "sfmin": 0.0625,
     "wcb": 0.7166716671667167,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_aft_rule_tprev_v7": {
@@ -28611,6 +28691,7 @@
     "sfmin": 0.0625,
     "wcb": 0.24212421242124213,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_aft_binary_t05_v2": {
@@ -28626,6 +28707,7 @@
     "sfmin": 0.0625,
     "wcb": 0.9087908790879088,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_aft_binary_tprev_v2": {
@@ -28641,6 +28723,7 @@
     "sfmin": 0.0625,
     "wcb": 0.056505650565056506,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_aft_binary_t05_v7": {
@@ -28656,6 +28739,7 @@
     "sfmin": 0.0625,
     "wcb": 0.9055905590559056,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_aft_binary_tprev_v7": {
@@ -28671,6 +28755,7 @@
     "sfmin": 0.0625,
     "wcb": 0.05530553055305531,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_hier_rule_t05_v2": {
@@ -28686,6 +28771,7 @@
     "sfmin": 0.0625,
     "wcb": 0.38903890389038903,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_hier_rule_tprev_v2": {
@@ -28701,6 +28787,7 @@
     "sfmin": 0.0625,
     "wcb": 0.028602860286028604,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_hier_rule_t05_v7": {
@@ -28716,6 +28803,7 @@
     "sfmin": 0.0625,
     "wcb": 0.38263826382638266,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_hier_rule_tprev_v7": {
@@ -28731,6 +28819,7 @@
     "sfmin": 0.0625,
     "wcb": 0.028602860286028604,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_interval_minus_collapse_exactEA_v2": {
@@ -28746,6 +28835,7 @@
     "sfmin": 0.0625,
     "wcb": 0.7687768776877688,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_aft_minus_constant_exactEA_v2": {
@@ -28761,6 +28851,7 @@
     "sfmin": 0.0625,
     "wcb": 0.8127812781278128,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_interval_minus_collapse_intervalEA_v2": {
@@ -28776,6 +28867,7 @@
     "sfmin": 0.0625,
     "wcb": 0.5796579657965797,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_interval_minus_collapse_exactEA_v7": {
@@ -28791,6 +28883,7 @@
     "sfmin": 0.0625,
     "wcb": 0.7582758275827582,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_aft_minus_constant_exactEA_v7": {
@@ -28806,6 +28899,7 @@
     "sfmin": 0.0625,
     "wcb": 0.8006800680068007,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_bmd_only_interval_minus_collapse_intervalEA_v7": {
@@ -28821,6 +28915,7 @@
     "sfmin": 0.0625,
     "wcb": 0.5847584758475848,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_discard_t05_v2": {
@@ -28836,6 +28931,7 @@
     "sfmin": 0.03125,
     "wcb": 0.023702370237023703,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_discard_tprev_v2": {
@@ -28851,6 +28947,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0389038903890389,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_discard_t05_v7": {
@@ -28866,6 +28963,7 @@
     "sfmin": 0.03125,
     "wcb": 0.022602260226022602,
     "holm": 0.1254198767125108,
+    "p1": null,
     "verdict": "not established"
    },
    "external_temporal_all_discard_tprev_v7": {
@@ -28881,6 +28979,7 @@
     "sfmin": 0.03125,
     "wcb": 0.039003900390039,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_aft_rule_t05_v2": {
@@ -28896,6 +28995,7 @@
     "sfmin": 0.03125,
     "wcb": 0.28432843284328435,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_aft_rule_tprev_v2": {
@@ -28911,6 +29011,7 @@
     "sfmin": 0.03125,
     "wcb": 0.24102410241024103,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_aft_rule_t05_v7": {
@@ -28926,6 +29027,7 @@
     "sfmin": 0.03125,
     "wcb": 0.2828282828282828,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_aft_rule_tprev_v7": {
@@ -28941,6 +29043,7 @@
     "sfmin": 0.03125,
     "wcb": 0.15271527152715272,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_aft_binary_t05_v2": {
@@ -28956,6 +29059,7 @@
     "sfmin": 0.03125,
     "wcb": 0.6623662366236623,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_aft_binary_tprev_v2": {
@@ -28971,6 +29075,7 @@
     "sfmin": 0.03125,
     "wcb": 0.7625762576257625,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_aft_binary_t05_v7": {
@@ -28986,6 +29091,7 @@
     "sfmin": 0.03125,
     "wcb": 0.6812681268126812,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_aft_binary_tprev_v7": {
@@ -29001,6 +29107,7 @@
     "sfmin": 0.03125,
     "wcb": 0.8252825282528253,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_hier_rule_t05_v2": {
@@ -29016,6 +29123,7 @@
     "sfmin": 0.03125,
     "wcb": 0.7630763076307631,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_hier_rule_tprev_v2": {
@@ -29031,6 +29139,7 @@
     "sfmin": 0.03125,
     "wcb": 0.652965296529653,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_hier_rule_t05_v7": {
@@ -29046,6 +29155,7 @@
     "sfmin": 0.03125,
     "wcb": 0.753075307530753,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_hier_rule_tprev_v7": {
@@ -29061,6 +29171,7 @@
     "sfmin": 0.03125,
     "wcb": 0.5463546354635463,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_interval_minus_collapse_exactEA_v2": {
@@ -29076,6 +29187,7 @@
     "sfmin": 0.03125,
     "wcb": 0.020002000200020003,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_aft_minus_constant_exactEA_v2": {
@@ -29091,6 +29203,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0318031803180318,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_interval_minus_collapse_intervalEA_v2": {
@@ -29106,6 +29219,7 @@
     "sfmin": 0.03125,
     "wcb": 0.12021202120212021,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_interval_minus_collapse_exactEA_v7": {
@@ -29121,6 +29235,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0196019601960196,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_all_aft_minus_constant_exactEA_v7": {
@@ -29136,6 +29251,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0319031903190319,
     "holm": 0.13788389480947205,
+    "p1": null,
     "verdict": "not established"
    },
    "external_temporal_all_interval_minus_collapse_intervalEA_v7": {
@@ -29151,6 +29267,7 @@
     "sfmin": 0.03125,
     "wcb": 0.10601060106010601,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_discard_t05_v2": {
@@ -29166,6 +29283,7 @@
     "sfmin": 0.03125,
     "wcb": 0.017101710171017102,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_discard_tprev_v2": {
@@ -29181,6 +29299,7 @@
     "sfmin": 0.03125,
     "wcb": 0.039503950395039504,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_discard_t05_v7": {
@@ -29196,6 +29315,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0174017401740174,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_discard_tprev_v7": {
@@ -29211,6 +29331,7 @@
     "sfmin": 0.03125,
     "wcb": 0.039603960396039604,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_aft_rule_t05_v2": {
@@ -29226,6 +29347,7 @@
     "sfmin": 0.03125,
     "wcb": 0.22612261226122612,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_aft_rule_tprev_v2": {
@@ -29241,6 +29363,7 @@
     "sfmin": 0.03125,
     "wcb": 0.31823182318231824,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_aft_rule_t05_v7": {
@@ -29256,6 +29379,7 @@
     "sfmin": 0.03125,
     "wcb": 0.21922192219221923,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_aft_rule_tprev_v7": {
@@ -29271,6 +29395,7 @@
     "sfmin": 0.03125,
     "wcb": 0.26282628262826285,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_aft_binary_t05_v2": {
@@ -29286,6 +29411,7 @@
     "sfmin": 0.03125,
     "wcb": 0.9543954395439544,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_aft_binary_tprev_v2": {
@@ -29301,6 +29427,7 @@
     "sfmin": 0.03125,
     "wcb": 0.8635863586358636,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_aft_binary_t05_v7": {
@@ -29316,6 +29443,7 @@
     "sfmin": 0.03125,
     "wcb": 0.9508950895089509,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_aft_binary_tprev_v7": {
@@ -29331,6 +29459,7 @@
     "sfmin": 0.03125,
     "wcb": 0.9362936293629363,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_hier_rule_t05_v2": {
@@ -29346,6 +29475,7 @@
     "sfmin": 0.03125,
     "wcb": 0.848984898489849,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_hier_rule_tprev_v2": {
@@ -29361,6 +29491,7 @@
     "sfmin": 0.03125,
     "wcb": 0.56005600560056,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_hier_rule_t05_v7": {
@@ -29376,6 +29507,7 @@
     "sfmin": 0.03125,
     "wcb": 0.9067906790679068,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_hier_rule_tprev_v7": {
@@ -29391,6 +29523,7 @@
     "sfmin": 0.03125,
     "wcb": 0.5483548354835484,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_interval_minus_collapse_exactEA_v2": {
@@ -29406,6 +29539,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0408040804080408,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_aft_minus_constant_exactEA_v2": {
@@ -29421,6 +29555,7 @@
     "sfmin": 0.03125,
     "wcb": 0.04210421042104211,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_interval_minus_collapse_intervalEA_v2": {
@@ -29436,6 +29571,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0739073907390739,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_interval_minus_collapse_exactEA_v7": {
@@ -29451,6 +29587,7 @@
     "sfmin": 0.03125,
     "wcb": 0.040104010401040106,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_aft_minus_constant_exactEA_v7": {
@@ -29466,6 +29603,7 @@
     "sfmin": 0.03125,
     "wcb": 0.041404140414041404,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_independent_interval_minus_collapse_intervalEA_v7": {
@@ -29481,6 +29619,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0738073807380738,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_discard_t05_v2": {
@@ -29496,6 +29635,7 @@
     "sfmin": 0.25,
     "wcb": 0.22632263226322633,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_discard_tprev_v2": {
@@ -29511,6 +29651,7 @@
     "sfmin": 0.25,
     "wcb": 0.38473847384738474,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_discard_t05_v7": {
@@ -29526,6 +29667,7 @@
     "sfmin": 0.125,
     "wcb": 0.11401140114011402,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_discard_tprev_v7": {
@@ -29541,6 +29683,7 @@
     "sfmin": 0.125,
     "wcb": 0.17381738173817382,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_aft_rule_t05_v2": {
@@ -29556,6 +29699,7 @@
     "sfmin": 0.25,
     "wcb": 0.8679867986798679,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_aft_rule_tprev_v2": {
@@ -29571,6 +29715,7 @@
     "sfmin": 0.25,
     "wcb": 0.3763376337633763,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_aft_rule_t05_v7": {
@@ -29586,6 +29731,7 @@
     "sfmin": 0.125,
     "wcb": 0.39593959395939593,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_aft_rule_tprev_v7": {
@@ -29601,6 +29747,7 @@
     "sfmin": 0.125,
     "wcb": 0.36203620362036204,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_aft_binary_t05_v2": {
@@ -29616,6 +29763,7 @@
     "sfmin": 0.25,
     "wcb": 0.34033403340334034,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_aft_binary_tprev_v2": {
@@ -29631,6 +29779,7 @@
     "sfmin": 0.25,
     "wcb": 0.3848384838483848,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_aft_binary_t05_v7": {
@@ -29646,6 +29795,7 @@
     "sfmin": 0.125,
     "wcb": 0.7945794579457945,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_aft_binary_tprev_v7": {
@@ -29661,6 +29811,7 @@
     "sfmin": 0.125,
     "wcb": 0.7706770677067707,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_hier_rule_t05_v2": {
@@ -29676,6 +29827,7 @@
     "sfmin": 0.25,
     "wcb": 0.1224122412241224,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_hier_rule_tprev_v2": {
@@ -29691,6 +29843,7 @@
     "sfmin": 0.25,
     "wcb": 0.1354135413541354,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_hier_rule_t05_v7": {
@@ -29706,6 +29859,7 @@
     "sfmin": 0.125,
     "wcb": 0.9080908090809081,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_hier_rule_tprev_v7": {
@@ -29721,6 +29875,7 @@
     "sfmin": 0.125,
     "wcb": 0.061906190619061906,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_interval_minus_collapse_exactEA_v2": {
@@ -29736,6 +29891,7 @@
     "sfmin": 0.125,
     "wcb": 0.06900690069006901,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_aft_minus_constant_exactEA_v2": {
@@ -29751,6 +29907,7 @@
     "sfmin": 0.125,
     "wcb": 0.1693169316931693,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_interval_minus_collapse_intervalEA_v2": {
@@ -29766,6 +29923,7 @@
     "sfmin": 0.125,
     "wcb": 0.7465746574657466,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_interval_minus_collapse_exactEA_v7": {
@@ -29781,6 +29939,7 @@
     "sfmin": 0.125,
     "wcb": 0.0735073507350735,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_aft_minus_constant_exactEA_v7": {
@@ -29796,6 +29955,7 @@
     "sfmin": 0.125,
     "wcb": 0.1695169516951695,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_bmd_only_interval_minus_collapse_intervalEA_v7": {
@@ -29811,6 +29971,7 @@
     "sfmin": 0.125,
     "wcb": 0.7392739273927392,
     "holm": null,
+    "p1": null,
     "verdict": ""
    }
   },
@@ -29857,6 +30018,7 @@
     "sfmin": 0.03125,
     "wcb": 0.08250825082508251,
     "holm": 0.34554814931204736,
+    "p1": null,
     "verdict": "not established"
    },
    "locked_test_hier_minus_rule": {
@@ -29872,6 +30034,7 @@
     "sfmin": 0.03125,
     "wcb": 0.7895789578957896,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "locked_test_binary_minus_rule": {
@@ -29887,6 +30050,7 @@
     "sfmin": 0.03125,
     "wcb": 0.18011801180118012,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_aft_minus_binary": {
@@ -29902,6 +30066,7 @@
     "sfmin": 0.03125,
     "wcb": 0.7037703770377037,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_hier_minus_rule": {
@@ -29917,6 +30082,7 @@
     "sfmin": 0.03125,
     "wcb": 0.7123712371237124,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "external_temporal_binary_minus_rule": {
@@ -29932,6 +30098,7 @@
     "sfmin": 0.03125,
     "wcb": 0.32353235323532353,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "n_tasks_binary_refit": 53
@@ -29987,6 +30154,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0058005800580058,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "all_minus_exact_only_ea_interval": {
@@ -30002,6 +30170,7 @@
     "sfmin": 0.03125,
     "wcb": 0.011501150115011502,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "all_minus_exact_only_ea_exact": {
@@ -30017,6 +30186,7 @@
     "sfmin": 0.03125,
     "wcb": 0.026702670267026704,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "interval_minus_collapse_bacc": {
@@ -30032,6 +30202,7 @@
     "sfmin": 0.03125,
     "wcb": 0.06860686068606861,
     "holm": 0.4768131326317071,
+    "p1": null,
     "verdict": "not established"
    },
    "interval_minus_collapse_ea_interval": {
@@ -30047,6 +30218,7 @@
     "sfmin": 0.03125,
     "wcb": 0.25982598259825984,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "interval_minus_collapse_ea_exact": {
@@ -30062,6 +30234,7 @@
     "sfmin": 0.03125,
     "wcb": 0.011501150115011502,
     "holm": null,
+    "p1": null,
     "verdict": ""
    }
   },
@@ -30080,6 +30253,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0027002700270027003,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "all_minus_exact_only_ea_interval": {
@@ -30095,6 +30269,7 @@
     "sfmin": 0.03125,
     "wcb": 0.056605660566056606,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "all_minus_exact_only_ea_exact": {
@@ -30110,6 +30285,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0102010201020102,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "interval_minus_collapse_bacc": {
@@ -30125,6 +30301,7 @@
     "sfmin": 0.03125,
     "wcb": 0.086008600860086,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "interval_minus_collapse_ea_interval": {
@@ -30140,6 +30317,7 @@
     "sfmin": 0.03125,
     "wcb": 0.8230823082308231,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "interval_minus_collapse_ea_exact": {
@@ -30155,6 +30333,7 @@
     "sfmin": 0.03125,
     "wcb": 0.006900690069006901,
     "holm": null,
+    "p1": null,
     "verdict": ""
    }
   },
@@ -30200,6 +30379,7 @@
      "sfmin": 0.03125,
      "wcb": 0.0072007200720072,
      "holm": null,
+     "p1": null,
      "verdict": ""
     },
     "bias_interval": {
@@ -30215,6 +30395,7 @@
      "sfmin": 0.03125,
      "wcb": 0.7148714871487148,
      "holm": null,
+     "p1": null,
      "verdict": ""
     },
     "mae_interval_mean_over_tasks": 1.0127628334660252,
@@ -30231,6 +30412,7 @@
      "sfmin": 0.03125,
      "wcb": 0.0070007000700070005,
      "holm": null,
+     "p1": null,
      "verdict": ""
     },
     "mae_collapse_mean_over_tasks": 2.514817162425107,
@@ -30247,6 +30429,7 @@
      "sfmin": 0.03125,
      "wcb": 0.0027002700270027003,
      "holm": null,
+     "p1": null,
      "verdict": ""
     },
     "mae_exact_only_mean_over_tasks": 3.265259705941911
@@ -30267,6 +30450,7 @@
      "sfmin": 0.03125,
      "wcb": 0.007500750075007501,
      "holm": 0.010174850336037291,
+     "p1": null,
      "verdict": "supported"
     },
     "bias_interval": {
@@ -30282,6 +30466,7 @@
      "sfmin": 0.03125,
      "wcb": 0.658965896589659,
      "holm": null,
+     "p1": null,
      "verdict": ""
     },
     "mae_interval_mean_over_tasks": 1.0961448732308787,
@@ -30298,6 +30483,7 @@
      "sfmin": 0.03125,
      "wcb": 0.0070007000700070005,
      "holm": null,
+     "p1": null,
      "verdict": ""
     },
     "mae_collapse_mean_over_tasks": 2.6905270511381376,
@@ -30314,6 +30500,7 @@
      "sfmin": 0.03125,
      "wcb": 0.0013001300130013002,
      "holm": null,
+     "p1": null,
      "verdict": ""
     },
     "mae_exact_only_mean_over_tasks": 3.479365657385143
@@ -30354,6 +30541,7 @@
     "sfmin": 0.03125,
     "wcb": 0.015001500150015001,
     "holm": 0.08679923592039807,
+    "p1": null,
     "verdict": "not established"
    },
    "F2_discard_external": {
@@ -30369,6 +30557,7 @@
     "sfmin": 0.03125,
     "wcb": 0.022602260226022602,
     "holm": 0.1254198767125108,
+    "p1": null,
     "verdict": "not established"
    },
    "F3_aft_minus_rule_locked": {
@@ -30384,6 +30573,7 @@
     "sfmin": 0.03125,
     "wcb": 0.8402840284028403,
     "holm": 0.8666173380780972,
+    "p1": null,
     "verdict": "not established"
    },
    "F6_interval_minus_collapse_exactEA_locked": {
@@ -30399,6 +30589,7 @@
     "sfmin": 0.03125,
     "wcb": 0.1625162516251625,
     "holm": 0.4768131326317071,
+    "p1": null,
     "verdict": "not established"
    },
    "F8_aft_minus_constant_exactEA_external": {
@@ -30414,6 +30605,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0319031903190319,
     "holm": 0.13788389480947205,
+    "p1": null,
     "verdict": "not established"
    },
    "F4_aft_minus_binary_locked": {
@@ -30429,6 +30621,7 @@
     "sfmin": 0.03125,
     "wcb": 0.08250825082508251,
     "holm": 0.34554814931204736,
+    "p1": null,
     "verdict": "not established"
    },
    "F5_interval_minus_collapse_bacc_trainCV": {
@@ -30444,6 +30637,7 @@
     "sfmin": 0.03125,
     "wcb": 0.06860686068606861,
     "holm": 0.4768131326317071,
+    "p1": null,
     "verdict": "not established"
    },
    "F7_determinant_abs_collapse_minus_abs_interval_rcge0_5": {
@@ -30459,6 +30653,7 @@
     "sfmin": 0.03125,
     "wcb": 0.007500750075007501,
     "holm": 0.010174850336037291,
+    "p1": null,
     "verdict": "supported"
    }
   }
@@ -30480,6 +30675,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0259025902590259,
     "holm": 0.1036103610361036,
+    "p1": null,
     "verdict": "not confirmed",
     "rho": 0.8259742117876276,
     "rho_n": 50,
@@ -30498,6 +30694,7 @@
     "sfmin": 0.03125,
     "wcb": 0.07140714071407141,
     "holm": 0.21422142214221424,
+    "p1": null,
     "verdict": "not confirmed",
     "rho": 0.5823296447890153,
     "rho_n": 50,
@@ -30516,6 +30713,7 @@
     "sfmin": 0.03125,
     "wcb": 0.45564556455645566,
     "holm": 0.45664566456645667,
+    "p1": null,
     "verdict": "not confirmed",
     "rho": 0.3501080432172869,
     "rho_n": 50,
@@ -30534,6 +30732,7 @@
     "sfmin": 0.03125,
     "wcb": 0.22832283228322833,
     "holm": 0.45664566456645667,
+    "p1": null,
     "verdict": "not confirmed",
     "rho": null,
     "rho_n": null,
@@ -30554,6 +30753,7 @@
     "sfmin": 0.03125,
     "wcb": 0.023002300230023004,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "eucast_aft_minus_collapse": {
@@ -30569,6 +30769,7 @@
     "sfmin": 0.03125,
     "wcb": 0.3935393539353935,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "eucast_aft_minus_rule": {
@@ -30584,6 +30785,7 @@
     "sfmin": 0.03125,
     "wcb": 0.1555155515551555,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "aft_minus_exactified_bacc": {
@@ -30599,6 +30801,7 @@
     "sfmin": 0.03125,
     "wcb": 0.8645864586458646,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "aft_minus_binary_bacc": {
@@ -30614,6 +30817,7 @@
     "sfmin": 0.03125,
     "wcb": 0.7038703870387039,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "binary_minus_rule_bacc": {
@@ -30629,6 +30833,7 @@
     "sfmin": 0.03125,
     "wcb": 0.36013601360136016,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "aft_hier_minus_rule_bacc": {
@@ -30644,6 +30849,7 @@
     "sfmin": 0.03125,
     "wcb": 0.9417941794179417,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "binary_hier_minus_rule_bacc": {
@@ -30659,6 +30865,7 @@
     "sfmin": 0.03125,
     "wcb": 0.754975497549755,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "aft_hier_minus_aft_bacc": {
@@ -30674,6 +30881,7 @@
     "sfmin": 0.03125,
     "wcb": 0.050605060506050605,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "linear_interval_minus_collapse_bacc": {
@@ -30689,6 +30897,7 @@
     "sfmin": 0.03125,
     "wcb": 0.5675567556755675,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "aft_minus_collapse_intervalEA": {
@@ -30704,6 +30913,7 @@
     "sfmin": 0.03125,
     "wcb": 0.3258325832583258,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "aft_minus_constant_exactEA": {
@@ -30719,6 +30929,7 @@
     "sfmin": 0.03125,
     "wcb": 0.7936793679367937,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "collapse_minus_constant_exactEA": {
@@ -30734,6 +30945,7 @@
     "sfmin": 0.03125,
     "wcb": 0.0372037203720372,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "aft_minus_exactified_exactEA": {
@@ -30749,6 +30961,7 @@
     "sfmin": 0.03125,
     "wcb": 0.3339333933393339,
     "holm": null,
+    "p1": null,
     "verdict": ""
    }
   },
@@ -30838,6 +31051,7 @@
     "sfmin": 0.03125,
     "wcb": 0.026602660266026604,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "C2": {
@@ -30853,6 +31067,7 @@
     "sfmin": 0.03125,
     "wcb": 0.054105410541054104,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "C3": {
@@ -30868,6 +31083,7 @@
     "sfmin": 0.03125,
     "wcb": 0.5096509650965096,
     "holm": null,
+    "p1": null,
     "verdict": ""
    },
    "binary_minus_rule": {
@@ -30883,6 +31099,7 @@
     "sfmin": 0.03125,
     "wcb": 0.3872387238723872,
     "holm": null,
+    "p1": null,
     "verdict": ""
    }
   },
@@ -30967,6 +31184,582 @@
    }
   }
  },
+ "A10": {
+  "n_tasks": 50,
+  "X1": {
+   "H1_repair_minus_control_ebi": {
+    "g": -0.016951315206271245,
+    "med": -0.020886210476164457,
+    "tm": -0.04555196313535813,
+    "n": 50,
+    "k": 6,
+    "lo": -0.1300044611044329,
+    "hi": 0.0961018306918904,
+    "p": 0.715767105248394,
+    "sf": 0.8125,
+    "sfmin": 0.03125,
+    "wcb": 0.7647764776477648,
+    "holm": 0.6176117611761176,
+    "p1": 0.6176117611761176,
+    "verdict": ""
+   },
+   "H2_repair_minus_exact_ebi": {
+    "g": 0.1322413017641138,
+    "med": 0.03739858702302118,
+    "tm": 0.11156181139966477,
+    "n": 50,
+    "k": 6,
+    "lo": 0.03905505074048106,
+    "hi": 0.22542755278774657,
+    "p": 0.0147802204689494,
+    "sf": 0.0625,
+    "sfmin": 0.03125,
+    "wcb": 0.013601360136013601,
+    "holm": 0.013601360136013601,
+    "p1": 0.006800680068006801,
+    "verdict": ""
+   }
+  },
+  "X1_secondary": {
+   "all_minus_exact_ebi": {
+    "g": 0.16836809436669187,
+    "med": 0.12933892594238428,
+    "tm": 0.17594725099045497,
+    "n": 50,
+    "k": 6,
+    "lo": 0.03346037774945321,
+    "hi": 0.3032758109839305,
+    "p": 0.023777826270072393,
+    "sf": 0.0625,
+    "sfmin": 0.03125,
+    "wcb": 0.027202720272027203,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   },
+   "repair_minus_exact_ebi": {
+    "g": 0.1322413017641138,
+    "med": 0.03739858702302118,
+    "tm": 0.11156181139966477,
+    "n": 50,
+    "k": 6,
+    "lo": 0.03905505074048106,
+    "hi": 0.22542755278774657,
+    "p": 0.0147802204689494,
+    "sf": 0.0625,
+    "sfmin": 0.03125,
+    "wcb": 0.013601360136013601,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   },
+   "control_minus_exact_ebi": {
+    "g": 0.1491926169703851,
+    "med": 0.1037006915090038,
+    "tm": 0.15711377453502293,
+    "n": 50,
+    "k": 6,
+    "lo": 0.01753544816752331,
+    "hi": 0.28084978577324693,
+    "p": 0.033285009940976246,
+    "sf": 0.0625,
+    "sfmin": 0.03125,
+    "wcb": 0.027002700270027002,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   },
+   "repair_minus_control_ebi": {
+    "g": -0.016951315206271245,
+    "med": -0.020886210476164457,
+    "tm": -0.04555196313535813,
+    "n": 50,
+    "k": 6,
+    "lo": -0.1300044611044329,
+    "hi": 0.0961018306918904,
+    "p": 0.715767105248394,
+    "sf": 0.8125,
+    "sfmin": 0.03125,
+    "wcb": 0.7647764776477648,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   },
+   "all_minus_repair_ebi": {
+    "g": 0.03612679260257804,
+    "med": 0.027117993055774836,
+    "tm": 0.06438543959079024,
+    "n": 50,
+    "k": 6,
+    "lo": -0.07448792114823208,
+    "hi": 0.14674150635338817,
+    "p": 0.4394441911987086,
+    "sf": 0.375,
+    "sfmin": 0.03125,
+    "wcb": 0.36873687368736874,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   },
+   "all_minus_exact_locked": {
+    "g": 0.2015022075843267,
+    "med": 0.17268229903504673,
+    "tm": 0.2119556396449493,
+    "n": 50,
+    "k": 6,
+    "lo": 0.07214494818375958,
+    "hi": 0.33085946698489377,
+    "p": 0.010280039643967707,
+    "sf": 0.03125,
+    "sfmin": 0.03125,
+    "wcb": 0.0121012101210121,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   },
+   "repair_minus_exact_locked": {
+    "g": 0.12298952854895569,
+    "med": 0.07163708127841398,
+    "tm": 0.12310666625785618,
+    "n": 50,
+    "k": 6,
+    "lo": 0.04850567321592569,
+    "hi": 0.19747338388198568,
+    "p": 0.008133660697578834,
+    "sf": 0.03125,
+    "sfmin": 0.03125,
+    "wcb": 0.011301130113011301,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   },
+   "control_minus_exact_locked": {
+    "g": 0.1762896963729367,
+    "med": 0.16493172334560122,
+    "tm": 0.19200052816032934,
+    "n": 50,
+    "k": 6,
+    "lo": 0.0293313422866239,
+    "hi": 0.32324805045924954,
+    "p": 0.02735617574922895,
+    "sf": 0.0625,
+    "sfmin": 0.03125,
+    "wcb": 0.043004300430043,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   },
+   "repair_minus_control_locked": {
+    "g": -0.05330016782398101,
+    "med": -0.038871765365535105,
+    "tm": -0.06889386190247314,
+    "n": 50,
+    "k": 6,
+    "lo": -0.13143024146288976,
+    "hi": 0.024829905814927743,
+    "p": 0.13986382576406006,
+    "sf": 0.1875,
+    "sfmin": 0.03125,
+    "wcb": 0.13601360136013602,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   },
+   "all_minus_repair_locked": {
+    "g": 0.07851267903537099,
+    "med": 0.052802125514769926,
+    "tm": 0.08884897338709313,
+    "n": 50,
+    "k": 6,
+    "lo": 0.00890232645246615,
+    "hi": 0.14812303161827584,
+    "p": 0.03381714901220055,
+    "sf": 0.0625,
+    "sfmin": 0.03125,
+    "wcb": 0.022002200220022004,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   },
+   "share_recovered_ebi": {
+    "median": 0.6486835600437495,
+    "n": 36,
+    "mean_by_arm": {
+     "all": 0.8044892128695422,
+     "control": 0.7856557364141099,
+     "exact": 0.6285419618790872,
+     "repair": 0.7401037732787521
+    }
+   },
+   "share_recovered_locked": {
+    "median": 0.6083547257876312,
+    "n": 35,
+    "mean_by_arm": {
+     "all": 0.8751676273484271,
+     "control": 0.855212515863807,
+     "exact": 0.6632119877034779,
+     "repair": 0.786318653961334
+    }
+   }
+  },
+  "X2": {
+   "H1_discard_penalty_trained_on_ebi": {
+    "g": 0.10870192452251205,
+    "med": 0.06491072961389122,
+    "tm": 0.14496408522745244,
+    "n": 50,
+    "k": 6,
+    "lo": 0.023457612583582976,
+    "hi": 0.19394623646144113,
+    "p": 0.022004134206117014,
+    "sf": 0.0625,
+    "sfmin": 0.03125,
+    "wcb": 0.023002300230023004,
+    "holm": 0.023002300230023004,
+    "p1": 0.011501150115011502,
+    "verdict": ""
+   },
+   "H2_pooled_minus_ncbi_aft": {
+    "g": 0.006678192626950197,
+    "med": 0.0025279508394711048,
+    "tm": 0.015613778144479798,
+    "n": 50,
+    "k": 6,
+    "lo": -0.008864038523597483,
+    "hi": 0.022220423777497875,
+    "p": 0.31966050859477696,
+    "sf": 0.375,
+    "sfmin": 0.03125,
+    "wcb": 0.36243624362436244,
+    "holm": 0.36243624362436244,
+    "p1": 0.36243624362436244,
+    "verdict": ""
+   }
+  },
+  "X2_secondary": {
+   "pooled_aft_minus_rule": {
+    "g": 0.0037005404046169727,
+    "med": -0.000352427887005069,
+    "tm": -0.0006575039974798069,
+    "n": 50,
+    "k": 6,
+    "lo": -0.008033906692927766,
+    "hi": 0.01543498750216171,
+    "p": 0.45440545151679146,
+    "sf": 0.5,
+    "sfmin": 0.03125,
+    "wcb": 0.47674767476747676,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   },
+   "ebi_aft_minus_rule": {
+    "g": -0.08582351043593744,
+    "med": -0.03465547648870715,
+    "tm": -0.05890900637864324,
+    "n": 50,
+    "k": 6,
+    "lo": -0.19974150621734768,
+    "hi": 0.02809448534547279,
+    "p": 0.11054790664079533,
+    "sf": 0.0625,
+    "sfmin": 0.03125,
+    "wcb": 0.041704170417041705,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   },
+   "ncbi_aft_minus_rule": {
+    "g": -0.002977652222333224,
+    "med": -0.0036260620506389785,
+    "tm": -0.016271282141959605,
+    "n": 50,
+    "k": 6,
+    "lo": -0.027937602111577996,
+    "hi": 0.02198229766691155,
+    "p": 0.771459547097207,
+    "sf": 0.8125,
+    "sfmin": 0.03125,
+    "wcb": 0.7685768576857686,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   },
+   "ebi_aft_minus_ncbi_aft": {
+    "g": -0.08284585821360421,
+    "med": -0.021563561886142613,
+    "tm": -0.04263772423668364,
+    "n": 50,
+    "k": 6,
+    "lo": -0.1958835746534422,
+    "hi": 0.03019185822623377,
+    "p": 0.11826895757607282,
+    "sf": 0.03125,
+    "sfmin": 0.03125,
+    "wcb": 0.029902990299029902,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   },
+   "pooled_binary_minus_rule": {
+    "g": -0.013803404126129412,
+    "med": -0.0008663388331174859,
+    "tm": -0.019224882975282583,
+    "n": 50,
+    "k": 6,
+    "lo": -0.04005187266582652,
+    "hi": 0.012445064413567698,
+    "p": 0.23437031078994935,
+    "sf": 0.28125,
+    "sfmin": 0.03125,
+    "wcb": 0.2735273527352735,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   },
+   "pooled_discard_penalty": {
+    "g": 0.13977089804475548,
+    "med": 0.08727521954749357,
+    "tm": 0.1579233343541746,
+    "n": 50,
+    "k": 6,
+    "lo": 0.06516944136280452,
+    "hi": 0.21437235472670646,
+    "p": 0.0048146639644670594,
+    "sf": 0.03125,
+    "sfmin": 0.03125,
+    "wcb": 0.006400640064006401,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   },
+   "ebi_aft_minus_binary": {
+    "g": 0.006386977568243903,
+    "med": 0.0014369045588757956,
+    "tm": 0.01615346800813197,
+    "n": 50,
+    "k": 6,
+    "lo": -0.020024000327731654,
+    "hi": 0.03279795546421946,
+    "p": 0.5614184397194822,
+    "sf": 0.53125,
+    "sfmin": 0.03125,
+    "wcb": 0.5468546854685469,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   }
+  },
+  "X2_means": {
+   "ebi__abl_aft_drop_censored": 0.6875658178842912,
+   "ebi__aft_xgb": 0.8325299031117436,
+   "ebi__binary_harmonised": 0.8163764351036117,
+   "ncbi__aft_xgb": 0.8751676273484272,
+   "pooled__abl_aft_drop_censored": 0.7328580711387325,
+   "pooled__aft_xgb": 0.8907814054929071,
+   "pooled__binary_harmonised": 0.8722140265151043,
+   "rule": 0.891438909490387
+  },
+  "U": {
+   "means": {
+    "aft_xgb": {
+     "bacc": 0.8077394053664918,
+     "brier": 0.10248502094273329,
+     "ece": 0.10311186459815065,
+     "sel_bacc": 0.8134228349070954,
+     "sel_gain": 0.005683429540603702,
+     "conf_auroc": 0.6896567897237381,
+     "share_extreme": 0.5961424394413521
+    },
+    "binary_harmonised": {
+     "bacc": 0.7962173026392094,
+     "brier": 0.10138281800520513,
+     "ece": 0.09170056578499482,
+     "sel_bacc": 0.8033879139588878,
+     "sel_gain": 0.007170611319678344,
+     "conf_auroc": 0.6923248263040302,
+     "share_extreme": 0.6288715154278757
+    },
+    "linear_interval": {
+     "bacc": 0.7936616481140696,
+     "brier": 0.10351833729107014,
+     "ece": 0.10011471089126146,
+     "sel_bacc": 0.7991670774689397,
+     "sel_gain": 0.009578523133016409,
+     "conf_auroc": 0.7030584092595857,
+     "share_extreme": 0.6742650169238641
+    },
+    "reg_exact_xgb": {
+     "bacc": 0.7950264404126685,
+     "brier": 0.0975347412591754,
+     "ece": 0.08854228026221414,
+     "sel_bacc": 0.7858761245148624,
+     "sel_gain": -0.005105075023712692,
+     "conf_auroc": 0.7023363721079373,
+     "share_extreme": 0.6530142496138488
+    }
+   },
+   "H1_brier_collapse_minus_aft": {
+    "g": -0.0010036519930987414,
+    "med": -0.0003615470870965108,
+    "tm": -0.0049502796835578814,
+    "n": 50,
+    "k": 6,
+    "lo": -0.010212759704879518,
+    "hi": 0.008205455718682034,
+    "p": 0.7905802551044254,
+    "sf": 0.71875,
+    "sfmin": 0.03125,
+    "wcb": 0.750975097509751,
+    "holm": 1,
+    "p1": 0.6245124512451246,
+    "verdict": ""
+   },
+   "brier_binary_minus_aft": {
+    "g": -0.003433240389983511,
+    "med": -0.00020660065203304684,
+    "tm": -0.001102202937528151,
+    "n": 50,
+    "k": 6,
+    "lo": -0.0091661047756717,
+    "hi": 0.0022996239957046786,
+    "p": 0.18431805379377997,
+    "sf": 0.21875,
+    "sfmin": 0.03125,
+    "wcb": 0.16861686168616863,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   },
+   "H2_sel_gain_aft": {
+    "g": -0.03337445508282998,
+    "med": 0.02229213020108073,
+    "tm": 0.005683429540603702,
+    "n": 50,
+    "k": 6,
+    "lo": -0.16872871615492896,
+    "hi": 0.10197980598926898,
+    "p": 0.5540495217061855,
+    "sf": 0.875,
+    "sfmin": 0.03125,
+    "wcb": 0.8187818781878188,
+    "holm": 1,
+    "p1": 0.5906090609060906,
+    "verdict": ""
+   },
+   "ece_collapse_minus_aft": {
+    "g": -0.011328285031340224,
+    "med": -0.0016462059865652197,
+    "tm": -0.014569584335936515,
+    "n": 50,
+    "k": 6,
+    "lo": -0.030080125796931145,
+    "hi": 0.007423555734250695,
+    "p": 0.1811479397785458,
+    "sf": 0.21875,
+    "sfmin": 0.03125,
+    "wcb": 0.1859185918591859,
+    "holm": null,
+    "p1": null,
+    "verdict": ""
+   },
+   "error_by_step": {
+    "aft_xgb": {
+     "_m_4": 0.05417118093174431,
+     "_m_3": 0.045739579490962745,
+     "_m_2": 0.008286392626041618,
+     "_m_1": 0.03939921636917719,
+     "0": 0.16970970707999475,
+     "1": 0.625387682764732,
+     "2": 0.4009134233518666,
+     "3": 0.2342187946301057,
+     "4": 0.18362706083001706
+    },
+    "amrfinder_rule": {
+     "_m_4": 0.09588299024918744,
+     "_m_3": 0.07783105864994468,
+     "_m_2": 0.01973837344630138,
+     "_m_1": 0.12374836743578581,
+     "0": 0.28306843557073424,
+     "1": 0.435533894550288,
+     "2": 0.3054011119936457,
+     "3": 0.13253356183947443,
+     "4": 0.0911502747773356
+    },
+    "binary_harmonised": {
+     "_m_4": 0.06338028169014084,
+     "_m_3": 0.03614902250092217,
+     "_m_2": 0.007913970485545365,
+     "_m_1": 0.032107096212451024,
+     "0": 0.13831603835544462,
+     "1": 0.6196278245458573,
+     "2": 0.38343923749007147,
+     "3": 0.24450157097972008,
+     "4": 0.16846693196892173
+    },
+    "linear_interval": {
+     "_m_4": 0.053629469122426866,
+     "_m_3": 0.036517890077462194,
+     "_m_2": 0.007867417717983334,
+     "_m_1": 0.03276012189812799,
+     "0": 0.14330750032838566,
+     "1": 0.6741249446167479,
+     "2": 0.46842732327243847,
+     "3": 0.3181948014852899,
+     "4": 0.17509948834565095
+    },
+    "reg_exact_xgb": {
+     "_m_4": 0.06067172264355363,
+     "_m_3": 0.056805606787163405,
+     "_m_2": 0.009124342442158186,
+     "_m_1": 0.03711362646930779,
+     "0": 0.15197688164980955,
+     "1": 0.614089499335401,
+     "2": 0.34849086576648136,
+     "3": 0.21422450728363324,
+     "4": 0.15482281599393594
+    }
+   },
+   "share_errors_within1": {
+    "aft_xgb": 0.5153677909519973,
+    "reg_exact_xgb": 0.5301713434318351,
+    "binary_harmonised": 0.5051182061905922,
+    "linear_interval": 0.4821176214805957,
+    "amrfinder_rule": 0.6147550567052497
+   },
+   "vme_without_rule_hit_share": {
+    "aft_xgb": 0.5430553461016437,
+    "amrfinder_rule": 1.0,
+    "binary_harmonised": 0.5461146300015449,
+    "linear_interval": 0.4852150537634409,
+    "reg_exact_xgb": 0.5651460452904497
+   }
+  },
+  "prev": {
+   "EBI": {
+    "n_pairs": 50,
+    "n_records": 203202,
+    "share_pairs_at_risk": 0.28,
+    "share_records_at_risk": 0.33542976939203356,
+    "n_pairs_balanced": 40,
+    "share_balanced_pairs_at_risk": 0.175,
+    "median_censored_share": 0.7510593220338984,
+    "n_species": 7,
+    "n_drugs": 24
+   },
+   "NCBI": {
+    "n_pairs": 130,
+    "n_records": 299865,
+    "share_pairs_at_risk": 0.34615384615384615,
+    "share_records_at_risk": 0.45255031430810533,
+    "n_pairs_balanced": 92,
+    "share_balanced_pairs_at_risk": 0.21739130434782608,
+    "median_censored_share": 0.7477401566687281,
+    "n_species": 8,
+    "n_drugs": 43
+   }
+  }
+ },
  "A9": {
   "D_min": {
    "O1_ncbi_locked": {
@@ -31045,6 +31838,7 @@
    "sfmin": 0.03125,
    "wcb": 0.0159015901590159,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 29,
    "l": 19,
@@ -31065,6 +31859,7 @@
    "sfmin": 0.03125,
    "wcb": 0.0773077307730773,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 28,
    "l": 16,
@@ -31085,6 +31880,7 @@
    "sfmin": 0.03125,
    "wcb": 0.015001500150015001,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 46,
    "l": 4,
@@ -31105,6 +31901,7 @@
    "sfmin": 0.03125,
    "wcb": 0.1391139113911391,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 36,
    "l": 17,
@@ -31125,6 +31922,7 @@
    "sfmin": 0.03125,
    "wcb": 0.1926192619261926,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 32,
    "l": 18,
@@ -31145,6 +31943,7 @@
    "sfmin": 0.03125,
    "wcb": 0.010001000100010001,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 46,
    "l": 7,
@@ -31165,6 +31964,7 @@
    "sfmin": 0.03125,
    "wcb": 0.2157215721572157,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 11,
    "l": 39,
@@ -31185,6 +31985,7 @@
    "sfmin": 0.03125,
    "wcb": 0.1625162516251625,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 6,
    "l": 44,
@@ -31205,6 +32006,7 @@
    "sfmin": 0.03125,
    "wcb": 0.11611161116111611,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 13,
    "l": 36,
@@ -31225,6 +32027,7 @@
    "sfmin": 0.03125,
    "wcb": 0.15931593159315932,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 15,
    "l": 12,
@@ -31245,6 +32048,7 @@
    "sfmin": 0.03125,
    "wcb": 0.0742074207420742,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 20,
    "l": 11,
@@ -31265,6 +32069,7 @@
    "sfmin": 0.03125,
    "wcb": 0.023602360236023603,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 32,
    "l": 5,
@@ -31285,6 +32090,7 @@
    "sfmin": 0.03125,
    "wcb": 0.19591959195919592,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 30,
    "l": 10,
@@ -31305,6 +32111,7 @@
    "sfmin": 0.03125,
    "wcb": 0.11321132113211321,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 28,
    "l": 12,
@@ -31325,6 +32132,7 @@
    "sfmin": 0.03125,
    "wcb": 0.012701270127012701,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 37,
    "l": 6,
@@ -31345,6 +32153,7 @@
    "sfmin": 0.03125,
    "wcb": 0.014501450145014501,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 8,
    "l": 26,
@@ -31365,6 +32174,7 @@
    "sfmin": 0.03125,
    "wcb": 0.15001500150015,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 6,
    "l": 25,
@@ -31385,6 +32195,7 @@
    "sfmin": 0.03125,
    "wcb": 0.09570957095709572,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 7,
    "l": 25,
@@ -31405,6 +32216,7 @@
    "sfmin": 0.03125,
    "wcb": 0.0159015901590159,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 29,
    "l": 19,
@@ -31425,6 +32237,7 @@
    "sfmin": 0.03125,
    "wcb": 0.05130513051305131,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 35,
    "l": 13,
@@ -31445,6 +32258,7 @@
    "sfmin": 0.03125,
    "wcb": 0.05480548054805481,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 28,
    "l": 20,
@@ -31465,6 +32279,7 @@
    "sfmin": 0.03125,
    "wcb": 0.10961096109610961,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 31,
    "l": 14,
@@ -31485,6 +32300,7 @@
    "sfmin": 0.03125,
    "wcb": 0.08250825082508251,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 27,
    "l": 19,
@@ -31505,6 +32321,7 @@
    "sfmin": 0.03125,
    "wcb": 0.8402840284028403,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 22,
    "l": 30,
@@ -31525,6 +32342,7 @@
    "sfmin": 0.03125,
    "wcb": 0.004500450045004501,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 52,
    "l": 0,
@@ -31545,6 +32363,7 @@
    "sfmin": 0.03125,
    "wcb": 0.028602860286028604,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 31,
    "l": 20,
@@ -31565,6 +32384,7 @@
    "sfmin": 0.03125,
    "wcb": 0.9088908890889089,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 21,
    "l": 21,
@@ -31585,6 +32405,7 @@
    "sfmin": 0.125,
    "wcb": 0.10531053105310531,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 8,
    "l": 3,
@@ -31605,6 +32426,7 @@
    "sfmin": 0.03125,
    "wcb": 0.050905090509050906,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 19,
    "l": 8,
@@ -31625,6 +32447,7 @@
    "sfmin": 0.03125,
    "wcb": 0.9550955095509551,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 15,
    "l": 12,
@@ -31645,6 +32468,7 @@
    "sfmin": 0.125,
    "wcb": 0.04750475047504751,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 10,
    "l": 1,
@@ -31665,6 +32489,7 @@
    "sfmin": 0.03125,
    "wcb": 0.5847584758475848,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 14,
    "l": 13,
@@ -31685,6 +32510,7 @@
    "sfmin": 0.03125,
    "wcb": 0.2804280428042804,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 37,
    "l": 8,
@@ -31705,6 +32531,7 @@
    "sfmin": 0.03125,
    "wcb": 0.09940994099409942,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 23,
    "l": 19,
@@ -31725,6 +32552,7 @@
    "sfmin": 0.03125,
    "wcb": 0.28982898289828984,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 26,
    "l": 17,
@@ -31745,6 +32573,7 @@
    "sfmin": 0.03125,
    "wcb": 0.49274927492749276,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 24,
    "l": 25,
@@ -31765,6 +32594,7 @@
    "sfmin": 0.03125,
    "wcb": 0.2229222922292229,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 28,
    "l": 19,
@@ -31785,6 +32615,7 @@
    "sfmin": 0.0625,
    "wcb": 0.7049704970497049,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 8,
    "l": 6,
@@ -31805,6 +32636,7 @@
    "sfmin": 0.0625,
    "wcb": 0.8304830483048304,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 7,
    "l": 5,
@@ -31825,6 +32657,7 @@
    "sfmin": 0.0625,
    "wcb": 0.11781178117811782,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 5,
    "l": 9,
@@ -31845,6 +32678,7 @@
    "sfmin": 0.0625,
    "wcb": 0.29712971297129714,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 8,
    "l": 4,
@@ -31865,6 +32699,7 @@
    "sfmin": 0.0625,
    "wcb": 0.5972597259725972,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 7,
    "l": 8,
@@ -31885,6 +32720,7 @@
    "sfmin": 0.03125,
    "wcb": 0.2804280428042804,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 37,
    "l": 8,
@@ -31905,6 +32741,7 @@
    "sfmin": 0.03125,
    "wcb": 0.08450845084508452,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 42,
    "l": 6,
@@ -31925,6 +32762,7 @@
    "sfmin": 0.03125,
    "wcb": 0.5844584458445845,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 43,
    "l": 6,
@@ -31945,6 +32783,7 @@
    "sfmin": 0.03125,
    "wcb": 0.6565656565656566,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 40,
    "l": 6,
@@ -31965,6 +32804,7 @@
    "sfmin": 0.03125,
    "wcb": 0.9793979397939794,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 17,
    "l": 19,
@@ -31985,6 +32825,7 @@
    "sfmin": 0.03125,
    "wcb": 0.5396539653965396,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 22,
    "l": 14,
@@ -32005,6 +32846,7 @@
    "sfmin": 0.03125,
    "wcb": 0.022602260226022602,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 38,
    "l": 5,
@@ -32025,6 +32867,7 @@
    "sfmin": 0.03125,
    "wcb": 0.16541654165416542,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 34,
    "l": 10,
@@ -32045,6 +32888,7 @@
    "sfmin": 0.03125,
    "wcb": 0.10601060106010601,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 34,
    "l": 11,
@@ -32065,6 +32909,7 @@
    "sfmin": 0.03125,
    "wcb": 0.016301630163016303,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 41,
    "l": 7,
@@ -32085,6 +32930,7 @@
    "sfmin": 0.03125,
    "wcb": 0.013501350135013501,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 7,
    "l": 34,
@@ -32105,6 +32951,7 @@
    "sfmin": 0.03125,
    "wcb": 0.0196019601960196,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 6,
    "l": 36,
@@ -32125,6 +32972,7 @@
    "sfmin": 0.03125,
    "wcb": 0.0054005400540054005,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 11,
    "l": 33,
@@ -32145,6 +32993,7 @@
    "sfmin": 0.03125,
    "wcb": 0.8041804180418042,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 18,
    "l": 16,
@@ -32165,6 +33014,7 @@
    "sfmin": 0.03125,
    "wcb": 0.1623162316231623,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 20,
    "l": 14,
@@ -32185,6 +33035,7 @@
    "sfmin": 0.03125,
    "wcb": 0.0174017401740174,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 38,
    "l": 4,
@@ -32205,6 +33056,7 @@
    "sfmin": 0.03125,
    "wcb": 0.07630763076307631,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 35,
    "l": 7,
@@ -32225,6 +33077,7 @@
    "sfmin": 0.03125,
    "wcb": 0.0738073807380738,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 33,
    "l": 11,
@@ -32245,6 +33098,7 @@
    "sfmin": 0.03125,
    "wcb": 0.0165016501650165,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 42,
    "l": 5,
@@ -32265,6 +33119,7 @@
    "sfmin": 0.03125,
    "wcb": 0.0319031903190319,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 7,
    "l": 34,
@@ -32285,6 +33140,7 @@
    "sfmin": 0.03125,
    "wcb": 0.040104010401040106,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 7,
    "l": 36,
@@ -32305,6 +33161,7 @@
    "sfmin": 0.03125,
    "wcb": 0.0153015301530153,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 11,
    "l": 30,
@@ -32325,6 +33182,7 @@
    "sfmin": 0.03125,
    "wcb": 0.9793979397939794,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 17,
    "l": 19,
@@ -32345,6 +33203,7 @@
    "sfmin": 0.03125,
    "wcb": 0.048004800480048,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 25,
    "l": 13,
@@ -32365,6 +33224,7 @@
    "sfmin": 0.03125,
    "wcb": 0.6091609160916092,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 14,
    "l": 24,
@@ -32385,6 +33245,7 @@
    "sfmin": 0.03125,
    "wcb": 0.8034803480348035,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 22,
    "l": 16,
@@ -32405,6 +33266,7 @@
    "sfmin": 0.03125,
    "wcb": 0.7033703370337033,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 17,
    "l": 19,
@@ -32425,6 +33287,7 @@
    "sfmin": 0.03125,
    "wcb": 0.2828282828282828,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 24,
    "l": 19,
@@ -32445,6 +33308,7 @@
    "sfmin": 0.03125,
    "wcb": 0.006400640064006401,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 47,
    "l": 0,
@@ -32465,6 +33329,7 @@
    "sfmin": 0.03125,
    "wcb": 0.5783578357835784,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 19,
    "l": 21,
@@ -32485,6 +33350,7 @@
    "sfmin": 0.03125,
    "wcb": 0.0558055805580558,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 21,
    "l": 13,
@@ -32505,6 +33371,7 @@
    "sfmin": 0.125,
    "wcb": 0.690969096909691,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 7,
    "l": 3,
@@ -32525,6 +33392,7 @@
    "sfmin": 0.03125,
    "wcb": 0.9286928692869287,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 16,
    "l": 10,
@@ -32545,6 +33413,7 @@
    "sfmin": 0.03125,
    "wcb": 0.84998499849985,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 9,
    "l": 15,
@@ -32565,6 +33434,7 @@
    "sfmin": 0.125,
    "wcb": 0.21362136213621363,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 5,
    "l": 4,
@@ -32585,6 +33455,7 @@
    "sfmin": 0.03125,
    "wcb": 0.9540954095409541,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 14,
    "l": 13,
@@ -32605,6 +33476,7 @@
    "sfmin": 0.03125,
    "wcb": 0.0222022202220222,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 31,
    "l": 10,
@@ -32625,6 +33497,7 @@
    "sfmin": 0.03125,
    "wcb": 0.039803980398039805,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 21,
    "l": 13,
@@ -32645,6 +33518,7 @@
    "sfmin": 0.03125,
    "wcb": 0.04960496049604961,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 19,
    "l": 15,
@@ -32665,6 +33539,7 @@
    "sfmin": 0.03125,
    "wcb": 0.0819081908190819,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 19,
    "l": 15,
@@ -32685,6 +33560,7 @@
    "sfmin": 0.03125,
    "wcb": 0.051105110511051106,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 27,
    "l": 11,
@@ -32705,6 +33581,7 @@
    "sfmin": 0.125,
    "wcb": 0.2001200120012001,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 7,
    "l": 5,
@@ -32725,6 +33602,7 @@
    "sfmin": 0.125,
    "wcb": 0.36303630363036304,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 7,
    "l": 4,
@@ -32745,6 +33623,7 @@
    "sfmin": 0.125,
    "wcb": 0.11021102110211022,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 3,
    "l": 8,
@@ -32765,6 +33644,7 @@
    "sfmin": 0.125,
    "wcb": 0.10211021102110211,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 8,
    "l": 3,
@@ -32785,6 +33665,7 @@
    "sfmin": 0.125,
    "wcb": 0.2875287528752875,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 6,
    "l": 5,
@@ -32805,6 +33686,7 @@
    "sfmin": 0.03125,
    "wcb": 0.0222022202220222,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 31,
    "l": 10,
@@ -32825,6 +33707,7 @@
    "sfmin": 0.03125,
    "wcb": 0.017101710171017102,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 30,
    "l": 9,
@@ -32845,6 +33728,7 @@
    "sfmin": 0.03125,
    "wcb": 0.1003100310031003,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 27,
    "l": 15,
@@ -32865,6 +33749,7 @@
    "sfmin": 0.03125,
    "wcb": 0.0144014401440144,
    "holm": null,
+   "p1": null,
    "verdict": "",
    "w": 28,
    "l": 11,
@@ -33640,6 +34525,9 @@
   "a8_seeds": "ten",
   "a9_risk": "0.10",
   "a9_perm": "9,999",
-  "a8_release": "July 2026"
+  "a8_release": "July 2026",
+  "a10_pen_min": "0.05",
+  "a10_bal": "10%",
+  "a10_sel": "20%"
  }
 }

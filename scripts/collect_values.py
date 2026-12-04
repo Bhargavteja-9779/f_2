@@ -127,7 +127,7 @@ def conv7(o):
     if isinstance(o, dict) and "mean_of_genus_means" in o:
         r = dict(g=o["mean_of_genus_means"], med=o.get("median_over_tasks"), tm=o.get("mean_over_tasks"), n=o.get("n_tasks"), k=o.get("n_genera"),
                  lo=(o.get("t_ci95") or [None, None])[0], hi=(o.get("t_ci95") or [None, None])[1], p=o.get("t_p"), sf=o.get("signflip_p"),
-                 sfmin=o.get("signflip_min_attainable_p"), wcb=o.get("wcb_p"), holm=o.get("holm_p"), verdict=o.get("text_verdict", ""))
+                 sfmin=o.get("signflip_min_attainable_p"), wcb=o.get("wcb_p"), holm=o.get("holm_p"), p1=o.get("p_registered", o.get("p_one_sided")), verdict=o.get("text_verdict", ""))
         return r
     if isinstance(o, dict) and "point" in o and "ci95" in o: return dict(pt=o["point"], lo=o["ci95"][0], hi=o["ci95"][1])
     if isinstance(o, dict): return {slug4(k): conv7(v) for k, v in o.items()}
@@ -141,6 +141,8 @@ if os.path.exists("results/a8/statistics_a8.json"):   # A8: independent EBI AMR 
     for _k, _v in _a8["family"].items():
         _s = _v.get("spearman_task_ncbi_vs_ebi") or {}
         V["A8"]["family"][slug4(_k)].update(rho=_s.get("rho"), rho_n=_s.get("n"), ncbi=_v.get("ncbi_locked_mean_over_tasks"), verdict=_v.get("verdict"))
+if os.path.exists("results/a10/statistics_x1x2.json"):
+    V["A10"] = conv7(json.load(open("results/a10/statistics_x1x2.json"))); V["A10"]["U"] = conv7(json.load(open("results/a10/uncertainty.json"))); V["A10"]["prev"] = json.load(open("results/a10/prevalence.json"))
 if os.path.exists("results/a9/statistics_a9.json"): V["A9"] = json.load(open("results/a9/statistics_a9.json"))   # A9: training-only diagnostic
 if os.path.exists("results/a7/main_v7.json"):    # R44-2: Tables 2, 3, 5-7 / Figures 4-6 under the corrected truth, genus-level (descriptive, outside family F)
     _M7 = json.load(open("results/a7/main_v7.json"))
@@ -172,6 +174,6 @@ V["const"] = dict(a6_min_exact=200, a6_f25="25%", a6_f40="40%", py="3.13", xgb="
                   n_boot=10000, n_boot_task=2000, seed=20261130, n_configs=12, n_folds=5, n_seeds=10, min_count=5, cores=4, margin="0.02", qc_tol="0.15", min_train=500, min_test=100, min_minority="5%", fresh_train=200, fresh_test=50, vme_limit="1.5%", me_limit="3%",
                   thr="0.5", ci90="90%", margin_ea="0.05", e1_min_exact=200, e1_fracs="0.1, 0.25 or 0.4", f10="10%", f25="25%", f40="40%", sigmas="{0.25, 0.5, 1, 1.5, 2}", sig_lo="0.5", sig_hi="2",
                   e9_min_carriers=20, e9_boot=200, multisub_share="10%",
-                  a7_alpha="0.05", a7_shift_max=10, a7_sxt="1:19", a7_wcb="9,999", a7_ci="95%", a7_ex_s=8, a7_ex_r=32, a7_ex_gt=8, a7_nconf=4, a7_ninner=2, a7_minor="5%", power="80%", n_family=8, a8_min_n=100, a8_min_class=10, a8_seeds="ten", a9_risk="0.10", a9_perm="9,999", a8_release="July 2026")  # A3 protocol constants (experiments/PREREGISTRATION.md, amendment A3)
+                  a7_alpha="0.05", a7_shift_max=10, a7_sxt="1:19", a7_wcb="9,999", a7_ci="95%", a7_ex_s=8, a7_ex_r=32, a7_ex_gt=8, a7_nconf=4, a7_ninner=2, a7_minor="5%", power="80%", n_family=8, a8_min_n=100, a8_min_class=10, a8_seeds="ten", a9_risk="0.10", a9_perm="9,999", a8_release="July 2026", a10_pen_min="0.05", a10_bal="10%", a10_sel="20%")  # A3 protocol constants (experiments/PREREGISTRATION.md, amendment A3)
 json.dump(V, open("results/manuscript_values.json", "w"), indent=1, default=lambda o: float(o) if isinstance(o, (np.floating, np.integer)) else str(o))
 print("keys:", list(V))
