@@ -98,7 +98,7 @@ fs.readFileSync(R+"manuscript/rendered/supplementary.md","utf8").split("\n").for
   else if(/^##\s/.test(ln)) sup.push(new Paragraph({heading:HeadingLevel.HEADING_2,children:runs(ln.replace(/^#+\s*/,""))}));
   else if(/^###\s/.test(ln)) sup.push(new Paragraph({heading:HeadingLevel.HEADING_3,children:runs(ln.replace(/^#+\s*/,""))}));
   else sup.push(new Paragraph({spacing:{after:100},alignment:AlignmentType.JUSTIFIED,children:runs(ln)})); });
-sup.push(new Paragraph({heading:HeadingLevel.HEADING_1,pageBreakBefore:true,children:[new TextRun("Supplementary Methods (continued): registered protocol, deviations D1–D18 and amendments A1–A7")]}));
+sup.push(new Paragraph({heading:HeadingLevel.HEADING_1,pageBreakBefore:true,children:[new TextRun("Supplementary Methods (continued): registered protocol, deviations D1–D18 and amendments A1–A11")]}));
 sup.push(new Paragraph({children:[new TextRun({text:"Verbatim copy of experiments/PREREGISTRATION.md (Git history of the repository gives the registration timestamps).",italics:true,size:18})]}));
 fs.readFileSync(R+"experiments/PREREGISTRATION.md","utf8").split("\n").forEach(ln=>{ if(!ln.trim())return;
   if(/^#{1,4}\s/.test(ln)) sup.push(new Paragraph({heading:HeadingLevel.HEADING_2,children:runs(ln.replace(/^#+\s*/,""))}));

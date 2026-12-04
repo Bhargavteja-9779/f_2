@@ -133,3 +133,4 @@
 2026-12-04T05:13:49Z session21: A10 X1-X5 run; manuscript 3.8 + Figure 9; make paper clean
 - 2026-12-04T08:37:04Z session 21: merged session-20 line (tree) with session-18 line (history); ported S4.9 items and A11. make paper OK.
 - 2026-12-04T08:37:28Z kit rebuilt (manuscript v10 = merged); gate v9 fresh scorer launched.
+- 2026-12-04T08:39:35Z gate v9 fresh: 44 (novelty 3, significance 3, clarity 3) FAIL on novelty only. Fixed AI-statement section ref and amendment range A1-A11.
