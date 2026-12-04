@@ -1,0 +1,122 @@
+Escherichia_coli__gentamicin
+Escherichia_coli__ampicillin
+Escherichia_coli__tetracycline
+Escherichia_coli__trimethoprim-sulfamethoxazole
+Escherichia_coli__amoxicillin-clavulanic_acid
+Escherichia_coli__ciprofloxacin
+Escherichia_coli__ceftriaxone
+Salmonella_enterica__ampicillin
+Salmonella_enterica__gentamicin
+Salmonella_enterica__tetracycline
+Salmonella_enterica__amoxicillin-clavulanic_acid
+Salmonella_enterica__ceftriaxone
+Salmonella_enterica__cefoxitin
+Escherichia_coli__chloramphenicol
+Escherichia_coli__cefoxitin
+Escherichia_coli__amikacin
+Escherichia_coli__ceftazidime
+Escherichia_coli__piperacillin-tazobactam
+Escherichia_coli__cefazolin
+Escherichia_coli__cefepime
+Escherichia_coli__tobramycin
+Escherichia_coli__levofloxacin
+Escherichia_coli__aztreonam
+Campylobacter_jejuni__ciprofloxacin
+Campylobacter_jejuni__tetracycline
+Klebsiella_pneumoniae__ceftriaxone
+Klebsiella_pneumoniae__ceftazidime
+Campylobacter_coli__ciprofloxacin
+Campylobacter_coli__erythromycin
+Campylobacter_coli__tetracycline
+Klebsiella_pneumoniae__piperacillin-tazobactam
+Acinetobacter_baumannii__ciprofloxacin
+Klebsiella_pneumoniae__meropenem
+Klebsiella_pneumoniae__gentamicin
+Klebsiella_pneumoniae__amikacin
+Escherichia_coli__doxycycline
+Acinetobacter_baumannii__imipenem
+Acinetobacter_baumannii__gentamicin
+Escherichia_coli__cefpodoxime
+Klebsiella_pneumoniae__ciprofloxacin
+Acinetobacter_baumannii__ampicillin-sulbactam
+Acinetobacter_baumannii__amikacin
+Klebsiella_pneumoniae__trimethoprim-sulfamethoxazole
+Klebsiella_pneumoniae__ertapenem
+Klebsiella_pneumoniae__tobramycin
+Klebsiella_pneumoniae__amoxicillin-clavulanic_acid
+Klebsiella_pneumoniae__cefepime
+Klebsiella_pneumoniae__tetracycline
+Klebsiella_pneumoniae__levofloxacin
+Klebsiella_pneumoniae__imipenem
+Escherichia_coli__cefotaxime
+Staphylococcus_aureus__clindamycin
+Staphylococcus_aureus__gentamicin
+{
+ "n_tasks": 53,
+ "aft_minus_rule_registered": {
+  "g": 0.005881964316544651,
+  "lo": -0.031769227747463824,
+  "hi": 0.04353315638055312,
+  "p": 0.7045801980529406,
+  "med": 0.013745794939597156,
+  "n": 53,
+  "k": 6,
+  "wins": 31,
+  "losses": 22
+ },
+ "aft_minus_rule_chosen": {
+  "g": 0.002315196277226534,
+  "lo": -0.032570395181606523,
+  "hi": 0.03720078773605959,
+  "p": 0.8712286169606408,
+  "med": -0.0004433308460447538,
+  "n": 53,
+  "k": 6,
+  "wins": 25,
+  "losses": 28
+ },
+ "aft_minus_rule_pruned": {
+  "g": 0.0014814871522301984,
+  "lo": -0.032475244184657616,
+  "hi": 0.03543821848911801,
+  "p": 0.9150669502302599,
+  "med": 0.0007163323782234388,
+  "n": 53,
+  "k": 6,
+  "wins": 28,
+  "losses": 25
+ },
+ "aft_minus_callmode_ea_exact": {
+  "g": -0.07389068391673172,
+  "lo": -0.1799879620767782,
+  "hi": 0.032206594243314776,
+  "p": 0.13341978118760775,
+  "med": -0.07626640871206086,
+  "n": 53,
+  "k": 6,
+  "wins": 17,
+  "losses": 36
+ },
+ "aft_minus_callmode_ea_interval": {
+  "g": 0.13370923526918613,
+  "lo": 0.020651734971491878,
+  "hi": 0.2467667355668804,
+  "p": 0.028746198177183827,
+  "med": 0.14013624789954204,
+  "n": 53,
+  "k": 6,
+  "wins": 43,
+  "losses": 10
+ },
+ "mean_scores": {
+  "aft_bacc": 0.8505996741944769,
+  "rule_registered": 0.8292932505408225,
+  "rule_chosen": 0.8366145376179354,
+  "rule_pruned": 0.8353991004235384,
+  "aft_ea_exact": 0.5756818539269687,
+  "callmode_ea_exact": 0.6841335567636533,
+  "aft_ea_interval": 0.8115729171439122,
+  "callmode_ea_interval": 0.6305747032646243
+ }
+}
+EXIT=0

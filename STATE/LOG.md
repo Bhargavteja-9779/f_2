@@ -128,3 +128,4 @@
 - 2026-12-04T08:22:06Z cycle-5 MAJOR R49-4: Salmonella gentamicin/cefoxitin CLSI caveat disclosed in 2.4 with sensitivity (scripts/c5_salmonella_sens.py, 1 logged access; F1 0.187 vs 0.170, F3 +0.000 vs -0.002).
 - 2026-12-04T08:24:06Z cycle-5 MAJOR R49-5/R49-6: training label selection (4/53 tasks >=30% uncategorised) and AMRFinderPlus version shift between splits disclosed in limitations (scripts/c5_data_audit.py, train labels + metadata only).
 - 2026-12-04T08:25:22Z cycle-5 MAJOR R53-4/R53-6: Methods 2.12 discloses A4/A6 registration timing cannot be proven and access log is a lower bound; RQ2 wording aligned.
+- 2026-12-04T08:28:58Z A8 run (TRAIN only): tuned/pruned rule did not change AFT-rule (+0.002/+0.001); rule-call modal MIC baseline beats AFT on exact EA (0.684 vs 0.576) but not interval EA. Reported in 3.3/3.5; unrun R50/R51 controls listed in limitations.
