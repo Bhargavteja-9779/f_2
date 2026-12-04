@@ -77,9 +77,10 @@
   "J.14_responses_R38-R45_verifier_F",
   "E.6.4_gate_v8",
   "E.6.5_clarity_restructure_v9",
-  "J.15_review_cycle5_R46-R53"
+  "J.15_review_cycle5_R46-R53",
+  "J.16_cycle5_major_text_fixes"
  ],
- "next_action": "USER INSTRUCTION: focus on FATAL/MAJOR issues, skip MINOR. (0) Finish WCB fix (R48-2): genus_inference.py now uses restricted residuals and a7_statistics.py was rerun; still rerun scripts/a7_w4_s2.py, a7_main_tables.py, a7_r45_descriptives.py, r45_unreported.py (each logs its own test access), then make paper and fix any text saying F1/F2/F7 pass under the wild bootstrap. Then author mode cycle 5 MAJOR items: independent subset confounding + Staph tie (R48-4,R49-2,R49-3,R52-2); labboot F4 CI excludes 0 (R52-5); v2-truth safety metrics rescore or label (R46-8,R51-6,R52-6,R53-5); Salmonella gentamicin/cefoxitin breakpoints (R49-4); unlabelled-record selection (R49-5); genotype pipeline shift (R49-6); prior art Shuaibu/Lipworth/CABBAGE (R47-2,R47-3); competitor controls R50-2..R50-7; genus weighting (R48-5,R51-5); A4/A6 timing + access-log completeness disclosure (R53-4,R53-6). Then responses R46-R53 + author_claims_G, verifier G, gate v9.",
+ "next_action": "USER INSTRUCTION: focus on FATAL/MAJOR, skip MINOR. Cycle-5 author mode: DONE (local commits, session 18): F6/RQ2 wording; WCB restricted residuals; prior art (Shuaibu/Lipworth/CABBAGE); labboot F4; independent-subset domain confounding; VME/ME under v7; Salmonella gentamicin/cefoxitin; label selection + pipeline shift; task-weighted estimates; A4/A6 timing + access-log lower bound. REMAINING MAJOR: competitor controls R50-2 (species-aware/train-tuned rule), R50-3 (vocabulary split), R50-4 (weighted classifier, inner-CV threshold), R50-5 (rule-call two-value MIC baseline), R50-6 (reweighted exact-only arm), R50-7 (tuning on same folds) -> register Amendment A8 (training-only controls) BEFORE running; R51-8 (task panel), R51-10 (published baselines ResFinder/k-mer), R51-11 (inner-fold count k=min(5,submitters) in Methods). Then responses R46-R53 + author_claims_G, verifier G, gate v9. If git push fails (GitHub auth), commits are local: push when reconnected.",
  "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
  "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
  "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",
@@ -97,7 +98,7 @@
  "benchmark_gate_passed": false,
  "consecutive_minor_only_rounds": 0,
  "stall_counter": 1,
- "session_seq": 16,
+ "session_seq": 18,
  "working_branch": "claude/gifted-turing-zoq6eh",
  "last_commit": "1ac3cbaee",
  "updated_utc": "2026-12-03T10:46:57Z",

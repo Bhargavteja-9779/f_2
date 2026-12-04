@@ -135,3 +135,9 @@
   NOT yet rerun: a7_w4_s2.py, a7_main_tables.py, a7_r45_descriptives.py, r45_unreported.py; manuscript not rebuilt since. See state.json next_action.
 - USER INSTRUCTION (session 17): focus on FATAL/MAJOR issues, not MINOR.
 - Session 17 stopped at user request (account limit). No background jobs running.
+
+## Session 18 (claude/brave-planck-bqxtkw) — GitHub auth expired: fetch/push refused (403). All commits LOCAL until the user reconnects GitHub; then `git push -u origin claude/brave-planck-bqxtkw`.
+- Done (cycle-5 MAJOR author mode): WCB fix complete (Holm WCB survivors none); prior art reframed + CABBAGE cited; labboot F4 reported; independent-subset composition/strata (scripts/c5_independent_strata.py);
+  VME/ME/acceptance counts under v7 (scripts/c5_safety_v7.py); Salmonella gentamicin/cefoxitin sensitivity (scripts/c5_salmonella_sens.py); label selection + pipeline shift (scripts/c5_data_audit.py);
+  task-weighted column in Table 8; Methods 2.12 timing/log disclosures. 4 new logged test accesses. make paper OK, 20 tests, verify_state OK.
+- Next: see state.json next_action (R50 controls need Amendment A8 registered first).
