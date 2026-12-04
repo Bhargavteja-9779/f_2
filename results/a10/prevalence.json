@@ -1,0 +1,24 @@
+{
+ "EBI": {
+  "n_pairs": 50,
+  "n_records": 203202,
+  "share_pairs_at_risk": 0.28,
+  "share_records_at_risk": 0.33542976939203356,
+  "n_pairs_balanced": 40,
+  "share_balanced_pairs_at_risk": 0.175,
+  "median_censored_share": 0.7510593220338984,
+  "n_species": 7,
+  "n_drugs": 24
+ },
+ "NCBI": {
+  "n_pairs": 130,
+  "n_records": 299865,
+  "share_pairs_at_risk": 0.34615384615384615,
+  "share_records_at_risk": 0.45255031430810533,
+  "n_pairs_balanced": 92,
+  "share_balanced_pairs_at_risk": 0.21739130434782608,
+  "median_censored_share": 0.7477401566687281,
+  "n_species": 8,
+  "n_drugs": 43
+ }
+}
