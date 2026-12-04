@@ -12,6 +12,8 @@ Chen, T., and Guestrin, C. (2016). XGBoost: A Scalable Tree Boosting System. Pro
 
 Cusack, T., Ashley, E., Ling, C., Rattanavong, S., Roberts, T., Turner, P., et al. (2019). Impact of CLSI and EUCAST breakpoint discrepancies on reporting of antimicrobial susceptibility and AMR surveillance. Clinical Microbiology and Infection 25, 910-911. doi: 10.1016/j.cmi.2019.03.007
 
+Dickens, E., Derelle, R., Beardmore, R., Suresh, A., Uplekar, S., Azov, A.G., et al. (2025). A comprehensive AMR genotype-phenotype database (CABBAGE). bioRxiv. doi: 10.1101/2025.11.12.688105 [Preprint]
+
 Ellington, M., Ekelund, O., Aarestrup, F., Canton, R., Doumith, M., Giske, C., et al. (2017). The role of whole genome sequencing in antimicrobial susceptibility testing of bacteria: report from the EUCAST Subcommittee. Clinical Microbiology and Infection 23, 2-22. doi: 10.1016/j.cmi.2016.11.012
 
 Elseifi, N., Rogers, H., Ferraro, M., and Boucher, C. (2026). Bridging generalizability and reproducibility in machine learning-based antimicrobial resistance prediction. mSphere 11, e00647-26. doi: 10.1128/msphere.00647-26
