@@ -185,7 +185,7 @@ def t8_a7():
     for k in sorted(F, key=lambda x: int(x[1:x.index("_")])):
         r = F[k]; m, data, c = LAB8[k]
         rows.append(dict(family=k.split("_")[0], data=data, contrast=c, metric=m, tasks=f"{r['n_tasks']} ({r['n_genera']} genera)",
-                         mean_of_genus_means=r["mean_of_genus_means"], genus_t_ci95=ci(r["t_ci95"]), signflip_p=fp(r["signflip_p"]),
+                         mean_of_genus_means=r["mean_of_genus_means"], task_weighted_mean=r["mean_over_tasks"], genus_t_ci95=ci(r["t_ci95"]), signflip_p=fp(r["signflip_p"]),
                          wild_cluster_bootstrap_p=fp(r["wcb_p"]), holm_p=fp(r["holm_p"]),
                          verdict=("simulation property, not a real-data finding" if k.startswith("F7") else r["text_verdict"])))
     out(pd.DataFrame(rows), "Table8_amendment_A7")

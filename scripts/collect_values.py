@@ -115,7 +115,7 @@ if os.path.exists("results/a5/statistics_a5.json"):
 # ---- amendment A7 (genus-level inference, Holm over family F) ----
 def conv7(o):
     if isinstance(o, dict) and "mean_of_genus_means" in o:
-        r = dict(g=o["mean_of_genus_means"], med=o.get("median_over_tasks"), n=o.get("n_tasks"), k=o.get("n_genera"),
+        r = dict(g=o["mean_of_genus_means"], med=o.get("median_over_tasks"), tw=o.get("mean_over_tasks"), n=o.get("n_tasks"), k=o.get("n_genera"),
                  lo=(o.get("t_ci95") or [None, None])[0], hi=(o.get("t_ci95") or [None, None])[1], p=o.get("t_p"), sf=o.get("signflip_p"),
                  sfmin=o.get("signflip_min_attainable_p"), wcb=o.get("wcb_p"), holm=o.get("holm_p"), verdict=o.get("text_verdict", ""))
         return r
