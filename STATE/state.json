@@ -78,9 +78,10 @@
   "E.6.4_gate_v8",
   "E.6.5_clarity_restructure_v9",
   "J.15_review_cycle5_R46-R53",
-  "J.16_cycle5_major_text_fixes"
+  "J.16_cycle5_major_text_fixes",
+  "A8_registered_and_run"
  ],
- "next_action": "USER INSTRUCTION: focus on FATAL/MAJOR, skip MINOR. Cycle-5 author mode: DONE (local commits, session 18): F6/RQ2 wording; WCB restricted residuals; prior art (Shuaibu/Lipworth/CABBAGE); labboot F4; independent-subset domain confounding; VME/ME under v7; Salmonella gentamicin/cefoxitin; label selection + pipeline shift; task-weighted estimates; A4/A6 timing + access-log lower bound. REMAINING MAJOR: competitor controls R50-2 (species-aware/train-tuned rule), R50-3 (vocabulary split), R50-4 (weighted classifier, inner-CV threshold), R50-5 (rule-call two-value MIC baseline), R50-6 (reweighted exact-only arm), R50-7 (tuning on same folds) -> register Amendment A8 (training-only controls) BEFORE running; R51-8 (task panel), R51-10 (published baselines ResFinder/k-mer), R51-11 (inner-fold count k=min(5,submitters) in Methods). Then responses R46-R53 + author_claims_G, verifier G, gate v9. If git push fails (GitHub auth), commits are local: push when reconnected.",
+ "next_action": "USER: focus FATAL/MAJOR. RUNNING: responses R46-R49 (-> author_claims_G_part1.csv) and R50-R53 (-> part2) by fresh agents; relaunch only missing outputs if session dies. Then concat -> REVIEW/author_claims_G.csv, fresh verifier G -> REVIEW/verifier_G.csv, apply to issues.csv, gate v9 fresh scorer. Commits since 7b3599e1e are LOCAL (GitHub auth expired): push when reconnected.",
  "target_journal": "Frontiers in Microbiology \u2014 section Antimicrobials, Resistance and Chemotherapy",
  "topic": "Censored MICs in public genome-phenotype data: what retaining and modelling censored MICs does to susceptibility calls, exact-MIC prediction and determinant-effect estimates (controlled re-censoring, size-matched discard control, interval vs collapse), corrected multi-laboratory benchmark on NCBI data",
  "method": "XGBoost AFT interval-censored log2 MIC model; baselines: AMRFinderPlus rules, binary classifiers (deposited vs harmonised labels), MIC regression with censored-as-exact, multiclass MIC, linear interval regression; leave-submitter-out + temporal splits; re-interpretation under CLSI/EUCAST 2011-2026",

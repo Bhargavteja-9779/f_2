@@ -141,3 +141,4 @@
   VME/ME/acceptance counts under v7 (scripts/c5_safety_v7.py); Salmonella gentamicin/cefoxitin sensitivity (scripts/c5_salmonella_sens.py); label selection + pipeline shift (scripts/c5_data_audit.py);
   task-weighted column in Table 8; Methods 2.12 timing/log disclosures. 4 new logged test accesses. make paper OK, 20 tests, verify_state OK.
 - Next: see state.json next_action (R50 controls need Amendment A8 registered first).
+- Session 18: A8 done; responses R46-R53 running (two agents). Commits local until GitHub reconnected.
