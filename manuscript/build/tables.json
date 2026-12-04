@@ -7,7 +7,7 @@
   ],
   [
    "tables/Table2_methods.csv",
-   "Table 2. Performance of each method over the 53 main tasks (CLSI 2026; per-task metrics from seed-averaged predictions, summarised over tasks). Balanced accuracy and essential agreement (EA; interval-aware, and on exactly measured MICs) use the corrected categorical truth of amendment A7 (suffix v7; CLSI 2026 classifiers refitted on corrected labels; 'not re-scored' for learners without a corrected-truth re-scoring). VME and ME (standard very-major and major error rates, pooled over isolates), tasks meeting limits (VME ≤ 1.5% and ME ≤ 3%) and ECE (suffix v2) are on the superseded truth (v2); see Deviation D17.",
+   "Table 2. Performance of each method over the 53 main tasks (CLSI 2026; per-task metrics from seed-averaged predictions, summarised over tasks). Balanced accuracy and essential agreement (EA; interval-aware, and on exactly measured MICs) use the corrected categorical truth of amendment A7 (suffix v7; CLSI 2026 classifiers refitted on corrected labels; 'not re-scored' for learners without a corrected-truth re-scoring). VME and ME (standard very-major and major error rates, pooled over isolates), tasks meeting limits (VME ≤ 1.5% and ME ≤ 3%) and ECE (suffix v2) are on the superseded truth (v2); see Deviation D17. VME, ME and the count of tasks meeting limits in this table are on the superseded truth; the same rates re-scored under the corrected truth are given in Section 3.5 (results/a7/c5_safety_v7.json).",
    [
     "eval_set",
     "method",
