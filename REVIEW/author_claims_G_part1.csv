@@ -1,0 +1,61 @@
+id,claimed_status,location,evidence_file,note
+R46-1,open,Title page (matter.json front),manuscript/build/matter.json; manuscript/Final_Manuscript.pdf,"HUMAN: placeholder authors, affiliations, corresponding author; all commits by agent"
+R46-2,open,Generative AI Statement,manuscript/build/matter.json,HUMAN: model name/version and end date placeholders; 'no human verification has taken place' remains
+R46-3,open,Data Availability Statement; Sec 2.12,manuscript/build/matter.json; experiments/PREREGISTRATION.md,HUMAN: [REPOSITORY URL] and [Zenodo DOI] placeholders; registration only in project repository
+R46-4,open,Author Contributions; Funding,manuscript/build/matter.json,HUMAN: CRediT and Funding template text unchanged
+R46-5,limitation,Abstract; Sec 2.6; Sec 2.10; Sec 2.12; Discussion limitations,results/test_access_log.csv; manuscript/rendered/manuscript.md,"Disclosed: 2,852 accesses as lower bound, AI-simulated reviews and internal benchmark motivated amendments, A4/A6 timing unprovable, post hoc family/estimand/rule; no independent confirmation data analysed"
+R46-6,limitation,Sec 2.10 para 2; Table 8; Discussion; Conclusion,tables/Table8_amendment_A7.md; results/a7/statistics_a7.json,"Disclosed: sign-flip floor 0.031 (adjusted 0.25), MDE 0.256 (Holm step 1) / 0.157, intervals probably too narrow; design not changed"
+R46-7,fixed,Abstract; Sec 3.3 heading and para 1; Discussion para 2; Conclusion,tables/Table8_amendment_A7.md,"F6 -0.083 (CI -0.228 to +0.061; Holm p 0.477) reported; exact-EA claim limited to CV (-0.139, outside family); commit 8d3200667"
+R46-8,limitation,Sec 2.4; Sec 3.5 para 3; Sec 3.6 para 1; Table 2 caption,results/a7/c5_safety_v7.json; manuscript/build/tables.json,VME/ME (AFT 10.9% vs rule 8.2%) and acceptance counts (4/3/7 of 53) re-scored under corrected truth; ECE and portability remain superseded truth and are labelled
+R46-9,limitation,Abstract; Sec 2.5; Discussion limitations,results/a7/c5_independent_strata.json,"Independence shares (66%/64%/52%, 948 independent) and external confounding disclosed; 'held-out submitter groups and later submissions' phrase remains in Abstract"
+R46-10,fixed,Sec 2.7; Sec 2.12; Sec 3.5 para 2; Discussion paras 4-5,results/a8/statistics_a8.json,Test-informed rule and catalogue overlap disclosed; -0.046 marked outside family; 6/6 vs 5/6 reconciled; A8 tuned-rule control
+R46-11,open,Sec 1 para 3; Generative AI Statement,manuscript/rendered/manuscript.md,HUMAN: no originality/similarity statement or relationship statement for Shuaibu 2026; similarity screening needs a human
+R46-12,limitation,Sec 2.12; Discussion limitations,experiments/PREREGISTRATION.md,Disclosed: 'registered in the project repository rather than an external registry'; public verification depends on HUMAN repository URL
+R46-13,limitation,Sec 2.2; Sec 2.4; Sec 3.6 para 3; Discussion limitations,manuscript/rendered/manuscript.md,"Human breakpoints on non-human isolates, platform not modelled, amox-clav two methods disclosed"
+R46-14,open,Table 1; Table S2,tables/Table1_data.md; tables/TableS2_per_task_bacc_locked_test.md,No per-task S/NS/censored count table
+R46-15,open,Title page; Figure 3,manuscript/Final_Manuscript.pdf; figures/Figure3_censoring_mechanism.png,Article type not printed; no counts or line numbers; Figure 3 still 2329 px at 300 dpi
+R46-16,open,Table 2/4/8 columns; figure legends,tables/Table2_methods.md,Internal labels remain
+R46-17,open,References,manuscript/references/references.md,CRyPTIC 2024 not disambiguated; Tamma volumes unchanged
+R46-18,limitation,Discussion limitations; Table 2,manuscript/rendered/manuscript.md,ResFinder/k-mer comparison listed as not run; ECE still superseded truth
+R46-19,open,Title; Abstract,manuscript/rendered/manuscript.md,Editorial scope decision; no change
+R47-1,limitation,Sec 1 paras 3-4; Discussion paras 1 and 3; Conclusion,manuscript/rendered/manuscript.md,Novelty claim withdrawn ('We therefore do not introduce the censored likelihood'); no novel verified result can be added; audit still listed as contribution
+R47-2,fixed,Sec 1 para 3; Discussion para 2,manuscript/references/references.md,Shuaibu 2026 named closest prior work and differentiated; gap sentence removed; commit 8cb406007
+R47-3,fixed,Sec 1 para 3; Sec 3.4 para 1; Discussion para 3,manuscript/rendered/manuscript.md,Lipworth 2025 credited as prior art for determinant interval regression; commit 8cb406007
+R47-4,fixed,Sec 1 para 3,manuscript/references/references.md,"CABBAGE (Dickens et al., 2025) cited; not used as benchmark"
+R47-5,open,Sec 1 para 4; Sec 3.1,manuscript/rendered/manuscript.md,Audit still presented as a contribution
+R47-6,open,Discussion para 4,manuscript/references/references.md,AMRrules/ESGEM-AMR and AMRgen uncited
+R47-7,open,Discussion para 4,manuscript/rendered/manuscript.md,Hu 2024 specific finding not credited
+R47-8,open,Discussion para 3,manuscript/rendered/manuscript.md,Toussaint 2026 cited only in passing
+R47-9,open,Introduction,manuscript/references/references.md,"Yang, Su & Wu 2023 not cited"
+R48-1,limitation,Abstract; Sec 2.6; Sec 2.10; Sec 2.12; Discussion; Conclusion,tables/Table8_amendment_A7.md; results/test_access_log.csv,"Disclosed: no real-data contrast established, MDE, post hoc family/estimand/rule, 2,852 accesses; total p-value count not stated; no independent confirmation data"
+R48-2,fixed,scripts/genus_inference.py genus_level; Sec 2.10 para 2; Table 8,results/a7/statistics_a7.json; tables/Table8_amendment_A7.md,"Restricted residuals; WCB p F1 0.015, F2 0.023, F7 0.008; smallest Holm-adjusted 0.060; commit 7b3599e1e"
+R48-3,fixed,Abstract; Sec 3.3; Discussion para 2; Conclusion,tables/Table8_amendment_A7.md,F6 reported as not established; CV claim labelled outside family; residual: Sec 2.10 still says family covers Abstract statements
+R48-4,fixed,Abstract; Sec 3.5 para 2; Discussion para 4,results/a7/c5_independent_strata.json; results/a8/statistics_a8.json,"Staph tie p 0.062, external -0.036 (CI -0.102 to +0.029), 6/6 vs 5/6 reconciled, domain confounding and CLSI non-automated stratum -0.056, A8 tuned rules"
+R48-5,limitation,Sec 2.10 para 1; Table 8; Discussion limitations,tables/Table8_amendment_A7.md,"Task-weighted means added (F3 -0.012, F6 -0.143) and Staphylococcus degeneracy disclosed; precision-weighted/mixed model not fitted"
+R48-6,open,Sec 2.10; Sec 3.2,manuscript/rendered/manuscript.md,MDE still from F1 SD for all contrasts
+R48-7,open,Sec 2.8; Table S2,tables/TableS2_per_task_bacc_locked_test.md,Seed-average vs ensemble mismatch unchanged
+R48-8,open,Sec 3.3; Table 8 F5,tables/Table8_amendment_A7.md,Size-weighted CV estimate not reported
+R48-9,open,Sec 3.2; Discussion para 1,results/a7/statistics_a7.json; scripts/a7_statistics.py,"Lab-bootstrap F4 CI now reported; training-prevalence -0.035 still from pre-refit classifier (V1), not disclosed"
+R48-10,open,Sec 3.3 para 2; Table 4,tables/Table4_amendment_A3.md,"Text +0.056 (CI -0.013 to +0.124) vs Table 4 +0.063 [+0.014, +0.124]"
+R48-11,open,Abstract; Sec 2.10,experiments/PREREGISTRATION.md,Abstract states RQ2 met only on interval EA; no registered-vs-reported table; NI interval change not disclosed
+R48-12,limitation,Sec 2.10,tables/Table8_amendment_A7.md,Post hoc family and simulation contrast nature disclosed; per-contrast evaluation-set choice not discussed
+R48-13,open,Sec 2.10; Sec 3.2,manuscript/rendered/manuscript.md,Assumptions unexamined; lab bootstrap still called 'similar'
+R48-14,fixed,Sec 3.5 para 3; Table 2 caption,results/a7/c5_safety_v7.json,Pooled VME with CIs and acceptance counts re-scored under corrected truth; ME CIs and non-AFT per-task CIs absent
+R48-15,limitation,Sec 3.4 para 1,results/a7/statistics_a7.json,Shift-banded 0.27 and 2.60 reported beside 1.46; conditioning on censoring share unchanged
+R48-16,open,Sec 3.2; Sec 3.3; Sec 3.4,manuscript/rendered/manuscript.md,Unclustered Spearman p-values; no multiplicity statement for 155 shifts
+R49-1,open,Back matter; title page,manuscript/build/matter.json,"HUMAN: verification sentence, model version, repository URL, DOI, CRediT, Funding, authors"
+R49-2,limitation,Abstract; Sec 3.5 para 2; Discussion paras 4-6,results/a7/c5_independent_strata.json,"Staph tie p 0.062, outside family, external non-replication, CLSI stratum disclosed; >=10-per-class restriction and one-lab-per-genus locked data not reported"
+R49-3,limitation,Abstract; Sec 3.5 para 2; Discussion limitations,results/a7/c5_independent_strata.json,"Domain composition (57% EUCAST, 52% automated, 12% USA vs 4%/1%/88%) and 'cannot be separated' stated; bAcc by standard not reported"
+R49-4,limitation,Sec 2.4,results/a7/c5_salmonella_sens.json,"CLSI caveat plus sensitivity without the two tasks (F1 0.187, F3 +0.000); lookup unchanged"
+R49-5,limitation,Discussion limitations; Sec 2.4,results/a7/c5_data_audit.json,4 of 53 tasks >=30% uncategorised (E. coli levofloxacin 67%) disclosed; record-based eligibility and external shares not disclosed
+R49-6,limitation,Sec 2.2; Discussion limitations,results/a7/c5_data_audit.json,AMRFinderPlus 4.2.5 shares 29%/50%/1% and count feature encoding pipeline disclosed; NUCLEOTIDE mode not mentioned; no re-genotyping
+R49-7,fixed,Sec 3.2 para 3; Abstract,results/a7/w1_discard_direction.csv,22/53 tasks with <10 records of one category stated; penalty may reflect loss of determinate labels
+R49-8,open,Sec 2.8,src/bpdrift/experiment.py,CV folds by raw submitter; leakage not disclosed
+R49-9,open,Sec 2.3,src/bpdrift/interpret.py,"parse_mic still maps '<x' to (0, x/2]"
+R49-10,open,Sec 2.2,src/bpdrift/experiment.py,Combination strings not corrected or disclosed
+R49-11,open,Sec 2.2,data/QC_V2.md,QC description unchanged; half-step readings still removed
+R49-12,limitation,Sec 2.10; Sec 3.2; Table 8; Discussion limitations,tables/Table8_amendment_A7.md,"Equal genus weighting, Staphylococcus single lab, single external submitters disclosed; event-weighted and leave-one-genus-out not run"
+R49-13,open,Table 1; Table S2,tables/Table1_data.md,No per-task class-count table
+R49-14,open,Sec 3.5 para 3; Sec 3.6 para 3,results/a7/c5_safety_v7.json,VME/ME/acceptance re-scored; human subgroup (0.853 vs 0.930) still superseded truth and unlabelled
+R49-15,limitation,Discussion limitations; Sec 3.5 para 2,results/a8/statistics_a8.json,ResFinder comparison listed as not run; A8 training-tuned rule control
+R49-16,open,data/DATASETS.md; data/LEAKAGE_AUDIT.md,data/DATASETS.md,Documents unchanged
