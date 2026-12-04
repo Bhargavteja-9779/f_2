@@ -60,6 +60,8 @@
 "{{tasks::n_fresh_registered}}": "16",
 "{{const::n_configs}}": "12",
 "{{const::n_folds}}": "5",
+"{{C5D::folds::n_tasks_lt5_submitters}}": "5",
+"{{C5D::folds::min_submitters}}": "3",
 "{{const::n_seeds}}": "10",
 "{{const::thr}}": "0.5",
 "{{A3::E2::median_exact_share|pct0}}": "22%",

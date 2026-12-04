@@ -34,5 +34,9 @@ for (s, spl), x in g.groupby(["species", "split"]):
 R["pipeline"] = dict(modal_db=str(top_db), by_species=P,
                      overall={spl: dict(amrfinder_4_2_5=float((x.amrfinder_version == "4.2.5").mean()), modal_db=float((x.refgene_db_version == top_db).mean()))
                               for spl, x in g.groupby("split")})
+ns = []
+for r in T.itertuples():
+    x = d[(d.species == r.species) & (d.drug == r.drug) & (d.split == "train")]; ns.append(x.submitter.nunique())
+ns = np.array(ns); R["folds"] = dict(n_tasks_lt5_submitters=int((ns < 5).sum()), min_submitters=int(ns.min()), n_tasks=int(len(ns)))
 json.dump(R, open("results/a7/c5_data_audit.json", "w"), indent=1, default=float)
 print(json.dumps(R["indeterminate"], indent=1, default=float)[:1500]); print(json.dumps(R["pipeline"]["overall"], indent=1))

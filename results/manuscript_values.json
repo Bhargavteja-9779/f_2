@@ -32917,6 +32917,11 @@
      "modal_db": 0.3785191296277199
     }
    }
+  },
+  "folds": {
+   "n_tasks_lt5_submitters": 5,
+   "min_submitters": 3,
+   "n_tasks": 53
   }
  },
  "disc": {
