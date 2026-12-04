@@ -14827,8 +14827,8 @@
   "external_temporal@no_cluster": 0.5121561100447857
  },
  "access": {
-  "n_lines": 2849,
-  "n_reasons": 18,
+  "n_lines": 2850,
+  "n_reasons": 19,
   "A2 corrected re-analysis": 1287,
   "prereg-v1 release run": 657,
   "amendment A1 confirmation on fresh task set": 260,
@@ -14845,6 +14845,7 @@
   "A7 truth fix re-scoring": 1,
   "A7 lab-clustered re-scoring": 1,
   "A7 statistics V2 re-scoring": 1,
+  "Cycle 5 R48/R49/R52: independent-isolate contrast by testing domain": 1,
   "n_v1": 657
  },
  "hdr": {
@@ -32111,6 +32112,85 @@
    "p_median": 0.9415295422077179,
    "share_called_ns_t05": 1.0,
    "share_ns_v7": 0.7424242424242424
+  }
+ },
+ "C5": {
+  "composition": {
+   "related": {
+    "n_records": 101141,
+    "n_isolates": 6976,
+    "eucast": 0.03833262475158442,
+    "automated": 0.009976171878862182,
+    "usa": 0.875747718531555,
+    "top_db": 0.531080372944701
+   },
+   "independent": {
+    "n_records": 10738,
+    "n_isolates": 948,
+    "eucast": 0.5697522816166884,
+    "automated": 0.5242130750605327,
+    "usa": 0.12199664742037623,
+    "top_db": 0.12302104674986031
+   },
+   "top_db_version": "2025-12-03.1"
+  },
+  "strata": {
+   "all_independent": {
+    "g": -0.04562127615408845,
+    "lo": -0.08027257236823832,
+    "hi": -0.010969979939938583,
+    "p": 0.01958058108841775,
+    "sf": 0.03125,
+    "n": 44,
+    "k": 6,
+    "genus_means": {
+     "Acinetobacter": -0.042378027357348705,
+     "Campylobacter": -0.059523809523809534,
+     "Escherichia": -0.09345264451559601,
+     "Klebsiella": -0.05913434178087816,
+     "Salmonella": -0.019230769230769235,
+     "Staphylococcus": -8.06451612905823e-06
+    }
+   },
+   "clsi_non_automated": {
+    "g": -0.05586486278532424,
+    "lo": -0.1488166172891569,
+    "hi": 0.03708689171850843,
+    "p": 0.12263327309132852,
+    "sf": 0.25,
+    "n": 32,
+    "k": 3,
+    "genus_means": {
+     "Acinetobacter": -0.05468654342741321,
+     "Escherichia": -0.09385822170923996,
+     "Klebsiella": -0.019049823219319525
+    }
+   },
+   "eucast_or_automated": {
+    "g": 0.00519811430321616,
+    "lo": -0.08990507477059725,
+    "hi": 0.10030130337702958,
+    "p": 0.8937482495459536,
+    "sf": 1.0,
+    "n": 21,
+    "k": 6,
+    "genus_means": {
+     "Acinetobacter": 0.18333333333333335,
+     "Campylobacter": -0.059523809523809534,
+     "Escherichia": -0.014236111111111116,
+     "Klebsiella": -0.05914589313221744,
+     "Salmonella": -0.019230769230769235,
+     "Staphylococcus": -8.06451612905823e-06
+    }
+   }
+  },
+  "tie": {
+   "n_genera_nonzero": 5,
+   "dropped": [
+    "Staphylococcus"
+   ],
+   "signflip_p": 0.0625,
+   "min_attainable": 0.0625
   }
  },
  "disc": {

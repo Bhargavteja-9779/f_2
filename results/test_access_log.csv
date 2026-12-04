@@ -2848,3 +2848,4 @@ timestamp_utc,commit,task,method,sets,reason
 2026-12-03T13:59:48+00:00,8d3200667d7ab43ce006ddbe90fac9ee87589b2d,all_main_tasks,binary_harmonised+binary_harmonised_hier+aft_xgb+amrfinder_rule,locked_test+external_temporal,"A7 statistics V2 re-scoring (stored predictions, no refit)"
 2026-12-04T08:16:17+00:00,7b3599e1ea48612e2c3638ca7e9f8bfa782f515f,all_main_tasks,aft_xgb+amrfinder_rule,locked_test,"R45 descriptive re-scoring of stored A7 predictions (related vs independent, no refit)"
 2026-12-04T08:16:19+00:00,7b3599e1ea48612e2c3638ca7e9f8bfa782f515f,all_main_and_fresh_tasks,aft_hier_mono+aft_hier+v2_methods,locked_test+external_temporal,"R45 unreported evaluations (stored metrics, no refit)"
+2026-12-04T08:18:34+00:00,0f62408346698c7d77230d1383165574470b4d7e,all_main_tasks,aft_xgb+amrfinder_rule,locked_test,"Cycle 5 R48/R49/R52: independent-isolate contrast by testing domain (stored A7 predictions, no refit)"
