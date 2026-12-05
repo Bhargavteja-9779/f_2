@@ -134,3 +134,4 @@
 - 2026-12-04T08:37:04Z session 21: merged session-20 line (tree) with session-18 line (history); ported S4.9 items and A11. make paper OK.
 - 2026-12-04T08:37:28Z kit rebuilt (manuscript v10 = merged); gate v9 fresh scorer launched.
 - 2026-12-04T08:39:35Z gate v9 fresh: 44 (novelty 3, significance 3, clarity 3) FAIL on novelty only. Fixed AI-statement section ref and amendment range A1-A11.
+- 2026-12-05T15:10:54Z session 22: final submission package built at author request (title, authors, back matter, cover letter, rejection_risk, zip); checks OK.

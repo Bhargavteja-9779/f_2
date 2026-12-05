@@ -81,3 +81,16 @@ The human author instructed: keep author names/affiliations/CRediT as placeholde
 
 ## 2026-12-03 — Divergent branch claude/dreamy-albattani-k2pkrs not merged
 It forked at 14ed47987 (cycle 3) and ran its own amendment A7 (CLSI binary-label fix) and cycle-3 author mode in parallel with the main line, which had already completed its own A7, cycle 4 and cycle 5. Merging would create two conflicting A7 amendments and ~30k file conflicts. Only the author's back-matter instruction was carried over. Its distinct ideas (CLSI binary label from S breakpoint only, R33-1) should be checked against the main line's A7 truth fix in the next author-mode pass.
+
+## 2026-12-05 — Final title (H.2), authors and back matter (human author instruction)
+The author asked for a title a non-specialist understands, framed around the real-world problem. 25 candidates scored 1–5 on: states finding, plain language, search terms, specific, no hype, no unexplained acronyms, 10–18 words (max 35).
+| # | Candidate | Score |
+|---|---|---|
+| 1 | Discarding out-of-range antibiotic test results weakens resistance prediction from bacterial genomes: evidence from two public databases | 33 |
+| 2 | Keep the "too high to measure" results: out-of-range antibiotic tests and genome-based resistance prediction | 30 |
+| 3 | Out-of-range antibiotic test results matter when predicting drug resistance from bacterial DNA | 30 |
+| 4 | Throwing away incomplete laboratory results makes DNA-based antibiotic resistance predictions less accurate | 29 (overstates: "less accurate" in every case) |
+| 5 | Why out-of-range antibiotic test results should be kept when predicting resistance from bacterial genomes | 29 |
+| 6–25 | variants with "censored MICs", "interval regression", "genotype–phenotype", "machine learning" (jargon, 17–24), "A cross-archive replication…" (no finding, 20), question titles (22–26), "public genome–phenotype data…" (previous title, 24) | ≤26 |
+Choice: #1. Accurate to the evidence (cross-archive replication; role-swap and add-back contrasts pass Holm; the within-archive average does not, which the Abstract states). Running title: "Out-of-range test results and resistance prediction". Abstract opening and closing reframed in plain language; "did not change" replaced by "no difference was detected".
+Authors (instructed by the human author, 2026-12-05): P N Bhargav Teja (first; bhargavteja.pn2023@vitstudent.ac.in) and Ragavan K (second, corresponding; ragavan.k@vit.ac.in), both School of Computer Science and Engineering (SCOPE), Vellore Institute of Technology, Vellore, India. CRediT roles drafted by the agent from the usual student/supervisor split — authors must confirm. Data availability points to the GitHub repository (must be made public before submission); no Zenodo DOI exists yet, so none is cited. Generative AI statement: model Claude Opus 5.5, 29 Nov–5 Dec 2026, ends with the Frontiers responsibility sentence; the agent does not state that a human verification took place.

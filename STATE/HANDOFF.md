@@ -1,5 +1,10 @@
 # HANDOFF
 
+## Session 22 (claude/eloquent-edison-s7km9p) — submission package
+- C.0: fast-forwarded to brave-planck (session 21, includes dreamy-albattani).
+- Author instruction: authors P N Bhargav Teja (1st) and Ragavan K (2nd, corresponding), VIT Vellore SCOPE; plain-language title; no placeholders; final zip.
+- Done: new title (DECISIONS, 25 candidates), Abstract opening/closing in plain language (348 words), front/back matter filled (no placeholders; AI statement model Claude Opus 5.5, responsibility sentence; data at GitHub repo), DOCX metadata authors, cover letter (scripts/make_cover_letter.py, numbers from rendered values), REVIEW/rejection_risk.md (K.7 NOT READY by internal criteria), Target_Journal_Submission.zip. make paper OK (0 unresolved, check_numbers 0, style_lint OK), 20 tests, verify_state OK.
+
 ## Session 20 (claude/dreamy-albattani-k2pkrs)
 - C.0: adopted eloquent-edison (session 19) tree into this branch (merge commit 3b8f96ae8; cycle-3 dreamy commits kept in history only). Env f_2: EBI hosts added.
 - USER: stop reviews; novelty experiments first, then paper.
