@@ -75,7 +75,7 @@ for(const f of figfiles){ const buf=fs.readFileSync(R+"figures/"+f); const w=buf
   children.push(new Paragraph({pageBreakBefore:true,children:[new TextRun({text:f.replace(/_.*$/,"").replace("Figure","Figure "),bold:true})]}));
   children.push(new Paragraph({children:[new ImageRun({type:"png",data:buf,transformation:{width:W,height:H}})]})); }
 
-const doc=new Document({creator:"P N Bhargav Teja; Ragavan K",title:TITLE,
+const doc=new Document({creator:"Bhargav Teja P N",title:TITLE,
   styles:{default:{
     document:{run:{font:"Times New Roman",size:22}},
     title:{run:{font:"Arial",size:34,bold:true},paragraph:{spacing:{after:200}}},
@@ -103,6 +103,6 @@ sup.push(new Paragraph({children:[new TextRun({text:"Verbatim copy of experiment
 fs.readFileSync(R+"experiments/PREREGISTRATION.md","utf8").split("\n").forEach(ln=>{ if(!ln.trim())return;
   if(/^#{1,4}\s/.test(ln)) sup.push(new Paragraph({heading:HeadingLevel.HEADING_2,children:runs(ln.replace(/^#+\s*/,""))}));
   else sup.push(new Paragraph({spacing:{after:80},children:runs(ln.replace(/^[-*]\s+/,"• ").replace(/`/g,""))})); });
-const sdoc=new Document({creator:"P N Bhargav Teja; Ragavan K",title:"Supplementary Material",styles:doc.styles||undefined,
+const sdoc=new Document({creator:"Bhargav Teja P N",title:"Supplementary Material",styles:doc.styles||undefined,
   sections:[{properties:{page:{size:{width:12240,height:15840,orientation:"landscape"},margin:{top:1080,bottom:1080,left:1080,right:1080}}},children:sup}]});
 Packer.toBuffer(sdoc).then(b=>{fs.writeFileSync(R+"manuscript/Supplementary_Material.docx",b);console.log("wrote supplementary",b.length,"bytes");});
