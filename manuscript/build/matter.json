@@ -14,17 +14,17 @@
  "front": {
   "article_type": "Original Research",
   "running_title": "Out-of-range test results and resistance prediction",
-  "authors": "Bhargav Teja P N1, [Second author name]1, [Corresponding author name]1*",
+  "authors": "Bhargav Teja P N1, [Second author name]1*",
   "affiliations": [
    "1 [Affiliation]"
   ],
-  "correspondence": "* Correspondence: [Corresponding author name], [corresponding author e-mail]",
+  "correspondence": "* Correspondence: [Second author name], [corresponding author e-mail]",
   "keywords": "antimicrobial resistance, minimum inhibitory concentration, censored data, whole-genome sequencing, clinical breakpoints, machine learning, essential agreement, genomic surveillance"
  },
  "back": {
   "Data Availability Statement": "The datasets analysed for this study are publicly available: antibiograms from NCBI BioSample, genotypes from NCBI Pathogen Detection (https://www.ncbi.nlm.nih.gov/pathogens/) and clinical breakpoints from the AMR R package. The frozen analysis dataset, split files, code, configuration hashes, per-seed results, statistics, the test-set access log and the registered protocol with its amendments are available from the corresponding author on request. The analysis code is available on request.",
   "Ethics Statement": "This study used only publicly available, de-identified bacterial isolate data deposited in NCBI archives. No new human or animal data were collected and no ethical approval was required.",
-  "Author Contributions": "BTPN: Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Visualization, Writing – original draft. [Second author initials]: [roles]. [Corresponding author initials]: Conceptualization, Methodology, Project administration, Supervision, Writing – review and editing. All authors contributed to the article and approved the submitted version.",
+  "Author Contributions": "BTPN: Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Visualization, Writing – original draft. [Second author initials]: Conceptualization, Methodology, Project administration, Supervision, Writing – review and editing. All authors contributed to the article and approved the submitted version.",
   "Funding": "The author(s) declare that no financial support was received for the research and/or publication of this article.",
   "Conflict of Interest": "The authors declare that the research was conducted in the absence of any commercial or financial relationships that could be construed as a potential conflict of interest.",
   "Generative AI Statement": "The authors declare that generative AI was used in the creation of this manuscript. An autonomous research agent built on Claude (Claude Opus 5.5, Anthropic), run in the Claude Code environment between 29 November and 5 December 2026, selected the journal and topic, assembled and analysed the public datasets, wrote and ran the code for the models and statistical analyses, generated the figures and tables from the results files, and drafted the text. The same AI system also generated the simulated peer-review rounds described in Methods (Section 2.13) and Supplementary Methods S1; these were not independent human reviews. All numbers in the text are inserted by script from the results files, and every reference with a DOI was checked against Crossref or Zenodo records. The authors take full responsibility for the content of this article.",

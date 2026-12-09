@@ -24,9 +24,8 @@ P = [
  "This manuscript is original, has not been published elsewhere and is not under consideration by another journal. The authors declare no conflict of interest and no external funding. All authors have approved the submission.",
  "Thank you for considering our work.",
  "Sincerely,",
- "[Corresponding author name] (corresponding author)\n[Affiliation]\n[E-mail]",
+ "[Second author name] (corresponding author)\n[Affiliation]\n[E-mail]",
  "Bhargav Teja P N\n[Affiliation]\n[E-mail]",
- "[Second author name]\n[Affiliation]\n[E-mail]",
 ]
 d = docx.Document(); st = d.styles["Normal"]; st.font.name = "Arial"; st.font.size = Pt(11)
 d.core_properties.author = "Bhargav Teja P N"; d.core_properties.title = "Cover letter"
